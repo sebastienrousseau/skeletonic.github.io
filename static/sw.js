@@ -1,5 +1,5 @@
 /**
- * skeletonic.io — service worker.
+ * skeletonic.com — service worker.
  *
  * Strategy:
  *   1. Static assets (CSS / JS / images / fonts / search-data.json

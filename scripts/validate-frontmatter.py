@@ -4,7 +4,9 @@
 # Frontmatter Schema & Structural Linter
 import os, sys
 
-target_dirs = ["content", "_posts", "docs"]
+# Site pages only: docs/ holds repository documentation (the runbook),
+# not pages ssg renders.
+target_dirs = ["content", "_posts"]
 found_files = []
 ignored_names = {"README.md", "OPERATIONS.md", "i18n-followup.md", "SECURITY.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "LICENSE.md", "CHANGELOG.md"}
 
