@@ -1,0 +1,13 @@
+{{#extends "base"}}
+{{#block "meta_robots"}}<meta name="robots" content="noindex, follow">{{/block}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<article class="page page-notice">
+  <header class="page-header">
+    {{#if eyebrow}}<p class="eyebrow">{{eyebrow}}</p>{{/if}}
+    <h1>{{#if headline}}{{headline}}{{else}}{{title}}{{/if}}</h1>
+    {{#if lead}}<p class="lead">{{lead}}</p>{{/if}}
+  </header>
+  <div class="card-surface prose">{{!content}}</div>
+</article>
+{{/block}}

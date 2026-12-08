@@ -74,7 +74,7 @@ make serve
 The site is served from Cloudflare Workers static assets
 (`wrangler.jsonc`): pushes to `feat/**` deploy the preview Worker on
 workers.dev, and `main` deploys skeletonic.com. `_layouts/` is the
-`skeletonic` theme from
+`scaffold` theme from
 [ssg-themes](https://github.com/sebastienrousseau/ssg-themes.github.io),
 kept in step with `make theme-sync`. The per-site checklist is
 [docs/WEBSITE-RUNBOOK.md](docs/WEBSITE-RUNBOOK.md).

@@ -1,0 +1,30 @@
+<!-- SPDX-License-Identifier: MIT -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{#if home_url}}{{home_url}}{{else}}{{site_path}}{{/if}}">
+      {{#if logo}}<img src="{{logo}}" alt="" width="32" height="32" />{{/if}}
+      <span>{{name}}</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+      <span class="visually-hidden">{{#if label_menu}}{{label_menu}}{{else}}Menu{{/if}}</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+
+    <nav class="site-nav" id="navMenu" aria-label="{{#if label_nav}}{{label_nav}}{{else}}Main{{/if}}">
+      {{#if nav_1_label}}<a href="{{nav_1_url}}">{{nav_1_label}}</a>{{/if}}
+      {{#if nav_2_label}}<a href="{{nav_2_url}}">{{nav_2_label}}</a>{{/if}}
+      {{#if nav_3_label}}<a href="{{nav_3_url}}">{{nav_3_label}}</a>{{/if}}
+      {{#if nav_4_label}}<a href="{{nav_4_url}}">{{nav_4_label}}</a>{{/if}}
+      {{#if nav_5_label}}<a href="{{nav_5_url}}">{{nav_5_label}}</a>{{/if}}
+      {{#if nav_cta_label}}<a class="nav-cta" href="{{nav_cta_url}}">{{nav_cta_label}}</a>{{/if}}
+      <span data-ssg-search></span>
+    </nav>
+
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+      <span class="visually-hidden">{{#if label_mode}}{{label_mode}}{{else}}Colour theme{{/if}}:</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>

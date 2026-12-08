@@ -86,7 +86,7 @@ jobs:
             --exclude '^https?://(www\.)?npmjs\.com'
             public/**/*.html
 
-  # The layouts come from the skeletonic theme in ssg-themes.github.io.
+  # The layouts come from the scaffold theme in ssg-themes.github.io.
   # Check the theme out at a pinned commit and fail when the committed
   # _layouts/ differ from it, so a layout change made here without the
   # theme change (or the reverse) is caught in review. Bump THEME_SHA in
@@ -96,14 +96,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      # PENDING: themes/skeletonic is not published in ssg-themes yet;
+      # PENDING: themes/scaffold is not published in ssg-themes yet;
       # replace with the commit that adds it.
-      THEME_SHA: "PENDING-themes-skeletonic"
+      THEME_SHA: "PENDING-scaffold"
     steps:
       - name: Theme commit is pinned
         run: |
           if ! [[ "${THEME_SHA}" =~ ^[0-9a-f]{40}$ ]]; then
-            echo "::error::THEME_SHA is not a commit (${THEME_SHA}). Publish themes/skeletonic in ssg-themes.github.io and pin its commit."
+            echo "::error::THEME_SHA is not a commit (${THEME_SHA}). Publish themes/scaffold in ssg-themes.github.io and pin its commit."
             exit 1
           fi
 
@@ -122,8 +122,8 @@ jobs:
 
       - name: Diff _layouts/ against the theme
         run: |
-          make theme-sync THEME_DIR=.theme/themes/skeletonic
+          make theme-sync THEME_DIR=.theme/themes/scaffold
           if ! git diff --exit-code -- _layouts || [ -n "$(git status --porcelain -- _layouts)" ]; then
-            echo "::error::_layouts/ differs from themes/skeletonic at ${THEME_SHA}. Change the theme in ssg-themes.github.io, run make theme-sync, and bump THEME_SHA."
+            echo "::error::_layouts/ differs from themes/scaffold at ${THEME_SHA}. Change the theme in ssg-themes.github.io, run make theme-sync, and bump THEME_SHA."
             exit 1
           fi

@@ -52,6 +52,20 @@ THANKS_LAYOUT = re.compile(r"^layout:\s*thanks\s*$", re.MULTILINE)
 PERMALINK = re.compile(r"^permalink:\s*(\S+)\s*$", re.MULTILINE)
 
 
+def force_noindex(text: str, page: Path) -> str:
+    """One `noindex, follow` robots meta in place of every robots meta.
+
+    The 404 and thanks layouts print their own noindex meta and ssg adds
+    its default one beside it, so a page can carry two.
+    """
+    count = len(ROBOTS_META.findall(text))
+    if count < 1:
+        sys.exit(f"prune-output: no robots meta in {page}")
+    first = ROBOTS_META.search(text)
+    head, tail = text[: first.start()], text[first.end() :]
+    return head + NOINDEX + ROBOTS_META.sub("", tail)
+
+
 def drop_generated_extras(out: Path) -> int:
     removed = 0
     for page in out.rglob("index.html"):
@@ -73,12 +87,7 @@ def publish_not_found(out: Path) -> None:
     source = out / NOT_FOUND / "index.html"
     page = out / "404.html"
     if source.is_file():
-        text = source.read_text(encoding="utf-8")
-        text, count = ROBOTS_META.subn(NOINDEX, text)
-        if count != 1:
-            sys.exit(
-                f"prune-output: expected one robots meta in {source}, found {count}"
-            )
+        text = force_noindex(source.read_text(encoding="utf-8"), source)
         page.write_text(text, encoding="utf-8")
     if not page.is_file():
         sys.exit("prune-output: no 404 page was built")
@@ -103,9 +112,7 @@ def _thanks_pages(out: Path, base_url: str) -> list[Path]:
 def mark_thanks_noindex(out: Path, base_url: str) -> int:
     pages = _thanks_pages(out, base_url)
     for page in pages:
-        text, count = ROBOTS_META.subn(NOINDEX, page.read_text(encoding="utf-8"))
-        if count != 1:
-            sys.exit(f"prune-output: expected one robots meta in {page}, found {count}")
+        text = force_noindex(page.read_text(encoding="utf-8"), page)
         page.write_text(text, encoding="utf-8")
     return len(pages)
 

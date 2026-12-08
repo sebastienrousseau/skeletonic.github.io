@@ -24,10 +24,27 @@ v0.0.2 — 2026-12 (current)
   per-locale 404 copies), publishes `404.html` and the thank-you pages
   as noindex, writes the sitemap from each page's canonical URL, and
   publishes `security.txt` at `/` and `/.well-known/`.
-- `_layouts/` is declared as the `skeletonic` theme of ssg-themes and
+- `_layouts/` is declared as the `scaffold` theme of ssg-themes and
   checked against it in CI (`make theme-sync`). The 17 layouts no page
   used, the unused `templates/` set, `config.toml`, `config/ssg.json` and
   the root `main.js` are removed.
+- The layouts are rebuilt in the gallery's shape so the theme passes
+  every ssg-themes gate: one `base.html` shell with header and footer
+  partials that the page, home, contact, thanks, 404 and offline layouts
+  extend; AAA colour tokens in light, dark and Display P3; the
+  System / Light / Dark mode control; 44 px targets; reflow at 320 px.
+  The layouts are anonymous: the brand, navigation, footer links,
+  contact form labels and copyright line are flat front-matter keys on
+  every page, added by a script. Site-only styles move to
+  `static/css/site.css`. Every URL is unchanged.
+- The page CSP no longer allows `'unsafe-eval'`, cdn.jsdelivr.net,
+  unpkg.com or Google Fonts, none of which a page loaded; images are
+  allowed from cloudcdn.pro, and the form from formspree.io. The logo
+  loads from cloudcdn.pro. Arabic and Hebrew pages set `dir="rtl"` from
+  front matter, and 404 pages use the noindex 404 layout.
+- Search uses the generator's own search widget, which the build no
+  longer strips; the legacy title patch, which overwrote the JSON-LD
+  software name, is removed.
 - Layout fixes: `<meta charset>` was empty, `datePublished` was empty
   (the Article JSON-LD failed `ssg audit`), and the cloudcdn.pro button
   images had a malformed `crossorigin` attribute.

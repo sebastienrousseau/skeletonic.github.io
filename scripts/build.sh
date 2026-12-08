@@ -216,12 +216,6 @@ PY
   find public -type f -name '*.html' -print0 \
     | xargs -0 perl -i -0pe 's{<!-- SSG Live-Reload -->\s*<script data-ssg-livereload>.*?</script>}{}gs'
 
-  # Strip the SSG's auto-injected search widget from production output.
-  # It contributes ~8 KB of redundant HTML/CSS/JS that conflicts with
-  # our own accessible search implementation.
-  find public -type f -name '*.html' -print0 \
-    | xargs -0 perl -i -0777 -pe 's/<!-- SSG Search Widget -->.*?<div id="ssg-search-widget">.*?<\/script>\s*<\/div>//gs'
-
   # Inline static/css/critical.css into every <head> so above-the-fold
   # renders in the same paint as the HTML. The async-load pattern in
   # base.html (media="print" onload="this.media='all'") then fetches
@@ -413,10 +407,6 @@ PY
 find public -type f -name '*.html' -print0 \
   | xargs -0 perl -i -0pe 's{<!-- SSG Live-Reload -->\s*<script data-ssg-livereload>.*?</script>}{}gs'
 
-# Strip the SSG search widget (we ship our own accessible overlay).
-find public -type f -name '*.html' -print0 \
-  | xargs -0 perl -i -0777 -pe 's/<!-- SSG Search Widget -->.*?<div id="ssg-search-widget">.*?<\/script>\s*<\/div>//gs'
-
 # Inline static/css/critical.css into every page's <head>.
 if [ -f static/css/critical.css ]; then
   if command -v npx >/dev/null 2>&1; then
@@ -535,7 +525,7 @@ for path in pathlib.Path('public').rglob('index.html'):
     # Insert after the main skeletonic.min.css link so the cascade order
     # stays correct (animations rules sit alongside the core).
     text2, n = re.subn(
-        r'(<link rel="stylesheet" href="/css/skeletonic\.min\.css">)',
+        r'(<link rel="stylesheet" href="/skeletonic\.min\.[0-9a-f]+\.css"[^>]*>)',
         r'\1\n    ' + link_tag,
         text, count=1,
     )
@@ -585,113 +575,6 @@ for path in pathlib.Path('public').rglob('*.html'):
         path.write_text(new_text, encoding='utf-8')
         patched += 1
 print(f">>> <html lang> + dir patched on {patched} locale page(s).")
-PY
-
-# Tera's `{{ page.title }}` is also unreliable on Shokunin v0.0.34's
-# tera_plugin — every page renders `<title>Skeletonic Stylus</title>`
-# regardless of the markdown frontmatter `title:` value. The same
-# fallback hits `og:title`, `twitter:title`, and the JSON-LD `name` /
-# `headline` fields. Patch the rendered HTML by reading each source
-# markdown's frontmatter and substituting the four occurrences.
-PYTHONIOENCODING=utf-8 python3 - <<'PY'
-import pathlib, re, html
-LOCALES = {"ar","bn","cs","de","es","fil","fr","ha","he","hi","id","it",
-           "ja","ko","nl","pl","pt-br","ro","ru","sv","th","tr","uk",
-           "vi","yo","zh-hans","zh-hant"}
-SITE_TITLE = "Skeletonic Stylus"
-
-def front_title(md_path: pathlib.Path) -> str | None:
-    """Return the trimmed frontmatter `title:` value or None."""
-    try:
-        text = md_path.read_text(encoding='utf-8')
-    except FileNotFoundError:
-        return None
-    # Match either YAML frontmatter delimited by --- or top-of-file
-    # `key: value` lines (Shokunin tolerates both). The title may be
-    # quoted in single, double, or no quotes.
-    m = re.search(r'^title\s*:\s*(.+?)\s*$', text, flags=re.MULTILINE)
-    if not m:
-        return None
-    val = m.group(1).strip()
-    if (val.startswith('"') and val.endswith('"')) or (val.startswith("'") and val.endswith("'")):
-        val = val[1:-1]
-    return val or None
-
-def md_for(html_path: pathlib.Path) -> pathlib.Path | None:
-    """Map public/<...>/index.html → content/<...>.md (or content/<lang>/<...>.md)."""
-    parts = html_path.parts
-    if parts[0] != 'public' or parts[-1] != 'index.html':
-        return None
-    rest = parts[1:-1]  # drop 'public' and 'index.html'
-    if not rest:
-        # public/index.html → content/index.md
-        return pathlib.Path('content', 'index.md')
-    if rest[0] in LOCALES:
-        lang = rest[0]
-        slug_parts = rest[1:]
-        if not slug_parts:
-            return pathlib.Path('content', lang, 'index.md')
-        # Try content/<lang>/<slug>.md and content/<lang>/<slug>/index.md
-        candidates = [
-            pathlib.Path('content', lang, *slug_parts) .with_suffix('.md'),
-            pathlib.Path('content', lang, *slug_parts, 'index.md'),
-        ]
-    else:
-        candidates = [
-            pathlib.Path('content', *rest).with_suffix('.md'),
-            pathlib.Path('content', *rest, 'index.md'),
-        ]
-    for c in candidates:
-        if c.exists():
-            return c
-    return None
-
-patched = 0
-for path in pathlib.Path('public').rglob('index.html'):
-    md = md_for(path)
-    if md is None:
-        continue
-    title = front_title(md)
-    if not title or title == SITE_TITLE:
-        continue
-    text = path.read_text(encoding='utf-8')
-    safe = html.escape(title, quote=True)
-    new = text
-    # 1. <title>…</title>
-    new = re.sub(
-        r'<title>Skeletonic Stylus</title>',
-        f'<title>{safe}</title>',
-        new, count=1,
-    )
-    # 2. og:title
-    new = re.sub(
-        r'(<meta property="og:title" content=")Skeletonic Stylus(")',
-        rf'\g<1>{safe}\g<2>',
-        new, count=1,
-    )
-    # 3. twitter:title
-    new = re.sub(
-        r'(<meta name="twitter:title" content=")Skeletonic Stylus(")',
-        rf'\g<1>{safe}\g<2>',
-        new, count=1,
-    )
-    # 4. JSON-LD "name": "Skeletonic Stylus" and "headline": "Skeletonic"
-    #    Use json.dumps-compatible escaping (backslash + double-quote).
-    json_safe = title.replace('\\', '\\\\').replace('"', '\\"')
-    new = re.sub(
-        r'("name"\s*:\s*")Skeletonic Stylus(")',
-        rf'\g<1>{json_safe}\g<2>',
-        new, count=1,
-    )
-    new = re.sub(
-        r'("headline"\s*:\s*")Skeletonic(")',
-        rf'\g<1>{json_safe}\g<2>',
-        new, count=1,
-    )
-    if new != text:
-        path.write_text(new, encoding='utf-8')
-        patched += 1
-print(f">>> page titles localised on {patched} page(s).")
 PY
 
 echo ">>> build complete: public/ ($(find public -name index.html | wc -l) pages)"

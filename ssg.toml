@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 # ssg configuration for skeletonic.com, built with ssg 0.0.77 (mise.toml).
-# _layouts/ is the skeletonic theme from ssg-themes.github.io, pinned by
+# _layouts/ is the scaffold theme from ssg-themes.github.io, pinned by
 # THEME_SHA in .github/workflows/quality-gate.yml (make theme-sync).
 #
 # All paths are relative to the directory containing this file.

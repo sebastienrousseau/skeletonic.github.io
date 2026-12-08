@@ -13,7 +13,7 @@ help:
 	@echo "  make validate   - Validate Markdown frontmatter schema integrity"
 	@echo "  make compress   - Pre-compress static output with Brotli, Zstd & Gzip"
 	@echo "  make prune      - Deterministically delete merged local/remote branches"
-	@echo "  make theme-sync THEME_DIR=<ssg-themes>/themes/skeletonic - copy _layouts/ from the theme"
+	@echo "  make theme-sync THEME_DIR=<ssg-themes>/themes/scaffold - copy _layouts/ from the theme"
 	@echo "  make clean      - Remove build artifacts and temporary files"
 
 # ssg (the version in mise.toml) renders every locale from ssg.toml with
@@ -30,7 +30,7 @@ build:
 serve: build
 	python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 
-# The layouts come from the skeletonic theme in ssg-themes.github.io; CI
+# The layouts come from the scaffold theme in ssg-themes.github.io; CI
 # fails when _layouts/ differs from the theme at its pinned commit.
 theme-sync:
 	@test -d "$(THEME_DIR)/_layouts" || { echo "theme not found at $(THEME_DIR) (set THEME_DIR)"; exit 1; }

@@ -1,0 +1,57 @@
+<!-- SPDX-License-Identifier: MIT -->
+<footer class="site-footer">
+  <p class="wrap back-to-top"><a class="button-outline" href="#main">{{#if label_top}}{{label_top}}{{else}}Back to the top{{/if}} <span aria-hidden="true">↑</span></a></p>
+  <div class="wrap footer-grid">
+    <div class="footer-about">
+      <a class="brand footer-brand" href="{{#if home_url}}{{home_url}}{{else}}{{site_path}}{{/if}}">
+        {{#if logo}}<img src="{{logo}}" alt="" width="28" height="28" />{{/if}}
+        <span>{{name}}</span>
+      </a>
+      {{#if tagline}}<p>{{tagline}}</p>{{/if}}
+    </div>
+    {{#if foot_a_title}}<div>
+      <h2>{{foot_a_title}}</h2>
+      <ul>
+        {{#if foot_a_1_label}}<li><a href="{{foot_a_1_url}}">{{foot_a_1_label}}</a></li>{{/if}}
+        {{#if foot_a_2_label}}<li><a href="{{foot_a_2_url}}">{{foot_a_2_label}}</a></li>{{/if}}
+        {{#if foot_a_3_label}}<li><a href="{{foot_a_3_url}}">{{foot_a_3_label}}</a></li>{{/if}}
+        {{#if foot_a_4_label}}<li><a href="{{foot_a_4_url}}">{{foot_a_4_label}}</a></li>{{/if}}
+        {{#if foot_a_5_label}}<li><a href="{{foot_a_5_url}}">{{foot_a_5_label}}</a></li>{{/if}}
+      </ul>
+    </div>{{/if}}
+    {{#if foot_b_title}}<div>
+      <h2>{{foot_b_title}}</h2>
+      <ul>
+        {{#if foot_b_1_label}}<li><a href="{{foot_b_1_url}}">{{foot_b_1_label}}</a></li>{{/if}}
+        {{#if foot_b_2_label}}<li><a href="{{foot_b_2_url}}">{{foot_b_2_label}}</a></li>{{/if}}
+        {{#if foot_b_3_label}}<li><a href="{{foot_b_3_url}}">{{foot_b_3_label}}</a></li>{{/if}}
+        {{#if foot_b_4_label}}<li><a href="{{foot_b_4_url}}">{{foot_b_4_label}}</a></li>{{/if}}
+        {{#if foot_b_5_label}}<li><a href="{{foot_b_5_url}}">{{foot_b_5_label}}</a></li>{{/if}}
+      </ul>
+    </div>{{/if}}
+    {{#if foot_c_title}}<div>
+      <h2>{{foot_c_title}}</h2>
+      <ul>
+        {{#if foot_c_1_label}}<li><a href="{{foot_c_1_url}}">{{foot_c_1_label}}</a></li>{{/if}}
+        {{#if foot_c_2_label}}<li><a href="{{foot_c_2_url}}">{{foot_c_2_label}}</a></li>{{/if}}
+        {{#if foot_c_3_label}}<li><a href="{{foot_c_3_url}}">{{foot_c_3_label}}</a></li>{{/if}}
+        {{#if foot_c_4_label}}<li><a href="{{foot_c_4_url}}">{{foot_c_4_label}}</a></li>{{/if}}
+        {{#if foot_c_5_label}}<li><a href="{{foot_c_5_url}}">{{foot_c_5_label}}</a></li>{{/if}}
+      </ul>
+    </div>{{/if}}
+    {{#if foot_d_title}}<div>
+      <h2>{{foot_d_title}}</h2>
+      <ul>
+        {{#if foot_d_1_label}}<li><a href="{{foot_d_1_url}}">{{foot_d_1_label}}</a></li>{{/if}}
+        {{#if foot_d_2_label}}<li><a href="{{foot_d_2_url}}">{{foot_d_2_label}}</a></li>{{/if}}
+        {{#if foot_d_3_label}}<li><a href="{{foot_d_3_url}}">{{foot_d_3_label}}</a></li>{{/if}}
+        {{#if foot_d_4_label}}<li><a href="{{foot_d_4_url}}">{{foot_d_4_label}}</a></li>{{/if}}
+        {{#if foot_d_5_label}}<li><a href="{{foot_d_5_url}}">{{foot_d_5_label}}</a></li>{{/if}}
+      </ul>
+    </div>{{/if}}
+  </div>
+  <div class="wrap footer-base">
+    <p class="fine-print">© {{copyright_year}} {{#if org_url}}<a href="{{org_url}}" rel="author">{{org_name}}</a>{{else}}{{org_name}}{{/if}}. {{licence_note}}</p>
+    <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+  </div>
+</footer>
