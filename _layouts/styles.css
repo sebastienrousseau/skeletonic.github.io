@@ -21,7 +21,7 @@
   --focus: #0050a8;
   --line: #6e6e73;
   --line-soft: #d2d2d7;
-  --glass: rgb(251 251 253 / 92%);
+  --glass: #fbfbfd;
   --code-bg: #0d1117;
   --code-ink: #f5f5f7;
   --shadow: 0 8px 30px rgb(0 0 0 / 6%);
@@ -44,7 +44,7 @@
   --focus: #6cb6ff;
   --line: #8e8e93;
   --line-soft: #3a3a3c;
-  --glass: rgb(22 22 23 / 92%);
+  --glass: #161617;
   --code-bg: #0d1117;
   --code-ink: #f5f5f7;
   --shadow: 0 8px 30px rgb(0 0 0 / 35%);
@@ -68,7 +68,7 @@
     --focus: #6cb6ff;
     --line: #8e8e93;
     --line-soft: #3a3a3c;
-    --glass: rgb(22 22 23 / 92%);
+    --glass: #161617;
     --code-bg: #0d1117;
     --code-ink: #f5f5f7;
     --shadow: 0 8px 30px rgb(0 0 0 / 35%);
@@ -179,6 +179,9 @@ h1, h2, h3, h4, h5, h6 { color: var(--ink); overflow-wrap: break-word; }
 /* ---- Prose ------------------------------------------------------------- */
 .prose { color: var(--ink); font-size: 1.05rem; line-height: 1.65; overflow-wrap: break-word; }
 .prose > :first-child { margin-top: 0; }
+/* 1.4.8 Visual Presentation: running paragraphs sit at least 1.5 line
+   heights below the text block before them. */
+.prose :is(p, ul, ol, pre, table, blockquote) + p:not([class]) { margin-top: 2.6em; margin-top: 1.6lh; }
 .prose > :last-child { margin-bottom: 0; }
 .prose p, .prose ul, .prose ol, .prose dl, .prose blockquote, .prose table, .prose pre { margin: 0 0 1.5rem; }
 .prose h2 { margin: 2.5rem 0 1rem; font-size: 1.8rem; font-weight: 600; letter-spacing: -0.025em; line-height: 1.25; }
@@ -226,6 +229,7 @@ h1, h2, h3, h4, h5, h6 { color: var(--ink); overflow-wrap: break-word; }
 .prose a.button, .prose a.button:hover { color: var(--accent-ink); text-decoration: none; }
 .prose a.button-outline, .prose a.button-outline:hover { color: var(--ink); text-decoration: none; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.prose .actions { margin: 0 0 2.5rem; }
 .prose label { display: block; margin-bottom: 0.35rem; color: var(--ink); font-weight: 600; }
 .prose input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]),
 .prose textarea,
