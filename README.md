@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sebastienrousseau/skeletonic.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/skeletonic.github.io/ci.yml?style=for-the-badge&logo=github" alt="Build" /></a>
+  <a href="https://github.com/sebastienrousseau/skeletonic.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/skeletonic.github.io/deploy-cloudflare.yml?branch=main&style=for-the-badge&logo=github" alt="Build" /></a>
   <a href="https://github.com/sebastienrousseau/skeletonic.github.io/releases"><img src="https://img.shields.io/github/v/release/sebastienrousseau/skeletonic.github.io?style=for-the-badge&color=fc8d62&logo=git" alt="Release" /></a>
-  <a href="https://static-site-generator.com/"><img src="https://img.shields.io/badge/SSG-0.0.56-66c2a5?style=for-the-badge&labelColor=555555&logo=rust" alt="Built with SSG" /></a>
+  <a href="https://static-site-generator.com/"><img src="https://img.shields.io/badge/SSG-0.0.77-66c2a5?style=for-the-badge&labelColor=555555&logo=rust" alt="Built with SSG" /></a>
   <a href="https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/skeletonic.github.io"><img src="https://img.shields.io/ossf-scorecard/github.com/sebastienrousseau/skeletonic.github.io?style=for-the-badge&label=OpenSSF%20Scorecard&logo=openssf" alt="OpenSSF Scorecard" /></a>
 </p>
 
@@ -50,10 +50,10 @@
 
 ### Prerequisites
 
-Ensure you have `ssg` installed via Cargo:
+`ssg` at the version pinned in `mise.toml`, and Python 3:
 
 ```bash
-cargo install ssg
+mise install
 ```
 
 ### Local Build & Development
@@ -64,12 +64,20 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/skeletonic.github.io.git
 cd skeletonic.github.io
 
-# Compile with Static Site Generator (SSG)
-ssg build --content _posts --template _layouts --output docs
+# Build every locale into public/ and run every check (ssg audit)
+make build
 
-# Or serve locally using Makefile
+# Or build, then serve public/ on http://127.0.0.1:8000
 make serve
 ```
+
+The site is served from Cloudflare Workers static assets
+(`wrangler.jsonc`): pushes to `feat/**` deploy the preview Worker on
+workers.dev, and `main` deploys skeletonic.com. `_layouts/` is the
+`skeletonic` theme from
+[ssg-themes](https://github.com/sebastienrousseau/ssg-themes.github.io),
+kept in step with `make theme-sync`. The per-site checklist is
+[docs/WEBSITE-RUNBOOK.md](docs/WEBSITE-RUNBOOK.md).
 
 ---
 

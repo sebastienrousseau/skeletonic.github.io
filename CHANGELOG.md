@@ -3,7 +3,43 @@ Changelog
 
 All notable changes to Skeletonic Stylus are documented in this file.
 
-v1.1.8 — 2026-08 (current)
+v0.0.2 — 2026-12 (current)
+---------------------------
+
+### Hosting and build
+
+- skeletonic.com moves from GitHub Pages to Cloudflare Workers static
+  assets (`wrangler.jsonc`, `worker/notFound.js`, `deploy-cloudflare.yml`):
+  a preview Worker on workers.dev for `feat/**` pushes, production from
+  `main`, a real 404 status for missing pages. The Pages workflow, the
+  CNAME files and the committed `docs/` output are removed; the build
+  writes to `public/`, which is not committed.
+- Built with ssg 0.0.77, pinned in `mise.toml` and in CI with the release
+  archive's SHA-256. `scripts/build.sh` (was `build-i18n.sh`) runs
+  `ssg build` once for every locale: 0.0.77 renders `content/<lang>/`
+  natively, and a bare `ssg` now prints its help and exits 0, which the
+  old script would have taken for a successful build.
+- `scripts/prune-output.py` drops what the Worker must not serve (nested
+  sitemap/feed/robots copies, the news sitemap, ssg caches, the
+  per-locale 404 copies), publishes `404.html` and the thank-you pages
+  as noindex, writes the sitemap from each page's canonical URL, and
+  publishes `security.txt` at `/` and `/.well-known/`.
+- `_layouts/` is declared as the `skeletonic` theme of ssg-themes and
+  checked against it in CI (`make theme-sync`). The 17 layouts no page
+  used, the unused `templates/` set, `config.toml`, `config/ssg.json` and
+  the root `main.js` are removed.
+- Layout fixes: `<meta charset>` was empty, `datePublished` was empty
+  (the Article JSON-LD failed `ssg audit`), and the cloudcdn.pro button
+  images had a malformed `crossorigin` attribute.
+- Inline code on the home, components and getting-started pages showed
+  `&lt;link&gt;` instead of `<link>`.
+- robots.txt, security.txt and the service worker named skeletonic.io or
+  skeletonic.github.io; they now name skeletonic.com, and security.txt
+  expires within a year.
+- Dependabot: codeql-action 4.39.5 (PR #81); the `bundler` entry, for a
+  Gemfile the repository does not have, is removed.
+
+v1.1.8 — 2026-08
 ---------------------------
 
 ### Build & supply chain
