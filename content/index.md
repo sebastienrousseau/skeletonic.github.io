@@ -14,7 +14,7 @@ language: en-GB
 **Skeletonic Stylus 2.0** — modern CSS for the post-bundler web.
 **7.7&nbsp;KB&nbsp;gzip · 6.7&nbsp;KB&nbsp;brotli**. OKLCH colours,
 native `@layer`, CSS Grid, container queries, view transitions.
-WCAG&nbsp;2.2 AA. RTL-ready. Zero JavaScript. One `&lt;link&gt;` and
+WCAG&nbsp;2.2 AA. RTL-ready. Zero JavaScript. One `<link>` and
 you're done.
 
 ```bash
@@ -92,7 +92,7 @@ Skeletonic exists for the parts of the web where Tailwind v4's Oxide
 pipeline is overkill: HTMX apps, Hotwire and Phoenix LiveView,
 Astro MPA, every Hugo / Eleventy / **Shokunin** SSG, server-rendered
 Laravel / Django / Rails templates, and AI-scaffolded HTML. One
-`&lt;link&gt;`, no JavaScript, no compile step, real RTL, real WCAG 2.2 AA.
+`<link>`, no JavaScript, no compile step, real RTL, real WCAG 2.2 AA.
 No surprises in production.
 
 ```html

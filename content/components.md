@@ -67,8 +67,8 @@ Outline variants:
 
 > **Accessibility note.** Every `.button` variant ships with a
 > `:focus-visible` ring and a **24×24&nbsp;px minimum hit area**
-> (WCAG&nbsp;2.2 SC&nbsp;2.5.8). Use `&lt;button type="button"&gt;` for
-> in-page actions and `&lt;a href&gt;` only for navigation.
+> (WCAG&nbsp;2.2 SC&nbsp;2.5.8). Use `<button type="button">` for
+> in-page actions and `<a href>` only for navigation.
 
 <h3 id="button-shapes">Button shapes</h3>
 
@@ -212,9 +212,9 @@ the page.
 
 <h3 id="code-blocks">Code blocks</h3>
 
-`&lt;code&gt;`, `&lt;kbd&gt;`, `&lt;pre&gt;`, and `&lt;samp&gt;` get monospace styling and a
+`<code>`, `<kbd>`, `<pre>`, and `<samp>` get monospace styling and a
 thick inline-start accent stripe (which flips automatically under
-`&lt;html dir="rtl"&gt;` thanks to logical properties). Status modifiers
+`<html dir="rtl">` thanks to logical properties). Status modifiers
 match the alert palette so callouts and code samples can speak the
 same colour language.
 
@@ -234,7 +234,7 @@ same colour language.
 <p><code class="info">use --gr-h1 to override the heading scale</code></p>
 </section>
 
-To render a keyboard shortcut, use `&lt;kbd&gt;`:
+To render a keyboard shortcut, use `<kbd>`:
 
 ```html
 Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to focus the search.
@@ -245,7 +245,7 @@ Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to focus the search.
 </section>
 
 > **RTL note.** Code blocks intentionally retain `direction: ltr` even
-> on `&lt;html dir="rtl"&gt;` pages — code is conventionally left-to-right.
+> on `<html dir="rtl">` pages — code is conventionally left-to-right.
 > What flips is the inline-start accent stripe, so the visual anchor
 > stays on the *reading-start* edge of the block.
 
@@ -305,14 +305,14 @@ A bordered, padded container for a single coherent unit. Pair with the
 </section>
 
 > **Accessibility note.** Wrap each card in a semantic landmark
-> (`&lt;article&gt;`, `&lt;section&gt;`) and start its content with a heading
-> (`&lt;h3&gt;`). Screen-reader users can then traverse the card list as
+> (`<article>`, `<section>`) and start its content with a heading
+> (`<h3>`). Screen-reader users can then traverse the card list as
 > first-class navigable regions.
 
 <h3 id="tables">Tables</h3>
 
-Plain `&lt;table&gt;` elements get bordered cells and a contrast-flipped
-`&lt;thead&gt;` automatically — no class soup needed.
+Plain `<table>` elements get bordered cells and a contrast-flipped
+`<thead>` automatically — no class soup needed.
 
 ```html
 <table>
@@ -340,8 +340,8 @@ Plain `&lt;table&gt;` elements get bordered cells and a contrast-flipped
 </table>
 </section>
 
-> **Accessibility note.** Always use `&lt;thead&gt;` and `&lt;th&gt;` for header
-> cells (not `&lt;td&gt;` styled to look like a header) — assistive tech
+> **Accessibility note.** Always use `<thead>` and `<th>` for header
+> cells (not `<td>` styled to look like a header) — assistive tech
 > announces the column header before each cell so users can navigate
 > the data grid.
 
@@ -387,14 +387,14 @@ consistently with the rest of the design system.
 </section>
 
 > **Accessibility note.** Every input must have a programmatically
-> associated `&lt;label for="…"&gt;`. Group related controls inside a
-> `&lt;fieldset&gt;` with a `&lt;legend&gt;`. Mark required fields with
+> associated `<label for="…">`. Group related controls inside a
+> `<fieldset>` with a `<legend>`. Mark required fields with
 > `required` (and a visible asterisk in the label text).
 
 <h3 id="status-inputs">Status inputs</h3>
 
 Tint a single input to communicate validation state without rebuilding
-the form. The status modifier classes pair with any `&lt;input type=""&gt;`
+the form. The status modifier classes pair with any `<input type="">`
 that already has element styling.
 
 ```html
@@ -421,7 +421,7 @@ that already has element styling.
 
 <h3 id="fieldsets">Fieldsets</h3>
 
-`&lt;fieldset&gt;` groups related controls; `&lt;legend&gt;` names the group. Both
+`<fieldset>` groups related controls; `<legend>` names the group. Both
 inherit Skeletonic's spacing and border tokens automatically.
 
 ```html
@@ -460,7 +460,7 @@ Plain HTML, lifted to typographic standard via the cascade.
 
 <h3 id="lists">Lists</h3>
 
-Three bullet styles ship as modifiers on `&lt;ul&gt;` — `square`, `circle`,
+Three bullet styles ship as modifiers on `<ul>` — `square`, `circle`,
 `disc`. Plus the default unstyled list-reset.
 
 ```html
@@ -499,7 +499,7 @@ Three bullet styles ship as modifiers on `&lt;ul&gt;` — `square`, `circle`,
 
 <h3 id="dividers">Dividers</h3>
 
-Ten visual variants of `&lt;hr&gt;` — solid, dashed, dotted, doubled,
+Ten visual variants of `<hr>` — solid, dashed, dotted, doubled,
 rounded, blurred, small, vertical, plus a centred-icon and a centred
 text-on-rule used throughout this site for the section separators
 above.
@@ -538,9 +538,9 @@ above.
 <hr class="hr-text" data-content="Section title">
 </section>
 
-> **Note.** `&lt;hr&gt;` is a semantic, paragraph-level *thematic break*.
-> Don't use it for purely decorative spacing — use a `&lt;div&gt;` or CSS
-> `margin` instead. Assistive tech announces every `&lt;hr&gt;` as a section
+> **Note.** `<hr>` is a semantic, paragraph-level *thematic break*.
+> Don't use it for purely decorative spacing — use a `<div>` or CSS
+> `margin` instead. Assistive tech announces every `<hr>` as a section
 > change.
 
 <h3 id="link-effects">Link hover effects</h3>
@@ -643,8 +643,8 @@ gap; `.grid-cols-N` (1–12) generates the column tracks; `.col-span-N`
 > the source, not the paint.
 
 > **Migrating from v1.x.** The `.flex-N` / `.row` flexbox grid is
-> gone. Replace `&lt;div class="row"&gt;&lt;div class="flex-6"&gt;…` with
-> `&lt;div class="grid grid-cols-2"&gt;&lt;div&gt;…`. The new system is shorter,
+> gone. Replace `<div class="row"><div class="flex-6">…` with
+> `<div class="grid grid-cols-2"><div>…`. The new system is shorter,
 > uses native CSS Grid, and avoids margin-collapse quirks.
 
 <h3 id="header">Header &amp; hamburger nav</h3>
@@ -702,7 +702,7 @@ and traps focus correctly on its own.
 
 > **Accessibility note.** The hidden checkbox stays in the tab order
 > so keyboard users can open the menu with `Space` or `Enter`. The
-> `&lt;label&gt;` carries `aria-hidden` because the checkbox itself is the
+> `<label>` carries `aria-hidden` because the checkbox itself is the
 > accessible name source. Resize the window below 640&nbsp;px to see
 > the burger toggle take over.
 
@@ -710,7 +710,7 @@ and traps focus correctly on its own.
 
 <h2 id="accordions">Accordions</h2>
 
-Zero-JavaScript collapsible disclosure containers leveraging the HTML5 `&lt;details&gt;` and `&lt;summary&gt;` elements with native `@interpolate-size` smooth height transitions.
+Zero-JavaScript collapsible disclosure containers leveraging the HTML5 `<details>` and `<summary>` elements with native `@interpolate-size` smooth height transitions.
 
 ```html
 <details class="accordion">
@@ -730,11 +730,11 @@ Zero-JavaScript collapsible disclosure containers leveraging the HTML5 `&lt;deta
 </details>
 </section>
 
-> **Accessibility note.** Native `&lt;details&gt;` elements inherently communicate state (`aria-expanded`) to screen readers and offer full keyboard control (`Space` / `Enter` toggle) without needing custom JavaScript event handlers.
+> **Accessibility note.** Native `<details>` elements inherently communicate state (`aria-expanded`) to screen readers and offer full keyboard control (`Space` / `Enter` toggle) without needing custom JavaScript event handlers.
 
 <h3 id="modals">Modals &amp; Dialogs</h3>
 
-Accessible overlay windows utilizing the native HTML `&lt;dialog&gt;` element, discrete view transitions, and custom backdrop blurs.
+Accessible overlay windows utilizing the native HTML `<dialog>` element, discrete view transitions, and custom backdrop blurs.
 
 ```html
 <dialog class="modal" id="demoModal">
