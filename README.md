@@ -106,14 +106,14 @@ kept in step with `make theme-sync`. The per-site checklist is
 
 ## Development
 
-Run automated regression tests and the 10-pillar quality audit:
+`make build` is the single gate CI runs: the ssg build, the post-build
+fixes and every `ssg audit` gate (WCAG, JSON-LD, hreflang, CSP/SRI,
+links, metadata, feeds, images). The other checks:
 
 ```bash
-# Run repository regression test
-python3 scripts/regression-test.py
-
-# Run portfolio master quality gate
-make test
+make contrast   # colour tokens against WCAG 2.2 AAA ratios
+make validate   # frontmatter of every content page
+make audit      # contrast, validate, then Pa11y when pa11y-ci is installed
 ```
 
 ---

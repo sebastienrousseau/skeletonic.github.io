@@ -12,6 +12,10 @@
 # Usage: scripts/build.sh
 # Requires: ssg 0.0.77 (mise.toml) on PATH.
 
+# The perl one-liners below use $1 for their own capture groups, which
+# must reach perl unexpanded: single quotes are intended.
+# shellcheck disable=SC2016
+
 set -euo pipefail
 
 # Resolve repo root (one directory above this script).
