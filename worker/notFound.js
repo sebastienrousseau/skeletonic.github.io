@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 /* jshint esversion: 11, module: true */
+/* global Response, URL */
 // Runs only for /404 and /404/ (assets.run_worker_first in wrangler.jsonc).
 // The 404 page is published as the root 404.html, which static assets would
 // otherwise serve at /404 with a 200 status: search engines then report it

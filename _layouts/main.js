@@ -5,11 +5,9 @@
  * fetches off-origin.
  */
 
-/* jshint browser: true, esversion: 11 */
+/* jshint browser: true, esversion: 11, module: true */
 
 (() => {
-  'use strict';
-
   const root = document.documentElement;
   let searchIndex = null;
 
