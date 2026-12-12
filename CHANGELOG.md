@@ -3,8 +3,32 @@ Changelog
 
 All notable changes to Skeletonic Stylus are documented in this file.
 
-v0.0.2 — 2026-12 (current)
----------------------------
+v0.0.3 - 2026-12 (current)
+--------------------------
+
+### Fixed
+
+- Code blocks lost their stylesheet on every page that has one (393
+  pages). `scripts/build.sh` rewrote `public/highlight.<hash>.css` after
+  ssg had written that file's SHA-384 into each page's `integrity`
+  attribute, so browsers refused the file. The rewrite is gone: ssg's own
+  rules are a GitHub light theme with a dark-mode override, and axe finds
+  no contrast failures in code blocks in either mode. The rewrite also
+  put a dark background under dark text in light mode, which the blocked
+  file had been hiding.
+- `scripts/check-sri.py` runs in `make build`, so in CI: it hashes every
+  file an `integrity` attribute names and fails on a mismatch. It reports
+  393 failures on the previous build and none on this one; `ssg audit`
+  reported none on either.
+- `manifest.json` had `short_name` and `theme_color` set to `null`. The
+  home page now sets the keys ssg reads for them, `short_name` and
+  `theme-color` (`#0071df`, the sRGB colour Chrome paints for the brand's
+  `oklch(0.55 0.2 250)`).
+- The footer reads `© 2021-2026 Sebastien Rousseau`, from the year the
+  project started on GitHub (skeletonic.github.io, May 2021).
+
+v0.0.2 - 2026-12
+----------------
 
 ### Hosting and build
 
