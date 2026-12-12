@@ -19,7 +19,7 @@ tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-lay
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
-copyright_year: "2026"
+copyright_year: "2021-2026"
 licence_note: "All rights reserved."
 software_name: "Skeletonic Stylus"
 software_language: "CSS"

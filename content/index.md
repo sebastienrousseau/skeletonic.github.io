@@ -6,6 +6,10 @@ permalink: https://skeletonic.com/
 date: 2026-05-01
 author: Sebastien Rousseau
 theme_color: "oklch(0.55 0.2 250)"
+# manifest.json reads these two keys; theme-color is the sRGB colour
+# Chrome paints for oklch(0.55 0.2 250).
+short_name: "Skeletonic"
+theme-color: "#0071df"
 keywords: "css, stylus, css framework, oklch, css grid, container queries, view transitions, css cascade layers, accessible css, wcag 2.2, rtl, no javascript, htmx"
 language: en-GB
 name: "Skeletonic Stylus"
@@ -19,7 +23,7 @@ tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-lay
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
-copyright_year: "2026"
+copyright_year: "2021-2026"
 licence_note: "All rights reserved."
 software_name: "Skeletonic Stylus"
 software_language: "CSS"
