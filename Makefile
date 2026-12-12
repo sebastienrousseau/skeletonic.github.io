@@ -1,38 +1,42 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-# Semantic Version: v0.0.1
-.PHONY: all build audit test contrast validate compress prune clean help
+# Semantic Version: v0.0.2
+.PHONY: all build serve audit contrast validate compress prune theme-sync clean help
 
 all: build
 
 help:
 	@echo "Available Makefile targets:"
-	@echo "  make build      - Compile static site using Rust static-site-generator"
+	@echo "  make build      - Build the site into public/ with ssg and run every check"
+	@echo "  make serve      - Build, then serve public/ on http://127.0.0.1:8000"
 	@echo "  make audit      - Run WCAG 2.2 AAA (Pa11y) and Lighthouse audits"
 	@echo "  make contrast   - Verify color tokens against WCAG 2.2 AAA math ratios"
 	@echo "  make validate   - Validate Markdown frontmatter schema integrity"
 	@echo "  make compress   - Pre-compress static output with Brotli, Zstd & Gzip"
 	@echo "  make prune      - Deterministically delete merged local/remote branches"
+	@echo "  make theme-sync THEME_DIR=<ssg-themes>/themes/scaffold - copy _layouts/ from the theme"
 	@echo "  make clean      - Remove build artifacts and temporary files"
 
-# Builds from ssg.toml, not config/ssg.json. The JSON config names a theme
-# (`voxt`) that lives in another repository and sets template_dir to
-# templates/tera, a Tera template set this version of ssg cannot render — it
-# fails on the first `{{ page.title }}`. ssg.toml points at _layouts/, which is
-# the template set that actually renders, and needs no external theme.
-#
-# ssg does not copy static/ into the output, so the stylesheets and images the
-# pages reference have to be placed there afterwards or every one of them 404s.
+# ssg (the version in mise.toml) renders every locale from ssg.toml with
+# the _layouts/ theme; scripts/build.sh then applies the HTML fixes the
+# generator does not make, prune-output.py reduces the tree to what the
+# Worker serves (wrangler.jsonc), and `ssg audit` checks the final files
+# (WCAG, JSON-LD, CSP/SRI, links, metadata, feeds...).
 build:
-	@if command -v ssg >/dev/null 2>&1; then \
-		ssg; \
-		mkdir -p docs; \
-		cp -R static/. docs/; \
-		echo "copied static/ into docs/"; \
-	elif [ -f build.sh ]; then \
-		bash build.sh; \
-	else \
-		echo "Notice: Standard SSG layout ready. Run 'cargo install static-site-generator' to compile."; \
-	fi
+	rm -rf public
+	bash scripts/build.sh
+	python3 scripts/prune-output.py public https://skeletonic.com
+	ssg audit -o public -f ssg.toml --skip-network
+
+serve: build
+	python3 -m http.server 8000 --bind 127.0.0.1 --directory public
+
+# The layouts come from the scaffold theme in ssg-themes.github.io; CI
+# fails when _layouts/ differs from the theme at its pinned commit.
+theme-sync:
+	@test -d "$(THEME_DIR)/_layouts" || { echo "theme not found at $(THEME_DIR) (set THEME_DIR)"; exit 1; }
+	rm -rf _layouts
+	cp -R "$(THEME_DIR)/_layouts" _layouts
+	@git --no-pager diff --stat -- _layouts
 
 audit: contrast validate
 	@if command -v pa11y-ci >/dev/null 2>&1; then \

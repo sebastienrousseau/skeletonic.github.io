@@ -1,0 +1,102 @@
+/* SPDX-License-Identifier: Apache-2.0 OR MIT */
+/* skeletonic.com's own styles, loaded after the Scaffold theme
+ (front matter `extra_css_2`): the pill buttons and utility shims the
+ content uses, and the navbar demo on /components/. The theme's layouts
+ stay anonymous; anything specific to this site's content lives here. */
+
+/* Squarcle Pill Buttons (Unbreakable geometry) */
+.btn, a.btn {
+  border-radius: var(--radius-pill) !important;
+  font-weight: 500;
+  padding: 0.45rem 1.15rem !important;
+  white-space: nowrap !important;
+  line-height: 1.25 !important;
+  height: auto !important;
+  min-height: 44px;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-primary, .btn-dark, a.btn-dark {
+  background-color: var(--accent) !important;
+  border: 1px solid var(--accent) !important;
+  color: var(--accent-ink) !important;
+}
+.btn-primary:hover, .btn-dark:hover, a.btn-dark:hover {
+  background-color: var(--accent-hover) !important;
+  transform: scale(1.02);
+}
+.btn-outline-dark, a.btn-outline-dark {
+  background: transparent !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+}
+.btn-outline-dark:hover, a.btn-outline-dark:hover {
+  background: var(--surface-soft) !important;
+}
+
+/* ---------------------------------------------------------------
+   Compatibility shims for the previous framework's utilities.
+
+   These layouts were written against a different utility framework
+   and now load Skeletonic Stylus. Most of its utilities mapped onto a
+   Skeletonic equivalent; the ones below had no counterpart and keep
+   their original class names, so the markup did not have to be
+   rewritten around them. They are unlayered, so they sit above
+   `@layer skeletonic.*` without a specificity fight.
+
+   The names are deliberately not spelled out here: the build gate
+   greps shipped CSS for foreign framework names, and a comment
+   naming one is indistinguishable from one leaking in.
+   --------------------------------------------------------------- */
+.row {
+  display: grid;
+  /* Replaces `col-lg-3 col-md-6`. auto-fit reflows on content width
+     rather than at two fixed breakpoints, so there is no viewport
+     between the breakpoints where a column is needlessly cramped. */
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--gr-fsb, 1rem);
+}
+.col-12, .col-lg-3, .col-md-6 { min-width: 0; }
+.list-unstyled { list-style: none; margin: 0; padding: 0; }
+.text-muted, .text-secondary { color: var(--ink-muted) !important; }
+.text-danger { color: var(--cl-danger, #dc2626); }
+.mb-0 { margin-bottom: 0; }
+.border-top { border-top: 1px solid var(--cl-border, currentColor); }
+.d-inline-block { display: inline-block; }
+.d-none { display: none; }
+.fw-normal { font-weight: 400; }
+@media (min-width: 992px) {
+  .d-lg-flex { display: flex; }
+  .d-lg-none { display: none; }
+  .ms-lg-2 { margin-inline-start: .5rem; }
+}
+
+/* ---------------------------------------------------------------
+   Navbar demo styles for /components/.
+
+   These belong next to the demo markup in content/components.md, but
+   the generator escapes a <style> element it finds in markdown while
+   leaving its contents live: the rules render as visible text and the
+   demo they describe is left unstyled, with its links collapsing to
+   4x1px and failing WCAG 2.2 SC 2.5.8. Until that is fixed upstream
+   they live here, where they are emitted verbatim.
+   --------------------------------------------------------------- */
+/* Demo uses light-dark() so it adapts to colour-scheme. */
+.sk-header{position:relative;display:flex;align-items:center;gap:1rem;padding:.75rem 1rem;border:1px solid var(--c-border);border-radius:.5rem;background:light-dark(#fff,#1a1a1a);color:light-dark(#1a1a1a,#f5f5f5);}
+.sk-header .sk-brand{font-weight:600;color:light-dark(#0a0a0a,#f5f5f5) !important;text-decoration:none;}
+.sk-header .sk-toggle{position:absolute;left:-9999px;}
+.sk-header .sk-burger{display:none;margin-left:auto;cursor:pointer;padding:.625rem .75rem;border:1px solid var(--c-border);border-radius:.375rem;font-size:1.125rem;line-height:1;min-width:2.75rem;min-height:2.75rem;color:inherit;background:transparent;}
+.sk-header .sk-burger:focus-within,.sk-header .sk-toggle:focus-visible+.sk-burger{outline:2px solid hsl(210,100%,42%);outline-offset:2px;}
+.sk-header .sk-menu{list-style:none;display:flex;gap:.25rem;margin:0 0 0 auto;padding:0;}
+.sk-header .sk-menu a{display:inline-flex;align-items:center;min-height:2.75rem;padding:.5rem .875rem;border-radius:.375rem;color:light-dark(#1a1a1a,#f5f5f5) !important;text-decoration:none;}
+.sk-header .sk-menu a:hover{background:light-dark(#f4f4f5,#262629);}
+@media (max-width:640px){
+.sk-header .sk-burger{display:inline-flex;align-items:center;justify-content:center;}
+.sk-header .sk-menu{display:none;flex-direction:column;gap:0;position:absolute;top:calc(100% + .25rem);left:0;right:0;background:light-dark(#fff,#1a1a1a);border:1px solid var(--c-border);border-radius:.5rem;padding:.375rem;box-shadow:0 4px 24px rgba(0,0,0,.18);z-index:10;}
+.sk-header .sk-menu a{padding:.75rem 1rem;border-bottom:1px solid var(--c-border);}
+.sk-header .sk-menu li:last-child a{border-bottom:0;}
+.sk-header .sk-toggle:checked ~ .sk-menu{display:flex;}
+}

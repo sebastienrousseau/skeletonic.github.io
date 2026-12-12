@@ -7,7 +7,7 @@
  * Override with VERIFY_BASE_URL.
  *
  * Gates:
- *   1. docs/ exists with the expected pages
+ *   1. public/ exists with the expected pages
  *   2. core asset paths return 200 (CSS, JS, search-data, manifest, sw)
  *   3. axe-core: 0 WCAG 2.2 AA violations on every key page in BOTH
  *      light and dark colour-scheme
@@ -78,10 +78,10 @@ if (!playwright || !AxeBuilder) {
 
 console.log(`\n${bold}verify-site${reset} — ${BASE}\n`);
 
-// ── 1. docs/ exists with expected pages ────────────────────────────
+// ── 1. public/ exists with expected pages ────────────────────────────
 {
-  const docsRoot = resolve(repoRoot, "docs");
-  if (!existsSync(docsRoot)) { fail("docs/ exists", "run scripts/build-i18n.sh first"); process.exit(2); }
+  const docsRoot = resolve(repoRoot, "public");
+  if (!existsSync(docsRoot)) { fail("public/ exists", "run make build first"); process.exit(2); }
   const missing = PAGES.filter((p) => !existsSync(resolve(docsRoot, p === "/" ? "index.html" : p.replace(/^\/|\/$/g, "") + "/index.html")));
   if (missing.length) fail("all key pages built", `missing: ${missing.join(", ")}`);
   else ok("all key pages built", `${PAGES.length} pages`);

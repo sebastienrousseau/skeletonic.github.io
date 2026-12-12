@@ -142,4 +142,5 @@ node_modules/
 jspm_packages/
 source/assets/images/125/*
 source/assets/images/250/*
-source/assets/images/500/*
+source/assets/images/500/*.wrangler/
+__pycache__/

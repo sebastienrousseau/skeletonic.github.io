@@ -1,6 +1,5 @@
 ---
 title: "Skeletonic Stylus 2.0 — Modern CSS, 7.7 KB gzip"
-name: "Skeletonic Stylus"
 description: "Skeletonic Stylus 2.0 — OKLCH colours, native @layer, CSS Grid, container queries, view transitions. Class-based, JS-free, WCAG 2.2 AA, 7.7 KB gzip / 6.7 KB brotli."
 layout: index
 permalink: https://skeletonic.com/
@@ -9,12 +8,55 @@ author: Sebastien Rousseau
 theme_color: "oklch(0.55 0.2 250)"
 keywords: "css, stylus, css framework, oklch, css grid, container queries, view transitions, css cascade layers, accessible css, wcag 2.2, rtl, no javascript, htmx"
 language: en-GB
+name: "Skeletonic Stylus"
+logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
+img_origin: "https://cloudcdn.pro"
+form_origin: "https://formspree.io"
+extra_css: "/css/skeletonic-ui.min.css"
+extra_css_2: "/css/site.css"
+tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+org_type: "Person"
+org_name: "Sebastien Rousseau"
+org_url: "https://sebastienrousseau.com/"
+copyright_year: "2026"
+licence_note: "All rights reserved."
+software_name: "Skeletonic Stylus"
+software_language: "CSS"
+software_runtime: "Any modern browser"
+software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
+software_version: "3.0.0"
+software_licence: "https://opensource.org/licenses/MIT"
+nav_1_label: "About"
+nav_1_url: "/about/index.html"
+nav_cta_label: "Get in touch"
+nav_cta_url: "/contact/index.html"
+foot_a_title: "About"
+foot_a_1_label: "About us"
+foot_a_1_url: "/about/index.html"
+foot_a_2_label: "Made with SSG"
+foot_a_2_url: "/made-with-ssg/index.html"
+foot_b_title: "Legal"
+foot_b_1_label: "Accessibility"
+foot_b_1_url: "/accessibility/index.html"
+foot_b_2_label: "Terms of use"
+foot_b_2_url: "/terms/index.html"
+foot_b_3_label: "Privacy Policy"
+foot_b_3_url: "/privacy/index.html"
+foot_c_title: "Support"
+foot_c_1_label: "Contact Us"
+foot_c_1_url: "/contact/index.html"
+foot_d_title: "Follow Us"
+foot_d_1_label: "YouTube"
+foot_d_1_url: "https://www.youtube.com/@AkandeAI"
+foot_d_2_label: "X (Twitter)"
+foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 **Skeletonic Stylus 2.0** — modern CSS for the post-bundler web.
 **7.7&nbsp;KB&nbsp;gzip · 6.7&nbsp;KB&nbsp;brotli**. OKLCH colours,
 native `@layer`, CSS Grid, container queries, view transitions.
-WCAG&nbsp;2.2 AA. RTL-ready. Zero JavaScript. One `&lt;link&gt;` and
+WCAG&nbsp;2.2 AA. RTL-ready. Zero JavaScript. One `<link>` and
 you're done.
 
 ```bash
@@ -92,7 +134,7 @@ Skeletonic exists for the parts of the web where Tailwind v4's Oxide
 pipeline is overkill: HTMX apps, Hotwire and Phoenix LiveView,
 Astro MPA, every Hugo / Eleventy / **Shokunin** SSG, server-rendered
 Laravel / Django / Rails templates, and AI-scaffolded HTML. One
-`&lt;link&gt;`, no JavaScript, no compile step, real RTL, real WCAG 2.2 AA.
+`<link>`, no JavaScript, no compile step, real RTL, real WCAG 2.2 AA.
 No surprises in production.
 
 ```html

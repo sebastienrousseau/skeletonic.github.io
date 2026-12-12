@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Scaffold theme shell. Every brand string (name, logo, icons, links,
+     copyright holder, software facts) comes from the page's front matter,
+     so the layouts carry no site of their own. README.md lists the keys. -->
+<html lang="{{language}}"{{#if text_dir}} dir="{{text_dir}}"{{/if}} data-theme-mode="system" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{title}}</title>
+  <meta name="author" content="{{author}}">
+  <meta name="description" content="{{description}}">
+  {{#block "meta_robots"}}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{{/block}}
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' {{form_origin}}; img-src 'self' data: {{img_origin}}; style-src 'self' 'unsafe-inline'; font-src 'self'; manifest-src 'self'; form-action 'self' {{form_origin}}; base-uri 'self'; object-src 'none';" />
+  <meta name="color-scheme" content="light dark">
+  {{#if theme_color}}<meta name="theme-color" content="{{theme_color}}">{{/if}}
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{name}}">
+  {{#if locale}}<meta property="og:locale" content="{{locale}}">{{/if}}
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  {{#if banner}}<meta property="og:image" content="{{banner}}">{{/if}}
+  <meta property="og:url" content="{{permalink}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{title}}">
+  <meta name="twitter:description" content="{{description}}">
+  {{#if banner}}<meta name="twitter:image" content="{{banner}}">{{/if}}
+
+  {{#block "hreflang"}}<link rel="alternate" href="{{permalink}}" hreflang="{{language}}" />{{/block}}
+  <link rel="canonical" href="{{permalink}}" />
+  {{#if logo}}<link rel="icon" type="image/svg+xml" href="{{logo}}" />{{/if}}
+  {{#if icon_png}}<link rel="icon" type="image/png" href="{{icon_png}}" sizes="192x192" />{{/if}}
+  {{#if icon_apple}}<link rel="apple-touch-icon" href="{{icon_apple}}" sizes="180x180" />{{/if}}
+  <link rel="manifest" href="{{site_path}}manifest.json" />
+  <link rel="alternate" type="application/rss+xml" href="{{site_path}}rss.xml" />
+  <link rel="stylesheet" href="{{site_path}}skeletonic.min.css">
+  {{#if extra_css}}<link rel="stylesheet" href="{{extra_css}}">{{/if}}
+  <link rel="stylesheet" href="{{site_path}}styles.css">
+  {{#if extra_css_2}}<link rel="stylesheet" href="{{extra_css_2}}">{{/if}}
+  <script src="{{site_path}}theme-init.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "{{site_url}}#software",
+        "name": "{{software_name}}",
+        "alternateName": "{{name}}",
+        "programmingLanguage": "{{software_language}}",
+        "runtimePlatform": "{{software_runtime}}",
+        "codeRepository": "{{software_repo}}",
+        "version": "{{software_version}}",
+        "license": "{{software_licence}}",
+        "author": {
+          "@type": "{{org_type}}",
+          "name": "{{org_name}}",
+          "url": "{{org_url}}"
+        },
+        "url": "{{site_url}}",
+        "description": "{{tagline}}"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "{{site_url}}#website",
+        "url": "{{site_url}}",
+        "name": "{{name}}",
+        "inLanguage": "{{language}}"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "{{permalink}}#webpage",
+        "url": "{{permalink}}",
+        "name": "{{title}}",
+        "description": "{{description}}",
+        "inLanguage": "{{language}}",
+        "isPartOf": { "@id": "{{site_url}}#website" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{#if label_skip}}{{label_skip}}{{else}}Skip to main content{{/if}}</a>
+  {{> header}}
+  <main id="main" class="content-wrapper">{{#block "main"}}{{/block}}</main>
+  {{> footer}}
+  <script type="module" src="{{site_path}}main.js"></script>
+</body>
+</html>

@@ -24,7 +24,7 @@ jobs:
     steps:
       # Checkout the repository to the GitHub Actions runner
       - name: Checkout code
-        uses: actions/checkout@v7  # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       # Execute Codacy Analysis CLI and generate a SARIF output with the security issues identified during the analysis
       - name: Run Codacy Analysis CLI
@@ -43,48 +43,55 @@ jobs:
           max-allowed-issues: 2147483647
 
       # Codacy CLI emits a single SARIF file containing one run per
-      # underlying analyser (rubocop, eslint, markdownlint, …) and
-      # sometimes multiple runs from the same analyser (e.g. one per
-      # file set). Since 2025-07-21 GitHub Code Scanning rejects any
-      # multi-run SARIF where two runs share a category, so we tag
-      # each run with a unique `automationDetails.id` of the form
-      # `codacy/<analyser>/<index>/`. The index keeps duplicate
-      # analyser names disambiguated; the position is stable across
-      # pushes because the Codacy CLI emits runs in deterministic
-      # order, which lets GitHub replace each category cleanly on
-      # subsequent uploads.
+      # underlying analyser (rubocop, eslint, markdownlint, ...) and
+      # sometimes several runs from the same analyser. Since 2025-07-21
+      # GitHub Code Scanning rejects any multi-run SARIF where two runs
+      # share a category, so each run gets a unique
+      # `automationDetails.id` of the form `codacy/<analyser>/<n>/`,
+      # where <n> counts that analyser's runs. A position in the whole
+      # file was used before; it moved whenever Codacy's set of
+      # analysers changed, and every move left the previous category's
+      # alerts open with nothing to close them.
+      # The Codacy CLI runs without a project token here, so it ignores
+      # `engines:` in .codacy.yml; runs of an engine set to
+      # `enabled: false` there are dropped before upload.
       # Ref: https://github.blog/changelog/2025-07-21-code-scanning-will-stop-combining-multiple-sarif-runs-uploaded-in-the-same-sarif-file/
       - name: Tag SARIF runs with per-analyser categories
         run: |
           set -euo pipefail
           if [ ! -s results.sarif ]; then
-            echo "no results.sarif — nothing to tag"
+            echo "no results.sarif, nothing to tag"
             exit 0
           fi
-          jq '.runs |= [
-                range(0; length) as $i
-                | .[$i]
-                | . + {
-                    automationDetails: {
-                      id: ("codacy/" + ((.tool.driver.name // "run") | ascii_downcase | gsub("[^a-z0-9_-]"; "-")) + "/" + ($i | tostring) + "/")
-                    }
-                  }
-              ]' results.sarif > results.tagged.sarif
+          disabled=$(yq -o=json '[(.engines // {}) | to_entries | .[] | select(.value.enabled == false) | .key]' .codacy.yml)
+          echo "engines disabled in .codacy.yml: ${disabled}"
+          jq --argjson off "${disabled}" '
+            def slug: (.tool.driver.name // "run") | ascii_downcase | gsub("[^a-z0-9_-]"; "-");
+            def engine: (.tool.driver.name // "") | ascii_downcase | split(" ")[0];
+            .runs |= (
+              [ .[] | select(engine as $e | ($off | index($e)) | not) ]
+              | reduce .[] as $r ({seen: {}, out: []};
+                  ($r | slug) as $s
+                  | (.seen[$s] // 0) as $n
+                  | .seen[$s] = $n + 1
+                  | .out += [$r + {automationDetails: {id: ("codacy/" + $s + "/" + ($n | tostring) + "/")}}])
+              | .out
+            )' results.sarif > results.tagged.sarif
           mv results.tagged.sarif results.sarif
           echo "tagged $(jq '.runs | length' results.sarif) run(s):"
           jq -r '.runs[].automationDetails.id' results.sarif | sed 's/^/  /'
           # Sanity check: fail fast if any two runs ended up with the
-          # same category — that would reproduce the upload error and
+          # same category; that would reproduce the upload error and
           # is much cheaper to diagnose here than in the upload step.
           dup=$(jq -r '.runs[].automationDetails.id' results.sarif | sort | uniq -d)
-          if [ -n "$dup" ]; then
+          if [ -n "${dup}" ]; then
             echo "::error::duplicate SARIF categories after tagging:"
-            printf '%s\n' "$dup"
+            printf '%s\n' "${dup}"
             exit 1
           fi
 
       # Upload the (now-categorised) SARIF file to Code Scanning
       - name: Upload SARIF results file
-        uses: github/codeql-action/upload-sarif@9b3254085494b55a0f7c4c2b3d2d52cc712ce370  # v4
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934  # v4
         with:
           sarif_file: results.sarif

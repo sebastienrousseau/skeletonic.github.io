@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+# Tools for `make build`. CI installs the same ssg release from its
+# archive, checked against SSG_SHA256 in .github/workflows/.
+[tools]
+"cargo:ssg" = "0.0.77"
