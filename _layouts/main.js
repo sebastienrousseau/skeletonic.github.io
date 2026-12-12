@@ -6,9 +6,10 @@
  */
 
 /* jshint browser: true, esversion: 11 */
-'use strict';
 
 (() => {
+  'use strict';
+
   const root = document.documentElement;
   let searchIndex = null;
 

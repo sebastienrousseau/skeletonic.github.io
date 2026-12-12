@@ -96,7 +96,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      THEME_SHA: "d681460e75b22571805677a81da30bc4c210059f"
+      THEME_SHA: "52c094502a096ade8024185a166d2a3c177650ba"
     steps:
       - name: Theme commit is pinned
         run: |
