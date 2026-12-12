@@ -11,3 +11,16 @@ exclude_paths:
   - "scripts/**"
   - "*.md"
   - "config.toml"
+  # A byte-for-byte copy of the published Skeletonic build
+  # (@sebastienrousseau/skeletonic-stylus, css/core/skeletonic.min.css).
+  # It is minified, so formatting rules cannot apply to it, and its
+  # source is linted in skeletonic-stylus, which excludes its own dist/.
+  - "_layouts/skeletonic.min.css"
+
+# Csslint predates the CSS this theme uses: it reports @layer and
+# color-scheme as unknown, cannot parse the stylesheet past them, and
+# asks for IE6 and IE7 support. Stylelint and the other CSS engines
+# stay on.
+engines:
+  csslint:
+    enabled: false
