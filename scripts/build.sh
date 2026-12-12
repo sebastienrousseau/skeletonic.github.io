@@ -197,15 +197,10 @@ for p in pathlib.Path('public').rglob('*.html'):
         p.write_text(s2, encoding='utf-8')
 PY
 
-  # The SSG ships its own /highlight.<hash>.css with a LIGHT GitHub
-  # theme (background: #f6f8fa) and that <link> sits AFTER our
-  # chrome.css in the rendered <head>, so it wins the cascade and
-  # the syntect dark token spans land on a light surface (failing
-  # contrast). Replace its background rules with our dark theme so
-  # `pre.highlight` matches the inner syntect `<pre style="…">`.
-  if ls public/highlight.*.css >/dev/null 2>&1; then
-    perl -i -pe 's{background: ?#f6f8fa}{background: #0d1117}g; s{background: ?#161b22}{background: #0d1117}g; s{border:[^;]+#d0d7de}{border: 1px solid #30363d}g' public/highlight.*.css
-  fi
+  # public/highlight.<hash>.css is left as ssg writes it. ssg puts its
+  # SHA-384 in every page's integrity attribute, so editing the file here
+  # made browsers refuse it. Its own rules are a GitHub light theme with
+  # a prefers-color-scheme: dark override, both readable as they are.
 
   # Strip the SSG's auto-injected live-reload <script> block from
   # production output. It opens a WebSocket to ws://localhost:35729

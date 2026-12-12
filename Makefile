@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-# Semantic Version: v0.0.2
+# Semantic Version: v0.0.3
 .PHONY: all build serve audit contrast validate compress prune theme-sync clean help
 
 all: build
@@ -20,12 +20,14 @@ help:
 # the _layouts/ theme; scripts/build.sh then applies the HTML fixes the
 # generator does not make, prune-output.py reduces the tree to what the
 # Worker serves (wrangler.jsonc), and `ssg audit` checks the final files
-# (WCAG, JSON-LD, CSP/SRI, links, metadata, feeds...).
+# (WCAG, JSON-LD, CSP/SRI, links, metadata, feeds...). check-sri.py then
+# hashes every file an integrity attribute names, which ssg audit does not.
 build:
 	rm -rf public
 	bash scripts/build.sh
 	python3 scripts/prune-output.py public https://skeletonic.com
 	ssg audit -o public -f ssg.toml --skip-network
+	python3 scripts/check-sri.py public
 
 serve: build
 	python3 -m http.server 8000 --bind 127.0.0.1 --directory public
