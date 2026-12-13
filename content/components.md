@@ -63,17 +63,25 @@ Add styled controls and components with the
 copy the HTML into your page. Native elements handle interactions such
 as expanding a section or opening a dialog.
 
-<nav aria-label="On this page">
-<p><strong>On this page</strong></p>
-<ul>
-<li><strong>Inputs</strong> — <a href="#buttons">Buttons</a> · <a href="#button-shapes">Button shapes</a> · <a href="#button-groups">Button groups</a> · <a href="#badges">Badges</a> · <a href="#toggles">Switches &amp; Toggles</a></li>
-<li><strong>Feedback</strong> — <a href="#alerts">Alerts</a> · <a href="#loaders">Loaders &amp; Spinners</a> · <a href="#tooltips">Tooltips</a> · <a href="#code-blocks">Code blocks</a></li>
-<li><strong>Surface</strong> — <a href="#cards">Cards</a> · <a href="#accordions">Accordions</a> · <a href="#modals">Modals &amp; Dialogs</a> · <a href="#dropdowns">Dropdowns</a> · <a href="#tables">Tables</a></li>
-<li><strong>Forms</strong> — <a href="#form-fields">Form fields</a> · <a href="#status-inputs">Status inputs</a> · <a href="#fieldsets">Fieldsets</a></li>
-<li><strong>Typography &amp; Media</strong> — <a href="#lists">Lists</a> · <a href="#dividers">Dividers</a> · <a href="#avatars">Avatars &amp; Images</a> · <a href="#link-effects">Link hover effects</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Grid</a> · <a href="#header">Header &amp; hamburger nav</a></li>
-</ul>
+<div class="component-guide">
+
+<nav class="component-index" aria-label="On this page">
+  <p>On this page</p>
+  <ul>
+    <li><a href="#inputs">Inputs</a></li>
+    <li><a href="#feedback">Feedback</a></li>
+    <li><a href="#surface">Surfaces</a></li>
+    <li><a href="#forms">Forms</a></li>
+    <li class="component-index-detail"><a href="#form-fields">Form fields</a></li>
+    <li class="component-index-detail"><a href="#status-inputs">Validation states</a></li>
+    <li class="component-index-detail"><a href="#fieldsets">Fieldsets</a></li>
+    <li><a href="#typography">Typography</a></li>
+    <li><a href="#layout">Layout</a></li>
+    <li><a href="#accordions">Disclosure and dialogs</a></li>
+  </ul>
 </nav>
+
+<div class="component-content">
 
 <hr class="hr-text" data-content="Inputs">
 
@@ -313,13 +321,13 @@ A bordered, padded container for a single coherent unit. Pair with the
   <article class="card flex-1">
     <div class="card-content">
       <h3 class="card-title">Lightweight</h3>
-      <p>39.9 KB minified, 7.5 KB gzipped.</p>
+      <p>The core is under 2.4 kB gzipped.</p>
     </div>
   </article>
   <article class="card flex-1">
     <div class="card-content">
       <h3 class="card-title">Accessible</h3>
-      <p>WCAG 2.2 conformant out of the box.</p>
+      <p>Visible focus and reduced-motion support.</p>
     </div>
   </article>
   <article class="card flex-1">
@@ -335,13 +343,13 @@ A bordered, padded container for a single coherent unit. Pair with the
   <article class="card flex-1">
     <div class="card-content">
       <h3 class="card-title">Lightweight</h3>
-      <p>39.9&nbsp;KB minified, 7.5&nbsp;KB gzipped.</p>
+      <p>The core is under 2.4 kB gzipped.</p>
     </div>
   </article>
   <article class="card flex-1">
     <div class="card-content">
       <h3 class="card-title">Accessible</h3>
-      <p>WCAG&nbsp;2.2 conformant out of the box.</p>
+      <p>Visible focus and reduced-motion support.</p>
     </div>
   </article>
   <article class="card flex-1">
@@ -399,45 +407,53 @@ Plain `<table>` elements get bordered cells and a contrast-flipped
 
 Inputs, labels, and groupings for collecting user data.
 
-<h3 id="form-fields">Form fields</h3>
-
-Labels, text inputs, textareas, fieldsets and legends — all sized
-consistently with the rest of the design system.
-
-```html
-<form>
-  <label for="name">Name</label>
-  <input id="name" type="text" required>
-
-  <label for="email">Email</label>
-  <input id="email" type="email" required class="input-primary">
-
-  <label for="msg">Message</label>
-  <textarea id="msg" rows="4"></textarea>
-
-  <button type="submit" class="button primary">Send</button>
-</form>
-```
-
-<section aria-labelledby="form-fields">
-<div role="group" aria-label="Form fields demo">
-  <label for="demo-name">Name</label>
-  <input id="demo-name" type="text">
-
-  <label for="demo-email">Email</label>
-  <input id="demo-email" type="email" class="input-primary">
-
-  <label for="demo-msg">Message</label>
-  <textarea id="demo-msg" rows="4"></textarea>
-
-  <p><button type="button" class="button primary">Send (demo)</button></p>
-</div>
+<section class="form-guide" aria-labelledby="form-fields">
+  <h3 id="form-fields">Form fields</h3>
+  <p>Give each field a visible label. A shared control height keeps short inputs aligned, and the message field spans the available width.</p>
+  <div class="form-example">
+    <div class="form-preview">
+      <h4>Contact form preview</h4>
+      <div class="form-preview-row">
+        <div>
+          <label for="demo-name">Name</label>
+          <input id="demo-name" type="text" placeholder="Alex Morgan" autocomplete="name">
+        </div>
+        <div>
+          <label for="demo-email">Email</label>
+          <input id="demo-email" type="email" placeholder="alex@example.com" autocomplete="email">
+        </div>
+      </div>
+      <label for="demo-msg">Message</label>
+      <textarea id="demo-msg" rows="3" placeholder="How can we help?"></textarea>
+      <button type="button" class="button primary form-preview-send" popovertarget="form-preview-note">Send preview</button>
+      <div id="form-preview-note" class="form-preview-note" popover>
+        <p>This is a demo. Your message was not sent.</p>
+        <button type="button" popovertarget="form-preview-note" popovertargetaction="hide">Close</button>
+      </div>
+    </div>
+    <div class="form-source">
+      <h4>HTML</h4>
+      <pre tabindex="0" aria-label="Contact form HTML"><code>&lt;form&gt;
+  &lt;label&gt;
+    Name (required)
+    &lt;input name="name" required&gt;
+  &lt;/label&gt;
+  &lt;label&gt;
+    Email (required)
+    &lt;input name="email"
+           type="email" required&gt;
+  &lt;/label&gt;
+  &lt;label&gt;
+    Message
+    &lt;textarea name="message"
+              rows="3"&gt;&lt;/textarea&gt;
+  &lt;/label&gt;
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    </div>
+  </div>
+  <p class="form-guidance">Mark required fields in the visible label. Use text to explain validation errors.</p>
 </section>
-
-> **Accessibility note.** Every input must have a programmatically
-> associated `<label for="…">`. Group related controls inside a
-> `<fieldset>` with a `<legend>`. Mark required fields with
-> `required` (and a visible asterisk in the label text).
 
 <h3 id="status-inputs">Status inputs</h3>
 
@@ -454,7 +470,7 @@ that already has element styling.
 ```
 
 <section aria-labelledby="status-inputs">
-<div role="group" aria-label="Status inputs demo">
+<div class="status-examples" role="group" aria-label="Status inputs demo">
   <p><input type="text" class="input-primary" placeholder="Primary" aria-label="primary status example"></p>
   <p><input type="text" class="input-success" placeholder="Saved" aria-label="success status example"></p>
   <p><input type="text" class="input-warning" placeholder="Check this" aria-label="warning status example"></p>
@@ -895,6 +911,10 @@ Responsive image containers, thumbnails, and circular avatar profiles.
 ```
 
 [See full a11y notes →](/accessibility/) · [Browse palettes →](/palettes/) · [Framework benchmarks →](/benchmarks/)
+
+</div>
+
+</div>
 
 <script type="application/ld+json">
 {

@@ -7,6 +7,9 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- The component reference pairs the live contact form with its HTML and adds
+  a section index. The site uses a shared spacing scale and light and dark
+  palettes. Code tokens stay inline even when they share names with utilities.
 - The homepage now uses the official Skeletonic logo and explains the core,
   the optional UI bundle and CSS theming. English pages have page-specific
   search titles and descriptions, and the main guides use current examples. The 27 translated homepages
