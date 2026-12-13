@@ -1,0 +1,378 @@
+---
+title: "SSG Templates for Responsive Websites | Skeletonic"
+description: "Explore 59 themes for Static Site Generator. Find portfolios, publications, documentation and landing pages, with live demos and downloadable source."
+layout: page
+permalink: https://skeletonic.com/templates/
+date: 2026-12-13
+author: Sebastien Rousseau
+theme_color: "#315777"
+keywords: "static site generator templates, SSG themes, documentation, portfolio, landing page"
+language: en-GB
+name: "Skeletonic"
+logo: "/images/logo.svg"
+icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
+img_origin: "https://cloudcdn.pro"
+form_origin: "https://formspree.io"
+extra_css: "/css/templates.css"
+extra_css_2: "/css/site.css"
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
+org_type: "Person"
+org_name: "Sebastien Rousseau"
+org_url: "https://sebastienrousseau.com/"
+copyright_year: "2021-2026"
+licence_note: "All rights reserved."
+software_name: "Skeletonic"
+software_language: "CSS"
+software_runtime: "Any modern browser"
+software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
+software_version: "3.0.1"
+software_licence: "https://opensource.org/licenses/MIT"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_4_label: "Templates"
+nav_4_url: "/templates/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "About"
+foot_a_1_label: "About us"
+foot_a_1_url: "/about/index.html"
+foot_a_2_label: "Made with SSG"
+foot_a_2_url: "/made-with-ssg/index.html"
+foot_b_title: "Legal"
+foot_b_1_label: "Accessibility"
+foot_b_1_url: "/accessibility/index.html"
+foot_b_2_label: "Terms of use"
+foot_b_2_url: "/terms/index.html"
+foot_b_3_label: "Privacy Policy"
+foot_b_3_url: "/privacy/index.html"
+foot_c_title: "Support"
+foot_c_1_label: "Contact Us"
+foot_c_1_url: "/contact/index.html"
+foot_d_title: "Follow Us"
+foot_d_1_label: "YouTube"
+foot_d_1_url: "https://www.youtube.com/@AkandeAI"
+foot_d_2_label: "X (Twitter)"
+foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Templates"
+lead: "Find a complete website to build on."
+---
+
+<div class="component-guide template-guide">
+<p>Start with a complete theme for <a href="https://static-site-generator.com/">Static Site Generator</a>. Every template links to a live demo and its source archive.</p>
+
+<section class="template-group template-featured" aria-labelledby="featured-templates">
+<h2 id="featured-templates">Featured themes</h2>
+<div class="template-grid">
+<article class="theme-template" data-template data-category="Portfolio">
+<h3>Apex</h3>
+<p>A consulting portfolio with an image-led homepage and a metrics grid.</p>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/apex/" aria-label="Preview Apex">Live demo</a><a href="https://themes.static-site-generator.com/downloads/apex.zip" aria-label="Download Apex ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Assistant</h3>
+<p>Help users find answers with search, a collapsible sidebar and an assistant preview.</p>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/assistant/" aria-label="Preview Assistant">Live demo</a><a href="https://themes.static-site-generator.com/downloads/assistant.zip" aria-label="Download Assistant ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Kinetic</h3>
+<p>A product launch with a platform tour, pricing and a clear path to sign up.</p>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/kinetic/" aria-label="Preview Kinetic">Live demo</a><a href="https://themes.static-site-generator.com/downloads/kinetic.zip" aria-label="Download Kinetic ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Lapis</h3>
+<p>Library documentation with code tabs, a playground and a responsive sidebar.</p>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/lapis/" aria-label="Preview Lapis">Live demo</a><a href="https://themes.static-site-generator.com/downloads/lapis.zip" aria-label="Download Lapis ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Blog">
+<h3>Stablo</h3>
+<p>An editorial theme with featured stories, categories and a readable article layout.</p>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/stablo/" aria-label="Preview Stablo">Live demo</a><a href="https://themes.static-site-generator.com/downloads/stablo.zip" aria-label="Download Stablo ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Vista</h3>
+<p>An immersive hardware launch with a dark hero and a scrollable feature gallery.</p>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/vista/" aria-label="Preview Vista">Live demo</a><a href="https://themes.static-site-generator.com/downloads/vista.zip" aria-label="Download Vista ZIP">Download ZIP</a></div>
+</article>
+</div>
+</section>
+
+<section aria-labelledby="browse-templates">
+<h2 id="browse-templates">Browse all 59 templates</h2>
+<form class="template-filters" aria-label="Filter the template catalogue" hidden>
+<label>Search by name <input type="search" name="query" placeholder="e.g. Assistant"></label>
+<div class="template-filter-field"><label for="template-category">Category</label><select id="template-category" name="category"><option value="">All categories</option><option value="Blog">Blog</option><option value="Developer Tools">Developer Tools</option><option value="Documentation">Documentation</option><option value="Marketing">Marketing</option><option value="Portfolio">Portfolio</option><option value="Publication">Publication</option></select></div>
+<p role="status"></p>
+</form>
+<section class="template-group" data-template-group aria-labelledby="template-blog">
+<h2 id="template-blog">Blog</h2>
+<div class="template-grid">
+<article class="theme-template" data-template data-category="Blog">
+<h3>Quill</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/quill/" aria-label="Preview Quill">Live demo</a><a href="https://themes.static-site-generator.com/downloads/quill.zip" aria-label="Download Quill ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Blog">
+<h3>Stablo</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/stablo/" aria-label="Preview Stablo">Live demo</a><a href="https://themes.static-site-generator.com/downloads/stablo.zip" aria-label="Download Stablo ZIP">Download ZIP</a></div>
+</article>
+</div>
+</section>
+<section class="template-group" data-template-group aria-labelledby="template-developer-tools">
+<h2 id="template-developer-tools">Developer Tools</h2>
+<div class="template-grid">
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Cipher</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/cipher/" aria-label="Preview Cipher">Live demo</a><a href="https://themes.static-site-generator.com/downloads/cipher.zip" aria-label="Download Cipher ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Control Centre</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/control-centre/" aria-label="Preview Control Centre">Live demo</a><a href="https://themes.static-site-generator.com/downloads/control-centre.zip" aria-label="Download Control Centre ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Digest</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/digest/" aria-label="Preview Digest">Live demo</a><a href="https://themes.static-site-generator.com/downloads/digest.zip" aria-label="Download Digest ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Enclave</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/enclave/" aria-label="Preview Enclave">Live demo</a><a href="https://themes.static-site-generator.com/downloads/enclave.zip" aria-label="Download Enclave ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Entropy</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/entropy/" aria-label="Preview Entropy">Live demo</a><a href="https://themes.static-site-generator.com/downloads/entropy.zip" aria-label="Download Entropy ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Fleet</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/fleet/" aria-label="Preview Fleet">Live demo</a><a href="https://themes.static-site-generator.com/downloads/fleet.zip" aria-label="Download Fleet ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Journal</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/journal/" aria-label="Preview Journal">Live demo</a><a href="https://themes.static-site-generator.com/downloads/journal.zip" aria-label="Download Journal ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Keyless</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/keyless/" aria-label="Preview Keyless">Live demo</a><a href="https://themes.static-site-generator.com/downloads/keyless.zip" aria-label="Download Keyless ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Keystone</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/keystone/" aria-label="Preview Keystone">Live demo</a><a href="https://themes.static-site-generator.com/downloads/keystone.zip" aria-label="Download Keystone ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Launch</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/launch/" aria-label="Preview Launch">Live demo</a><a href="https://themes.static-site-generator.com/downloads/launch.zip" aria-label="Download Launch ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Orbit</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/orbit/" aria-label="Preview Orbit">Live demo</a><a href="https://themes.static-site-generator.com/downloads/orbit.zip" aria-label="Download Orbit ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Passphrase</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/passphrase/" aria-label="Preview Passphrase">Live demo</a><a href="https://themes.static-site-generator.com/downloads/passphrase.zip" aria-label="Download Passphrase ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Relay</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/relay/" aria-label="Preview Relay">Live demo</a><a href="https://themes.static-site-generator.com/downloads/relay.zip" aria-label="Download Relay ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Remit</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/remit/" aria-label="Preview Remit">Live demo</a><a href="https://themes.static-site-generator.com/downloads/remit.zip" aria-label="Download Remit ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Settlement</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/settlement/" aria-label="Preview Settlement">Live demo</a><a href="https://themes.static-site-generator.com/downloads/settlement.zip" aria-label="Download Settlement ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Spectrum</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/spectrum/" aria-label="Preview Spectrum">Live demo</a><a href="https://themes.static-site-generator.com/downloads/spectrum.zip" aria-label="Download Spectrum ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Statement</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/statement/" aria-label="Preview Statement">Live demo</a><a href="https://themes.static-site-generator.com/downloads/statement.zip" aria-label="Download Statement ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Syntax</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/syntax/" aria-label="Preview Syntax">Live demo</a><a href="https://themes.static-site-generator.com/downloads/syntax.zip" aria-label="Download Syntax ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Vault</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/vault/" aria-label="Preview Vault">Live demo</a><a href="https://themes.static-site-generator.com/downloads/vault.zip" aria-label="Download Vault ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Waveform</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/waveform/" aria-label="Preview Waveform">Live demo</a><a href="https://themes.static-site-generator.com/downloads/waveform.zip" aria-label="Download Waveform ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Developer Tools">
+<h3>Workspace</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/workspace/" aria-label="Preview Workspace">Live demo</a><a href="https://themes.static-site-generator.com/downloads/workspace.zip" aria-label="Download Workspace ZIP">Download ZIP</a></div>
+</article>
+</div>
+</section>
+<section class="template-group" data-template-group aria-labelledby="template-documentation">
+<h2 id="template-documentation">Documentation</h2>
+<div class="template-grid">
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Assistant</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/assistant/" aria-label="Preview Assistant">Live demo</a><a href="https://themes.static-site-generator.com/downloads/assistant.zip" aria-label="Download Assistant ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Document</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/document/" aria-label="Preview Document">Live demo</a><a href="https://themes.static-site-generator.com/downloads/document.zip" aria-label="Download Document ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Handbook</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/handbook/" aria-label="Preview Handbook">Live demo</a><a href="https://themes.static-site-generator.com/downloads/handbook.zip" aria-label="Download Handbook ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Lapis</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/lapis/" aria-label="Preview Lapis">Live demo</a><a href="https://themes.static-site-generator.com/downloads/lapis.zip" aria-label="Download Lapis ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Lucid</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/lucid/" aria-label="Preview Lucid">Live demo</a><a href="https://themes.static-site-generator.com/downloads/lucid.zip" aria-label="Download Lucid ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Manual</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/manual/" aria-label="Preview Manual">Live demo</a><a href="https://themes.static-site-generator.com/downloads/manual.zip" aria-label="Download Manual ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Metadata</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/metadata/" aria-label="Preview Metadata">Live demo</a><a href="https://themes.static-site-generator.com/downloads/metadata.zip" aria-label="Download Metadata ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Pipeline</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/pipeline/" aria-label="Preview Pipeline">Live demo</a><a href="https://themes.static-site-generator.com/downloads/pipeline.zip" aria-label="Download Pipeline ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Scaffold</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/scaffold/" aria-label="Preview Scaffold">Live demo</a><a href="https://themes.static-site-generator.com/downloads/scaffold.zip" aria-label="Download Scaffold ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Documentation">
+<h3>Toolkit</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/toolkit/" aria-label="Preview Toolkit">Live demo</a><a href="https://themes.static-site-generator.com/downloads/toolkit.zip" aria-label="Download Toolkit ZIP">Download ZIP</a></div>
+</article>
+</div>
+</section>
+<section class="template-group" data-template-group aria-labelledby="template-marketing">
+<h2 id="template-marketing">Marketing</h2>
+<div class="template-grid">
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Arena</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/arena/" aria-label="Preview Arena">Live demo</a><a href="https://themes.static-site-generator.com/downloads/arena.zip" aria-label="Download Arena ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Cadence</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/cadence/" aria-label="Preview Cadence">Live demo</a><a href="https://themes.static-site-generator.com/downloads/cadence.zip" aria-label="Download Cadence ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Covenant</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/covenant/" aria-label="Preview Covenant">Live demo</a><a href="https://themes.static-site-generator.com/downloads/covenant.zip" aria-label="Download Covenant ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Curio</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/curio/" aria-label="Preview Curio">Live demo</a><a href="https://themes.static-site-generator.com/downloads/curio.zip" aria-label="Download Curio ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Hearth</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/hearth/" aria-label="Preview Hearth">Live demo</a><a href="https://themes.static-site-generator.com/downloads/hearth.zip" aria-label="Download Hearth ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Kaishi</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/kaishi/" aria-label="Preview Kaishi">Live demo</a><a href="https://themes.static-site-generator.com/downloads/kaishi.zip" aria-label="Download Kaishi ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Kinetic</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/kinetic/" aria-label="Preview Kinetic">Live demo</a><a href="https://themes.static-site-generator.com/downloads/kinetic.zip" aria-label="Download Kinetic ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Noir</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/noir/" aria-label="Preview Noir">Live demo</a><a href="https://themes.static-site-generator.com/downloads/noir.zip" aria-label="Download Noir ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Passkey</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/passkey/" aria-label="Preview Passkey">Live demo</a><a href="https://themes.static-site-generator.com/downloads/passkey.zip" aria-label="Download Passkey ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Prism</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/prism/" aria-label="Preview Prism">Live demo</a><a href="https://themes.static-site-generator.com/downloads/prism.zip" aria-label="Download Prism ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Ride</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/ride/" aria-label="Preview Ride">Live demo</a><a href="https://themes.static-site-generator.com/downloads/ride.zip" aria-label="Download Ride ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Signal</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/signal/" aria-label="Preview Signal">Live demo</a><a href="https://themes.static-site-generator.com/downloads/signal.zip" aria-label="Download Signal ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Specimen</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/specimen/" aria-label="Preview Specimen">Live demo</a><a href="https://themes.static-site-generator.com/downloads/specimen.zip" aria-label="Download Specimen ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Steward</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/steward/" aria-label="Preview Steward">Live demo</a><a href="https://themes.static-site-generator.com/downloads/steward.zip" aria-label="Download Steward ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Studio</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/studio/" aria-label="Preview Studio">Live demo</a><a href="https://themes.static-site-generator.com/downloads/studio.zip" aria-label="Download Studio ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Velocity</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/velocity/" aria-label="Preview Velocity">Live demo</a><a href="https://themes.static-site-generator.com/downloads/velocity.zip" aria-label="Download Velocity ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Visage</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/visage/" aria-label="Preview Visage">Live demo</a><a href="https://themes.static-site-generator.com/downloads/visage.zip" aria-label="Download Visage ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Vista</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/vista/" aria-label="Preview Vista">Live demo</a><a href="https://themes.static-site-generator.com/downloads/vista.zip" aria-label="Download Vista ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Marketing">
+<h3>Voxt</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/voxt/" aria-label="Preview Voxt">Live demo</a><a href="https://themes.static-site-generator.com/downloads/voxt.zip" aria-label="Download Voxt ZIP">Download ZIP</a></div>
+</article>
+</div>
+</section>
+<section class="template-group" data-template-group aria-labelledby="template-portfolio">
+<h2 id="template-portfolio">Portfolio</h2>
+<div class="template-grid">
+<article class="theme-template" data-template data-category="Portfolio">
+<h3>Apex</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/apex/" aria-label="Preview Apex">Live demo</a><a href="https://themes.static-site-generator.com/downloads/apex.zip" aria-label="Download Apex ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Portfolio">
+<h3>Counsel</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/counsel/" aria-label="Preview Counsel">Live demo</a><a href="https://themes.static-site-generator.com/downloads/counsel.zip" aria-label="Download Counsel ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Portfolio">
+<h3>Intent</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/intent/" aria-label="Preview Intent">Live demo</a><a href="https://themes.static-site-generator.com/downloads/intent.zip" aria-label="Download Intent ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Portfolio">
+<h3>Kairo</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/kairo/" aria-label="Preview Kairo">Live demo</a><a href="https://themes.static-site-generator.com/downloads/kairo.zip" aria-label="Download Kairo ZIP">Download ZIP</a></div>
+</article>
+</div>
+</section>
+<section class="template-group" data-template-group aria-labelledby="template-publication">
+<h2 id="template-publication">Publication</h2>
+<div class="template-grid">
+<article class="theme-template" data-template data-category="Publication">
+<h3>Almanac</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/almanac/" aria-label="Preview Almanac">Live demo</a><a href="https://themes.static-site-generator.com/downloads/almanac.zip" aria-label="Download Almanac ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Publication">
+<h3>Atlas</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/atlas/" aria-label="Preview Atlas">Live demo</a><a href="https://themes.static-site-generator.com/downloads/atlas.zip" aria-label="Download Atlas ZIP">Download ZIP</a></div>
+</article>
+<article class="theme-template" data-template data-category="Publication">
+<h3>Profile</h3>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/profile/" aria-label="Preview Profile">Live demo</a><a href="https://themes.static-site-generator.com/downloads/profile.zip" aria-label="Download Profile ZIP">Download ZIP</a></div>
+</article>
+</div>
+</section>
+</section>
+</div>
+<script src="/js/templates.js" defer></script>

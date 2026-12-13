@@ -33,6 +33,8 @@ nav_2_label: "Components"
 nav_2_url: "/components/"
 nav_3_label: "Examples"
 nav_3_url: "/examples/"
+nav_4_label: "Templates"
+nav_4_url: "/templates/"
 nav_cta_label: "GitHub"
 nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
@@ -1020,11 +1022,11 @@ lead: "Try each component, then copy its HTML."
 <article class="component-entry" aria-labelledby="avatars">
 
 <h3 id="avatars">Media frames</h3>
-<p class="component-description">Reserve space before an image loads. The golden-ratio frame keeps its proportions and shows the whole image.</p>
+<p class="component-description">Reserve space before an image loads. The golden-ratio frame keeps its proportions and centres the entire image.</p>
 
 <div class="component-preview">
 <section aria-labelledby="avatars">
-<div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain">
+<div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain logo-frame">
   <img src="/images/logo.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy">
 </div>
 </section>
@@ -1056,7 +1058,7 @@ lead: "Try each component, then copy its HTML."
 <nav class="breadcrumb" aria-label="Sample breadcrumb">
   <ol class="breadcrumb-list">
     <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Home</a></li>
-    <li class="breadcrumb-separator" aria-hidden="true">/</li>
+    <li class="breadcrumb-separator" aria-hidden="true"></li>
     <li class="breadcrumb-item"><span class="breadcrumb-page" aria-current="page">Components</span></li>
   </ol>
 </nav>
@@ -1065,7 +1067,7 @@ lead: "Try each component, then copy its HTML."
 <details class="component-code">
 <summary>Show HTML</summary>
 <div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
-<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;nav class="breadcrumb" aria-label="Sample breadcrumb"&gt;&#10;  &lt;ol class="breadcrumb-list"&gt;&#10;    &lt;li class="breadcrumb-item"&gt;&lt;a class="breadcrumb-link" href="/"&gt;Home&lt;/a&gt;&lt;/li&gt;&#10;    &lt;li class="breadcrumb-separator" aria-hidden="true"&gt;/&lt;/li&gt;&#10;    &lt;li class="breadcrumb-item"&gt;&lt;span class="breadcrumb-page" aria-current="page"&gt;Components&lt;/span&gt;&lt;/li&gt;&#10;  &lt;/ol&gt;&#10;&lt;/nav&gt;</code></pre>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;nav class="breadcrumb" aria-label="Sample breadcrumb"&gt;&#10;  &lt;ol class="breadcrumb-list"&gt;&#10;    &lt;li class="breadcrumb-item"&gt;&lt;a class="breadcrumb-link" href="/"&gt;Home&lt;/a&gt;&lt;/li&gt;&#10;    &lt;li class="breadcrumb-separator" aria-hidden="true"&gt;&lt;/li&gt;&#10;    &lt;li class="breadcrumb-item"&gt;&lt;span class="breadcrumb-page" aria-current="page"&gt;Components&lt;/span&gt;&lt;/li&gt;&#10;  &lt;/ol&gt;&#10;&lt;/nav&gt;</code></pre>
 </details>
 
 </article>
@@ -1106,20 +1108,16 @@ lead: "Try each component, then copy its HTML."
 <p class="component-description">Let readers open a section for more detail without leaving the page.</p>
 
 <div class="component-preview">
-<section aria-labelledby="accordions">
-<div class="accordion">
-  <details class="accordion-item">
-    <summary class="accordion-trigger">What does the core include?</summary>
-    <div class="accordion-content"><p>The core provides type, layout utilities and theme tokens.</p></div>
-  </details>
-</div>
-</section>
+<details class="accordion-disclosure">
+  <summary>What does the core include?</summary>
+  <div class="content"><p>The core provides type, layout utilities and theme tokens.</p></div>
+</details>
 </div>
 
 <details class="component-code">
 <summary>Show HTML</summary>
 <div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
-<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div class="accordion"&gt;&#10;  &lt;details class="accordion-item"&gt;&#10;    &lt;summary class="accordion-trigger"&gt;What does the core include?&lt;/summary&gt;&#10;    &lt;div class="accordion-content"&gt;&lt;p&gt;The core provides type, layout utilities and theme tokens.&lt;/p&gt;&lt;/div&gt;&#10;  &lt;/details&gt;&#10;&lt;/div&gt;</code></pre>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;details class="accordion-disclosure"&gt;&#10;  &lt;summary&gt;What does the core include?&lt;/summary&gt;&#10;  &lt;div class="content"&gt;&lt;p&gt;The core provides type, layout utilities and theme tokens.&lt;/p&gt;&lt;/div&gt;&#10;&lt;/details&gt;</code></pre>
 </details>
 
 </article>

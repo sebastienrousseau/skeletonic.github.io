@@ -772,6 +772,50 @@ body:has(.component-guide) .page-header .lead {
   margin-block-end: 0;
 }
 
+.prose .component-preview :is(.breadcrumb-list, .steps),
+.prose .component-preview :is(.breadcrumb-list, .steps) > li {
+  margin: 0;
+}
+
+.prose .component-preview :is(.breadcrumb-list, .steps) {
+  padding-inline-start: 0;
+}
+
+.prose .component-preview .breadcrumb-list {
+  font-size: var(--site-unit);
+}
+
+.prose .component-preview .breadcrumb-link {
+  padding-block: 0;
+  line-height: inherit;
+}
+
+.prose .component-preview .breadcrumb-separator {
+  font-size: inherit;
+}
+
+.component-preview .aspect-ratio > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.component-preview .logo-frame {
+  border-radius: var(--site-small);
+  background: var(--surface-soft);
+}
+
+.component-preview .logo-frame img {
+  padding: var(--site-gap);
+}
+
+.prose .component-preview .accordion-disclosure summary {
+  min-height: var(--tap-size);
+  gap: var(--site-inset);
+  padding: var(--site-inset) var(--site-unit);
+}
+
 .prose .component-preview p + p {
   margin-block-start: var(--site-small);
 }

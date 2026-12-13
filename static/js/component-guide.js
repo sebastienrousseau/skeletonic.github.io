@@ -42,6 +42,12 @@ if (guide) {
       layout.className = "recipe-document";
       layout.append(article.querySelector(".recipe").cloneNode(true));
       page.body.append(layout);
+      if (layout.querySelector("[data-local-assistant], [data-photo-carousel]")) {
+        const script = page.createElement("script");
+        script.src = new URL("/js/examples.js", location.origin).href;
+        script.defer = true;
+        page.head.append(script);
+      }
 
       const file = new Blob(["<!doctype html>\n", page.documentElement.outerHTML], { type: "text/html" });
       const url = URL.createObjectURL(file);
