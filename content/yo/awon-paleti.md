@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/yo/awon-paleti/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "palẹti css, material, tachyons, websafe, awọn ami apẹrẹ"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -104,7 +104,7 @@ bi `--cl-grey-100` … `--cl-grey-1000`.
 
 <hr class="hr-text" data-content="Ami iyasọtọ">
 
-## Awọn awọ ami iyasọtọ (v2.0.0 — iyatọ AA)
+## Awọn awọ ami iyasọtọ (v2.0.0 – iyatọ AA)
 
 Ninu v2.0.0 awọn ami akọkọ ati keji ni a ṣe dudu lati pade
 **WCAG 4.5:1** iyatọ si ọrọ funfun lẹsẹkẹsẹ.
@@ -122,7 +122,7 @@ Ninu v2.0.0 awọn ami akọkọ ati keji ni a ṣe dudu lati pade
 </div>
 
 > **Akiyesi.** `--cl-tertiary` (#757c8a) ni ipin iyatọ ti 4.71:1
-> si funfun — o ni ibamu AA fun **ọrọ nla** (o kere ju 18 px nipọn /
+> si funfun – o ni ibamu AA fun **ọrọ nla** (o kere ju 18 px nipọn /
 > o kere ju 24 px deede) ṣugbọn kii ṣe fun ọrọ ara. Ṣe daapọ rẹ pẹlu
 > awọn ipilẹ dudu tabi lo fun awọn ẹya ọṣọ ti kii ṣe pataki nikan.
 
@@ -131,7 +131,7 @@ Ninu v2.0.0 awọn ami akọkọ ati keji ni a ṣe dudu lati pade
 ## Awọn kilasi iwulo palẹti Tachyons
 
 Nigba ti o ba gba `skeletonic-tachyons.min.css` o gba eto pipe ti awọn
-kilasi awọ idi-kan — ohun kanna ti a fi ranṣẹ, modulu yan.
+kilasi awọ idi-kan – ohun kanna ti a fi ranṣẹ, modulu yan.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

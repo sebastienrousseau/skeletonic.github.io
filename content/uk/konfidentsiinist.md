@@ -6,7 +6,7 @@ language: uk
 permalink: https://skeletonic.com/uk/konfidentsiinist/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "конфіденційність, gdpr, cookies, без відстеження"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,7 +56,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Коротко
 
 > **skeletonic.com не встановлює відстежувальних cookie та не використовує
-> сторонніх аналітичних тегів.** Сайт — це статичний набір HTML, CSS та
+> сторонніх аналітичних тегів.** Сайт – це статичний набір HTML, CSS та
 > один файл service worker. Жоден ваш запит не журналюється поза
 > стандартними журналами доступу GitHub Pages.
 
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **Журнали доступу GitHub Pages.** При завантаженні будь-якої сторінки
    GitHub фіксує вашу IP-адресу, URL запиту та час. Застосовується
-   політика конфіденційності GitHub — дивіться
+   політика конфіденційності GitHub – дивіться
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Контактна форма.** Якщо ви надсилаєте форму на `/uk/kontakt/`, дані
    проходять через [Formspree](https://formspree.io), який пересилає їх

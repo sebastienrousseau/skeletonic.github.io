@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hant/tiao-kuan/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "使用條款, 授權, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,7 +61,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 2. 本網站
 
-`skeletonic.com` 的內容（文字、範例、截圖、版面）版權所有 © 2021 - 2026 Skeletonic CSS，保留所有權利，並以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權——您可以引用、翻譯或改編，但須註明出處。
+`skeletonic.com` 的內容（文字、範例、截圖、版面）版權所有 © 2021 - 2026 Skeletonic CSS，保留所有權利，並以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權––您可以引用、翻譯或改編，但須註明出處。
 
 ## 3. 商標
 

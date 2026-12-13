@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/yo/awon-paati/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "awọn paati skeletonic, awọn bọtini, awọn kaadi, awọn fọọmu, awọn itaniji, awọn aami, akọle, navbar, hamburger css nikan"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,11 +65,11 @@ apakan eyikeyi sinu faili HTML tuntun ati pe o ṣiṣẹ.
 <nav aria-label="Lori oju-iwe yii">
 <p><strong>Lori oju-iwe yii</strong></p>
 <ul>
-<li><strong>Awọn igbewọle</strong> — <a href="#buttons">Awọn bọtini</a> · <a href="#badges">Awọn aami</a></li>
-<li><strong>Esi</strong> — <a href="#alerts">Awọn itaniji</a></li>
-<li><strong>Oju</strong> — <a href="#cards">Awọn kaadi</a></li>
-<li><strong>Awọn fọọmu</strong> — <a href="#form-fields">Awọn aaye fọọmu</a></li>
-<li><strong>Eto</strong> — <a href="#grid">Grid</a> · <a href="#header">Akọle &amp; lilọ kiri hamburger</a></li>
+<li><strong>Awọn igbewọle</strong> – <a href="#buttons">Awọn bọtini</a> · <a href="#badges">Awọn aami</a></li>
+<li><strong>Esi</strong> – <a href="#alerts">Awọn itaniji</a></li>
+<li><strong>Oju</strong> – <a href="#cards">Awọn kaadi</a></li>
+<li><strong>Awọn fọọmu</strong> – <a href="#form-fields">Awọn aaye fọọmu</a></li>
+<li><strong>Eto</strong> – <a href="#grid">Grid</a> · <a href="#header">Akọle &amp; lilọ kiri hamburger</a></li>
 </ul>
 </nav>
 
@@ -148,7 +148,7 @@ awọn aami ba ọrọ agbegbe mu.
 
 <h2 id="feedback">Esi</h2>
 
-Awọn oju ti o sọ fun alejo pe nkan kan ṣẹlẹ — tabi pe yoo ṣẹlẹ.
+Awọn oju ti o sọ fun alejo pe nkan kan ṣẹlẹ – tabi pe yoo ṣẹlẹ.
 
 <h3 id="alerts">Awọn itaniji</h3>
 
@@ -264,7 +264,7 @@ Awọn igbewọle, awọn akole, ati awọn akojọpọ fun gbigba data olumulo.
 <h3 id="form-fields">Awọn aaye fọọmu</h3>
 
 Awọn akole, awọn igbewọle ọrọ, awọn aaye ọrọ, awọn akojọ aaye ati
-awọn akọle — gbogbo wọn ni iwọn kanna pẹlu iyoku eto apẹrẹ naa.
+awọn akọle – gbogbo wọn ni iwọn kanna pẹlu iyoku eto apẹrẹ naa.
 
 ```html
 <form>
@@ -305,7 +305,7 @@ awọn akọle — gbogbo wọn ni iwọn kanna pẹlu iyoku eto apẹrẹ naa.
 
 <h2 id="layout">Eto</h2>
 
-Awọn ipilẹ igbekalẹ — grid, apoti, akọle — ti o ṣe agbekalẹ gbogbo
+Awọn ipilẹ igbekalẹ – grid, apoti, akọle – ti o ṣe agbekalẹ gbogbo
 oju-iwe.
 
 <h3 id="grid">Grid</h3>
@@ -339,7 +339,7 @@ Grid `flex-N` ti o dahun (1 → 12 ọwọn) ti a kọ lori flexbox. Obi
 </section>
 
 > **Akiyesi irayẹ-si.** Aṣẹ oju yẹ ki o baamu aṣẹ DOM. Yẹra fun
-> atunto awọn ila pẹlu `flex-direction: row-reverse` tabi `order:` —
+> atunto awọn ila pẹlu `flex-direction: row-reverse` tabi `order:` –
 > awọn oluka iboju ati awọn olumulo itẹwe tẹle orisun, kii ṣe kikun.
 
 <h3 id="header">Akọle &amp; lilọ kiri hamburger</h3>

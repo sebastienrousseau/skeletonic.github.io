@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/examples/
 date: 2026-12-13
 author: Sebastien Rousseau
-theme_color: "oklch(0.55 0.2 250)"
+theme_color: "#315777"
 keywords: "skeletonic examples, responsive grid, form controls, alerts"
 language: en-GB
 name: "Skeletonic"

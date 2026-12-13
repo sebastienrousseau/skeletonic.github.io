@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/tr/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "cevrimdisi, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Acmaya calistiginiz sayfa henuz onbellege alinmamis ve tarayiciniz
 su anda aga ulasamiyor.
 
-Daha once ziyaret ettiginiz her sayfaya hala goz atabilirsiniz —
+Daha once ziyaret ettiginiz her sayfaya hala goz atabilirsiniz –
 bu sayfalar yerel **service worker onbelleginizde** tutulmaktadir.
 
 <p class="text-center margin-top-3">

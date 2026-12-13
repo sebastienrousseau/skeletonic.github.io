@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fil/mag-ambag/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "mag-ambag, open source, pull request, isyu, convention"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Ang Skeletonic ay isang open-source na proyekto; malugod na tinatanggap ang mga kontribusyon sa lahat ng laki — mula sa pag-aayos ng typo hanggang sa mga bagong component.
+Ang Skeletonic ay isang open-source na proyekto; malugod na tinatanggap ang mga kontribusyon sa lahat ng laki – mula sa pag-aayos ng typo hanggang sa mga bagong component.
 
 <hr class="hr-text" data-content="Mabilis na simula">
 
@@ -94,7 +94,7 @@ node scripts/a11y-test.mjs
 
 ## Mga Pull request
 
-1. Magbukas muna ng isyu para sa anumang hindi trivial — nakakatipid ng muling paggawa.
+1. Magbukas muna ng isyu para sa anumang hindi trivial – nakakatipid ng muling paggawa.
 2. Panatilihing nakatutok ang mga PR: isang lohikal na pagbabago bawat PR.
 3. I-update ang `CHANGELOG.md` sa ilalim ng "Unreleased".
 4. Tiyaking berde ang CI bago humiling ng review.

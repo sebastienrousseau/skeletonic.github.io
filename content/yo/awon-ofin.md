@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/yo/awon-ofin/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "awọn ofin lilo, iwe-aṣẹ, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -71,7 +71,7 @@ oniduro ti ọja, ibamu fun idi kan pato, ati aisi irufin.
 Akoonu `skeletonic.com` (ọrọ, awọn apẹẹrẹ, awọn aworan iboju, awọn eto)
 jẹ Ẹtọ Ẹda © 2021 - 2026 Skeletonic CSS, gbogbo ẹtọ ni a pamọ, ti a
 si fun ni iwe-aṣẹ labẹ
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — o le ṣe
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – o le ṣe
 asọye, tumọ, tabi tun ṣe niwọn igba ti o ba ṣe itọkasi orisun.
 
 ## 3. Awọn ami iṣowo

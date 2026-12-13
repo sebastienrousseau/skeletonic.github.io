@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/id/ketentuan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ketentuan penggunaan, lisensi, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,7 +65,7 @@ Pustaka ini disediakan **"SEBAGAIMANA ADANYA", tanpa jaminan apa pun**, baik ter
 ## 2. Situs web ini
 
 Konten `skeletonic.com` (teks, contoh, tangkapan layar, tata letak) adalah Hak Cipta © 2021 - 2026 Skeletonic CSS, semua hak dilindungi, dan dilisensikan di bawah
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — Anda boleh mengutip, menerjemahkan, atau meremiks dengan syarat mencantumkan sumber.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – Anda boleh mengutip, menerjemahkan, atau meremiks dengan syarat mencantumkan sumber.
 
 ## 3. Merek dagang
 

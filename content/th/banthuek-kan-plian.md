@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/th/banthuek-kan-plian/
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "บันทึกการเปลี่ยนแปลง skeletonic, บันทึกรีลีส, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (ปัจจุบัน)
+## v2.0.0 – 2026-04 (ปัจจุบัน)
 
 รอบ "ความพร้อมเผยแพร่": a11y, supply chain, ความเป็นระเบียบของ repo
 
@@ -72,7 +72,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - เพิ่ม **ตัวช่วย scroll-margin สำหรับ focus-not-obscured** สำหรับส่วนหัว sticky
 
 ### Build และ supply chain
-- **Cascade layers** — ทุกบล็อกอยู่ใน
+- **Cascade layers** – ทุกบล็อกอยู่ใน
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`
 - **CycloneDX SBOM** สร้างเป็นส่วนหนึ่งของ npm tarball
 - **งบประมาณ `size-limit`** บังคับใน CI: เพดาน 8 KB gzipped สำหรับ
@@ -90,11 +90,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - `.github/workflows/npm-publish.yml` ใหม่ขับเคลื่อนด้วยแท็ก
 
 ### แก้ไขบั๊ก (P0)
-- **regression `row $:after` ของ parent-selector** — แทนที่ `$` ที่หลงเหลือ
+- **regression `row $:after` ของ parent-selector** – แทนที่ `$` ที่หลงเหลือ
   ด้วย `&` ใน `src/stylus/components/_grid.styl`
 - **`.alternate`** ตั้งค่า `animation-direction: reverse` แทนที่จะเป็น
   `alternate` โดยผิดพลาด
-- **namespace `.alert-*`** — `.alert.success` → `.alert.alert-success`
+- **namespace `.alert-*`** – `.alert.success` → `.alert.alert-success`
   เพื่อหลีกเลี่ยงการชนกับคลาสสถานะ
 
 [บันทึกรีลีส v2.0.0 ฉบับเต็มบน GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -103,11 +103,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## รีลีสก่อนหน้า
 
-- **v1.1.6** — ทำความสะอาดภายใน อัปเดต dependencies
-- **v1.1.5** — เพิ่มชุดสี Material
-- **v1.1.0** — ชุดสี Tachyons + ปรับปรุงกริด
-- **v1.0.5** — รีลีส "legacy" สุดท้ายก่อนการปรับปรุง WCAG 2.2
-- **v1.0.0** — รีลีสสาธารณะครั้งแรก (2018)
+- **v1.1.6** – ทำความสะอาดภายใน อัปเดต dependencies
+- **v1.1.5** – เพิ่มชุดสี Material
+- **v1.1.0** – ชุดสี Tachyons + ปรับปรุงกริด
+- **v1.0.5** – รีลีส "legacy" สุดท้ายก่อนการปรับปรุง WCAG 2.2
+- **v1.0.0** – รีลีสสาธารณะครั้งแรก (2018)
 
 สำหรับประวัติแบบคอมมิตต่อคอมมิต ดู
 [หน้า GitHub Releases ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)

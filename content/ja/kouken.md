@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ja/kouken/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "コントリビューション, オープンソース, プルリクエスト, issue, 規約"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## プルリクエスト
 
-1. 些細でない変更については、まず Issue を開いてください — 手戻りを防げます。
+1. 些細でない変更については、まず Issue を開いてください – 手戻りを防げます。
 2. PR は焦点を絞ってください：1つの論理的な変更につき1つの PR。
 3. 「Unreleased」の下の `CHANGELOG.md` を更新してください。
 4. レビューをリクエストする前に CI がグリーンであることを確認してください。

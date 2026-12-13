@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ko/kuseong-yoso/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic 구성 요소, 버튼, 카드, 폼, 알림, 뱃지, 헤더, 네비게이션 바, css 전용 햄버거"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,11 +63,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <nav aria-label="이 페이지에서">
 <p><strong>이 페이지에서</strong></p>
 <ul>
-<li><strong>입력</strong> — <a href="#buttons">버튼</a> · <a href="#badges">뱃지</a></li>
-<li><strong>피드백</strong> — <a href="#alerts">알림</a></li>
-<li><strong>표면</strong> — <a href="#cards">카드</a></li>
-<li><strong>폼</strong> — <a href="#form-fields">폼 필드</a></li>
-<li><strong>레이아웃</strong> — <a href="#grid">그리드</a> · <a href="#header">헤더 &amp; 햄버거 네비게이션</a></li>
+<li><strong>입력</strong> – <a href="#buttons">버튼</a> · <a href="#badges">뱃지</a></li>
+<li><strong>피드백</strong> – <a href="#alerts">알림</a></li>
+<li><strong>표면</strong> – <a href="#cards">카드</a></li>
+<li><strong>폼</strong> – <a href="#form-fields">폼 필드</a></li>
+<li><strong>레이아웃</strong> – <a href="#grid">그리드</a> · <a href="#header">헤더 &amp; 햄버거 네비게이션</a></li>
 </ul>
 </nav>
 
@@ -242,7 +242,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h3 id="form-fields">폼 필드</h3>
 
-라벨, 텍스트 입력, 텍스트 영역, 필드셋 및 레전드 — 모두 디자인 시스템의 나머지와 일관된 크기로 제공됩니다.
+라벨, 텍스트 입력, 텍스트 영역, 필드셋 및 레전드 – 모두 디자인 시스템의 나머지와 일관된 크기로 제공됩니다.
 
 ```html
 <form>
@@ -280,7 +280,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="layout">레이아웃</h2>
 
-전체 페이지를 프레임화하는 구조적 프리미티브 — 그리드, 컨테이너, 헤더.
+전체 페이지를 프레임화하는 구조적 프리미티브 – 그리드, 컨테이너, 헤더.
 
 <h3 id="grid">그리드</h3>
 

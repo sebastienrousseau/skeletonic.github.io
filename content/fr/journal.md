@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/fr/journal/
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic changelog, notes de version, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (actuelle)
+## v2.0.0 – 2026-04 (actuelle)
 
 La passe de « préparation au déploiement » : a11y, chaîne d'approvisionnement, hygiène du dépôt.
 
@@ -73,7 +73,7 @@ La passe de « préparation au déploiement » : a11y, chaîne d'approvisionneme
 - Ajout d'aides **focus-not-obscured** avec scroll-margin pour les en-têtes collants.
 
 ### Build et chaîne d'approvisionnement
-- **Couches de cascade** — chaque bloc vit désormais dans
+- **Couches de cascade** – chaque bloc vit désormais dans
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **SBOM CycloneDX** généré dans le tarball npm.
 - **Budgets `size-limit`** appliqués en CI : plafond de 8 Ko gzippé
@@ -91,11 +91,11 @@ La passe de « préparation au déploiement » : a11y, chaîne d'approvisionneme
 - Nouveau `.github/workflows/npm-publish.yml` déclenché par tag.
 
 ### Correctifs de bogues (P0)
-- **Régression `row $:after` du sélecteur parent** — remplacement de
+- **Régression `row $:after` du sélecteur parent** – remplacement de
   `$` erroné par `&` dans `src/stylus/components/_grid.styl`.
 - **`.alternate`** appliquait par erreur `animation-direction: reverse`
   au lieu de `alternate`.
-- **Nommage `.alert-*`** — `.alert.success` → `.alert.alert-success`
+- **Nommage `.alert-*`** – `.alert.success` → `.alert.alert-success`
   pour éviter les collisions avec les classes d'état.
 
 [Notes de version complètes v2.0.0 sur GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ La passe de « préparation au déploiement » : a11y, chaîne d'approvisionneme
 
 ## Versions antérieures
 
-- **v1.1.6** — nettoyage interne, mises à jour de dépendances.
-- **v1.1.5** — ajout de la palette Material.
-- **v1.1.0** — palette Tachyons + refonte de la grille.
-- **v1.0.5** — dernière version « legacy » avant le balayage WCAG 2.2.
-- **v1.0.0** — première version publique (2018).
+- **v1.1.6** – nettoyage interne, mises à jour de dépendances.
+- **v1.1.5** – ajout de la palette Material.
+- **v1.1.0** – palette Tachyons + refonte de la grille.
+- **v1.0.5** – dernière version « legacy » avant le balayage WCAG 2.2.
+- **v1.0.0** – première version publique (2018).
 
 Pour un historique commit par commit, consultez la
 [page des Releases GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

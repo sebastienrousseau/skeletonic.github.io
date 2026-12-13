@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/he/yoman-shinuyim/
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "יומן שינויים skeletonic, הערות שחרור, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -58,7 +58,7 @@ text_dir: "rtl"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (נוכחית)
+## v2.0.0 – 2026-04 (נוכחית)
 
 סבב "מוכנות לפרסום": נגישות, שרשרת אספקה, היגיינת מאגר.
 
@@ -75,7 +75,7 @@ text_dir: "rtl"
   דביקות.
 
 ### בנייה ושרשרת אספקה
-- **שכבות קסקייד** — כל בלוק חי כעת ב-
+- **שכבות קסקייד** – כל בלוק חי כעת ב-
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **SBOM מסוג CycloneDX** נוצר כחלק מארכיון ה-npm.
 - **תקציבי `size-limit`** נאכפים ב-CI: תקרת 8 KB בדחיסת gzip על
@@ -95,11 +95,11 @@ text_dir: "rtl"
   על ידי תגים.
 
 ### תיקוני באגים (P0)
-- **רגרסיית `row $:after` של בורר האב** — `$` תועה הוחלף
+- **רגרסיית `row $:after` של בורר האב** – `$` תועה הוחלף
   ב-`&` ב-`src/stylus/components/_grid.styl`.
 - **`.alternate`** החיל בטעות `animation-direction: reverse`
   במקום `alternate`.
-- **מרחוב שמות `.alert-*`** — `.alert.success` הפך
+- **מרחוב שמות `.alert-*`** – `.alert.success` הפך
   ל-`.alert.alert-success` כדי למנוע התנגשויות עם מחלקות מצב.
 
 [הערות שחרור מלאות של v2.0.0 ב-GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -108,11 +108,11 @@ text_dir: "rtl"
 
 ## שחרורים ישנים יותר
 
-- **v1.1.6** — ניקיון פנימי, עדכוני תלויות.
-- **v1.1.5** — נוספה פלטת Material.
-- **v1.1.0** — פלטת Tachyons + שיפוץ רשת.
-- **v1.0.5** — שחרור "ישן" אחרון לפני סבב WCAG 2.2.
-- **v1.0.0** — שחרור ציבורי ראשון (2018).
+- **v1.1.6** – ניקיון פנימי, עדכוני תלויות.
+- **v1.1.5** – נוספה פלטת Material.
+- **v1.1.0** – פלטת Tachyons + שיפוץ רשת.
+- **v1.0.5** – שחרור "ישן" אחרון לפני סבב WCAG 2.2.
+- **v1.0.0** – שחרור ציבורי ראשון (2018).
 
 להיסטוריית commit-by-commit ראו את
 [דף השחרורים ב-GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

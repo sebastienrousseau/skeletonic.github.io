@@ -1,12 +1,12 @@
 ---
 title: "Контакт"
-description: "Зв'яжіться з нами щодо Skeletonic — звіти про помилки, ідеї функцій, партнерство або загальний зворотний зв'язок."
+description: "Зв'яжіться з нами щодо Skeletonic – звіти про помилки, ідеї функцій, партнерство або загальний зворотний зв'язок."
 layout: contact
 language: uk
 permalink: https://skeletonic.com/uk/kontakt/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "контакт, підтримка, зворотний зв'язок, skeletonic"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,12 +61,12 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Найшвидший спосіб зв'язатися — це форма нижче. Вона надходить
+Найшвидший спосіб зв'язатися – це форма нижче. Вона надходить
 безпосередньо до моєї поштової скриньки через
 [Formspree](https://formspree.io). Для питань, пов'язаних із кодом,
 створіть issue на
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues),
 щоб обговорення було публічним та доступним для пошуку.
 
-Для **звітів про безпеку** дивіться [сторінку безпеки](/uk/bezpeka/) —
+Для **звітів про безпеку** дивіться [сторінку безпеки](/uk/bezpeka/) –
 будь ласка, не створюйте публічні issue для вразливостей.

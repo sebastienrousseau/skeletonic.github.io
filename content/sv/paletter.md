@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/paletter/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palett, material, tachyons, webbsaker, design tokens"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -105,7 +105,7 @@ Karn-stylesheetet levererar en tillganglig 11-stegs graskala exponerad som
 
 <hr class="hr-text" data-content="Markesfarger">
 
-## Markesfarger (v2.0.0 — AA-kontrast)
+## Markesfarger (v2.0.0 – AA-kontrast)
 
 I v2.0.0 morkades de primara och sekundara token for att uppna
 **WCAG 4.5:1**-kontrast mot vit text direkt.
@@ -123,7 +123,7 @@ I v2.0.0 morkades de primara och sekundara token for att uppna
 </div>
 
 > **Observera.** `--cl-tertiary` (#757c8a) uppnar ett kontrastforhallande pa 4.71:1
-> mot vitt — AA-godkant for **stor text** (minst 18 px fet /
+> mot vitt – AA-godkant for **stor text** (minst 18 px fet /
 > minst 24 px normal) men inte for brodtext. Kombinera den med morkare
 > bakgrunder eller anvand den enbart for dekorativa, icke-vasentliga element.
 
@@ -132,7 +132,7 @@ I v2.0.0 morkades de primara och sekundara token for att uppna
 ## Tachyons palett-utilityklasser
 
 Nar du laddar `skeletonic-tachyons.min.css` far du en komplett uppsattning
-av fargklasser med ett enda syfte — samma levererade artefakt, opt-in-modul.
+av fargklasser med ett enda syfte – samma levererade artefakt, opt-in-modul.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

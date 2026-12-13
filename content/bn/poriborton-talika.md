@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/bn/poriborton-talika/
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic পরিবর্তন তালিকা, রিলিজ নোট, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (বর্তমান)
+## v2.0.0 – 2026-04 (বর্তমান)
 
 "রিলিজ-রেডিনেস" পাস: a11y, সাপ্লাই চেইন, রিপো হাইজিন।
 
@@ -72,7 +72,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - স্টিকি হেডারের জন্য **focus-not-obscured** scroll-margin সহায়ক যোগ করা হয়েছে।
 
 ### বিল্ড ও সাপ্লাই চেইন
-- **Cascade layers** — প্রতিটি ব্লক এখন
+- **Cascade layers** – প্রতিটি ব্লক এখন
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`-এ থাকে।
 - npm tarball-এর অংশ হিসেবে **CycloneDX SBOM** তৈরি।
 - CI-তে **`size-limit` বাজেট** বাধ্যতামূলক: মূল স্টাইলশিটে 8 KB gzipped সীমা।
@@ -89,11 +89,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - নতুন `.github/workflows/npm-publish.yml` ট্যাগ-চালিত।
 
 ### বাগ ফিক্স (P0)
-- **`row $:after` প্যারেন্ট-সিলেক্টর রিগ্রেশন** — `src/stylus/components/_grid.styl`-এ
+- **`row $:after` প্যারেন্ট-সিলেক্টর রিগ্রেশন** – `src/stylus/components/_grid.styl`-এ
   বিচ্ছিন্ন `$` কে `&` দিয়ে প্রতিস্থাপিত।
 - **`.alternate`** ভুলবশত `alternate`-এর পরিবর্তে `animation-direction: reverse`
   প্রয়োগ করেছিল।
-- **`.alert-*` নেমস্পেসিং** — স্টেট ক্লাসের সাথে সংঘর্ষ এড়াতে
+- **`.alert-*` নেমস্পেসিং** – স্টেট ক্লাসের সাথে সংঘর্ষ এড়াতে
   `.alert.success` → `.alert.alert-success`।
 
 [সম্পূর্ণ v2.0.0 রিলিজ নোট GitHub-এ ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -102,11 +102,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## পুরানো রিলিজ
 
-- **v1.1.6** — অভ্যন্তরীণ পরিষ্কার, ডিপেন্ডেন্সি বাম্প।
-- **v1.1.5** — Material প্যালেট যোগ।
-- **v1.1.0** — Tachyons প্যালেট + গ্রিড রিফ্যাক্টর।
-- **v1.0.5** — WCAG 2.2 সুইপের আগে সর্বশেষ "লেগ্যাসি" রিলিজ।
-- **v1.0.0** — প্রাথমিক পাবলিক রিলিজ (2018)।
+- **v1.1.6** – অভ্যন্তরীণ পরিষ্কার, ডিপেন্ডেন্সি বাম্প।
+- **v1.1.5** – Material প্যালেট যোগ।
+- **v1.1.0** – Tachyons প্যালেট + গ্রিড রিফ্যাক্টর।
+- **v1.0.5** – WCAG 2.2 সুইপের আগে সর্বশেষ "লেগ্যাসি" রিলিজ।
+- **v1.0.0** – প্রাথমিক পাবলিক রিলিজ (2018)।
 
 কমিট-বাই-কমিট ইতিহাসের জন্য
 [GitHub Releases পেজ ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases) দেখুন।

@@ -1,11 +1,11 @@
 ---
-title: "Seznam zmen — Skeletonic"
+title: "Seznam zmen – Skeletonic"
 description: "Poznamky k vydanim Skeletonic, s kompletnim popisem v2.0.0."
 layout: page
 permalink: https://skeletonic.com/cs/zmeny/
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic seznam zmen, poznamky k vydani, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (aktualni)
+## v2.0.0 – 2026-04 (aktualni)
 
 Pruchod „pripravenost k vydani": pristupnost, dodavatelsky retezec, hygiena repozitare.
 
@@ -73,7 +73,7 @@ Pruchod „pripravenost k vydani": pristupnost, dodavatelsky retezec, hygiena re
 - Pridany pomocnici **focus-not-obscured** scroll-margin pro fixni zahlavi.
 
 ### Build a dodavatelsky retezec
-- **Kaskadove vrstvy** — kazdy blok nyni zije v
+- **Kaskadove vrstvy** – kazdy blok nyni zije v
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** generovan jako soucast npm tarballu.
 - **Rozpocty `size-limit`** vynucovany v CI: strop 8 KB gzipped pro
@@ -91,11 +91,11 @@ Pruchod „pripravenost k vydani": pristupnost, dodavatelsky retezec, hygiena re
 - Novy `.github/workflows/npm-publish.yml` je rizeny tagy.
 
 ### Opravy chyb (P0)
-- **Regrese `row $:after` rodicovskeho selektoru** — bludny `$` nahrazen
+- **Regrese `row $:after` rodicovskeho selektoru** – bludny `$` nahrazen
   za `&` v `src/stylus/components/_grid.styl`.
 - **`.alternate`** omylem aplikoval `animation-direction: reverse`
   misto `alternate`.
-- **Jmenne prostory `.alert-*`** — `.alert.success` → `.alert.alert-success`
+- **Jmenne prostory `.alert-*`** – `.alert.success` → `.alert.alert-success`
   pro zamezeni kolizi se stavovymi tridami.
 
 [Kompletni poznamky k vydani v2.0.0 na GitHubu ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ Pruchod „pripravenost k vydani": pristupnost, dodavatelsky retezec, hygiena re
 
 ## Starsi vydani
 
-- **v1.1.6** — interni cisteni, aktualizace zavislosti.
-- **v1.1.5** — pridana paleta Material.
-- **v1.1.0** — paleta Tachyons + refaktoring mrizky.
-- **v1.0.5** — posledni „zastarale" vydani pred prechodem na WCAG 2.2.
-- **v1.0.0** — prvni verejne vydani (2018).
+- **v1.1.6** – interni cisteni, aktualizace zavislosti.
+- **v1.1.5** – pridana paleta Material.
+- **v1.1.0** – paleta Tachyons + refaktoring mrizky.
+- **v1.0.5** – posledni „zastarale" vydani pred prechodem na WCAG 2.2.
+- **v1.0.0** – prvni verejne vydani (2018).
 
 Pro historii commit po commitu navstivte
 [stranku vydani na GitHubu ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

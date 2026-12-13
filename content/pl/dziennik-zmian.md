@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/pl/dziennik-zmian/
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "dziennik zmian skeletonic, notatki z wydan, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (aktualna)
+## v2.0.0 – 2026-04 (aktualna)
 
 Przejscie „gotowosc do wydania": a11y, lancuch dostaw, higiena repozytorium.
 
@@ -71,7 +71,7 @@ Przejscie „gotowosc do wydania": a11y, lancuch dostaw, higiena repozytorium.
 - Dodano helpery **focus-not-obscured** scroll-margin dla stalych naglowkow.
 
 ### Budowanie &amp; lancuch dostaw
-- **Warstwy kaskadowe** — kazdy blok zyje teraz w `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
+- **Warstwy kaskadowe** – kazdy blok zyje teraz w `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** generowany jako czesc tarballa npm.
 - **Budzety `size-limit`** egzekwowane w CI: limit 8 KB gzipped na glownym arkuszu stylow.
 - **CVE-2023-44270** (parsowanie znakow nowej linii postcss) poprawione przez `pnpm.overrides`.
@@ -85,9 +85,9 @@ Przejscie „gotowosc do wydania": a11y, lancuch dostaw, higiena repozytorium.
 - Nowy `.github/workflows/npm-publish.yml` oparty na tagach.
 
 ### Poprawki bledow (P0)
-- **Regresja selektora rodzica `row $:after`** — zastapiono bledny `$` na `&` w `src/stylus/components/_grid.styl`.
+- **Regresja selektora rodzica `row $:after`** – zastapiono bledny `$` na `&` w `src/stylus/components/_grid.styl`.
 - **`.alternate`** blednie stosowal `animation-direction: reverse` zamiast `alternate`.
-- **Przestrzenie nazw `.alert-*`** — `.alert.success` → `.alert.alert-success` aby uniknac kolizji z klasami stanu.
+- **Przestrzenie nazw `.alert-*`** – `.alert.success` → `.alert.alert-success` aby uniknac kolizji z klasami stanu.
 
 [Pelne notatki z wydania v2.0.0 na GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
 
@@ -95,11 +95,11 @@ Przejscie „gotowosc do wydania": a11y, lancuch dostaw, higiena repozytorium.
 
 ## Starsze wydania
 
-- **v1.1.6** — wewnetrzne porzadki, aktualizacje zaleznosci.
-- **v1.1.5** — dodano palete Material.
-- **v1.1.0** — paleta Tachyons + refaktor siatki.
-- **v1.0.5** — ostatnie wydanie „starsze" przed przeglqadem WCAG 2.2.
-- **v1.0.0** — pierwsze publiczne wydanie (2018).
+- **v1.1.6** – wewnetrzne porzadki, aktualizacje zaleznosci.
+- **v1.1.5** – dodano palete Material.
+- **v1.1.0** – paleta Tachyons + refaktor siatki.
+- **v1.0.5** – ostatnie wydanie „starsze" przed przeglqadem WCAG 2.2.
+- **v1.0.0** – pierwsze publiczne wydanie (2018).
 
 Pelna historia commitow dostepna na
 [stronie wydan GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

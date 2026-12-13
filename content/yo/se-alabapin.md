@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/yo/se-alabapin/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ṣe alabapin, orisun-ṣiṣi, ibeere fa, ọran, awọn apejọ"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 Skeletonic jẹ iṣẹ-akanṣe orisun-ṣiṣi; awọn ilowosi gbogbo iwọn
-ni a kaabo — lati atunṣe aṣiṣe kikọ si awọn paati tuntun.
+ni a kaabo – lati atunṣe aṣiṣe kikọ si awọn paati tuntun.
 
 <hr class="hr-text" data-content="Ibẹrẹ kiakia">
 
@@ -95,7 +95,7 @@ node scripts/a11y-test.mjs
 
 ## Awọn ibeere fa
 
-1. Ṣii ọran kan ni akọkọ fun ohunkohun ti kii ṣe kekere — o fi agbara
+1. Ṣii ọran kan ni akọkọ fun ohunkohun ti kii ṣe kekere – o fi agbara
    pamọ fun atunṣe.
 2. Jẹ ki awọn PR dojukọ: iyipada ọgbọn kan fun PR kan.
 3. Ṣe imudojuiwọn `CHANGELOG.md` labẹ "Ti a ko ti tu silẹ".

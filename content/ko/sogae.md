@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ko/sogae/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, 소개, stylus, css 프레임워크, 철학"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -96,13 +96,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="접근성" width="64" height="64" loading="lazy" decoding="async">
     <h3>접근성</h3>
-    <p>WCAG&nbsp;2.2 기본 내장: focus-visible 링, AA 대비, 스킵 링크 도우미, 키보드 친화적 구성 요소, 모션 감소 지원 — 추가 스타일시트 불필요, <code>aria-*</code> 보일러플레이트 불필요.</p>
+    <p>WCAG&nbsp;2.2 기본 내장: focus-visible 링, AA 대비, 스킵 링크 도우미, 키보드 친화적 구성 요소, 모션 감소 지원 – 추가 스타일시트 불필요, <code>aria-*</code> 보일러플레이트 불필요.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="구성 요소 블록" width="64" height="64" loading="lazy" decoding="async">
     <h3>구성 요소 라이브러리</h3>
-    <p>모듈화된 CSS 구성 요소와 Stylus 믹스인. 버튼, 폼, 카드, 알림, 뱃지, 팔레트 및 애니메이션 — 깔끔하고 모듈화되어 바로 사용할 수 있습니다.</p>
+    <p>모듈화된 CSS 구성 요소와 Stylus 믹스인. 버튼, 폼, 카드, 알림, 뱃지, 팔레트 및 애니메이션 – 깔끔하고 모듈화되어 바로 사용할 수 있습니다.</p>
   </article>
 
   <article class="feature-card">
@@ -153,5 +153,5 @@ Skeletonic는 [Semantic Versioning 2.0](https://semver.org)을 따릅니다.
 
 Skeletonic는 [Sebastien Rousseau](https://sebastienrousseau.com)가 설계, 개발 및 유지관리합니다. [MIT](https://opensource.org/licenses/MIT) 및 [Apache 2.0](https://opensource.org/licenses/Apache-2.0) 이중 라이선스입니다.
 
-이슈, 아이디어 및 기여를 환영합니다 —
+이슈, 아이디어 및 기여를 환영합니다 –
 [기여 가이드를 확인하십시오](/ko/giyeo/).

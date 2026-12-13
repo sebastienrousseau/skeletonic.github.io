@@ -1,12 +1,12 @@
 ---
 title: "Ere Idasọnu"
-description: "Modulu ere idasọnu yan ti a fi ranṣẹ pẹlu Skeletonic v2.0.0 — bounce, pulse, fade, zoom, shake, ati awọn ọrẹ, gbogbo lẹhin prefers-reduced-motion."
+description: "Modulu ere idasọnu yan ti a fi ranṣẹ pẹlu Skeletonic v2.0.0 – bounce, pulse, fade, zoom, shake, ati awọn ọrẹ, gbogbo lẹhin prefers-reduced-motion."
 language: yo
 layout: page
 permalink: https://skeletonic.com/yo/ere-idasonu/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "awọn ere idasọnu css, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 name: "Skeletonic"
@@ -66,14 +66,14 @@ iwe-aṣa ipilẹ wa labẹ 8&nbsp;KB gzipped.
 Gbogbo kilasi ere idasọnu ni a fi sinu bulọọki
 **`@media (prefers-reduced-motion: no-preference)`** ninu v2.0.0, eyi
 ti o tumọ si pe olumulo ti o ti ṣeto "din iṣipopada ku" ni ipele OS ko
-ni ri ere idasọnu kankan — eto naa si ṣiṣẹ, iṣipopada nikan ni a
+ni ri ere idasọnu kankan – eto naa si ṣiṣẹ, iṣipopada nikan ni a
 dinku.
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -81,7 +81,7 @@ dinku.
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

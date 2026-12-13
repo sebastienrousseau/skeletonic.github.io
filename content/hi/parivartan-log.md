@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/hi/parivartan-log/
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic परिवर्तन लॉग, रिलीज़ नोट्स, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (वर्तमान)
+## v2.0.0 – 2026-04 (वर्तमान)
 
 "रिलीज़-तैयारी" पास: a11y, आपूर्ति श्रृंखला, रिपॉज़िटरी स्वच्छता।
 
@@ -75,7 +75,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   जोड़े।
 
 ### बिल्ड और आपूर्ति श्रृंखला
-- **Cascade layers** — हर ब्लॉक अब
+- **Cascade layers** – हर ब्लॉक अब
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`
   में है।
 - npm tarball के हिस्से के रूप में **CycloneDX SBOM** जनरेट।
@@ -94,11 +94,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - नया `.github/workflows/npm-publish.yml` टैग-संचालित।
 
 ### बग फ़िक्स (P0)
-- **`row $:after` parent-selector रिग्रेशन** —
+- **`row $:after` parent-selector रिग्रेशन** –
   `src/stylus/components/_grid.styl` में भटका `$` को `&` से बदला।
 - **`.alternate`** ने ग़लती से `animation-direction: reverse` लागू किया
   `alternate` के बजाय।
-- **`.alert-*` नेमस्पेसिंग** — `.alert.success` → `.alert.alert-success`
+- **`.alert-*` नेमस्पेसिंग** – `.alert.success` → `.alert.alert-success`
   state क्लास से टकराव रोकने के लिए।
 
 [GitHub पर पूर्ण v2.0.0 रिलीज़ नोट्स ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -107,11 +107,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## पुरानी रिलीज़
 
-- **v1.1.6** — आंतरिक सफ़ाई, निर्भरता बम्प।
-- **v1.1.5** — Material पैलेट जोड़ा।
-- **v1.1.0** — Tachyons पैलेट + ग्रिड रिफ़ैक्टर।
-- **v1.0.5** — WCAG 2.2 स्वीप से पहले अंतिम "legacy" रिलीज़।
-- **v1.0.0** — प्रारंभिक सार्वजनिक रिलीज़ (2018)।
+- **v1.1.6** – आंतरिक सफ़ाई, निर्भरता बम्प।
+- **v1.1.5** – Material पैलेट जोड़ा।
+- **v1.1.0** – Tachyons पैलेट + ग्रिड रिफ़ैक्टर।
+- **v1.0.5** – WCAG 2.2 स्वीप से पहले अंतिम "legacy" रिलीज़।
+- **v1.0.0** – प्रारंभिक सार्वजनिक रिलीज़ (2018)।
 
 कमिट-दर-कमिट इतिहास के लिए
 [GitHub Releases पेज ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)

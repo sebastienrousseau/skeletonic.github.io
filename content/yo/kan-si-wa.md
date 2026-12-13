@@ -1,12 +1,12 @@
 ---
 title: "Kan si Wa"
-description: "Kan si wa nipa Skeletonic — awọn ijabọ aṣiṣe, awọn ero ẹya, awọn ajọṣepọ, tabi esi gbogbogbo."
+description: "Kan si wa nipa Skeletonic – awọn ijabọ aṣiṣe, awọn ero ẹya, awọn ajọṣepọ, tabi esi gbogbogbo."
 language: yo
 layout: contact
 permalink: https://skeletonic.com/yo/kan-si-wa/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "kan si wa, atilẹyin, esi, skeletonic"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,11 +61,11 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Ọna ti o yara julọ lati kan si wa ni fọọmu ni isalẹ — o lọ taara si
+Ọna ti o yara julọ lati kan si wa ni fọọmu ni isalẹ – o lọ taara si
 apo imeeli mi nipasẹ [Formspree](https://formspree.io). Fun ohunkohun
 ti o jẹmọ koodu jọwọ ṣii ọran kan lori
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues)
 dipo, ki ifọrọwanilẹnuwo naa jẹ gbangba ti a si le wa.
 
-Fun **awọn ijabọ aabo**, wo [oju-iwe aabo](/yo/aabo/) — jọwọ maṣe fi
+Fun **awọn ijabọ aabo**, wo [oju-iwe aabo](/yo/aabo/) – jọwọ maṣe fi
 awọn ọran gbangba silẹ fun awọn ailagbara.

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/it/componenti/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "componenti skeletonic, pulsanti, card, form, alert, badge, header, navbar, hamburger solo css"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,11 +63,11 @@ Ogni esempio qui sotto e **renderizzato con lo stesso foglio di stile in dimostr
 <nav aria-label="In questa pagina">
 <p><strong>In questa pagina</strong></p>
 <ul>
-<li><strong>Input</strong> — <a href="#buttons">Pulsanti</a> · <a href="#badges">Badge</a></li>
-<li><strong>Feedback</strong> — <a href="#alerts">Alert</a></li>
-<li><strong>Superficie</strong> — <a href="#cards">Card</a></li>
-<li><strong>Form</strong> — <a href="#form-fields">Campi del form</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Griglia</a> · <a href="#header">Header &amp; hamburger nav</a></li>
+<li><strong>Input</strong> – <a href="#buttons">Pulsanti</a> · <a href="#badges">Badge</a></li>
+<li><strong>Feedback</strong> – <a href="#alerts">Alert</a></li>
+<li><strong>Superficie</strong> – <a href="#cards">Card</a></li>
+<li><strong>Form</strong> – <a href="#form-fields">Campi del form</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Griglia</a> · <a href="#header">Header &amp; hamburger nav</a></li>
 </ul>
 </nav>
 
@@ -143,7 +143,7 @@ Un'etichetta compatta per stato, conteggio o categoria. La dimensione del testo 
 
 <h2 id="feedback">Feedback</h2>
 
-Superfici che informano il visitatore che qualcosa e successo — o sta per succedere.
+Superfici che informano il visitatore che qualcosa e successo – o sta per succedere.
 
 <h3 id="alerts">Alert</h3>
 
@@ -254,7 +254,7 @@ Input, label e raggruppamenti per raccogliere dati dall'utente.
 
 <h3 id="form-fields">Campi del form</h3>
 
-Label, input di testo, textarea, fieldset e legend — tutti dimensionati in modo coerente con il resto del design system.
+Label, input di testo, textarea, fieldset e legend – tutti dimensionati in modo coerente con il resto del design system.
 
 ```html
 <form>
@@ -296,7 +296,7 @@ Label, input di testo, textarea, fieldset e legend — tutti dimensionati in mod
 
 <h2 id="layout">Layout</h2>
 
-Primitive strutturali — griglia, container, header — che incorniciano l'intera pagina.
+Primitive strutturali – griglia, container, header – che incorniciano l'intera pagina.
 
 <h3 id="grid">Griglia</h3>
 
@@ -329,7 +329,7 @@ Una griglia responsive `flex-N` (da 1 a 12 colonne) basata su flexbox. Il genito
 
 > **Nota sull'accessibilita.** L'ordine visivo deve corrispondere all'ordine
 > del DOM. Evita di riordinare le righe con `flex-direction: row-reverse` o
-> `order:` — screen reader e utenti da tastiera seguono il sorgente, non la
+> `order:` – screen reader e utenti da tastiera seguono il sorgente, non la
 > visualizzazione.
 
 <h3 id="header">Header &amp; hamburger nav</h3>

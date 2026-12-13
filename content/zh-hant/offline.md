@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hant/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "離線, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 您嘗試開啟的頁面尚未被快取，且您的瀏覽器目前無法連線至網路。
 
-您仍然可以瀏覽先前已訪問過的頁面——這些頁面保存在您的本地 **service worker 快取**中。
+您仍然可以瀏覽先前已訪問過的頁面––這些頁面保存在您的本地 **service worker 快取**中。
 
 <p class="text-center margin-top-3">
   <a href="/zh-hant/" class="button primary">← 返回首頁</a>

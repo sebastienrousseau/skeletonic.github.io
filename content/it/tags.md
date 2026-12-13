@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/it/tags/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, tag, indice, tassonomia"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"

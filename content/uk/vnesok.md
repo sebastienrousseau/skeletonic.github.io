@@ -6,7 +6,7 @@ language: uk
 permalink: https://skeletonic.com/uk/vnesok/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "внесок, відкритий код, pull request, issue, конвенції"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -53,8 +53,8 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic — це проєкт з відкритим кодом; внески будь-якого
-масштабу вітаються — від виправлення друкарських помилок до нових
+Skeletonic – це проєкт з відкритим кодом; внески будь-якого
+масштабу вітаються – від виправлення друкарських помилок до нових
 компонентів.
 
 <hr class="hr-text" data-content="Швидкий старт">
@@ -98,12 +98,12 @@ node scripts/a11y-test.mjs
 
 ## Pull request-и
 
-1. Спочатку створіть issue для будь-чого нетривіального — заощадить
+1. Спочатку створіть issue для будь-чого нетривіального – заощадить
    зайву роботу.
 2. Зберігайте PR фокусованими: одна логічна зміна на PR.
 3. Оновіть `CHANGELOG.md` у розділі «Unreleased».
 4. Переконайтесь, що CI зелений, перш ніж запитувати рев'ю.
-5. Squash-merge — стандартний підхід; повідомлення комітів будуть
+5. Squash-merge – стандартний підхід; повідомлення комітів будуть
    упорядковані при злитті.
 
 <hr class="hr-text" data-content="Кодекс поведінки">

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/id/kontribusi/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "kontribusi, sumber terbuka, pull request, isu, konvensi"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic adalah proyek sumber terbuka; kontribusi dalam berbagai ukuran dipersilakan — dari perbaikan typo hingga komponen baru.
+Skeletonic adalah proyek sumber terbuka; kontribusi dalam berbagai ukuran dipersilakan – dari perbaikan typo hingga komponen baru.
 
 <hr class="hr-text" data-content="Mulai cepat">
 
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## Pull request
 
-1. Buka isu terlebih dahulu untuk hal yang tidak sepele — menghemat pengerjaan ulang.
+1. Buka isu terlebih dahulu untuk hal yang tidak sepele – menghemat pengerjaan ulang.
 2. Jaga PR tetap fokus: satu perubahan logis per PR.
 3. Perbarui `CHANGELOG.md` di bawah "Unreleased".
 4. Pastikan CI hijau sebelum meminta review.

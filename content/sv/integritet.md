@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/integritet/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "integritet, gdpr, kakor, ingen sparning"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **GitHub Pages accessloggar.** Nar du laddar valfri sida registrerar GitHub
    din IP-adress, forfragan-URL:en och tidpunkten. GitHubs integritetspolicy
-   galler — se
+   galler – se
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Kontaktformularet.** Om du skickar formularet pa `/sv/kontakt/` gar
    datan genom [Formspree](https://formspree.io), som vidarebefordrar det

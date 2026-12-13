@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/ru/zhurnal-izmeneniy/
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic журнал изменений, заметки о релизах, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (текущая)
+## v2.0.0 – 2026-04 (текущая)
 
 Проход «готовность к публикации»: доступность, цепочка поставок, гигиена репозитория.
 
@@ -71,7 +71,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - Добавлены **хелперы scroll-margin для focus-not-obscured** для фиксированных заголовков.
 
 ### Сборка и цепочка поставок
-- **Каскадные слои** — каждый блок теперь находится в
+- **Каскадные слои** – каждый блок теперь находится в
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** генерируется как часть npm-архива.
 - **Бюджеты `size-limit`** контролируются в CI: потолок 8 КБ gzip для основного файла стилей.
@@ -86,9 +86,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - Новый `.github/workflows/npm-publish.yml` управляется тегами.
 
 ### Исправления ошибок (P0)
-- **Регрессия родительского селектора `row $:after`** — заменён ошибочный `$` на `&` в `src/stylus/components/_grid.styl`.
+- **Регрессия родительского селектора `row $:after`** – заменён ошибочный `$` на `&` в `src/stylus/components/_grid.styl`.
 - **`.alternate`** ошибочно применял `animation-direction: reverse` вместо `alternate`.
-- **Пространство имён `.alert-*`** — `.alert.success` → `.alert.alert-success` для предотвращения конфликтов с классами состояний.
+- **Пространство имён `.alert-*`** – `.alert.success` → `.alert.alert-success` для предотвращения конфликтов с классами состояний.
 
 [Полные заметки о релизе v2.0.0 на GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
 
@@ -96,11 +96,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Предыдущие релизы
 
-- **v1.1.6** — внутренняя очистка, обновление зависимостей.
-- **v1.1.5** — добавлена палитра Material.
-- **v1.1.0** — палитра Tachyons + рефакторинг сетки.
-- **v1.0.5** — последний «устаревший» релиз перед обновлением WCAG 2.2.
-- **v1.0.0** — первый публичный релиз (2018).
+- **v1.1.6** – внутренняя очистка, обновление зависимостей.
+- **v1.1.5** – добавлена палитра Material.
+- **v1.1.0** – палитра Tachyons + рефакторинг сетки.
+- **v1.0.5** – последний «устаревший» релиз перед обновлением WCAG 2.2.
+- **v1.0.0** – первый публичный релиз (2018).
 
 Для истории коммит за коммитом смотрите
 [страницу релизов на GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

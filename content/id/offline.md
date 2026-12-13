@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/id/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 Halaman yang Anda coba buka belum di-cache, dan browser Anda tidak dapat terhubung ke jaringan saat ini.
 
-Anda masih dapat menjelajahi halaman yang sudah pernah dikunjungi — halaman-halaman tersebut tersimpan di **cache service worker** lokal Anda.
+Anda masih dapat menjelajahi halaman yang sudah pernah dikunjungi – halaman-halaman tersebut tersimpan di **cache service worker** lokal Anda.
 
 <p class="text-center margin-top-3">
   <a href="/id/" class="button primary">← Kembali ke beranda</a>

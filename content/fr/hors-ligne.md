@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fr/hors-ligne/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "hors ligne, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 La page que vous avez tenté d'ouvrir n'a pas encore été mise en cache
 et votre navigateur ne parvient pas à se connecter au réseau.
 
-Les pages déjà visitées restent accessibles — elles sont conservées
+Les pages déjà visitées restent accessibles – elles sont conservées
 dans le **cache du service worker** de votre navigateur.
 
 <p class="text-center margin-top-3">

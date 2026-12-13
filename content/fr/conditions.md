@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fr/conditions/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "conditions d'utilisation, licence, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -72,7 +72,7 @@ de non-contrefaçon.
 Le contenu de `skeletonic.com` (textes, exemples, captures d'écran,
 mises en page) est Copyright © 2021 - 2026 – 2026 Skeletonic CSS, tous droits
 réservés, et sous licence
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — vous
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – vous
 pouvez le citer, le traduire ou le remixer à condition de citer la
 source.
 

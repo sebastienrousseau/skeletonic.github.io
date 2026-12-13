@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | CSS ขนาดเล็กสำหรับเว็บที่ปรับตามหน้าจอ"
-description: "เริ่มด้วยสไตล์ชีตหลักขนาดไม่ถึง 2.4 kB เมื่อบีบอัดด้วย gzip แล้วเพิ่มปุ่ม แบบฟอร์ม และคอมโพเนนต์อื่น ๆ ตามที่ต้องการ"
+description: "เริ่มด้วย Skeletonic Starter ขนาดไม่ถึง 1 kB เมื่อบีบอัดด้วย gzip"
 layout: index
 permalink: https://skeletonic.com/th/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, css ที่เข้าถึงได้, wcag 2.2, css เบา, cascade layers, ระบบออกแบบ"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "CSS ขนาดเล็กสำหรับทุกขนาดหน้าจอ"
-lead: "เริ่มด้วยสไตล์ชีตหลักขนาดไม่ถึง 2.4 kB เมื่อบีบอัดด้วย gzip แล้วเพิ่มปุ่ม แบบฟอร์ม และคอมโพเนนต์อื่น ๆ ตามที่ต้องการ"
+lead: "เริ่มด้วย Skeletonic Starter ขนาดไม่ถึง 1 kB เมื่อบีบอัดด้วย gzip"
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">เริ่มต้นใช้งาน</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

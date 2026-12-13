@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/cs/bezpecnost/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css bezpecnost, sbom, cyclonedx, npm provenance, openssf scorecard, dodavatelsky retezec"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Vykon
 
 - **45,7&nbsp;KB minifikovano · 8,3&nbsp;KB gzipped · 6,9&nbsp;KB brotli** pro kompletni zakladni stylesheet.
-- **Zadny JavaScript** — cisty Stylus → ciste CSS, zadne naklady za behu.
-- **Kaskadove vrstvy** — prepsani vyhravaji bez `!important`.
+- **Zadny JavaScript** – cisty Stylus → ciste CSS, zadne naklady za behu.
+- **Kaskadove vrstvy** – prepsani vyhravaji bez `!important`.
 - **Rozpocet `size-limit`** vynucovan v CI pri kazdem commitu.
 
 Vykon je bezpecnostni opatreni. Kazdy nedodany bajt je o jeden bajt mene

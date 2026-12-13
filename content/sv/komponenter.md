@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/komponenter/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic komponenter, knappar, kort, formular, notiser, marken, header, navbar, css-only hamburgare"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,11 +65,11 @@ valfri kodsnutt till en ny HTML-fil och den fungerar.
 <nav aria-label="Pa denna sida">
 <p><strong>Pa denna sida</strong></p>
 <ul>
-<li><strong>Inmatning</strong> — <a href="#buttons">Knappar</a> · <a href="#badges">Marken</a></li>
-<li><strong>Atergivning</strong> — <a href="#alerts">Notiser</a></li>
-<li><strong>Yta</strong> — <a href="#cards">Kort</a></li>
-<li><strong>Formular</strong> — <a href="#form-fields">Formularfalt</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Rutsystem</a> · <a href="#header">Header &amp; hamburgarnavigering</a></li>
+<li><strong>Inmatning</strong> – <a href="#buttons">Knappar</a> · <a href="#badges">Marken</a></li>
+<li><strong>Atergivning</strong> – <a href="#alerts">Notiser</a></li>
+<li><strong>Yta</strong> – <a href="#cards">Kort</a></li>
+<li><strong>Formular</strong> – <a href="#form-fields">Formularfalt</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Rutsystem</a> · <a href="#header">Header &amp; hamburgarnavigering</a></li>
 </ul>
 </nav>
 
@@ -148,7 +148,7 @@ att marken sitter i linje med omgivande text.
 
 <h2 id="feedback">Atergivning</h2>
 
-Ytor som talar om for besokaren att nagot har hant — eller kommer att
+Ytor som talar om for besokaren att nagot har hant – eller kommer att
 handa.
 
 <h3 id="alerts">Notiser</h3>
@@ -264,7 +264,7 @@ Indata, etiketter och grupperingar for att samla in anvandardata.
 
 <h3 id="form-fields">Formularfalt</h3>
 
-Etiketter, textinmatningar, textareas, fieldsets och legends — alla
+Etiketter, textinmatningar, textareas, fieldsets och legends – alla
 storleksanpassade konsekvent med resten av designsystemet.
 
 ```html
@@ -306,7 +306,7 @@ storleksanpassade konsekvent med resten av designsystemet.
 
 <h2 id="layout">Layout</h2>
 
-Strukturella primitiver — rutsystem, container, header — som ramar in
+Strukturella primitiver – rutsystem, container, header – som ramar in
 hela sidan.
 
 <h3 id="grid">Rutsystem</h3>
@@ -340,7 +340,7 @@ overordnade `.row`-klassen ger mellanrum och radbrytning automatiskt.
 </section>
 
 > **Tillganglighetsanmarkning.** Visuell ordning ska matcha DOM-ordningen. Undvik
-> omordning av rader med `flex-direction: row-reverse` eller `order:` —
+> omordning av rader med `flex-direction: row-reverse` eller `order:` –
 > skarmlasar och tangentbordsanvandare foljer kallkoden, inte malningen.
 
 <h3 id="header">Header &amp; hamburgarnavigering</h3>

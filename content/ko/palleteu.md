@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ko/palleteu/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css 팔레트, material, tachyons, 웹 안전, 디자인 토큰"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -101,7 +101,7 @@ Skeletonic v2.0.0은 **3가지 선택적 색상 팔레트**를 제공하며, 각
 
 <hr class="hr-text" data-content="브랜드">
 
-## 브랜드 색상 (v2.0.0 — AA 대비)
+## 브랜드 색상 (v2.0.0 – AA 대비)
 
 v2.0.0에서 주 색상과 보조 색상 토큰이 흰색 텍스트에 대해 **WCAG 4.5:1** 대비를 기본으로 충족하도록 어둡게 조정되었습니다.
 

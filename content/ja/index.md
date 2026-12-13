@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | 軽量なレスポンシブCSSフレームワーク"
-description: "gzip圧縮で2.4 kB未満のコアから始められます。ボタンやフォームなどのコンポーネントは、必要に応じて追加できます。"
+description: "gzip圧縮で1 kB未満のSkeletonic Starterから始められます。 ボタンやフォームなどのコンポーネントは、必要に応じて追加できます。"
 layout: index
 permalink: https://skeletonic.com/ja/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css フレームワーク, アクセシブル css, wcag 2.2, 軽量 css, カスケードレイヤー, デザインシステム"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "レスポンシブなサイトを、軽量なCSSで。"
-lead: "gzip圧縮で2.4 kB未満のコアから始められます。ボタンやフォームなどのコンポーネントは、必要に応じて追加できます。"
+lead: "gzip圧縮で1 kB未満のSkeletonic Starterから始められます。 ボタンやフォームなどのコンポーネントは、必要に応じて追加できます。"
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">はじめに</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Framework CSS nhẹ cho trang web thích ứng"
-description: "Bắt đầu với tệp CSS lõi dưới 2,4 kB sau khi nén gzip. Thêm nút, biểu mẫu và các thành phần khác khi cần."
+description: "Bắt đầu với Skeletonic Starter, dưới 1 kB sau khi nén gzip. Thêm nút, biểu mẫu và các thành phần khác khi cần."
 layout: index
 language: vi
 permalink: https://skeletonic.com/vi/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, css tro nang, wcag 2.2, css nhe, cascade layers, he thong thiet ke"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "CSS nhẹ cho bố cục thích ứng"
-lead: "Bắt đầu với tệp CSS lõi dưới 2,4 kB sau khi nén gzip. Thêm nút, biểu mẫu và các thành phần khác khi cần."
+lead: "Bắt đầu với Skeletonic Starter, dưới 1 kB sau khi nén gzip. Thêm nút, biểu mẫu và các thành phần khác khi cần."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Bat dau</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

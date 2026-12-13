@@ -6,7 +6,7 @@ language: de
 permalink: https://skeletonic.com/de/nutzungsbedingungen/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "nutzungsbedingungen, lizenz, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -72,7 +72,7 @@ einen bestimmten Zweck und der Nichtverletzung von Rechten Dritter.
 Der Inhalt von `skeletonic.com` (Text, Beispiele, Screenshots, Layouts)
 ist Copyright (c) 2021 - 2026 Skeletonic CSS, alle Rechte vorbehalten, und
 lizenziert unter
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — Zitieren,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – Zitieren,
 Uebersetzen oder Remixen ist gestattet, sofern die Quelle angegeben wird.
 
 ## 3. Markenzeichen

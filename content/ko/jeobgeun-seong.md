@@ -1,12 +1,12 @@
 ---
-title: "접근성 — v2.0.0의 WCAG 2.2"
-description: "v2.0.0이 WCAG 2.2 준수를 위해 기본 제공하는 기능 — 포커스 링, 대비, 스킵 링크, 모션 및 다크 모드."
+title: "접근성 – v2.0.0의 WCAG 2.2"
+description: "v2.0.0이 WCAG 2.2 준수를 위해 기본 제공하는 기능 – 포커스 링, 대비, 스킵 링크, 모션 및 다크 모드."
 layout: page
 permalink: https://skeletonic.com/ko/jeobgeun-seong/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, 접근성, focus visible, 스킵 링크, prefers reduced motion, 대비"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,14 +66,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | v2.0.0의 대응 | 확인 방법 |
 |---|---|---|
-| **1.4.3 대비 (최소) — AA** | `--cl-primary` 및 `--cl-secondary`가 흰색 대비 4.5:1 이상으로 어둡게 조정됨 | DevTools → 대비 검사기 |
-| **1.4.11 비텍스트 대비 — AA** | 폼 테두리, 버튼, 뱃지 모두 3:1 이상 | 동일 |
-| **2.4.7 포커스 가시성 — AA** | 모든 포커스 가능 요소에 `:focus-visible` 링 제공 (어두운 배경에서는 노란색, 밝은 배경에서는 파란색) | 모든 페이지에서 `Tab` 키 |
-| **2.4.11 포커스 가림 방지 — AA (2.2 신규)** | 고정 헤더의 높이 축소 + focus scroll-margin | 고정 헤더를 지나 `Tab` 키 |
-| **2.5.8 대상 크기 — AA (2.2 신규)** | 버튼 / 링크: 24×24 CSS px 이상의 히트 영역 | DevTools 박스 모델 |
-| **1.4.12 텍스트 간격 — AA** | 모든 요소가 사용자의 line-height / letter-spacing 재정의를 존중 | DevTools에서 재정의 |
-| **2.3.3 인터랙션으로 인한 애니메이션 — AAA** | 모든 애니메이션 클래스가 `@media (prefers-reduced-motion: no-preference)`로 감쌈 | OS 수준 모션 줄이기 |
-| **1.4.10 리플로우 — AA** | 320 px에서 가로 스크롤 없이 레이아웃 작동 | DevTools 좁은 뷰포트 |
+| **1.4.3 대비 (최소) – AA** | `--cl-primary` 및 `--cl-secondary`가 흰색 대비 4.5:1 이상으로 어둡게 조정됨 | DevTools → 대비 검사기 |
+| **1.4.11 비텍스트 대비 – AA** | 폼 테두리, 버튼, 뱃지 모두 3:1 이상 | 동일 |
+| **2.4.7 포커스 가시성 – AA** | 모든 포커스 가능 요소에 `:focus-visible` 링 제공 (어두운 배경에서는 노란색, 밝은 배경에서는 파란색) | 모든 페이지에서 `Tab` 키 |
+| **2.4.11 포커스 가림 방지 – AA (2.2 신규)** | 고정 헤더의 높이 축소 + focus scroll-margin | 고정 헤더를 지나 `Tab` 키 |
+| **2.5.8 대상 크기 – AA (2.2 신규)** | 버튼 / 링크: 24×24 CSS px 이상의 히트 영역 | DevTools 박스 모델 |
+| **1.4.12 텍스트 간격 – AA** | 모든 요소가 사용자의 line-height / letter-spacing 재정의를 존중 | DevTools에서 재정의 |
+| **2.3.3 인터랙션으로 인한 애니메이션 – AAA** | 모든 애니메이션 클래스가 `@media (prefers-reduced-motion: no-preference)`로 감쌈 | OS 수준 모션 줄이기 |
+| **1.4.10 리플로우 – AA** | 320 px에서 가로 스크롤 없이 레이아웃 작동 | DevTools 좁은 뷰포트 |
 | **다크 모드** | `prefers-color-scheme: dark`가 토큰을 자동 전환 | OS 다크 모드 토글 |
 
 <hr class="hr-text" data-content="믹스인">

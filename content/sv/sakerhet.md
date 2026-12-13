@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/sakerhet/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css sakerhet, sbom, cyclonedx, npm proveniens, openssf scorecard, leveranskedja"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Prestanda
 
 - **45,7&nbsp;KB minifierad · 8,3&nbsp;KB gzippad · 6,9&nbsp;KB brotli** for det fullstandiga karn-stylesheetet.
-- **Noll JavaScript** — ren Stylus → ren CSS, ingen runtimekostnad.
-- **Cascade-layered** — overskrivningar vinner utan `!important`.
+- **Noll JavaScript** – ren Stylus → ren CSS, ingen runtimekostnad.
+- **Cascade-layered** – overskrivningar vinner utan `!important`.
 - **`size-limit`-budget tillampad** i CI vid varje commit.
 
 Prestanda ar en sakerhetsatgard. Varje byte som inte levereras ar en farre

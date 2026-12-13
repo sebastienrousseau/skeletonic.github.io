@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ar/hawla/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, حول, stylus, إطار عمل css, فلسفة"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -99,13 +99,13 @@ text_dir: "rtl"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="إمكانية الوصول" width="64" height="64" loading="lazy" decoding="async">
     <h3>إمكانية الوصول</h3>
-    <p>WCAG&nbsp;2.2 مدمج: حلقات focus-visible، تباين AA، مساعدات رابط التخطي، مكوّنات صديقة للوحة المفاتيح، دعم تقليل الحركة — بدون ورقة أنماط إضافية، وبدون نمطية <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 مدمج: حلقات focus-visible، تباين AA، مساعدات رابط التخطي، مكوّنات صديقة للوحة المفاتيح، دعم تقليل الحركة – بدون ورقة أنماط إضافية، وبدون نمطية <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="كتل مكوّنات" width="64" height="64" loading="lazy" decoding="async">
     <h3>مكتبة مكوّنات</h3>
-    <p>مكوّنات CSS معيارية وخلطات Stylus. أزرار، نماذج، بطاقات، تنبيهات، شارات، لوحات ألوان وحركات — نظيفة، معيارية، جاهزة للإضافة.</p>
+    <p>مكوّنات CSS معيارية وخلطات Stylus. أزرار، نماذج، بطاقات، تنبيهات، شارات، لوحات ألوان وحركات – نظيفة، معيارية، جاهزة للإضافة.</p>
   </article>
 
   <article class="feature-card">
@@ -139,7 +139,7 @@ text_dir: "rtl"
 2. **البايتات مهمة.** ورقة أنماط واحدة مُرسلة لا ينبغي أن تستنفد
    ميزانية وزن صفحتك. الحد الأقصى 8&nbsp;كيلوبايت مضغوط يُفرض في CI.
 3. **طبقات التسلسل تتغلب على حروب الخصوصية.** تجاوز أي شيء
-   بثقة — بدون `!important`، بدون حيل ترتيب DOM.
+   بثقة – بدون `!important`، بدون حيل ترتيب DOM.
 4. **Stylus لا يزال جيدًا.** موجز، معبّر، ويتيح للمكتبة
    البقاء في ~3,000 سطر قابل للقراءة.
 5. **البساطة ميزة.** بدون تبعيات JS. بدون سحر وقت البناء.
@@ -170,5 +170,5 @@ Skeletonic مصمّمة ومبنية وتتم صيانتها بواسطة
 تحت [MIT](https://opensource.org/licenses/MIT) و
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-نرحب بالمشكلات والأفكار والمساهمات —
+نرحب بالمشكلات والأفكار والمساهمات –
 [انظر دليل المساهمة](/ar/al-musahama/).

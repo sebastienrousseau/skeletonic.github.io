@@ -1,12 +1,12 @@
 ---
-title: "無障礙——v2.0.0 中的 WCAG 2.2"
-description: "v2.0.0 為 WCAG 2.2 合規性開箱即用的功能——焦點環、對比度、跳轉連結、動效與深色模式。"
+title: "無障礙––v2.0.0 中的 WCAG 2.2"
+description: "v2.0.0 為 WCAG 2.2 合規性開箱即用的功能––焦點環、對比度、跳轉連結、動效與深色模式。"
 language: zh-hant
 layout: page
 permalink: https://skeletonic.com/zh-hant/wu-zhang-ai/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, 無障礙, focus visible, 跳轉連結, prefers reduced motion, 對比度"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,14 +66,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 成功準則 | v2.0.0 的做法 | 驗證方式 |
 |---|---|---|
-| **1.4.3 對比度（最低）— AA** | `--cl-primary` 和 `--cl-secondary` 加深至白色背景上 ≥ 4.5:1 | 開發者工具 → 對比度檢查器 |
-| **1.4.11 非文字對比度 — AA** | 表單邊框、按鈕、徽章均 ≥ 3:1 | 同上 |
-| **2.4.7 焦點可見 — AA** | 每個可聚焦元素均有 `:focus-visible` 焦點環（深色背景為黃色，淺色背景為藍色） | 在任意頁面按 `Tab` 鍵 |
-| **2.4.11 焦點不被遮蔽 — AA（2.2 新增）** | 固定頁首高度縮減 + 焦點 scroll-margin | 按 `Tab` 鍵越過固定頁首 |
-| **2.5.8 目標大小 — AA（2.2 新增）** | 按鈕/連結：≥ 24×24 CSS px 點擊區域 | 開發者工具盒模型 |
-| **1.4.12 文字間距 — AA** | 所有元素支援使用者自訂的 line-height / letter-spacing | 在開發者工具中覆寫 |
-| **2.3.3 互動動畫 — AAA** | 所有動畫類別包裹在 `@media (prefers-reduced-motion: no-preference)` 中 | 作業系統級減少動態效果 |
-| **1.4.10 內容重排 — AA** | 版面在 320 px 寬度下無水平捲動 | 開發者工具窄視窗 |
+| **1.4.3 對比度（最低）– AA** | `--cl-primary` 和 `--cl-secondary` 加深至白色背景上 ≥ 4.5:1 | 開發者工具 → 對比度檢查器 |
+| **1.4.11 非文字對比度 – AA** | 表單邊框、按鈕、徽章均 ≥ 3:1 | 同上 |
+| **2.4.7 焦點可見 – AA** | 每個可聚焦元素均有 `:focus-visible` 焦點環（深色背景為黃色，淺色背景為藍色） | 在任意頁面按 `Tab` 鍵 |
+| **2.4.11 焦點不被遮蔽 – AA（2.2 新增）** | 固定頁首高度縮減 + 焦點 scroll-margin | 按 `Tab` 鍵越過固定頁首 |
+| **2.5.8 目標大小 – AA（2.2 新增）** | 按鈕/連結：≥ 24×24 CSS px 點擊區域 | 開發者工具盒模型 |
+| **1.4.12 文字間距 – AA** | 所有元素支援使用者自訂的 line-height / letter-spacing | 在開發者工具中覆寫 |
+| **2.3.3 互動動畫 – AAA** | 所有動畫類別包裹在 `@media (prefers-reduced-motion: no-preference)` 中 | 作業系統級減少動態效果 |
+| **1.4.10 內容重排 – AA** | 版面在 320 px 寬度下無水平捲動 | 開發者工具窄視窗 |
 | **深色模式** | `prefers-color-scheme: dark` 自動切換 token | 作業系統深色模式切換 |
 
 <hr class="hr-text" data-content="Mixins">
@@ -110,7 +110,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <a href="#main-content" class="skip-link">跳至主要內容</a>
 ```
 
-此類別**不在**核心樣式表中（因此頁面大小不會增加）；它是一個 4 行的片段，您可以自行編寫或使用內建的 `skip-link()` mixin。本站即使用了它——聚焦頁面並按 Tab 鍵即可看到它出現在左上角。
+此類別**不在**核心樣式表中（因此頁面大小不會增加）；它是一個 4 行的片段，您可以自行編寫或使用內建的 `skip-link()` mixin。本站即使用了它––聚焦頁面並按 Tab 鍵即可看到它出現在左上角。
 
 <hr class="hr-text" data-content="驗證">
 

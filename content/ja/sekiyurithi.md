@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ja/sekiyurithi/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css セキュリティ, sbom, cyclonedx, npm プロベナンス, openssf スコアカード, サプライチェーン"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## パフォーマンス
 
 - フルコアスタイルシートで **ミニファイ済み 38.8&nbsp;KB · gzip圧縮 7.7&nbsp;KB · brotli 6.7&nbsp;KB**。
-- **JavaScript ゼロ** — 純粋な Stylus → 純粋な CSS、ランタイムコストなし。
-- **カスケードレイヤー採用** — `!important` なしでオーバーライドが優先されます。
+- **JavaScript ゼロ** – 純粋な Stylus → 純粋な CSS、ランタイムコストなし。
+- **カスケードレイヤー採用** – `!important` なしでオーバーライドが優先されます。
 - **`size-limit` バジェット** がすべてのコミットで CI により強制されます。
 
 パフォーマンスはセキュリティコントロールです。配信しないバイトは、監査、署名、検証が不要なバイトです。

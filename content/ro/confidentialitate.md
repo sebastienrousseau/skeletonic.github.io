@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ro/confidentialitate/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "confidențialitate, gdpr, cookies, fără urmărire"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -67,7 +67,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **Jurnale de acces GitHub Pages.** Când încarci orice pagină, GitHub
    înregistrează adresa ta IP, URL-ul cererii și ora. Se aplică politica
-   de confidențialitate GitHub — vezi
+   de confidențialitate GitHub – vezi
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Formularul de contact.** Dacă trimiți formularul de pe `/ro/contact/`,
    datele trec prin [Formspree](https://formspree.io), care le

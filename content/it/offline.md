@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/it/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 La pagina che hai provato ad aprire non e ancora stata memorizzata nella cache e il tuo browser non riesce a raggiungere la rete in questo momento.
 
-Puoi comunque navigare tutto cio che hai gia visitato — quelle pagine sono conservate nella **cache del service worker** locale.
+Puoi comunque navigare tutto cio che hai gia visitato – quelle pagine sono conservate nella **cache del service worker** locale.
 
 <p class="text-center margin-top-3">
   <a href="/it/" class="button primary">← Torna alla home</a>

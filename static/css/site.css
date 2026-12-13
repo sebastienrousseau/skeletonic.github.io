@@ -5,7 +5,7 @@
  stay anonymous; anything specific to this site's content lives here. */
 
 /* Squarcle Pill Buttons (Unbreakable geometry) */
-.btn, a.btn {
+.btn:where(:not([aria-labelledby="button-shapes"] *)) {
   border-radius: var(--radius-pill) !important;
   font-weight: 500;
   padding: 0.45rem 1.15rem !important;
@@ -298,7 +298,8 @@ html .site-header :is(.nav-toggle, #mode-toggle.theme-toggle, #ssg-search-btn):h
 .roots-logo {
   order: -2;
   justify-self: center;
-  inline-size: clamp(7.5rem, 13vw, 11rem);
+  inline-size: clamp(calc(var(--site-room) * var(--phi)), 13vi, calc(var(--site-room) * var(--phi) * var(--phi)));
+  max-inline-size: 100%;
   block-size: auto;
   margin-block: clamp(.25rem, 2vw, 1.25rem) 1.4rem;
 }
@@ -783,6 +784,53 @@ body:has(.roots-guide) .back-to-top a {
     grid-template-columns: minmax(0, calc((100% - var(--panel-seam)) / var(--phi))) minmax(0, 1fr);
   }
 }
+
+/* Keep the library’s styles visible inside its component examples. */
+.prose :is([aria-labelledby="buttons"], [aria-labelledby="button-shapes"], [aria-labelledby="button-groups"], .button-variants) :is(.button, .btn) {
+  all: revert-layer;
+}
+
+.prose .status-examples input[class^="input-"] {
+  background: revert-layer;
+  border-color: revert-layer;
+  color: revert-layer;
+}
+
+.divider-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: var(--site-unit);
+}
+
+.divider-gallery figure {
+  min-inline-size: 0;
+  margin: 0;
+  padding: var(--site-unit);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--site-small);
+  background: var(--surface);
+}
+
+.divider-gallery figcaption span {
+  display: block;
+  color: var(--ink-muted);
+  font-size: .95em;
+}
+
+.prose .divider-gallery hr {
+  border: revert-layer;
+  margin-block: var(--site-unit) 0;
+}
+
+.divider-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--site-small);
+  margin-block-start: var(--site-unit);
+}
+
+.prose .divider-gallery .divider-inline hr { margin: 0; }
 
 /* Component demonstrations */
 .prose .demo-spaced {

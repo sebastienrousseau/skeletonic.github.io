@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hant/kuai-su-ru-men/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "安裝 skeletonic, stylus 設定, css cdn, 快速入門"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -60,9 +60,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 簡介
 
-剛接觸 Skeletonic？在 **v2.0.0** 中，按需選用功能比以往更加簡單。得益於極小的體積（核心樣式表 gzip 後約 7.7&nbsp;KB），它可以快速整合至任何 Web 應用程式——無需 JavaScript 框架，如果使用 CDN 則連建置步驟也不需要。
+剛接觸 Skeletonic？在 **v2.0.0** 中，按需選用功能比以往更加簡單。得益於極小的體積（核心樣式表 gzip 後約 7.7&nbsp;KB），它可以快速整合至任何 Web 應用程式––無需 JavaScript 框架，如果使用 CDN 則連建置步驟也不需要。
 
-準備好安裝了嗎？所有路徑均在下方說明——選擇適合的即可。
+準備好安裝了嗎？所有路徑均在下方說明––選擇適合的即可。
 
 ## 1. 下載與安裝
 
@@ -123,7 +123,7 @@ pnpm install
 pnpm run build
 ```
 
-> **提示：** 請簽署您的提交——專案在 CI 中強制要求簽署提交。
+> **提示：** 請簽署您的提交––專案在 CI 中強制要求簽署提交。
 > 使用 `git commit -S -m "..."` （或在全域 git 設定中設定 `commit.gpgsign = true`）。
 
 ## 2. 使用編譯後的 CSS
@@ -138,7 +138,7 @@ pnpm run build
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons 工具色板 | 7.3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Web 安全色板 | 約 4 KB |
 
-每個模組均為獨立——選擇您需要的最小組合。
+每個模組均為獨立––選擇您需要的最小組合。
 
 ## 3. 在 Stylus 中使用
 
@@ -170,7 +170,7 @@ Skeletonic 將設計 token 以 **CSS 自訂屬性**形式公開，因此您無�
 }
 ```
 
-就是這樣——每個使用主色的組件都會自動跟隨變更。
+就是這樣––每個使用主色的組件都會自動跟隨變更。
 
 ## 5. 驗證安裝
 
@@ -231,12 +231,12 @@ Skeletonic 將設計 token 以 **CSS 自訂屬性**形式公開，因此您無�
         └── skeletonic.styl  ← 單一匯入檔，拉取全部內容
 ```
 
-每個模組均為獨立——僅引入您需要的套件，讓 CSS 載重盡可能精簡。
+每個模組均為獨立––僅引入您需要的套件，讓 CSS 載重盡可能精簡。
 
 ## 常見問題
 
 **如何安裝 Skeletonic？**
-執行 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`。或直接從 CDN 載入編譯後的 CSS——無需建置步驟。
+執行 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`。或直接從 CDN 載入編譯後的 CSS––無需建置步驟。
 
 **需要 JavaScript 嗎？**
 不需要。核心樣式表是純 CSS，零執行時間成本。組件無需任何一行 JS 即可運作。
@@ -248,7 +248,7 @@ Skeletonic 將設計 token 以 **CSS 自訂屬性**形式公開，因此您無�
 壓縮後 38.8&nbsp;KB，**gzip 後約 7.7&nbsp;KB**，brotli 後約 6.7&nbsp;KB（完整核心樣式表）。8&nbsp;KB 上限在 CI 中強制執行。
 
 **使用什麼授權條款？**
-採用 MIT 和 Apache 2.0 雙授權——選擇適合您專案的即可。免費用於商業和個人用途。
+採用 MIT 和 Apache 2.0 雙授權––選擇適合您專案的即可。免費用於商業和個人用途。
 
 <script type="application/ld+json">
 {
@@ -260,7 +260,7 @@ Skeletonic 將設計 token 以 **CSS 自訂屬性**形式公開，因此您無�
       "name": "如何安裝 Skeletonic？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "執行 pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0。或直接從 CDN 載入編譯後的 CSS——無需建置步驟。"
+        "text": "執行 pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0。或直接從 CDN 載入編譯後的 CSS––無需建置步驟。"
       }
     },
     {
@@ -292,7 +292,7 @@ Skeletonic 將設計 token 以 **CSS 自訂屬性**形式公開，因此您無�
       "name": "Skeletonic 使用什麼授權條款？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "採用 MIT 和 Apache 2.0 雙授權——選擇適合您專案的即可。免費用於商業和個人用途。"
+        "text": "採用 MIT 和 Apache 2.0 雙授權––選擇適合您專案的即可。免費用於商業和個人用途。"
       }
     }
   ]

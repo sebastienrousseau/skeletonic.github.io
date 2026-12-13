@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/nl/privacy/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "privacy, avg, cookies, geen tracking"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **GitHub Pages-toegangslogboeken.** Wanneer je een pagina laadt, registreert
    GitHub je IP-adres, de verzoek-URL en het tijdstip. Het privacybeleid van
-   GitHub is van toepassing — zie
+   GitHub is van toepassing – zie
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Het contactformulier.** Als je het formulier op `/nl/contact/` verstuurt,
    gaan de gegevens via [Formspree](https://formspree.io), dat ze doorstuurt

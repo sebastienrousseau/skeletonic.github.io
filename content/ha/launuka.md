@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ha/launuka/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "tsarin launuka na css, material, tachyons, websafe, alamomin ƙira"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -101,7 +101,7 @@ Stylesheet na tushe yana zuwa da matakan toka 11 masu saukin amfani da aka bayya
 
 <hr class="hr-text" data-content="Alama">
 
-## Launukan alama (v2.0.0 — bambancin AA)
+## Launukan alama (v2.0.0 – bambancin AA)
 
 A cikin v2.0.0 an duhunta alamomin farko da na biyu don cika **bambancin WCAG 4.5:1** akan farin rubutu daga cikin akwatin.
 
@@ -118,7 +118,7 @@ A cikin v2.0.0 an duhunta alamomin farko da na biyu don cika **bambancin WCAG 4.
 </div>
 
 > **Lura.** `--cl-tertiary` (#757c8a) yana cimma rabon bambanci na
-> 4.71:1 a kan fari — ya dace da AA don **babban rubutu** (≥ 18 px mai
+> 4.71:1 a kan fari – ya dace da AA don **babban rubutu** (≥ 18 px mai
 > kauri / ≥ 24 px na al'ada) amma ba don rubutun jiki ba. Haɗa shi da
 > bango masu duhu ko yi amfani da shi kawai don abubuwan ado marasa
 > muhimmanci.
@@ -127,7 +127,7 @@ A cikin v2.0.0 an duhunta alamomin farko da na biyu don cika **bambancin WCAG 4.
 
 ## Azuzuwan amfanin launukan Tachyons
 
-Lokacin da kuka loda `skeletonic-tachyons.min.css` kuna samun cikakken saitin azuzuwan launuka masu manufa guda — an aika da shi a matsayin module na zaɓi.
+Lokacin da kuka loda `skeletonic-tachyons.min.css` kuna samun cikakken saitin azuzuwan launuka masu manufa guda – an aika da shi a matsayin module na zaɓi.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/pl/palety/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "paleta css, material, tachyons, websafe, tokeny projektowe"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -101,7 +101,7 @@ Glowny arkusz stylow dostarcza dostepna 11-stopniowa skale szarosci udostepniona
 
 <hr class="hr-text" data-content="Marka">
 
-## Kolory marki (v2.0.0 — kontrast AA)
+## Kolory marki (v2.0.0 – kontrast AA)
 
 W v2.0.0 tokeny primary i secondary zostaly przyciemnione, aby spelniac wymaganie kontrastu **WCAG 4,5:1** na bialym tekscie od razu po instalacji.
 
@@ -118,7 +118,7 @@ W v2.0.0 tokeny primary i secondary zostaly przyciemnione, aby spelniac wymagani
 </div>
 
 > **Uwaga.** `--cl-tertiary` (#757c8a) osiaga wspolczynnik kontrastu
-> 4.71:1 wzgledem bieli — zgodny z AA dla **duzego tekstu**
+> 4.71:1 wzgledem bieli – zgodny z AA dla **duzego tekstu**
 > (≥ 18 px pogrubiony / ≥ 24 px zwykly), ale nie dla tekstu glownego.
 > Lacz go z ciemniejszymi tlami lub uzywaj wylacznie do nieistotnych
 > elementow dekoracyjnych.
@@ -127,7 +127,7 @@ W v2.0.0 tokeny primary i secondary zostaly przyciemnione, aby spelniac wymagani
 
 ## Klasy narzedzi palety Tachyons
 
-Po zaladowaniu `skeletonic-tachyons.min.css` otrzymujesz pelny zestaw jednofunkcyjnych klas kolorow — ten sam dostarczany artefakt, modul opt-in.
+Po zaladowaniu `skeletonic-tachyons.min.css` otrzymujesz pelny zestaw jednofunkcyjnych klas kolorow – ten sam dostarczany artefakt, modul opt-in.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

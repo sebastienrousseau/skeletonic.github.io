@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/tr/baslarken/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic kurulum, stylus ayarlama, css cdn, baslarken"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,10 +63,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Skeletonic'ta yeni misiniz? **v2.0.0** ile ihtiyaciniz olan
 ozellikleri secmek her zamankinden daha kolay. Kucuk ayak izi sayesinde
 (cekirdek stil sayfasi icin 8,3&nbsp;KB gzipped), herhangi bir web
-uygulamasina hizla entegre olur — JavaScript framework gerektirmez,
+uygulamasina hizla entegre olur – JavaScript framework gerektirmez,
 CDN kullaniyorsaniz derleme adimi gerekmez.
 
-Kurmaya hazir misiniz? Tum yollar asagida aciklaniyor — size uygun olani secin.
+Kurmaya hazir misiniz? Tum yollar asagida aciklaniyor – size uygun olani secin.
 
 ## 1. Indirme ve kurulum
 
@@ -134,7 +134,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Ipucu:** commit'lerinizi imzalayin — proje CI'da imzali commit'leri
+> **Ipucu:** commit'lerinizi imzalayin – proje CI'da imzali commit'leri
 > zorunlu kilar. `git commit -S -m "..."` kullanin (veya genel git
 > yapilandirmanizda `commit.gpgsign = true` ayarlayin).
 
@@ -151,7 +151,7 @@ derlenmis paket sunar:
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons yardimci paleti | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Web-safe paleti | ≈3.5 KB |
 
-Her modul bagimsizdir — ihtiyaciniz olan en kucuk kombinasyonu secin.
+Her modul bagimsizdir – ihtiyaciniz olan en kucuk kombinasyonu secin.
 
 ## 3. Stylus'tan kullanin
 
@@ -185,7 +185,7 @@ boylece Stylus'u yeniden derlemeden temalayabilirsiniz:
 }
 ```
 
-Bu kadar — birincil rengi kullanan her bilesen bunu takip edecektir.
+Bu kadar – birincil rengi kullanan her bilesen bunu takip edecektir.
 
 ## 5. Kurulumu dogrulayin
 
@@ -249,14 +249,14 @@ bir Stylus agacini bulacaksiniz:
         └── skeletonic.styl  ← her seyi ceken tekil import
 ```
 
-Her modul bagimsizdir — CSS yukununuzu olabildigince kucuk tutmak
+Her modul bagimsizdir – CSS yukununuzu olabildigince kucuk tutmak
 icin yalnizca ihtiyaciniz olan paketleri dahil edin.
 
 ## Sikca sorulan sorular
 
 **Skeletonic'u nasil kurabilirim?**
 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` komutunu calistirin.
-Veya derlenmis CSS'i dogrudan CDN'den yukleyin — derleme adimi gerekmez.
+Veya derlenmis CSS'i dogrudan CDN'den yukleyin – derleme adimi gerekmez.
 
 **JavaScript gerektirir mi?**
 Hayir. Cekirdek stil sayfasi saf CSS'tir, sifir calisma zamani maliyeti.
@@ -272,7 +272,7 @@ karanlik mod ile gelir.
 tam cekirdek stil sayfasi icin. 8&nbsp;KB tavani CI'da zorunlu kilinir.
 
 **Hangi lisansi kullaniyor?**
-MIT ve Apache 2.0 cift lisansli — projenize uygun olani secin. Ticari
+MIT ve Apache 2.0 cift lisansli – projenize uygun olani secin. Ticari
 ve kisisel kullanim icin ucretsiz.
 
 <script type="application/ld+json">
@@ -285,7 +285,7 @@ ve kisisel kullanim icin ucretsiz.
       "name": "Skeletonic nasil kurulur?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 komutunu calistirin. Veya derlenmis CSS'i dogrudan bir CDN'den yukleyin — derleme adimi gerekmez."
+        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 komutunu calistirin. Veya derlenmis CSS'i dogrudan bir CDN'den yukleyin – derleme adimi gerekmez."
       }
     },
     {
@@ -317,7 +317,7 @@ ve kisisel kullanim icin ucretsiz.
       "name": "Skeletonic hangi lisansi kullaniyor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "MIT ve Apache 2.0 cift lisansli — projenize uygun olani secin. Ticari ve kisisel kullanim icin ucretsiz."
+        "text": "MIT ve Apache 2.0 cift lisansli – projenize uygun olani secin. Ticari ve kisisel kullanim icin ucretsiz."
       }
     }
   ]

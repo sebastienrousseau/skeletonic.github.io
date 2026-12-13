@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ko/gaeinjeongbo/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "개인정보, gdpr, 쿠키, 추적 없음"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,7 +61,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 수집하는 데이터
 
-1. **GitHub Pages 접속 로그.** 페이지를 로드하면 GitHub이 IP 주소, 요청 URL 및 시간을 기록합니다. GitHub의 개인정보 보호정책이 적용됩니다 —
+1. **GitHub Pages 접속 로그.** 페이지를 로드하면 GitHub이 IP 주소, 요청 URL 및 시간을 기록합니다. GitHub의 개인정보 보호정책이 적용됩니다 –
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)를 참조하십시오.
 2. **문의 양식.** `/contact/`의 양식을 제출하면 데이터가 [Formspree](https://formspree.io)를 통해 유지관리자의 이메일로 전달됩니다. Formspree의 개인정보 보호정책이 적용됩니다.
 3. **서비스 워커.** `sw.js` 스크립트는 HTML, CSS, JS 및 이미지 응답을 **브라우저에 로컬로 캐시**하여 사이트가 오프라인에서도 작동하도록 합니다. 어떤 데이터도 외부로 전송되지 않습니다.

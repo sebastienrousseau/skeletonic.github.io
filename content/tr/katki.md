@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/tr/katki/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "katki, acik kaynak, pull request, sorun, kurallar"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -98,7 +98,7 @@ node scripts/a11y-test.mjs
 
 ## Pull request'ler
 
-1. Onemli her sey icin once bir sorun acin — gereksiz isi onler.
+1. Onemli her sey icin once bir sorun acin – gereksiz isi onler.
 2. PR'lari odakli tutun: PR basina tek bir mantiksal degisiklik.
 3. `CHANGELOG.md` dosyasini "Unreleased" altinda guncelleyin.
 4. Inceleme istemeden once CI'nin yesil oldugundan emin olun.

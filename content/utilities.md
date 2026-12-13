@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/utilities/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css utilities, attribute selector, html data attributes, flex utilities, text utilities, css classes vs attributes"
 language: en-GB
 name: "Skeletonic"
@@ -101,9 +101,9 @@ markup, where extra `class=" "` quotes add visual noise.
 
 | Class | Attribute | Effect |
 |---|---|---|
-| `.text-start`, `.text-left` | — | `text-align: start` (RTL-aware) |
-| `.text-center` | — | `text-align: center` |
-| `.text-end`, `.text-right` | — | `text-align: end` (RTL-aware) |
+| `.text-start`, `.text-left` | – | `text-align: start` (RTL-aware) |
+| `.text-center` | – | `text-align: center` |
+| `.text-end`, `.text-right` | – | `text-align: end` (RTL-aware) |
 | `.text-uppercase`, `.uppercase` | `[uppercase]` | `text-transform: uppercase` |
 | `.text-lowercase`, `.lowercase` | `[lowercase]` | `text-transform: lowercase` |
 | `.capitalized` | `[capitalized]` | `text-transform: capitalize` |
@@ -113,9 +113,9 @@ markup, where extra `class=" "` quotes add visual noise.
 
 | Class | Attribute | Effect |
 |---|---|---|
-| `.size-full-width` | — | `width: 100%` |
-| `.size-full-height` | — | `min-height: 100vh` |
-| `.size-full` | — | both — full viewport |
+| `.size-full-width` | – | `width: 100%` |
+| `.size-full-height` | – | `min-height: 100vh` |
+| `.size-full` | – | both – full viewport |
 
 ## Box reset
 
@@ -140,7 +140,7 @@ All values use the golden-ratio constant (`var(--gr) ≈ 1.62rem`).
 |---|---|---|
 | `.hidden` | `[hidden]` | `display: none` (also matches the native HTML `hidden` attribute) |
 
-## Spacing — physical and logical
+## Spacing – physical and logical
 
 The spacing utilities follow a five-step golden-ratio scale
 (`xs`, `sm`, `md`, `lg`, `xl`). See [the spacing ladder](/spacing/) for
@@ -180,10 +180,10 @@ Three reasons:
 2. **AI-generated HTML.** LLMs produce attributes more reliably than
    long `class=" "` lists. Attributes are harder to typo.
 3. **No runtime cost.** Both forms compile to the same selectors in
-   the same CSS rules — no JavaScript, no preprocessor toggles. Pick
+   the same CSS rules – no JavaScript, no preprocessor toggles. Pick
    either or both, freely mix.
 
-The attribute selectors are valid HTML — they are *custom data
+The attribute selectors are valid HTML – they are *custom data
 attributes* in the HTML5 sense. They render correctly, they round-trip
 through `outerHTML`, and they don't trigger any validator warnings.
 

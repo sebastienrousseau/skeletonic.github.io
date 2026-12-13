@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/he/pratiyut/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "פרטיות, gdpr, עוגיות, ללא מעקב"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -67,7 +67,7 @@ text_dir: "rtl"
 
 1. **יומני גישה של GitHub Pages.** כשאתם טוענים דף כלשהו, GitHub
    מתעדת את כתובת ה-IP שלכם, את URL הבקשה ואת הזמן. מדיניות
-   הפרטיות של GitHub חלה — ראו
+   הפרטיות של GitHub חלה – ראו
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **טופס יצירת הקשר.** אם תשלחו את הטופס ב-`/he/kesher/`,
    הנתונים עוברים דרך [Formspree](https://formspree.io), שמעבירה

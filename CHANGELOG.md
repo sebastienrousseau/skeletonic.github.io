@@ -7,6 +7,14 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- Publish the framework’s Starter stylesheet and verify the homepage’s
+  under 1 kB gzip claim against the built file.
+- Use the same framework builds in both component references, including ten
+  distinct divider treatments and a golden-ratio media example.
+- Use the English guides as canonicals for translated shells that still
+  contain English copies. Keep the preview out of search results.
+
+
 - Reserve scrollbar space and keep the Components index in one place at every
   width. Buttons animate colour changes without animating size.
 

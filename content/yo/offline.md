@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/yo/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "alaisiasopọ, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Oju-iwe ti o gbiyanju lati ṣii ko ti wa ni kaṣi sibẹsibẹ, aṣawakiri
 rẹ ko si le de nẹtiwọọki ni bayi.
 
-O si le ṣawari ohunkohun ti o ti ṣabẹwo tẹlẹ — awọn oju-iwe wọnyẹn
+O si le ṣawari ohunkohun ti o ti ṣabẹwo tẹlẹ – awọn oju-iwe wọnyẹn
 wa ni **kaṣi service worker** agbegbe rẹ.
 
 <p class="text-center margin-top-3">

@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/benchmarks/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css framework size, brotli benchmark, tailwind v4 size, pico css size, bulma size, bootstrap size, skeletonic stylus size"
 language: en-GB
 name: "Skeletonic"
@@ -66,6 +66,20 @@ plan to ship. For the current Skeletonic core and UI sizes, see the
 
 <hr class="hr-text" data-content="Calculator">
 
+## Measure Skeletonic Starter
+
+[Download the exact Starter stylesheet](/css/skeletonic-starter.min.css).
+Run this command from the folder where you saved it. It counts the bytes
+after gzip compression at level 9 and omits the file name and timestamp
+from the gzip header.
+
+```sh
+gzip -n -9 -c skeletonic-starter.min.css | wc -c
+```
+
+The result measures the Starter stylesheet. The table below records the
+older benchmark bundles and uses their original versions.
+
 ## Live Bandwidth &amp; Savings Calculator
 
 Select a competitor framework and estimate the bandwidth savings Skeletonic delivers to your users across your site.
@@ -100,7 +114,7 @@ Select a competitor framework and estimate the bandwidth savings Skeletonic deli
 
 <hr class="hr-text" data-content="Results">
 
-## Bundle sizes — bytes returned by `wc -c`
+## Bundle sizes – bytes returned by `wc -c`
 
 | Framework | Version | Raw | gzip −9 | brotli −q 11 |
 |---|---|---:|---:|---:|
@@ -114,7 +128,7 @@ Select a competitor framework and estimate the bandwidth savings Skeletonic deli
 | Shoelace `themes/light.css` *(tokens only)* | 2.20.1 | 19,536 | 4,179 | 3,180 |
 
 All numbers are bytes. **Brotli** is what production CDNs serve over
-HTTPS in 2026 — that's the line that matters for real-world transfer.
+HTTPS in 2026 – that's the line that matters for real-world transfer.
 
 <hr class="hr-text" data-content="What was measured">
 
@@ -138,14 +152,14 @@ HTTPS in 2026 — that's the line that matters for real-world transfer.
 - **Open Props** and **Shoelace `themes/light.css`** are token
   libraries, not component frameworks. They give you `--cl-*`-style
   design tokens; you still write every component yourself. Listing
-  them as "smaller" is misleading without that context — they aren't
+  them as "smaller" is misleading without that context – they aren't
   solving the same problem as Skeletonic, Bootstrap, Bulma, or Pico.
 
 - **Tailwind Play CDN** (`cdn.tailwindcss.com`) is a JavaScript shim
   that compiles utility classes at runtime. The 407 KB raw / 123 KB
   gzip / 105 KB brotli is the **JS** bundle, not CSS. A production
   Tailwind v4 build is purged and typically ships well under 10 KB
-  gzip — but only if you've added the Oxide build pipeline that
+  gzip – but only if you've added the Oxide build pipeline that
   Skeletonic was designed to avoid. **If you want JS-free, no-toolchain
   CSS, the Tailwind Play CDN is the only Tailwind option, and it is
   the largest payload in this table by an order of magnitude.**
@@ -159,14 +173,14 @@ HTTPS in 2026 — that's the line that matters for real-world transfer.
   much smaller, but again costs you a Sass pipeline.
 
 - **Pico CSS** is the closest no-build-step competitor at the same
-  weight class. Pico is *classless* — semantic HTML only, no grid
+  weight class. Pico is *classless* – semantic HTML only, no grid
   system, no utility classes, limited customisation surface.
   Skeletonic is class-based; different ergonomic trade-off, similar
   weight.
 
 - **Skeletonic 2.0.0** absorbs the v2.0.0 RTL refactor (95
   logical-property declarations, 19 `[dir="rtl"]` overrides). The
-  pre-RTL bundle was ≈ 7.5 KB gzip — that's the historical number you
+  pre-RTL bundle was ≈ 7.5 KB gzip – that's the historical number you
   may see in older docs.
 
 <hr class="hr-text" data-content="Reproduce">

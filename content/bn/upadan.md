@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/bn/upadan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic উপাদান, বাটন, কার্ড, ফর্ম, অ্যালার্ট, ব্যাজ, হেডার, navbar, css only hamburger"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,11 +66,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <nav aria-label="এই পেজে">
 <p><strong>এই পেজে</strong></p>
 <ul>
-<li><strong>ইনপুট</strong> — <a href="#buttons">বাটন</a> · <a href="#badges">ব্যাজ</a></li>
-<li><strong>ফিডব্যাক</strong> — <a href="#alerts">অ্যালার্ট</a></li>
-<li><strong>সারফেস</strong> — <a href="#cards">কার্ড</a></li>
-<li><strong>ফর্ম</strong> — <a href="#form-fields">ফর্ম ফিল্ড</a></li>
-<li><strong>লেআউট</strong> — <a href="#grid">গ্রিড</a> · <a href="#header">হেডার ও হ্যামবার্গার নেভ</a></li>
+<li><strong>ইনপুট</strong> – <a href="#buttons">বাটন</a> · <a href="#badges">ব্যাজ</a></li>
+<li><strong>ফিডব্যাক</strong> – <a href="#alerts">অ্যালার্ট</a></li>
+<li><strong>সারফেস</strong> – <a href="#cards">কার্ড</a></li>
+<li><strong>ফর্ম</strong> – <a href="#form-fields">ফর্ম ফিল্ড</a></li>
+<li><strong>লেআউট</strong> – <a href="#grid">গ্রিড</a> · <a href="#header">হেডার ও হ্যামবার্গার নেভ</a></li>
 </ul>
 </nav>
 
@@ -149,7 +149,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="feedback">ফিডব্যাক</h2>
 
-ভিজিটরকে জানানো সারফেস যে কিছু ঘটেছে — বা ঘটতে চলেছে।
+ভিজিটরকে জানানো সারফেস যে কিছু ঘটেছে – বা ঘটতে চলেছে।
 
 <h3 id="alerts">অ্যালার্ট</h3>
 
@@ -264,7 +264,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h3 id="form-fields">ফর্ম ফিল্ড</h3>
 
-লেবেল, টেক্সট ইনপুট, textarea, fieldset ও legend — সবকিছু
+লেবেল, টেক্সট ইনপুট, textarea, fieldset ও legend – সবকিছু
 ডিজাইন সিস্টেমের বাকি অংশের সাথে সামঞ্জস্যপূর্ণভাবে সাইজড।
 
 ```html
@@ -306,7 +306,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="layout">লেআউট</h2>
 
-কাঠামোগত প্রিমিটিভ — গ্রিড, কন্টেইনার, হেডার — যা পুরো পেজকে
+কাঠামোগত প্রিমিটিভ – গ্রিড, কন্টেইনার, হেডার – যা পুরো পেজকে
 ফ্রেম করে।
 
 <h3 id="grid">গ্রিড</h3>
@@ -341,7 +341,7 @@ flexbox-ভিত্তিক একটি রেসপন্সিভ `flex-N` 
 
 > **প্রবেশাধিকার নোট।** ভিজুয়াল অর্ডার DOM অর্ডারের সাথে মিলতে হবে।
 > `flex-direction: row-reverse` বা `order:` দিয়ে সারি পুনর্বিন্যাস
-> এড়িয়ে চলুন — স্ক্রিন রিডার ও কীবোর্ড ব্যবহারকারীরা পেইন্ট নয়,
+> এড়িয়ে চলুন – স্ক্রিন রিডার ও কীবোর্ড ব্যবহারকারীরা পেইন্ট নয়,
 > সোর্স অনুসরণ করে।
 
 <h3 id="header">হেডার ও হ্যামবার্গার নেভ</h3>

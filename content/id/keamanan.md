@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/id/keamanan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "keamanan css, sbom, cyclonedx, provenance npm, openssf scorecard, rantai pasokan"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Performa
 
 - **45,7&nbsp;KB diminifikasi · 8,3&nbsp;KB gzipped · 6,9&nbsp;KB brotli** untuk stylesheet inti lengkap.
-- **Tanpa JavaScript** — Stylus murni → CSS murni, tanpa biaya runtime.
-- **Cascade-layered** — penimpaan menang tanpa `!important`.
+- **Tanpa JavaScript** – Stylus murni → CSS murni, tanpa biaya runtime.
+- **Cascade-layered** – penimpaan menang tanpa `!important`.
 - **Anggaran `size-limit` ditegakkan** di CI pada setiap commit.
 
 Performa adalah kontrol keamanan. Setiap byte yang tidak dikirimkan adalah satu byte yang lebih sedikit untuk diaudit, ditandatangani, dan diverifikasi.

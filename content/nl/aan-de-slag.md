@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/nl/aan-de-slag/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic installeren, stylus setup, css cdn, aan de slag"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,10 +63,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Nieuw bij Skeletonic? In **v2.0.0** is het eenvoudiger dan ooit om
 precies de functies te kiezen die je nodig hebt. Dankzij de kleine
 footprint (8,3&nbsp;KB gzipped voor het kernstylesheet) integreert het
-snel in elke webapp — geen JavaScript-framework vereist, geen buildstap
+snel in elke webapp – geen JavaScript-framework vereist, geen buildstap
 nodig als je de CDN gebruikt.
 
-Elk pad wordt hieronder behandeld — kies wat bij je past.
+Elk pad wordt hieronder behandeld – kies wat bij je past.
 
 ## 1. Downloaden en installeren
 
@@ -133,7 +133,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Tip:** onderteken je commits — het project vereist ondertekende commits in CI.
+> **Tip:** onderteken je commits – het project vereist ondertekende commits in CI.
 > Gebruik `git commit -S -m "..."` (of stel `commit.gpgsign = true` in
 > in je globale git-configuratie).
 
@@ -150,7 +150,7 @@ De bibliotheek levert meerdere voorgebouwde bundels onder
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons utility-palet | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Webveilig palet | ≈3.5 KB |
 
-Elke module is onafhankelijk — kies de kleinste combinatie die je nodig hebt.
+Elke module is onafhankelijk – kies de kleinste combinatie die je nodig hebt.
 
 ## 3. Gebruik vanuit Stylus
 
@@ -184,7 +184,7 @@ zodat je het kunt aanpassen zonder Stylus opnieuw te compileren:
 }
 ```
 
-Dat is alles — elke component die de primaire kleur gebruikt, volgt automatisch.
+Dat is alles – elke component die de primaire kleur gebruikt, volgt automatisch.
 
 ## 5. Controleer de installatie
 
@@ -248,14 +248,14 @@ georganiseerd per categorie:
         └── skeletonic.styl  ← enkele import die alles binnenhaalt
 ```
 
-Elke module is onafhankelijk — haal alleen de bundels binnen die je nodig
+Elke module is onafhankelijk – haal alleen de bundels binnen die je nodig
 hebt om je CSS-payload zo klein mogelijk te houden.
 
 ## Veelgestelde vragen
 
 **Hoe installeer ik Skeletonic?**
 Voer `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` uit. Of laad
-de gecompileerde CSS rechtstreeks vanaf een CDN — geen buildstap vereist.
+de gecompileerde CSS rechtstreeks vanaf een CDN – geen buildstap vereist.
 
 **Vereist het JavaScript?**
 Nee. Het kernstylesheet is pure CSS, zonder runtime-kosten. Componenten
@@ -270,7 +270,7 @@ skip-link-helpers, ondersteuning voor beperkte beweging en donkere modus standaa
 het volledige kernstylesheet. Het 8&nbsp;KB-plafond wordt afgedwongen in CI.
 
 **Welke licentie wordt gebruikt?**
-Dubbel gelicentieerd onder MIT en Apache 2.0 — kies wat het beste bij je
+Dubbel gelicentieerd onder MIT en Apache 2.0 – kies wat het beste bij je
 project past. Gratis voor commercieel en persoonlijk gebruik.
 
 <script type="application/ld+json">
@@ -283,7 +283,7 @@ project past. Gratis voor commercieel en persoonlijk gebruik.
       "name": "Hoe installeer ik Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Voer pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 uit. Of laad de gecompileerde CSS rechtstreeks vanaf een CDN — geen buildstap vereist."
+        "text": "Voer pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 uit. Of laad de gecompileerde CSS rechtstreeks vanaf een CDN – geen buildstap vereist."
       }
     },
     {
@@ -315,7 +315,7 @@ project past. Gratis voor commercieel en persoonlijk gebruik.
       "name": "Welke licentie gebruikt Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dubbel gelicentieerd onder MIT en Apache 2.0 — kies wat het beste bij je project past. Gratis voor commercieel en persoonlijk gebruik."
+        "text": "Dubbel gelicentieerd onder MIT en Apache 2.0 – kies wat het beste bij je project past. Gratis voor commercieel en persoonlijk gebruik."
       }
     }
   ]

@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hans/kuai-su-ru-men/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "安装 skeletonic, stylus 配置, css cdn, 快速入门"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -60,9 +60,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 简介
 
-初次使用 Skeletonic？在 **v2.0.0** 中，按需选取功能变得前所未有的简单。得益于极小的体积（核心样式表 gzip 后约 7.7&nbsp;KB），它能快速集成到任何 Web 应用——无需 JavaScript 框架，使用 CDN 时也无需构建步骤。
+初次使用 Skeletonic？在 **v2.0.0** 中，按需选取功能变得前所未有的简单。得益于极小的体积（核心样式表 gzip 后约 7.7&nbsp;KB），它能快速集成到任何 Web 应用––无需 JavaScript 框架，使用 CDN 时也无需构建步骤。
 
-准备好安装了吗？所有路径均在下方说明——选择适合的即可。
+准备好安装了吗？所有路径均在下方说明––选择适合的即可。
 
 ## 1. 下载与安装
 
@@ -123,7 +123,7 @@ pnpm install
 pnpm run build
 ```
 
-> **提示：** 请签署你的提交——项目在 CI 中强制要求签名提交。
+> **提示：** 请签署你的提交––项目在 CI 中强制要求签名提交。
 > 使用 `git commit -S -m "..."` 或在全局 git 配置中设置 `commit.gpgsign = true`。
 
 ## 2. 使用编译后的 CSS
@@ -138,7 +138,7 @@ pnpm run build
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons 工具色板 | 7.3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Web 安全色板 | 约 4 KB |
 
-每个模块均独立——选择你需要的最小组合即可。
+每个模块均独立––选择你需要的最小组合即可。
 
 ## 3. 在 Stylus 中使用
 
@@ -170,7 +170,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
 }
 ```
 
-就这样——所有使用主色的组件都会跟随变化。
+就这样––所有使用主色的组件都会跟随变化。
 
 ## 5. 验证安装
 
@@ -231,12 +231,12 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
         └── skeletonic.styl  ← 单一入口，导入所有模块
 ```
 
-每个模块均独立——只引入你需要的包，让 CSS 负载尽可能小。
+每个模块均独立––只引入你需要的包，让 CSS 负载尽可能小。
 
 ## 常见问题
 
 **如何安装 Skeletonic？**
-运行 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`。或直接从 CDN 加载编译后的 CSS——无需构建步骤。
+运行 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`。或直接从 CDN 加载编译后的 CSS––无需构建步骤。
 
 **需要 JavaScript 吗？**
 不需要。核心样式表是纯 CSS，运行时零开销。所有组件无需任何一行 JS 即可运行。
@@ -248,7 +248,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
 38.8&nbsp;KB 压缩后，**gzip 约 7.7&nbsp;KB**，brotli 约 6.7&nbsp;KB（完整核心样式表）。8&nbsp;KB 上限在 CI 中强制执行。
 
 **使用什么许可证？**
-双重许可：MIT 和 Apache 2.0——根据项目需要选择。个人和商业用途均免费。
+双重许可：MIT 和 Apache 2.0––根据项目需要选择。个人和商业用途均免费。
 
 <script type="application/ld+json">
 {
@@ -260,7 +260,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
       "name": "如何安装 Skeletonic？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "运行 pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0。或直接从 CDN 加载编译后的 CSS——无需构建步骤。"
+        "text": "运行 pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0。或直接从 CDN 加载编译后的 CSS––无需构建步骤。"
       }
     },
     {
@@ -292,7 +292,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
       "name": "Skeletonic 使用什么许可证？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "双重许可：MIT 和 Apache 2.0——根据项目需要选择。个人和商业用途均免费。"
+        "text": "双重许可：MIT 和 Apache 2.0––根据项目需要选择。个人和商业用途均免费。"
       }
     }
   ]

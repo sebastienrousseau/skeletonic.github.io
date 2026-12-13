@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Hafif ve duyarlı CSS çerçevesi"
-description: "Gzip ile sıkıştırıldığında 2,4 kB’ın altında kalan çekirdek stil dosyasıyla başlayın. Düğmeleri, formları ve diğer bileşenleri gerektiğinde ekleyin."
+description: "Gzip ile sıkıştırıldığında 1 kB’ın altında kalan Skeletonic Starter ile başlayın. Düğmeleri, formları ve diğer bileşenleri gerektiğinde ekleyin."
 layout: index
 permalink: https://skeletonic.com/tr/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, erisilebilir css, wcag 2.2, hafif css, cascade layers, tasarim sistemi"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Küçük bir çekirdekle duyarlı CSS"
-lead: "Gzip ile sıkıştırıldığında 2,4 kB’ın altında kalan çekirdek stil dosyasıyla başlayın. Düğmeleri, formları ve diğer bileşenleri gerektiğinde ekleyin."
+lead: "Gzip ile sıkıştırıldığında 1 kB’ın altında kalan Skeletonic Starter ile başlayın. Düğmeleri, formları ve diğer bileşenleri gerektiğinde ekleyin."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Baslarken</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

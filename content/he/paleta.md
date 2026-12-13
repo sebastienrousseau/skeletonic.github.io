@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/he/paleta/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "פלטת css, material, tachyons, websafe, טוקני עיצוב"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -106,7 +106,7 @@ Skeletonic v2.0.0 מגיעה עם **שלוש פלטות צבעים אופציו�
 
 <hr class="hr-text" data-content="מותג">
 
-## צבעי מותג (v2.0.0 — ניגודיות AA)
+## צבעי מותג (v2.0.0 – ניגודיות AA)
 
 ב-v2.0.0 טוקני הראשי והמשני הוכהו כדי לעמוד ביחס ניגודיות
 **WCAG 4.5:1** מול טקסט לבן ישירות מהקופסה.
@@ -124,7 +124,7 @@ Skeletonic v2.0.0 מגיעה עם **שלוש פלטות צבעים אופציו�
 </div>
 
 > **הערה.** `--cl-tertiary` (#757c8a) משיג יחס ניגודיות של 4.71:1
-> מול לבן — עומד בדרישות AA עבור **טקסט גדול** (≥ 18 px מודגש /
+> מול לבן – עומד בדרישות AA עבור **טקסט גדול** (≥ 18 px מודגש /
 > ≥ 24 px רגיל) אך לא עבור טקסט גוף. שלבו אותו עם רקעים כהים יותר
 > או השתמשו בו רק לאלמנטים דקורטיביים לא חיוניים.
 
@@ -133,7 +133,7 @@ Skeletonic v2.0.0 מגיעה עם **שלוש פלטות צבעים אופציו�
 ## מחלקות שירות של פלטת Tachyons
 
 כשאתם טוענים את `skeletonic-tachyons.min.css` אתם מקבלים סט מלא של
-מחלקות צבע חד-תכליתיות — אותו ארטיפקט נשלח, מודול הצטרפות.
+מחלקות צבע חד-תכליתיות – אותו ארטיפקט נשלח, מודול הצטרפות.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

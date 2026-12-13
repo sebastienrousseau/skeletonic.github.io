@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ro/componente/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "componente skeletonic, butoane, carduri, formulare, alerte, badge-uri, header, navbar, hamburger css"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,11 +65,11 @@ orice fragment într-un fișier HTML gol și funcționează.
 <nav aria-label="Pe această pagină">
 <p><strong>Pe această pagină</strong></p>
 <ul>
-<li><strong>Intrări</strong> — <a href="#buttons">Butoane</a> · <a href="#badges">Badge-uri</a></li>
-<li><strong>Feedback</strong> — <a href="#alerts">Alerte</a></li>
-<li><strong>Suprafață</strong> — <a href="#cards">Carduri</a></li>
-<li><strong>Formulare</strong> — <a href="#form-fields">Câmpuri de formular</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Grid</a> · <a href="#header">Header &amp; navigare hamburger</a></li>
+<li><strong>Intrări</strong> – <a href="#buttons">Butoane</a> · <a href="#badges">Badge-uri</a></li>
+<li><strong>Feedback</strong> – <a href="#alerts">Alerte</a></li>
+<li><strong>Suprafață</strong> – <a href="#cards">Carduri</a></li>
+<li><strong>Formulare</strong> – <a href="#form-fields">Câmpuri de formular</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Grid</a> · <a href="#header">Header &amp; navigare hamburger</a></li>
 </ul>
 </nav>
 
@@ -145,7 +145,7 @@ O etichetă compactă pentru status, numărătoare sau categorie. Dimensiunea te
 
 <h2 id="feedback">Feedback</h2>
 
-Suprafețe care informează vizitatorul că ceva s-a întâmplat — sau urmează să se întâmple.
+Suprafețe care informează vizitatorul că ceva s-a întâmplat – sau urmează să se întâmple.
 
 <h3 id="alerts">Alerte</h3>
 
@@ -259,7 +259,7 @@ Intrări, etichete și grupări pentru colectarea datelor de la utilizatori.
 
 <h3 id="form-fields">Câmpuri de formular</h3>
 
-Etichete, câmpuri text, textarea-uri, fieldset-uri și legend-uri — toate dimensionate consistent cu restul sistemului de design.
+Etichete, câmpuri text, textarea-uri, fieldset-uri și legend-uri – toate dimensionate consistent cu restul sistemului de design.
 
 ```html
 <form>
@@ -300,7 +300,7 @@ Etichete, câmpuri text, textarea-uri, fieldset-uri și legend-uri — toate dim
 
 <h2 id="layout">Layout</h2>
 
-Primitive structurale — grid, container, header — care încadrează
+Primitive structurale – grid, container, header – care încadrează
 întreaga pagină.
 
 <h3 id="grid">Grid</h3>
@@ -335,7 +335,7 @@ Părintele `.row` adaugă gap-urile și face wrap automat.
 
 > **Notă de accesibilitate.** Ordinea vizuală trebuie să corespundă cu
 > ordinea DOM. Evită reordonarea rândurilor cu `flex-direction: row-reverse`
-> sau `order:` — screen readere și utilizatorii de tastatură urmează
+> sau `order:` – screen readere și utilizatorii de tastatură urmează
 > sursa, nu afișarea vizuală.
 
 <h3 id="header">Header &amp; navigare hamburger</h3>

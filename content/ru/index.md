@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Лёгкий CSS-фреймворк для адаптивных сайтов"
-description: "Начните с базовых стилей размером менее 2,4 КБ после сжатия gzip. Подключайте кнопки, формы и другие компоненты по мере необходимости."
+description: "Начните со стилей Skeletonic Starter размером менее 1 КБ после сжатия gzip. Подключайте кнопки, формы и другие компоненты по мере необходимости."
 layout: index
 permalink: https://skeletonic.com/ru/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css фреймворк, доступный css, wcag 2.2, легковесный css, каскадные слои, дизайн-система"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Адаптивная вёрстка с лёгким CSS"
-lead: "Начните с базовых стилей размером менее 2,4 КБ после сжатия gzip. Подключайте кнопки, формы и другие компоненты по мере необходимости."
+lead: "Начните со стилей Skeletonic Starter размером менее 1 КБ после сжатия gzip. Подключайте кнопки, формы и другие компоненты по мере необходимости."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Начало работы</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ro/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Pagina pe care ai încercat să o deschizi nu a fost încă memorată în cache,
 iar browser-ul tău nu poate accesa rețeaua în acest moment.
 
-Poți în continuare naviga orice ai vizitat deja — acele pagini sunt
+Poți în continuare naviga orice ai vizitat deja – acele pagini sunt
 păstrate în **cache-ul local al service worker-ului**.
 
 <p class="text-center margin-top-3">

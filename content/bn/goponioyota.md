@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/bn/goponioyota/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "গোপনীয়তা, gdpr, কুকি, ট্র্যাকিং নেই"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **GitHub Pages অ্যাক্সেস লগ।** আপনি যেকোনো পেজ লোড করলে, GitHub
    আপনার IP ঠিকানা, রিকোয়েস্ট URL এবং সময় রেকর্ড করে। GitHub-এর
-   গোপনীয়তা নীতি প্রযোজ্য — দেখুন
+   গোপনীয়তা নীতি প্রযোজ্য – দেখুন
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)।
 2. **যোগাযোগ ফর্ম।** আপনি `/bn/jogajog/`-এ ফর্ম জমা দিলে, ডেটা
    [Formspree](https://formspree.io)-এর মাধ্যমে যায়, যা রক্ষণাবেক্ষকের

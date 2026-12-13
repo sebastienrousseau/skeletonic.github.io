@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ro/palete/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "paletă css, material, tachyons, websafe, token-uri de design"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -105,7 +105,7 @@ expusă ca `--cl-grey-100` … `--cl-grey-1000`.
 
 <hr class="hr-text" data-content="Brand">
 
-## Culorile de brand (v2.0.0 — contrast AA)
+## Culorile de brand (v2.0.0 – contrast AA)
 
 În v2.0.0 token-urile primary și secondary au fost întunecate pentru a
 atinge un **contrast WCAG de 4,5:1** pe text alb, din start.
@@ -123,7 +123,7 @@ atinge un **contrast WCAG de 4,5:1** pe text alb, din start.
 </div>
 
 > **Notă.** `--cl-tertiary` (#757c8a) atinge un raport de contrast de
-> 4.71:1 față de alb — conform AA pentru **text mare** (≥ 18 px bold /
+> 4.71:1 față de alb – conform AA pentru **text mare** (≥ 18 px bold /
 > ≥ 24 px regular), dar nu pentru textul de corp. Combină-l cu fundal
 > mai închis sau folosește-l doar pentru elemente decorative
 > neesențiale.
@@ -133,7 +133,7 @@ atinge un **contrast WCAG de 4,5:1** pe text alb, din start.
 ## Clase utilitare ale paletei Tachyons
 
 Când încarci `skeletonic-tachyons.min.css` primești un set complet de
-clase de culoare cu scop unic — același artefact livrat, modul opt-in.
+clase de culoare cu scop unic – același artefact livrat, modul opt-in.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

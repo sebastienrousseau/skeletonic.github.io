@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hant/an-quan/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css 安全, sbom, cyclonedx, npm provenance, openssf scorecard, 供應鏈"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## 效能
 
 - **壓縮後 38.8&nbsp;KB · gzip 後 7.7&nbsp;KB · brotli 後 6.7&nbsp;KB**（完整核心樣式表）。
-- **零 JavaScript** — 純 Stylus → 純 CSS，零執行時間成本。
-- **級聯層架構** — 覆寫無需 `!important` 即可生效。
+- **零 JavaScript** – 純 Stylus → 純 CSS，零執行時間成本。
+- **級聯層架構** – 覆寫無需 `!important` 即可生效。
 - **`size-limit` 預算** 在 CI 每次提交時強制執行。
 
 效能是一項安全控制。每少傳送一個位元組，就少了一個需要審計、簽署和驗證的位元組。

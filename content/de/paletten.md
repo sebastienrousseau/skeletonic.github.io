@@ -6,7 +6,7 @@ language: de
 permalink: https://skeletonic.com/de/paletten/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palette, material, tachyons, websafe, design tokens"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 Skeletonic v2.0.0 liefert **drei optionale Farbpaletten**, jeweils
-als eigenständiges, minifiziertes Stylesheet verteilt — so zahlen Sie nur
+als eigenständiges, minifiziertes Stylesheet verteilt – so zahlen Sie nur
 für das, was Sie tatsächlich verwenden.
 
 | Palette | Datei | Größe (min) |
@@ -105,7 +105,7 @@ bereitgestellt als `--cl-grey-100` … `--cl-grey-1000`.
 
 <hr class="hr-text" data-content="Marke">
 
-## Markenfarben (v2.0.0 — AA-Kontrast)
+## Markenfarben (v2.0.0 – AA-Kontrast)
 
 In v2.0.0 wurden die primären und sekundären Farbtokens abgedunkelt, um
 den **WCAG-Kontrast von 4,5:1** gegenüber weißem Text standardmäßig
@@ -124,17 +124,17 @@ zu erfüllen.
 </div>
 
 > **Hinweis.** `--cl-tertiary` (#757c8a) erreicht ein Kontrastverhältnis
-> von 4.71:1 gegen Weiss — AA-konform für **grossen Text** (≥ 18 px fett /
+> von 4.71:1 gegen Weiss – AA-konform für **grossen Text** (≥ 18 px fett /
 > ≥ 24 px normal), aber nicht für Fliesstext. Kombinieren Sie ihn mit
 > dunkleren Hintergründen oder verwenden Sie ihn nur für nicht
 > wesentliche dekorative Elemente.
 
 <hr class="hr-text" data-content="Tachyons">
 
-## Tachyons-Palette — Utility-Klassen
+## Tachyons-Palette – Utility-Klassen
 
 Wenn Sie `skeletonic-tachyons.min.css` laden, erhalten Sie einen
-vollständigen Satz zweckgebundener Farbklassen — dasselbe ausgelieferte
+vollständigen Satz zweckgebundener Farbklassen – dasselbe ausgelieferte
 Artefakt, als optionales Modul.
 
 ```html

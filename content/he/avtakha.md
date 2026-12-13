@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/he/avtakha/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "אבטחת css, sbom, cyclonedx, מקוריות npm, openssf scorecard, שרשרת אספקה"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,8 +57,8 @@ text_dir: "rtl"
 ## ביצועים
 
 - **38.8&nbsp;KB ממוזער · 7.7&nbsp;KB בדחיסת gzip · 6.7&nbsp;KB brotli** עבור גיליון הסגנונות הליבתי המלא.
-- **אפס JavaScript** — Stylus טהור &larr; CSS טהור, ללא עלות ריצה.
-- **מאורגן בשכבות קסקייד** — דריסות מנצחות ללא `!important`.
+- **אפס JavaScript** – Stylus טהור &larr; CSS טהור, ללא עלות ריצה.
+- **מאורגן בשכבות קסקייד** – דריסות מנצחות ללא `!important`.
 - **תקציבי `size-limit`** נאכפים ב-CI בכל commit.
 
 ביצועים הם בקרת אבטחה. כל בית שלא נשלח הוא בית פחות לביקורת,

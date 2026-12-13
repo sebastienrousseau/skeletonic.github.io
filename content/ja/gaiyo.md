@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ja/gaiyo/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, 概要, stylus, css フレームワーク, 理念"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -96,13 +96,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="アクセシビリティ" width="64" height="64" loading="lazy" decoding="async">
     <h3>アクセシビリティ</h3>
-    <p>WCAG&nbsp;2.2 を組み込み済み: focus-visible リング、AA コントラスト、スキップリンクヘルパー、キーボード対応コンポーネント、モーション軽減対応 — 追加のスタイルシートも <code>aria-*</code> ボイラープレートも不要です。</p>
+    <p>WCAG&nbsp;2.2 を組み込み済み: focus-visible リング、AA コントラスト、スキップリンクヘルパー、キーボード対応コンポーネント、モーション軽減対応 – 追加のスタイルシートも <code>aria-*</code> ボイラープレートも不要です。</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="コンポーネントブロック" width="64" height="64" loading="lazy" decoding="async">
     <h3>コンポーネントライブラリ</h3>
-    <p>モジュール式 CSS コンポーネントと Stylus ミックスイン。ボタン、フォーム、カード、アラート、バッジ、パレット、アニメーション — クリーンでモジュール式、すぐに使えます。</p>
+    <p>モジュール式 CSS コンポーネントと Stylus ミックスイン。ボタン、フォーム、カード、アラート、バッジ、パレット、アニメーション – クリーンでモジュール式、すぐに使えます。</p>
   </article>
 
   <article class="feature-card">
@@ -153,4 +153,4 @@ Skeletonic は [Semantic Versioning 2.0](https://semver.org) に従います。
 
 Skeletonic は [Sebastien Rousseau](https://sebastienrousseau.com) が設計、開発、保守しています。[MIT](https://opensource.org/licenses/MIT) と [Apache 2.0](https://opensource.org/licenses/Apache-2.0) のデュアルライセンスです。
 
-Issue、アイデア、コントリビューションを歓迎します — [コントリビューションガイドをご覧ください](/ja/kouken/)。
+Issue、アイデア、コントリビューションを歓迎します – [コントリビューションガイドをご覧ください](/ja/kouken/)。

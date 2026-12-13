@@ -1,12 +1,12 @@
 ---
-title: "Accessibilita — WCAG 2.2 nella v2.0.0"
-description: "Cosa include la v2.0.0 per la conformita WCAG 2.2 — anelli di focus, contrasto, skip link, movimento e modalita scura."
+title: "Accessibilita – WCAG 2.2 nella v2.0.0"
+description: "Cosa include la v2.0.0 per la conformita WCAG 2.2 – anelli di focus, contrasto, skip link, movimento e modalita scura."
 layout: page
 permalink: https://skeletonic.com/it/accessibilita/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, accessibilita, focus visible, skip link, prefers reduced motion, contrasto"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -69,14 +69,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Cosa fa la v2.0.0 | Come verificare |
 |---|---|---|
-| **1.4.3 Contrasto (Minimo) — AA** | `--cl-primary` e `--cl-secondary` scuriti a ≥ 4,5:1 contro il bianco | DevTools → verifica contrasto |
-| **1.4.11 Contrasto Non-Testo — AA** | Bordi dei form, pulsanti, badge tutti ≥ 3:1 | Idem |
-| **2.4.7 Focus Visibile — AA** | Ogni elemento attivabile ha un anello `:focus-visible` (giallo su sfondi scuri, blu su chiari) | `Tab` attraverso qualsiasi pagina |
-| **2.4.11 Focus Non Oscurato — AA (novita 2.2)** | L'header fisso ha altezza ridotta + scroll-margin per il focus | `Tab` oltre l'header fisso |
-| **2.5.8 Dimensione Target — AA (novita 2.2)** | Pulsanti / link: area di tocco ≥ 24x24 CSS px | Box model nei DevTools |
-| **1.4.12 Spaziatura del Testo — AA** | Tutti gli elementi rispettano le sovrascritture utente di line-height / letter-spacing | Sovrascrittura nei DevTools |
-| **2.3.3 Animazione dalle Interazioni — AAA** | Tutte le classi di animazione sono racchiuse in `@media (prefers-reduced-motion: no-preference)` | Riduzione movimento a livello OS |
-| **1.4.10 Reflow — AA** | Il layout funziona a 320 px senza scroll orizzontale | Viewport stretta nei DevTools |
+| **1.4.3 Contrasto (Minimo) – AA** | `--cl-primary` e `--cl-secondary` scuriti a ≥ 4,5:1 contro il bianco | DevTools → verifica contrasto |
+| **1.4.11 Contrasto Non-Testo – AA** | Bordi dei form, pulsanti, badge tutti ≥ 3:1 | Idem |
+| **2.4.7 Focus Visibile – AA** | Ogni elemento attivabile ha un anello `:focus-visible` (giallo su sfondi scuri, blu su chiari) | `Tab` attraverso qualsiasi pagina |
+| **2.4.11 Focus Non Oscurato – AA (novita 2.2)** | L'header fisso ha altezza ridotta + scroll-margin per il focus | `Tab` oltre l'header fisso |
+| **2.5.8 Dimensione Target – AA (novita 2.2)** | Pulsanti / link: area di tocco ≥ 24x24 CSS px | Box model nei DevTools |
+| **1.4.12 Spaziatura del Testo – AA** | Tutti gli elementi rispettano le sovrascritture utente di line-height / letter-spacing | Sovrascrittura nei DevTools |
+| **2.3.3 Animazione dalle Interazioni – AAA** | Tutte le classi di animazione sono racchiuse in `@media (prefers-reduced-motion: no-preference)` | Riduzione movimento a livello OS |
+| **1.4.10 Reflow – AA** | Il layout funziona a 320 px senza scroll orizzontale | Viewport stretta nei DevTools |
 | **Modalita scura** | `prefers-color-scheme: dark` scambia i token automaticamente | Toggle modalita scura del sistema operativo |
 
 <hr class="hr-text" data-content="Mixin">
@@ -113,7 +113,7 @@ Inserisci questo **come primo elemento dentro `<body>`**:
 <a href="#main-content" class="skip-link">Vai al contenuto principale</a>
 ```
 
-La classe **non** e nel foglio di stile principale (cosi il peso della pagina non cambia); e uno snippet di 4 righe che componi tu stesso o usi il mixin `skip-link()` incluso. Questo sito lo utilizza — metti a fuoco la pagina e premi Tab per vederlo apparire in alto a sinistra.
+La classe **non** e nel foglio di stile principale (cosi il peso della pagina non cambia); e uno snippet di 4 righe che componi tu stesso o usi il mixin `skip-link()` incluso. Questo sito lo utilizza – metti a fuoco la pagina e premi Tab per vederlo apparire in alto a sinistra.
 
 <hr class="hr-text" data-content="Verifica">
 

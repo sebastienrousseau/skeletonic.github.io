@@ -1,12 +1,12 @@
 ---
-title: "Samun Dama — WCAG 2.2 a v2.0.0"
-description: "Abin da v2.0.0 ke aikawa daga cikin akwatin don daidaiton WCAG 2.2 — zoben mayar da hankali, bambanci, hanyoyin tsallake, motsi, da yanayin dare."
+title: "Samun Dama – WCAG 2.2 a v2.0.0"
+description: "Abin da v2.0.0 ke aikawa daga cikin akwatin don daidaiton WCAG 2.2 – zoben mayar da hankali, bambanci, hanyoyin tsallake, motsi, da yanayin dare."
 layout: page
 permalink: https://skeletonic.com/ha/samun-dama/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, samun dama, focus visible, skip link, prefers reduced motion, bambanci"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,14 +66,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Abin da v2.0.0 ke yi | Yadda ake tabbatarwa |
 |---|---|---|
-| **1.4.3 Bambanci (Mafi ƙaranci) — AA** | An duhunta `--cl-primary` da `--cl-secondary` zuwa ≥ 4.5:1 akan fari | DevTools → mai binciken bambanci |
-| **1.4.11 Bambancin da ba rubutu ba — AA** | Iyakokin sifofi, maballin, alamomi duk ≥ 3:1 | Iri ɗaya |
-| **2.4.7 Ganin mayar da hankali — AA** | Kowane abun da ake iya mayar da hankali yana da zoben `:focus-visible` (rawaya a kan bango mai duhu, shuɗi a kan haske) | Matsa `Tab` a kan kowanne shafi |
-| **2.4.11 Ba a ɓoye mayar da hankali ba — AA (sabon a 2.2)** | Kanun shafi mai manne yana da ƙarancin tsayi + scroll-margin na mayar da hankali | Matsa `Tab` bayan kanun shafin da ya manne |
-| **2.5.8 Girman Manufa — AA (sabon a 2.2)** | Maballin / hanyoyi: ≥ 24×24 CSS px yankin bugu | DevTools box model |
-| **1.4.12 Tazarar Rubutu — AA** | Duk abubuwa suna mutunta soke na line-height / letter-spacing na mai amfani | Soke a cikin DevTools |
-| **2.3.3 Motsin rai daga Hulɗa — AAA** | An nannaɗe duk azuzuwan motsin rai a cikin `@media (prefers-reduced-motion: no-preference)` | Rage motsi a matakin OS |
-| **1.4.10 Sake kwararowa — AA** | Tsarin yana aiki a 320 px ba tare da gungura a kwance ba | DevTools kunkuntar viewport |
+| **1.4.3 Bambanci (Mafi ƙaranci) – AA** | An duhunta `--cl-primary` da `--cl-secondary` zuwa ≥ 4.5:1 akan fari | DevTools → mai binciken bambanci |
+| **1.4.11 Bambancin da ba rubutu ba – AA** | Iyakokin sifofi, maballin, alamomi duk ≥ 3:1 | Iri ɗaya |
+| **2.4.7 Ganin mayar da hankali – AA** | Kowane abun da ake iya mayar da hankali yana da zoben `:focus-visible` (rawaya a kan bango mai duhu, shuɗi a kan haske) | Matsa `Tab` a kan kowanne shafi |
+| **2.4.11 Ba a ɓoye mayar da hankali ba – AA (sabon a 2.2)** | Kanun shafi mai manne yana da ƙarancin tsayi + scroll-margin na mayar da hankali | Matsa `Tab` bayan kanun shafin da ya manne |
+| **2.5.8 Girman Manufa – AA (sabon a 2.2)** | Maballin / hanyoyi: ≥ 24×24 CSS px yankin bugu | DevTools box model |
+| **1.4.12 Tazarar Rubutu – AA** | Duk abubuwa suna mutunta soke na line-height / letter-spacing na mai amfani | Soke a cikin DevTools |
+| **2.3.3 Motsin rai daga Hulɗa – AAA** | An nannaɗe duk azuzuwan motsin rai a cikin `@media (prefers-reduced-motion: no-preference)` | Rage motsi a matakin OS |
+| **1.4.10 Sake kwararowa – AA** | Tsarin yana aiki a 320 px ba tare da gungura a kwance ba | DevTools kunkuntar viewport |
 | **Yanayin dare** | `prefers-color-scheme: dark` yana sauya alamomi ta atomatik | Kunna yanayin dare na OS |
 
 <hr class="hr-text" data-content="Mixins">
@@ -110,7 +110,7 @@ Saka wannan **abu na farko a cikin `<body>`**:
 <a href="#main-content" class="skip-link">Tsallaka zuwa babban abun ciki</a>
 ```
 
-Ajin **ba** ya cikin stylesheet na tushe ba (don haka nauyin shafin bai ƙaru ba); ɓangare ne na layukan 4 da kuke haɗa da kanku ko amfani da `skip-link()` mixin da ke cikin sa. Wannan gidan yanar gizon yana amfani da shi — mayar da hankali ga shafin kuma matsa Tab don ganin sa a saman-hagu.
+Ajin **ba** ya cikin stylesheet na tushe ba (don haka nauyin shafin bai ƙaru ba); ɓangare ne na layukan 4 da kuke haɗa da kanku ko amfani da `skip-link()` mixin da ke cikin sa. Wannan gidan yanar gizon yana amfani da shi – mayar da hankali ga shafin kuma matsa Tab don ganin sa a saman-hagu.
 
 <hr class="hr-text" data-content="Tabbatarwa">
 

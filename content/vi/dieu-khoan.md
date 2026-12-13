@@ -6,7 +6,7 @@ language: vi
 permalink: https://skeletonic.com/vi/dieu-khoan/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "dieu khoan su dung, giay phep, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -71,7 +71,7 @@ khong vi pham.
 
 Noi dung cua `skeletonic.com` (van ban, vi du, anh chup man hinh, bo cuc)
 la Ban quyen © 2021 - 2026 Skeletonic CSS, bao luu moi quyen, va duoc cap phep theo
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — ban co the
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – ban co the
 trich dan, dich hoac phoi lai mien la ghi nguon.
 
 ## 3. Nhan hieu

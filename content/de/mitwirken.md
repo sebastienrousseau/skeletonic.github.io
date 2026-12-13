@@ -6,7 +6,7 @@ language: de
 permalink: https://skeletonic.com/de/mitwirken/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "mitwirken, open source, pull request, issue, konventionen"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic ist ein Open-Source-Projekt; Beitraege jeder Groesse sind willkommen — von Tippfehler-Korrekturen bis hin zu neuen Komponenten.
+Skeletonic ist ein Open-Source-Projekt; Beitraege jeder Groesse sind willkommen – von Tippfehler-Korrekturen bis hin zu neuen Komponenten.
 
 <hr class="hr-text" data-content="Schnellstart">
 
@@ -94,7 +94,7 @@ node scripts/a11y-test.mjs
 
 ## Pull Requests
 
-1. Zuerst ein Issue eroeffnen fuer alles, was nicht trivial ist — spart Nacharbeit.
+1. Zuerst ein Issue eroeffnen fuer alles, was nicht trivial ist – spart Nacharbeit.
 2. PRs fokussiert halten: eine logische Aenderung pro PR.
 3. Das `CHANGELOG.md` unter "Unreleased" aktualisieren.
 4. Sicherstellen, dass CI gruen ist, bevor ein Review angefordert wird.

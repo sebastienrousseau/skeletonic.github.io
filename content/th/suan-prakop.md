@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/th/suan-prakop/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ส่วนประกอบ skeletonic, ปุ่ม, การ์ด, ฟอร์ม, แจ้งเตือน, ป้ายกำกับ, ส่วนหัว, แฮมเบอร์เกอร์เมนู css"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,11 +65,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <nav aria-label="ในหน้านี้">
 <p><strong>ในหน้านี้</strong></p>
 <ul>
-<li><strong>อินพุต</strong> — <a href="#buttons">ปุ่ม</a> · <a href="#badges">ป้ายกำกับ</a></li>
-<li><strong>การแจ้งเตือน</strong> — <a href="#alerts">แจ้งเตือน</a></li>
-<li><strong>พื้นผิว</strong> — <a href="#cards">การ์ด</a></li>
-<li><strong>ฟอร์ม</strong> — <a href="#form-fields">ฟิลด์ฟอร์ม</a></li>
-<li><strong>เลย์เอาต์</strong> — <a href="#grid">กริด</a> · <a href="#header">ส่วนหัวและแฮมเบอร์เกอร์เมนู</a></li>
+<li><strong>อินพุต</strong> – <a href="#buttons">ปุ่ม</a> · <a href="#badges">ป้ายกำกับ</a></li>
+<li><strong>การแจ้งเตือน</strong> – <a href="#alerts">แจ้งเตือน</a></li>
+<li><strong>พื้นผิว</strong> – <a href="#cards">การ์ด</a></li>
+<li><strong>ฟอร์ม</strong> – <a href="#form-fields">ฟิลด์ฟอร์ม</a></li>
+<li><strong>เลย์เอาต์</strong> – <a href="#grid">กริด</a> · <a href="#header">ส่วนหัวและแฮมเบอร์เกอร์เมนู</a></li>
 </ul>
 </nav>
 
@@ -147,7 +147,7 @@ outline มีสีแบรนด์ให้เลือกหกสี
 
 <h2 id="feedback">การแจ้งเตือน</h2>
 
-พื้นผิวที่แจ้งผู้เข้าชมว่ามีบางอย่างเกิดขึ้น — หรือกำลังจะเกิดขึ้น
+พื้นผิวที่แจ้งผู้เข้าชมว่ามีบางอย่างเกิดขึ้น – หรือกำลังจะเกิดขึ้น
 
 <h3 id="alerts">แจ้งเตือน</h3>
 
@@ -260,7 +260,7 @@ outline มีสีแบรนด์ให้เลือกหกสี
 
 <h3 id="form-fields">ฟิลด์ฟอร์ม</h3>
 
-ป้ายชื่อ อินพุตข้อความ textarea fieldset และ legend — ทั้งหมดมี
+ป้ายชื่อ อินพุตข้อความ textarea fieldset และ legend – ทั้งหมดมี
 ขนาดสม่ำเสมอกับส่วนอื่นของระบบออกแบบ
 
 ```html
@@ -302,7 +302,7 @@ outline มีสีแบรนด์ให้เลือกหกสี
 
 <h2 id="layout">เลย์เอาต์</h2>
 
-โครงสร้างพื้นฐาน — กริด คอนเทนเนอร์ ส่วนหัว — ที่กำหนดกรอบ
+โครงสร้างพื้นฐาน – กริด คอนเทนเนอร์ ส่วนหัว – ที่กำหนดกรอบ
 ทั้งหน้า
 
 <h3 id="grid">กริด</h3>
@@ -337,7 +337,7 @@ parent `.row` จัดช่องว่างและ wrap อัตโนม
 
 > **หมายเหตุการเข้าถึง** ลำดับที่มองเห็นควรตรงกับลำดับ DOM หลีกเลี่ยง
 > การเรียงลำดับแถวใหม่ด้วย `flex-direction: row-reverse` หรือ `order:`
-> — screen reader และผู้ใช้คีย์บอร์ดจะติดตามซอร์ส ไม่ใช่การแสดงผล
+> – screen reader และผู้ใช้คีย์บอร์ดจะติดตามซอร์ส ไม่ใช่การแสดงผล
 
 <h3 id="header">ส่วนหัวและแฮมเบอร์เกอร์เมนู</h3>
 

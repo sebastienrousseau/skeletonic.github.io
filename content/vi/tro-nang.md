@@ -1,12 +1,12 @@
 ---
-title: "Tro nang — WCAG 2.2 trong v2.0.0"
-description: "Nhung gi v2.0.0 cung cap san cho tuan thu WCAG 2.2 — vong focus, do tuong phan, lien ket bo qua, chuyen dong va che do toi."
+title: "Tro nang – WCAG 2.2 trong v2.0.0"
+description: "Nhung gi v2.0.0 cung cap san cho tuan thu WCAG 2.2 – vong focus, do tuong phan, lien ket bo qua, chuyen dong va che do toi."
 layout: page
 language: vi
 permalink: https://skeletonic.com/vi/tro-nang/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, tro nang, focus visible, skip link, prefers reduced motion, do tuong phan"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -69,14 +69,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | v2.0.0 lam gi | Cach xac minh |
 |---|---|---|
-| **1.4.3 Do tuong phan (Toi thieu) — AA** | `--cl-primary` va `--cl-secondary` duoc lam dam den ≥ 4,5:1 voi trang | DevTools → kiem tra do tuong phan |
-| **1.4.11 Do tuong phan phi van ban — AA** | Vien bieu mau, nut bam, huy hieu deu ≥ 3:1 | Tuong tu |
-| **2.4.7 Focus Hien thi — AA** | Moi phan tu co the focus deu co vong `:focus-visible` (vang tren nen toi, xanh tren nen sang) | `Tab` qua bat ky trang nao |
-| **2.4.11 Focus Khong bi che — AA (moi trong 2.2)** | Header dinh co chieu cao giam + scroll-margin cho focus | `Tab` qua header dinh |
-| **2.5.8 Kich thuoc muc tieu — AA (moi trong 2.2)** | Nut bam / lien ket: ≥ 24×24 px CSS vung cham | DevTools box model |
-| **1.4.12 Gian cach van ban — AA** | Tat ca phan tu ton trong cac ghi de line-height / letter-spacing cua nguoi dung | Ghi de trong DevTools |
-| **2.3.3 Hieu ung dong tu tuong tac — AAA** | Tat ca lop hieu ung dong duoc boc trong `@media (prefers-reduced-motion: no-preference)` | Giam chuyen dong cap he dieu hanh |
-| **1.4.10 Tai bo cuc — AA** | Bo cuc hoat dong o 320 px khong co cuon ngang | DevTools viewport hep |
+| **1.4.3 Do tuong phan (Toi thieu) – AA** | `--cl-primary` va `--cl-secondary` duoc lam dam den ≥ 4,5:1 voi trang | DevTools → kiem tra do tuong phan |
+| **1.4.11 Do tuong phan phi van ban – AA** | Vien bieu mau, nut bam, huy hieu deu ≥ 3:1 | Tuong tu |
+| **2.4.7 Focus Hien thi – AA** | Moi phan tu co the focus deu co vong `:focus-visible` (vang tren nen toi, xanh tren nen sang) | `Tab` qua bat ky trang nao |
+| **2.4.11 Focus Khong bi che – AA (moi trong 2.2)** | Header dinh co chieu cao giam + scroll-margin cho focus | `Tab` qua header dinh |
+| **2.5.8 Kich thuoc muc tieu – AA (moi trong 2.2)** | Nut bam / lien ket: ≥ 24×24 px CSS vung cham | DevTools box model |
+| **1.4.12 Gian cach van ban – AA** | Tat ca phan tu ton trong cac ghi de line-height / letter-spacing cua nguoi dung | Ghi de trong DevTools |
+| **2.3.3 Hieu ung dong tu tuong tac – AAA** | Tat ca lop hieu ung dong duoc boc trong `@media (prefers-reduced-motion: no-preference)` | Giam chuyen dong cap he dieu hanh |
+| **1.4.10 Tai bo cuc – AA** | Bo cuc hoat dong o 320 px khong co cuon ngang | DevTools viewport hep |
 | **Che do toi** | `prefers-color-scheme: dark` tu dong chuyen doi token | Chuyen doi che do toi he dieu hanh |
 
 <hr class="hr-text" data-content="Mixin">
@@ -116,7 +116,7 @@ Dat dong nay **dau tien trong `<body>`**:
 
 Lop nay **khong** co trong stylesheet chinh (de khong lam tang trong
 luong trang); do la doan ma 4 dong ban tu tao hoac su dung mixin
-`skip-link()` di kem. Trang web nay su dung no — focus trang va nhan
+`skip-link()` di kem. Trang web nay su dung no – focus trang va nhan
 Tab de thay no xuat hien o goc tren ben trai.
 
 <hr class="hr-text" data-content="Xac minh">

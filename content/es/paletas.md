@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/es/paletas/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: es
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "paleta css, material, tachyons, websafe, design tokens"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -105,7 +105,7 @@ La hoja de estilos principal incluye una escala de grises accesible de
 
 <hr class="hr-text" data-content="Marca">
 
-## Colores de marca (v2.0.0 — contraste AA)
+## Colores de marca (v2.0.0 – contraste AA)
 
 En v2.0.0 los tokens primario y secundario se oscurecieron para cumplir
 con un **contraste WCAG 4,5:1** contra texto blanco desde el primer momento.
@@ -123,7 +123,7 @@ con un **contraste WCAG 4,5:1** contra texto blanco desde el primer momento.
 </div>
 
 > **Nota.** `--cl-tertiary` (#757c8a) alcanza una relacion de contraste
-> de 4.71:1 sobre blanco — conforme con AA para **texto grande**
+> de 4.71:1 sobre blanco – conforme con AA para **texto grande**
 > (≥ 18 px negrita / ≥ 24 px normal) pero no para texto de cuerpo.
 > Combinalo con fondos mas oscuros o usalo solo para elementos
 > decorativos no esenciales.
@@ -133,7 +133,7 @@ con un **contraste WCAG 4,5:1** contra texto blanco desde el primer momento.
 ## Clases de utilidad de la paleta Tachyons
 
 Al cargar `skeletonic-tachyons.min.css` obtienes un conjunto completo de
-clases de color de proposito unico — mismo artefacto publicado, modulo
+clases de color de proposito unico – mismo artefacto publicado, modulo
 de activacion opcional.
 
 ```html

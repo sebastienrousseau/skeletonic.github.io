@@ -6,7 +6,7 @@ language: vi
 permalink: https://skeletonic.com/vi/dong-gop/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "dong gop, ma nguon mo, pull request, issue, quy uoc"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 Skeletonic la du an ma nguon mo; dong gop moi kich thuoc deu
-duoc chao don — tu sua loi chinh ta den thanh phan moi.
+duoc chao don – tu sua loi chinh ta den thanh phan moi.
 
 <hr class="hr-text" data-content="Bat dau nhanh">
 
@@ -95,7 +95,7 @@ node scripts/a11y-test.mjs
 
 ## Pull request
 
-1. Mo issue truoc cho bat ky dieu gi phuc tap — tiet kiem cong suc lam lai.
+1. Mo issue truoc cho bat ky dieu gi phuc tap – tiet kiem cong suc lam lai.
 2. Giu PR tap trung: mot thay doi logic cho moi PR.
 3. Cap nhat `CHANGELOG.md` trong muc "Unreleased".
 4. Dam bao CI xanh truoc khi yeu cau xem xet.

@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hant/zu-jian/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic 組件, 按鈕, 卡片, 表單, 提示框, 徽章, 頁首, 導覽列, 純 css 漢堡選單"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,11 +63,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <nav aria-label="本頁目錄">
 <p><strong>本頁目錄</strong></p>
 <ul>
-<li><strong>輸入元素</strong> — <a href="#buttons">按鈕</a> · <a href="#badges">徽章</a></li>
-<li><strong>回饋</strong> — <a href="#alerts">提示框</a></li>
-<li><strong>表面</strong> — <a href="#cards">卡片</a></li>
-<li><strong>表單</strong> — <a href="#form-fields">表單欄位</a></li>
-<li><strong>版面</strong> — <a href="#grid">格線</a> · <a href="#header">頁首與漢堡導覽</a></li>
+<li><strong>輸入元素</strong> – <a href="#buttons">按鈕</a> · <a href="#badges">徽章</a></li>
+<li><strong>回饋</strong> – <a href="#alerts">提示框</a></li>
+<li><strong>表面</strong> – <a href="#cards">卡片</a></li>
+<li><strong>表單</strong> – <a href="#form-fields">表單欄位</a></li>
+<li><strong>版面</strong> – <a href="#grid">格線</a> · <a href="#header">頁首與漢堡導覽</a></li>
 </ul>
 </nav>
 
@@ -242,7 +242,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h3 id="form-fields">表單欄位</h3>
 
-標籤、文字輸入框、文字區域、欄位集和圖例——所有尺寸均與設計系統的其他部分保持一致。
+標籤、文字輸入框、文字區域、欄位集和圖例––所有尺寸均與設計系統的其他部分保持一致。
 
 ```html
 <form>
@@ -280,7 +280,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="layout">版面</h2>
 
-結構化基礎元素——格線、容器、頁首——用於構建整個頁面。
+結構化基礎元素––格線、容器、頁首––用於構建整個頁面。
 
 <h3 id="grid">格線</h3>
 
@@ -311,7 +311,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 </div>
 </section>
 
-> **無障礙提示。** 視覺順序應與 DOM 順序一致。避免使用 `flex-direction: row-reverse` 或 `order:` 重新排列列——螢幕閱讀器和鍵盤使用者跟隨原始碼順序，而非繪製順序。
+> **無障礙提示。** 視覺順序應與 DOM 順序一致。避免使用 `flex-direction: row-reverse` 或 `order:` 重新排列列––螢幕閱讀器和鍵盤使用者跟隨原始碼順序，而非繪製順序。
 
 <h3 id="header">頁首與漢堡導覽</h3>
 

@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hans/guan-yu/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, 关于, stylus, css 框架, 设计理念"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -97,13 +97,13 @@ CSS 库，用于无障碍、高性能、模块化的 UI 样式开发。
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="无障碍" width="64" height="64" loading="lazy" decoding="async">
     <h3>无障碍</h3>
-    <p>WCAG&nbsp;2.2 内置支持：focus-visible 焦点环、AA 对比度、跳转链接辅助、键盘友好组件、减弱动效支持——无需额外样式表，无需 <code>aria-*</code> 模板代码。</p>
+    <p>WCAG&nbsp;2.2 内置支持：focus-visible 焦点环、AA 对比度、跳转链接辅助、键盘友好组件、减弱动效支持––无需额外样式表，无需 <code>aria-*</code> 模板代码。</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="组件模块" width="64" height="64" loading="lazy" decoding="async">
     <h3>组件库</h3>
-    <p>模块化 CSS 组件与 Stylus 混入。按钮、表单、卡片、提示框、徽章、色板和动画——简洁、模块化、即装即用。</p>
+    <p>模块化 CSS 组件与 Stylus 混入。按钮、表单、卡片、提示框、徽章、色板和动画––简洁、模块化、即装即用。</p>
   </article>
 
   <article class="feature-card">
@@ -132,7 +132,7 @@ CSS 库，用于无障碍、高性能、模块化的 UI 样式开发。
 
 1. **无障碍是底线，而非天花板。** WCAG 2.2 合规内置于每个组件，而非作为"主题"外挂。
 2. **字节很重要。** 单一样式表不应超出页面体积预算。8&nbsp;KB gzip 上限在 CI 中强制执行。
-3. **级联层胜过优先级大战。** 放心覆盖任何样式——无需 `!important`，无需 DOM 顺序技巧。
+3. **级联层胜过优先级大战。** 放心覆盖任何样式––无需 `!important`，无需 DOM 顺序技巧。
 4. **Stylus 依然优秀。** 简洁、表达力强，让整个库保持在约 3,000 行可读代码。
 5. **平实即特性。** 无 JS 依赖。无构建时魔法。无破坏性重命名。CSS 类名名副其实。
 6. **秒级主题定制。** 原生 CSS 自定义属性控制颜色、间距、字体和圆角。
@@ -154,4 +154,4 @@ Skeletonic 遵循 [语义化版本 2.0](https://semver.org)。
 
 Skeletonic 由 [Sebastien Rousseau](https://sebastienrousseau.com) 设计、构建和维护。双重许可：[MIT](https://opensource.org/licenses/MIT) 和 [Apache 2.0](https://opensource.org/licenses/Apache-2.0)。
 
-欢迎提交问题、想法和贡献——[查看贡献指南](/zh-hans/gong-xian/)。
+欢迎提交问题、想法和贡献––[查看贡献指南](/zh-hans/gong-xian/)。

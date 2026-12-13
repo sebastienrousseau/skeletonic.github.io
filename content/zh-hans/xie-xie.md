@@ -6,7 +6,7 @@ layout: thanks
 permalink: https://skeletonic.com/zh-hans/xie-xie/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "感谢"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"

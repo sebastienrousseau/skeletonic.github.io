@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/animations/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css animations, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 language: en-GB
@@ -73,7 +73,7 @@ headline: "CSS Animations"
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">
@@ -352,7 +352,7 @@ headline: "CSS Animations"
 ## Usage
 
 Pull the optional animations bundle into your page (this site does
-exactly that — see the `<link>` tag in the head when this page is
+exactly that – see the `<link>` tag in the head when this page is
 loaded):
 
 ```html
@@ -369,7 +369,7 @@ Apply any class from the gallery above and it works:
 <div class="fadeIn">Fades in over 1 s and stays visible.</div>
 ```
 
-Every animation class ships with sensible defaults — `1 s` duration,
+Every animation class ships with sensible defaults – `1 s` duration,
 `ease-in-out` timing, `both` fill mode, and `1` iteration for
 one-shots, `infinite` for the continuous loops (`pulse`, `heartbeat`,
 `spinLeft`, `spinRight`, `chameleonbackground`, `chameleontext`).
@@ -383,7 +383,7 @@ To customise:
 }
 ```
 
-Single declaration, WCAG 2.3.3 compliant — every keyframe sits inside
+Single declaration, WCAG 2.3.3 compliant – every keyframe sits inside
 `@media (prefers-reduced-motion: no-preference)`, so a user who has set
 "reduce motion" at the OS level sees no motion at all.
 

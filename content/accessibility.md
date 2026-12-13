@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/accessibility/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, accessibility, focus visible, skip link, prefers reduced motion, contrast"
 language: en-GB
 name: "Skeletonic"
@@ -69,14 +69,14 @@ of the pages you build.
 
 | WCAG 2.2 SC | What the library provides | How to verify |
 |---|---|---|
-| **1.4.3 Contrast (Minimum) — AA** | `--cl-primary` and `--cl-secondary` darkened to ≥ 4.5:1 against white | DevTools → contrast checker |
-| **1.4.11 Non-text Contrast — AA** | Form borders, buttons, badges all ≥ 3:1 | Same |
-| **2.4.7 Focus Visible — AA** | Every focusable element has a `:focus-visible` ring (yellow on dark backgrounds, blue on light) | `Tab` through any page |
-| **2.4.11 Focus Not Obscured — AA (new in 2.2)** | Sticky header has reduced height + focus scroll-margin | `Tab` past the sticky header |
-| **2.5.8 Target Size — AA (new in 2.2)** | Buttons / links: ≥ 24×24 CSS px hit area | DevTools box model |
-| **1.4.12 Text Spacing — AA** | All elements honour user line-height / letter-spacing overrides | Override in DevTools |
-| **2.3.3 Animation from Interactions — AAA** | All animation classes are wrapped in `@media (prefers-reduced-motion: no-preference)` | OS-level reduce-motion |
-| **1.4.10 Reflow — AA** | Layout works at 320 px without horizontal scroll | DevTools narrow viewport |
+| **1.4.3 Contrast (Minimum) – AA** | `--cl-primary` and `--cl-secondary` darkened to ≥ 4.5:1 against white | DevTools → contrast checker |
+| **1.4.11 Non-text Contrast – AA** | Form borders, buttons, badges all ≥ 3:1 | Same |
+| **2.4.7 Focus Visible – AA** | Every focusable element has a `:focus-visible` ring (yellow on dark backgrounds, blue on light) | `Tab` through any page |
+| **2.4.11 Focus Not Obscured – AA (new in 2.2)** | Sticky header has reduced height + focus scroll-margin | `Tab` past the sticky header |
+| **2.5.8 Target Size – AA (new in 2.2)** | Buttons / links: ≥ 24×24 CSS px hit area | DevTools box model |
+| **1.4.12 Text Spacing – AA** | All elements honour user line-height / letter-spacing overrides | Override in DevTools |
+| **2.3.3 Animation from Interactions – AAA** | All animation classes are wrapped in `@media (prefers-reduced-motion: no-preference)` | OS-level reduce-motion |
+| **1.4.10 Reflow – AA** | Layout works at 320 px without horizontal scroll | DevTools narrow viewport |
 | **Dark mode** | `prefers-color-scheme: dark` swaps tokens automatically | OS dark-mode toggle |
 | **RTL & logical properties (3.1.2 / 1.4.10)** | All directional CSS uses `margin-inline-*`, `padding-inline-*`, `border-inline-*`, `inset-inline-*`, `text-align: start/end`. Sidebars, link reveals, code-block accent stripes flip on `<html dir="rtl">` | `<html dir="rtl">` toggle |
 | **`forced-colors: active`** (Windows HCM) | Every focus rule has a `CanvasText` outline fallback. No content disappears in HCM | Edge → Settings → High Contrast |
@@ -118,7 +118,7 @@ Drop this **first thing inside `<body>`**:
 
 The class is **not** in the core stylesheet (so the page weight doesn't
 budge); it's a 4-line snippet you compose yourself or use the included
-`skip-link()` mixin. This site uses it — focus the page and press Tab
+`skip-link()` mixin. This site uses it – focus the page and press Tab
 to see it appear in the top-left.
 
 <hr class="hr-text" data-content="RTL">

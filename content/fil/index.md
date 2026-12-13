@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Magaan na CSS para sa responsive na site"
-description: "Magsimula sa core stylesheet na wala pang 2.4 kB sa gzip. Magdagdag ng mga button, form at iba pang component kapag kailangan."
+description: "Magsimula sa Skeletonic Starter na wala pang 1 kB kapag naka-gzip. Magdagdag ng mga button, form at iba pang component kapag kailangan."
 layout: index
 permalink: https://skeletonic.com/fil/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, accessible na css, wcag 2.2, magaan na css, cascade layers, design system"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Magaan na CSS para sa responsive na site"
-lead: "Magsimula sa core stylesheet na wala pang 2.4 kB sa gzip. Magdagdag ng mga button, form at iba pang component kapag kailangan."
+lead: "Magsimula sa Skeletonic Starter na wala pang 1 kB kapag naka-gzip. Magdagdag ng mga button, form at iba pang component kapag kailangan."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Magsimula</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

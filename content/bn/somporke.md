@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/bn/somporke/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, সম্পর্কে, stylus, css framework, দর্শন"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -99,13 +99,13 @@ CSS লাইব্রেরি, অ্যাক্সেসিবল, দ্র
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="প্রবেশাধিকার" width="64" height="64" loading="lazy" decoding="async">
     <h3>প্রবেশাধিকার</h3>
-    <p>WCAG&nbsp;2.2 অন্তর্নির্মিত: focus-visible রিং, AA কনট্রাস্ট, skip-link সহায়ক, কীবোর্ড-বান্ধব কম্পোনেন্ট, reduced-motion সমর্থন — কোনো অতিরিক্ত স্টাইলশিট নেই, কোনো <code>aria-*</code> বয়লারপ্লেট নেই।</p>
+    <p>WCAG&nbsp;2.2 অন্তর্নির্মিত: focus-visible রিং, AA কনট্রাস্ট, skip-link সহায়ক, কীবোর্ড-বান্ধব কম্পোনেন্ট, reduced-motion সমর্থন – কোনো অতিরিক্ত স্টাইলশিট নেই, কোনো <code>aria-*</code> বয়লারপ্লেট নেই।</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="কম্পোনেন্ট ব্লক" width="64" height="64" loading="lazy" decoding="async">
     <h3>কম্পোনেন্ট লাইব্রেরি</h3>
-    <p>মডুলার CSS কম্পোনেন্ট ও Stylus মিক্সিন। বাটন, ফর্ম, কার্ড, অ্যালার্ট, ব্যাজ, প্যালেট ও অ্যানিমেশন — পরিচ্ছন্ন, মডুলার, ড্রপ ইন করার জন্য প্রস্তুত।</p>
+    <p>মডুলার CSS কম্পোনেন্ট ও Stylus মিক্সিন। বাটন, ফর্ম, কার্ড, অ্যালার্ট, ব্যাজ, প্যালেট ও অ্যানিমেশন – পরিচ্ছন্ন, মডুলার, ড্রপ ইন করার জন্য প্রস্তুত।</p>
   </article>
 
   <article class="feature-card">
@@ -140,7 +140,7 @@ Bulma-র উপর কোনো নির্ভরতা নেই।
 2. **বাইট গুরুত্বপূর্ণ।** একটি শিপ করা স্টাইলশিট আপনার
    পেজ-ওয়েট বাজেট নষ্ট করা উচিত নয়। ৮&nbsp;KB gzipped সীমা CI-তে বাধ্যতামূলক।
 3. **Cascade layers specificity যুদ্ধকে পরাজিত করে।** আত্মবিশ্বাসের
-   সাথে যেকোনো কিছু ওভাররাইড করুন — কোনো `!important` নেই, কোনো DOM-order কৌশল নেই।
+   সাথে যেকোনো কিছু ওভাররাইড করুন – কোনো `!important` নেই, কোনো DOM-order কৌশল নেই।
 4. **Stylus এখনও চমৎকার।** সংক্ষিপ্ত, অভিব্যক্তিপূর্ণ, এবং
    লাইব্রেরিকে ~৩,০০০ পাঠযোগ্য লাইনে রাখতে সক্ষম।
 5. **বিরক্তিকর হওয়াটাই বৈশিষ্ট্য।** কোনো JS নির্ভরতা নেই। কোনো বিল্ড-টাইম
@@ -171,5 +171,5 @@ Skeletonic ডিজাইন, নির্মাণ ও রক্ষণাব�
 [MIT](https://opensource.org/licenses/MIT) এবং
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0)-এর অধীনে।
 
-সমস্যা, ধারণা এবং অবদান স্বাগত —
+সমস্যা, ধারণা এবং অবদান স্বাগত –
 [অবদান নির্দেশিকা দেখুন](/bn/yogdan/)।

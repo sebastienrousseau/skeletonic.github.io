@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hans/zu-jian/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic 组件, 按钮, 卡片, 表单, 提示框, 徽章, 页头, 导航栏, 纯 css 汉堡菜单"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,11 +63,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <nav aria-label="本页目录">
 <p><strong>本页目录</strong></p>
 <ul>
-<li><strong>输入控件</strong> — <a href="#buttons">按钮</a> · <a href="#badges">徽章</a></li>
-<li><strong>反馈</strong> — <a href="#alerts">提示框</a></li>
-<li><strong>容器</strong> — <a href="#cards">卡片</a></li>
-<li><strong>表单</strong> — <a href="#form-fields">表单字段</a></li>
-<li><strong>布局</strong> — <a href="#grid">栅格</a> · <a href="#header">页头和汉堡导航</a></li>
+<li><strong>输入控件</strong> – <a href="#buttons">按钮</a> · <a href="#badges">徽章</a></li>
+<li><strong>反馈</strong> – <a href="#alerts">提示框</a></li>
+<li><strong>容器</strong> – <a href="#cards">卡片</a></li>
+<li><strong>表单</strong> – <a href="#form-fields">表单字段</a></li>
+<li><strong>布局</strong> – <a href="#grid">栅格</a> · <a href="#header">页头和汉堡导航</a></li>
 </ul>
 </nav>
 
@@ -242,7 +242,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h3 id="form-fields">表单字段</h3>
 
-标签、文本输入框、文本域、字段集和图例——与设计系统其余部分保持一致的尺寸。
+标签、文本输入框、文本域、字段集和图例––与设计系统其余部分保持一致的尺寸。
 
 ```html
 <form>
@@ -280,7 +280,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="layout">布局</h2>
 
-结构性基础元素——栅格、容器、页头——构成整个页面的框架。
+结构性基础元素––栅格、容器、页头––构成整个页面的框架。
 
 <h3 id="grid">栅格</h3>
 
@@ -311,7 +311,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 </div>
 </section>
 
-> **无障碍提示。** 视觉顺序应与 DOM 顺序一致。避免使用 `flex-direction: row-reverse` 或 `order:` 重排行——屏幕阅读器和键盘用户遵循源码顺序，而非渲染顺序。
+> **无障碍提示。** 视觉顺序应与 DOM 顺序一致。避免使用 `flex-direction: row-reverse` 或 `order:` 重排行––屏幕阅读器和键盘用户遵循源码顺序，而非渲染顺序。
 
 <h3 id="header">页头和汉堡导航</h3>
 

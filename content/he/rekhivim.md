@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/he/rekhivim/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "רכיבי skeletonic, כפתורים, כרטיסים, טפסים, התראות, תגיות, כותרת, ניווט hamburger, css only"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,11 +66,11 @@ text_dir: "rtl"
 <nav aria-label="בדף זה">
 <p><strong>בדף זה</strong></p>
 <ul>
-<li><strong>קלטים</strong> — <a href="#buttons">כפתורים</a> · <a href="#badges">תגיות</a></li>
-<li><strong>משוב</strong> — <a href="#alerts">התראות</a></li>
-<li><strong>משטחים</strong> — <a href="#cards">כרטיסים</a></li>
-<li><strong>טפסים</strong> — <a href="#form-fields">שדות טופס</a></li>
-<li><strong>פריסה</strong> — <a href="#grid">רשת</a> · <a href="#header">כותרת וניווט hamburger</a></li>
+<li><strong>קלטים</strong> – <a href="#buttons">כפתורים</a> · <a href="#badges">תגיות</a></li>
+<li><strong>משוב</strong> – <a href="#alerts">התראות</a></li>
+<li><strong>משטחים</strong> – <a href="#cards">כרטיסים</a></li>
+<li><strong>טפסים</strong> – <a href="#form-fields">שדות טופס</a></li>
+<li><strong>פריסה</strong> – <a href="#grid">רשת</a> · <a href="#header">כותרת וניווט hamburger</a></li>
 </ul>
 </nav>
 
@@ -149,7 +149,7 @@ text_dir: "rtl"
 
 <h2 id="feedback">משוב</h2>
 
-משטחים שמודיעים למבקר שמשהו קרה — או עומד לקרות.
+משטחים שמודיעים למבקר שמשהו קרה – או עומד לקרות.
 
 <h3 id="alerts">התראות</h3>
 
@@ -263,7 +263,7 @@ text_dir: "rtl"
 
 <h3 id="form-fields">שדות טופס</h3>
 
-תוויות, שדות טקסט, אזורי טקסט, מערכות שדות וכותרות — הכול
+תוויות, שדות טקסט, אזורי טקסט, מערכות שדות וכותרות – הכול
 בגודל עקבי עם שאר מערכת העיצוב.
 
 ```html
@@ -305,7 +305,7 @@ text_dir: "rtl"
 
 <h2 id="layout">פריסה</h2>
 
-פרימיטיבים מבניים — רשת, מכולה, כותרת — שממסגרים את הדף כולו.
+פרימיטיבים מבניים – רשת, מכולה, כותרת – שממסגרים את הדף כולו.
 
 <h3 id="grid">רשת</h3>
 
@@ -339,7 +339,7 @@ text_dir: "rtl"
 
 > **הערת נגישות.** הסדר הוויזואלי צריך לתאום את סדר ה-DOM. הימנעו
 > מסידור מחדש של שורות עם `flex-direction: row-reverse` או `order:`
-> — קוראי מסך ומשתמשי מקלדת עוקבים אחרי המקור, לא אחרי הציור.
+> – קוראי מסך ומשתמשי מקלדת עוקבים אחרי המקור, לא אחרי הציור.
 
 <h3 id="header">כותרת וניווט hamburger</h3>
 

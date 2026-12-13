@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ko/sijak/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic 설치, stylus 설정, css cdn, 시작하기"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"

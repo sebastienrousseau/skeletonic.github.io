@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ja/riyou-kiyaku/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "利用規約, ライセンス, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,7 +61,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 2. このウェブサイト
 
-`skeletonic.com` のコンテンツ（テキスト、サンプル、スクリーンショット、レイアウト）は Copyright © 2021 - 2026 Skeletonic CSS の全著作権所有であり、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) の下でライセンスされています — 出典を明記すれば、引用、翻訳、リミックスが可能です。
+`skeletonic.com` のコンテンツ（テキスト、サンプル、スクリーンショット、レイアウト）は Copyright © 2021 - 2026 Skeletonic CSS の全著作権所有であり、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) の下でライセンスされています – 出典を明記すれば、引用、翻訳、リミックスが可能です。
 
 ## 3. 商標
 

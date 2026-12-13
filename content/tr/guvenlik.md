@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/tr/guvenlik/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css guvenlik, sbom, cyclonedx, npm provenance, openssf scorecard, tedarik zinciri"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Performans
 
 - **45,7&nbsp;KB kucultulmus · 8,3&nbsp;KB gzipped · 6,9&nbsp;KB brotli** tam cekirdek stil sayfasi icin.
-- **Sifir JavaScript** — saf Stylus → saf CSS, calisma zamani maliyeti yok.
-- **Cascade-layered** — gecersiz kilmalar `!important` olmadan kazanir.
+- **Sifir JavaScript** – saf Stylus → saf CSS, calisma zamani maliyeti yok.
+- **Cascade-layered** – gecersiz kilmalar `!important` olmadan kazanir.
 - **`size-limit` butcesi** her commit'te CI'da zorunlu kilinir.
 
 Performans bir guvenlik kontroludur. Gonderilmeyen her bayt, denetlenmesi,
@@ -74,7 +74,7 @@ imzalanmasi ve dogrulanmasi gereken bir bayt azdir.
 | **Boyut butceleri** | `size-limit` 8 KB gzipped tavani, gerileme durumunda CI basarisiz |
 | **Lint** | `stylelint` + her push'ta erisilebilirlik kontrolleri |
 | **CodeQL** | `javascript` ve yapilandirma dosyalari icin etkin |
-| **CVE-2023-44270** | **Yamali** — `pnpm.overrides` ile `postcss@7` yukseltildi |
+| **CVE-2023-44270** | **Yamali** – `pnpm.overrides` ile `postcss@7` yukseltildi |
 
 <hr class="hr-text" data-content="SBOM">
 
@@ -116,7 +116,7 @@ baglar.
 
 | CVE | Siddet | Durum |
 |---|---|---|
-| **CVE-2023-44270** (postcss satir donus ayrisitrma) | Orta | **Yamali** — v2.0.0'de `pnpm.overrides` ile `postcss` ≥ 8.4.31'e yukseltildi |
+| **CVE-2023-44270** (postcss satir donus ayrisitrma) | Orta | **Yamali** – v2.0.0'de `pnpm.overrides` ile `postcss` ≥ 8.4.31'e yukseltildi |
 
 Snyk danisma veritabani ve GitHub Guvenlik Danisman beslemesi surekli
 izlenmektedir; guvenlik yamalari **yama duzeyinde surumler** olarak

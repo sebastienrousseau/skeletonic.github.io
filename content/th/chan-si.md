@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/th/chan-si/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ชุดสี css, material, tachyons, websafe, design tokens"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -104,7 +104,7 @@ Skeletonic v2.0.0 มาพร้อม **ชุดสีเสริมสา�
 
 <hr class="hr-text" data-content="แบรนด์">
 
-## สีแบรนด์ (v2.0.0 — คอนทราสต์ AA)
+## สีแบรนด์ (v2.0.0 – คอนทราสต์ AA)
 
 ใน v2.0.0 โทเค็น primary และ secondary ถูกทำให้เข้มขึ้นเพื่อให้ได้
 **คอนทราสต์ WCAG 4.5:1** กับข้อความสีขาวทันทีที่ใช้งาน
@@ -122,7 +122,7 @@ Skeletonic v2.0.0 มาพร้อม **ชุดสีเสริมสา�
 </div>
 
 > **หมายเหตุ.** `--cl-tertiary` (#757c8a) มีอัตราส่วนคอนทราสต์ 4.71:1
-> เทียบกับสีขาว — ผ่านระดับ AA สำหรับ**ข้อความขนาดใหญ่** (ตั้งแต่ 18 px ตัวหนา /
+> เทียบกับสีขาว – ผ่านระดับ AA สำหรับ**ข้อความขนาดใหญ่** (ตั้งแต่ 18 px ตัวหนา /
 > ตั้งแต่ 24 px ปกติ) แต่ไม่ผ่านสำหรับข้อความเนื้อหา ควรใช้คู่กับ
 > พื้นหลังสีเข้มหรือใช้เฉพาะสำหรับองค์ประกอบตกแต่งที่ไม่จำเป็น
 
@@ -131,7 +131,7 @@ Skeletonic v2.0.0 มาพร้อม **ชุดสีเสริมสา�
 ## คลาสอรรถประโยชน์ชุดสี Tachyons
 
 เมื่อโหลด `skeletonic-tachyons.min.css` คุณจะได้ชุดคลาสสี
-วัตถุประสงค์เดียวครบชุด — artefact เดียวกัน โมดูลเลือกเปิด
+วัตถุประสงค์เดียวครบชุด – artefact เดียวกัน โมดูลเลือกเปิด
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

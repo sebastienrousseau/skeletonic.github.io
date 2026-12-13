@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ro/contribuie/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contribuie, open source, pull request, issue, convenții"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic este un proiect open-source; contribuțiile de toate dimensiunile sunt binevenite — de la corectarea unei greșeli de tipar până la componente noi.
+Skeletonic este un proiect open-source; contribuțiile de toate dimensiunile sunt binevenite – de la corectarea unei greșeli de tipar până la componente noi.
 
 <hr class="hr-text" data-content="Start rapid">
 
@@ -91,7 +91,7 @@ node scripts/a11y-test.mjs
 
 ## Pull request-uri
 
-1. Deschide mai întâi un issue pentru orice lucru non-trivial — economisește timp și efort.
+1. Deschide mai întâi un issue pentru orice lucru non-trivial – economisește timp și efort.
 2. Menține PR-urile focalizate: o singură modificare logică per PR.
 3. Actualizează `CHANGELOG.md` la secțiunea „Unreleased".
 4. Asigură-te că CI este verde înainte de a solicita review.

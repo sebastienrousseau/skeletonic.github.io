@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/tr/kosullar/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "kullanim kosullari, lisans, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -72,7 +72,7 @@ garantileri dahil ancak bunlarla sinirli olmaksizin, acik veya zimni.
 `skeletonic.com` icerigi (metin, ornekler, ekran goruntuleri, duzenler)
 Telif Hakki © 2021 - 2026 Skeletonic CSS, tum haklari saklidir ve
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) kapsaminda
-lisanslanmistir — kaynagi belirtmeniz kosuluyla alinti yapabilir,
+lisanslanmistir – kaynagi belirtmeniz kosuluyla alinti yapabilir,
 cevirebilir veya yeniden duzenleyebilirsiniz.
 
 ## 3. Ticari markalar

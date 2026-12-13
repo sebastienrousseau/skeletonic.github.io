@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/th/khwam-plodphai/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ความปลอดภัย css, sbom, cyclonedx, npm provenance, openssf scorecard, supply chain"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## ประสิทธิภาพ
 
 - **38.8&nbsp;KB minified · 7.7&nbsp;KB gzipped · 6.7&nbsp;KB brotli** สำหรับสไตล์ชีตหลักทั้งหมด
-- **ไม่มี JavaScript** — Stylus บริสุทธิ์ → CSS บริสุทธิ์ ไม่มีต้นทุน runtime
-- **Cascade-layered** — override ชนะโดยไม่ต้อง `!important`
+- **ไม่มี JavaScript** – Stylus บริสุทธิ์ → CSS บริสุทธิ์ ไม่มีต้นทุน runtime
+- **Cascade-layered** – override ชนะโดยไม่ต้อง `!important`
 - **งบประมาณ `size-limit`** ถูกบังคับใน CI ทุกคอมมิต
 
 ประสิทธิภาพเป็นมาตรการด้านความปลอดภัย ทุกไบต์ที่ไม่ส่งออกคือ

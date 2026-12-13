@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/nl/componenten/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic componenten, knoppen, kaarten, formulieren, meldingen, badges, header, navbar, css only hamburger"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,11 +65,11 @@ afhankelijkheden. Kopieer elk fragment in een nieuw HTML-bestand en het werkt.
 <nav aria-label="Op deze pagina">
 <p><strong>Op deze pagina</strong></p>
 <ul>
-<li><strong>Invoer</strong> — <a href="#buttons">Knoppen</a> · <a href="#badges">Badges</a></li>
-<li><strong>Feedback</strong> — <a href="#alerts">Meldingen</a></li>
-<li><strong>Oppervlak</strong> — <a href="#cards">Kaarten</a></li>
-<li><strong>Formulieren</strong> — <a href="#form-fields">Formuliervelden</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Grid</a> · <a href="#header">Header &amp; hamburgernavigatie</a></li>
+<li><strong>Invoer</strong> – <a href="#buttons">Knoppen</a> · <a href="#badges">Badges</a></li>
+<li><strong>Feedback</strong> – <a href="#alerts">Meldingen</a></li>
+<li><strong>Oppervlak</strong> – <a href="#cards">Kaarten</a></li>
+<li><strong>Formulieren</strong> – <a href="#form-fields">Formuliervelden</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Grid</a> · <a href="#header">Header &amp; hamburgernavigatie</a></li>
 </ul>
 </nav>
 
@@ -148,7 +148,7 @@ zodat badges uitlijnen met omringende tekst.
 
 <h2 id="feedback">Feedback</h2>
 
-Oppervlakken die de bezoeker vertellen dat er iets is gebeurd — of gaat
+Oppervlakken die de bezoeker vertellen dat er iets is gebeurd – of gaat
 gebeuren.
 
 <h3 id="alerts">Meldingen</h3>
@@ -264,7 +264,7 @@ Invoervelden, labels en groeperingen voor het verzamelen van gebruikersgegevens.
 
 <h3 id="form-fields">Formuliervelden</h3>
 
-Labels, tekstinvoervelden, textarea's, fieldsets en legends — allemaal consistent
+Labels, tekstinvoervelden, textarea's, fieldsets en legends – allemaal consistent
 in grootte met de rest van het ontwerpsysteem.
 
 ```html
@@ -306,7 +306,7 @@ in grootte met de rest van het ontwerpsysteem.
 
 <h2 id="layout">Layout</h2>
 
-Structurele bouwstenen — grid, container, header — die de
+Structurele bouwstenen – grid, container, header – die de
 hele pagina inkaderen.
 
 <h3 id="grid">Grid</h3>
@@ -340,7 +340,7 @@ Een responsief `flex-N`-grid (1 → 12 kolommen) gebouwd op flexbox. De
 </section>
 
 > **Toegankelijkheidsnoot.** Visuele volgorde moet overeenkomen met DOM-volgorde. Vermijd
-> het herschikken van rijen met `flex-direction: row-reverse` of `order:` —
+> het herschikken van rijen met `flex-direction: row-reverse` of `order:` –
 > schermlezers en toetsenbordgebruikers volgen de broncode, niet de weergave.
 
 <h3 id="header">Header &amp; hamburgernavigatie</h3>

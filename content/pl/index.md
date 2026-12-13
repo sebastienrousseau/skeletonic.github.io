@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Lekki framework CSS do stron responsywnych"
-description: "Zacznij od arkusza CSS, który po kompresji gzip ma mniej niż 2,4 kB. Dodawaj przyciski, formularze i inne komponenty według potrzeb."
+description: "Zacznij od Skeletonic Starter, który po kompresji gzip ma mniej niż 1 kB. Dodawaj przyciski, formularze i inne komponenty według potrzeb."
 layout: index
 permalink: https://skeletonic.com/pl/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, framework css, dostepny css, wcag 2.2, lekki css, warstwy kaskadowe, system projektowy"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Responsywny CSS z lekką podstawą"
-lead: "Zacznij od arkusza CSS, który po kompresji gzip ma mniej niż 2,4 kB. Dodawaj przyciski, formularze i inne komponenty według potrzeb."
+lead: "Zacznij od Skeletonic Starter, który po kompresji gzip ma mniej niż 1 kB. Dodawaj przyciski, formularze i inne komponenty według potrzeb."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Pierwsze kroki</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

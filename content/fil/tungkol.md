@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fil/tungkol/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, tungkol, stylus, css framework, pilosopiya"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -97,13 +97,13 @@ Isinilang noong 2018 bilang isang personal na eksperimento sa **pagpapadala ng m
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Aksesibilidad" width="64" height="64" loading="lazy" decoding="async">
     <h3>Aksesibilidad</h3>
-    <p>Kasama na ang WCAG&nbsp;2.2: focus-visible ring, AA contrast, skip-link helper, keyboard-friendly na component, reduced-motion support — walang dagdag na stylesheet, walang <code>aria-*</code> boilerplate.</p>
+    <p>Kasama na ang WCAG&nbsp;2.2: focus-visible ring, AA contrast, skip-link helper, keyboard-friendly na component, reduced-motion support – walang dagdag na stylesheet, walang <code>aria-*</code> boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Mga bloke ng component" width="64" height="64" loading="lazy" decoding="async">
     <h3>Component library</h3>
-    <p>Modular na CSS component at Stylus mixin. Button, form, card, alert, badge, palette at animasyon — malinis, modular, handang i-drop in.</p>
+    <p>Modular na CSS component at Stylus mixin. Button, form, card, alert, badge, palette at animasyon – malinis, modular, handang i-drop in.</p>
   </article>
 
   <article class="feature-card">
@@ -132,7 +132,7 @@ Isang self-hosted na stylesheet ang sumasaklaw sa typography, button, form, card
 
 1. **Ang aksesibilidad ay ang sahig, hindi ang kisame.** Ang pagsunod sa WCAG 2.2 ay kasama na sa bawat component, hindi ibinubolt-on bilang isang "theme".
 2. **Mahalaga ang bawat byte.** Ang isang shipped na stylesheet ay hindi dapat sumira sa iyong page-weight budget. Ang 8&nbsp;KB gzipped na limitasyon ay ipinatutupad sa CI.
-3. **Ang cascade layer ay mas mabuti kaysa sa specificity war.** Mag-override ng kahit ano nang may kumpiyansa — walang `!important`, walang DOM-order na trick.
+3. **Ang cascade layer ay mas mabuti kaysa sa specificity war.** Mag-override ng kahit ano nang may kumpiyansa – walang `!important`, walang DOM-order na trick.
 4. **Maganda pa rin ang Stylus.** Maikli, expressive, at pinapanatili ang library sa ~3,000 nababasang linya.
 5. **Ang boring ay isang tampok.** Walang JS dependency. Walang build-time magic. Walang breaking rename. CSS class na ginagawa nang eksakto ang sinasabi nila.
 6. **Ma-theme sa ilang segundo.** Mga native CSS custom property para sa kulay, spacing, type at radii.
@@ -157,5 +157,5 @@ Ang Skeletonic ay idinisenyo, ginawa, at pinapanatili ni
 sa ilalim ng [MIT](https://opensource.org/licenses/MIT) at
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Mga isyu, ideya, at kontribusyon ay malugod na tinatanggap —
+Mga isyu, ideya, at kontribusyon ay malugod na tinatanggap –
 [tingnan ang gabay sa pag-aambag](/fil/mag-ambag/).

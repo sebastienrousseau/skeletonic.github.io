@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ja/paretto/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css パレット, material, tachyons, ウェブセーフ, デザイントークン"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -101,7 +101,7 @@ Skeletonic v2.0.0 には **3つのオプションカラーパレット** が付�
 
 <hr class="hr-text" data-content="ブランド">
 
-## ブランドカラー (v2.0.0 — AA コントラスト)
+## ブランドカラー (v2.0.0 – AA コントラスト)
 
 v2.0.0 では、プライマリとセカンダリのトークンが暗くなり、白いテキストに対して **WCAG 4.5:1** コントラストをそのまま満たすようになりました。
 
@@ -126,7 +126,7 @@ v2.0.0 では、プライマリとセカンダリのトークンが暗くなり�
 
 ## Tachyons パレットユーティリティクラス
 
-`skeletonic-tachyons.min.css` を読み込むと、単一目的のカラークラス一式が使えるようになります — 同じ配信アーティファクト、オプトインモジュールです。
+`skeletonic-tachyons.min.css` を読み込むと、単一目的のカラークラス一式が使えるようになります – 同じ配信アーティファクト、オプトインモジュールです。
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

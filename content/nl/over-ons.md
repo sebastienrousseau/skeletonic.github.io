@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/nl/over-ons/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, over ons, stylus, css framework, filosofie"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -96,13 +96,13 @@ Ontstaan in 2018 als een persoonlijk experiment in **minder CSS leveren** zonder
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Toegankelijkheid" width="64" height="64" loading="lazy" decoding="async">
     <h3>Toegankelijkheid</h3>
-    <p>WCAG&nbsp;2.2 ingebouwd: focus-visible-ringen, AA-contrast, skip-link-helpers, toetsenbordvriendelijke componenten, ondersteuning voor beperkte beweging — geen extra stylesheet, geen <code>aria-*</code>-boilerplate.</p>
+    <p>WCAG&nbsp;2.2 ingebouwd: focus-visible-ringen, AA-contrast, skip-link-helpers, toetsenbordvriendelijke componenten, ondersteuning voor beperkte beweging – geen extra stylesheet, geen <code>aria-*</code>-boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Componentblokken" width="64" height="64" loading="lazy" decoding="async">
     <h3>Componentenbibliotheek</h3>
-    <p>Modulaire CSS-componenten en Stylus-mixins. Knoppen, formulieren, kaarten, meldingen, badges, paletten en animaties — schoon, modulair, direct inzetbaar.</p>
+    <p>Modulaire CSS-componenten en Stylus-mixins. Knoppen, formulieren, kaarten, meldingen, badges, paletten en animaties – schoon, modulair, direct inzetbaar.</p>
   </article>
 
   <article class="feature-card">
@@ -131,7 +131,7 @@ Eén zelfgehost stylesheet dekt typografie, knoppen, formulieren, kaarten, tabel
 
 1. **Toegankelijkheid is de basis, niet de luxe.** WCAG-2.2-conformiteit is in elke component ingebouwd, nooit als een "thema" achteraf toegevoegd.
 2. **Elke byte telt.** Een enkel geleverd stylesheet mag het paginagewicht-budget niet overschrijden. Het 8&nbsp;KB-gzipped-plafond wordt afgedwongen in CI.
-3. **Cascade Layers verslaan specificiteitsoorlogen.** Overschrijf alles met vertrouwen — geen `!important`, geen DOM-volgorde-trucs.
+3. **Cascade Layers verslaan specificiteitsoorlogen.** Overschrijf alles met vertrouwen – geen `!important`, geen DOM-volgorde-trucs.
 4. **Stylus is nog steeds een goede keuze.** Beknopt, expressief en houdt de bibliotheek op ~3.000 leesbare regels.
 5. **Saai is een feature.** Geen JS-afhankelijkheden. Geen build-time-magie. Geen brekende hernoemingen. CSS-klassen die precies doen wat ze zeggen.
 6. **Binnen seconden aanpasbaar.** Native CSS custom properties voor kleuren, afstanden, typografie en radii.
@@ -156,5 +156,5 @@ Skeletonic wordt ontworpen, gebouwd en onderhouden door
 onder [MIT](https://opensource.org/licenses/MIT) en
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Issues, ideeën en bijdragen zijn welkom —
+Issues, ideeën en bijdragen zijn welkom –
 [bekijk de bijdragegids](/nl/bijdragen/).

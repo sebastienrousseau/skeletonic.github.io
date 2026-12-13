@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Sidan du forsoke oppna har inte cachelagrats annu, och din webblasare
 kan inte na natverket just nu.
 
-Du kan fortfarande blagddra bland allt du redan har besokt — de sidorna
+Du kan fortfarande blagddra bland allt du redan har besokt – de sidorna
 halls i din lokala **service worker-cache**.
 
 <p class="text-center margin-top-3">

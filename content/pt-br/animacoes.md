@@ -1,12 +1,12 @@
 ---
 title: "Animacoes"
-description: "Modulo de animacoes opcional incluido no Skeletonic v2.0.0 — bounce, pulse, fade, zoom, shake e outros, todos protegidos por prefers-reduced-motion."
+description: "Modulo de animacoes opcional incluido no Skeletonic v2.0.0 – bounce, pulse, fade, zoom, shake e outros, todos protegidos por prefers-reduced-motion."
 layout: page
 permalink: https://skeletonic.com/pt-br/animacoes/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "animacoes css, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 name: "Skeletonic"
@@ -67,14 +67,14 @@ gzipped.
 Cada classe de animacao esta envolvida em um bloco
 **`@media (prefers-reduced-motion: no-preference)`** na v2.0.0, o que
 significa que um usuario que definiu "reduzir movimento" no nivel do SO
-nao vera nenhuma animacao — o layout continua funcionando, o movimento e
+nao vera nenhuma animacao – o layout continua funcionando, o movimento e
 apenas suprimido.
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -82,7 +82,7 @@ apenas suprimido.
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

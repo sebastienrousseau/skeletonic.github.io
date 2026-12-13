@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/th/tags/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, แท็ก, ดัชนี, อนุกรมวิธาน"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"

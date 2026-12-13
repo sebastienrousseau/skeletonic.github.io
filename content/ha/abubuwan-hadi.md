@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ha/abubuwan-hadi/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "abubuwan hadi na skeletonic, maballin, katunan, sifofi, faɗakarwa, alamomi, kanun shafi, navbar, css only hamburger"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,11 +63,11 @@ Ana nuna kowane misali da ke ƙasa **da stylesheet ɗin da ake nunawa**. Babu pr
 <nav aria-label="A wannan shafi">
 <p><strong>A wannan shafi</strong></p>
 <ul>
-<li><strong>Shigarwa</strong> — <a href="#buttons">Maballin</a> · <a href="#badges">Alamomi</a></li>
-<li><strong>Amsa</strong> — <a href="#alerts">Faɗakarwa</a></li>
-<li><strong>Saman</strong> — <a href="#cards">Katunan</a></li>
-<li><strong>Sifofi</strong> — <a href="#form-fields">Filayen sifofi</a></li>
-<li><strong>Tsari</strong> — <a href="#grid">Grid</a> · <a href="#header">Kanun shafi &amp; hamburger nav</a></li>
+<li><strong>Shigarwa</strong> – <a href="#buttons">Maballin</a> · <a href="#badges">Alamomi</a></li>
+<li><strong>Amsa</strong> – <a href="#alerts">Faɗakarwa</a></li>
+<li><strong>Saman</strong> – <a href="#cards">Katunan</a></li>
+<li><strong>Sifofi</strong> – <a href="#form-fields">Filayen sifofi</a></li>
+<li><strong>Tsari</strong> – <a href="#grid">Grid</a> · <a href="#header">Kanun shafi &amp; hamburger nav</a></li>
 </ul>
 </nav>
 
@@ -137,7 +137,7 @@ Lakabi mai taƙaitawa don matsayi, ƙidaya, ko rukunin. Girman rubutu an gyara s
 
 <h2 id="feedback">Amsa</h2>
 
-Saman da ke gaya wa mai ziyara cewa wani abu ya faru — ko kuma yana shirin faruwa.
+Saman da ke gaya wa mai ziyara cewa wani abu ya faru – ko kuma yana shirin faruwa.
 
 <h3 id="alerts">Faɗakarwa</h3>
 
@@ -242,7 +242,7 @@ Shigarwa, lakabai, da rabe-rabe don tattara bayanan mai amfani.
 
 <h3 id="form-fields">Filayen sifofi</h3>
 
-Lakabai, shigarwa na rubutu, textareas, fieldsets da legends — duk an daidaita girman su da sauran tsarin ƙira.
+Lakabai, shigarwa na rubutu, textareas, fieldsets da legends – duk an daidaita girman su da sauran tsarin ƙira.
 
 ```html
 <form>
@@ -280,7 +280,7 @@ Lakabai, shigarwa na rubutu, textareas, fieldsets da legends — duk an daidaita
 
 <h2 id="layout">Tsari</h2>
 
-Ginshiƙan tsari — grid, container, header — da ke ƙirƙira dukan shafin.
+Ginshiƙan tsari – grid, container, header – da ke ƙirƙira dukan shafin.
 
 <h3 id="grid">Grid</h3>
 
@@ -311,7 +311,7 @@ Grid ɗin `flex-N` mai amsa (1 → 12 ginshiƙi) da aka gina a kan flexbox. `.ro
 </div>
 </section>
 
-> **Bayanan samun dama.** Tsarin gani ya kamata ya daidaita da tsarin DOM. Guji sake tsara layuka da `flex-direction: row-reverse` ko `order:` — screen readers da masu amfani da maɓalli suna bin tushen, ba fenti ba.
+> **Bayanan samun dama.** Tsarin gani ya kamata ya daidaita da tsarin DOM. Guji sake tsara layuka da `flex-direction: row-reverse` ko `order:` – screen readers da masu amfani da maɓalli suna bin tushen, ba fenti ba.
 
 <h3 id="header">Kanun shafi &amp; hamburger nav</h3>
 

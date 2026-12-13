@@ -5,7 +5,7 @@ layout: page
 language: vi
 permalink: https://skeletonic.com/vi/nhat-ky-thay-doi/
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "nhat ky thay doi skeletonic, ghi chu phat hanh, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (hien tai)
+## v2.0.0 – 2026-04 (hien tai)
 
 Dot ra soat "san sang phat hanh": tro nang, chuoi cung ung, ve sinh kho.
 
@@ -73,7 +73,7 @@ Dot ra soat "san sang phat hanh": tro nang, chuoi cung ung, ve sinh kho.
 - Them tro giup scroll-margin **focus-not-obscured** cho header dinh.
 
 ### Build &amp; chuoi cung ung
-- **Cascade layers** — moi khoi hien nam trong
+- **Cascade layers** – moi khoi hien nam trong
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** duoc tao nhu mot phan cua tarball npm.
 - **Ngan sach `size-limit`** duoc thuc thi trong CI: gioi han 8 KB gzip
@@ -91,11 +91,11 @@ Dot ra soat "san sang phat hanh": tro nang, chuoi cung ung, ve sinh kho.
 - `.github/workflows/npm-publish.yml` moi chay theo tag.
 
 ### Sua loi (P0)
-- **Hoi quy bo chon cha `row $:after`** — thay the ky tu `$` lac boi
+- **Hoi quy bo chon cha `row $:after`** – thay the ky tu `$` lac boi
   `&` trong `src/stylus/components/_grid.styl`.
 - **`.alternate`** nham ap dung `animation-direction: reverse`
   thay vi `alternate`.
-- **Dat ten `.alert-*`** — `.alert.success` → `.alert.alert-success`
+- **Dat ten `.alert-*`** – `.alert.success` → `.alert.alert-success`
   de tranh xung dot voi cac lop trang thai.
 
 [Ghi chu phat hanh v2.0.0 day du tren GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ Dot ra soat "san sang phat hanh": tro nang, chuoi cung ung, ve sinh kho.
 
 ## Cac ban phat hanh truoc
 
-- **v1.1.6** — don dep noi bo, cap nhat phu thuoc.
-- **v1.1.5** — them bang mau Material.
-- **v1.1.0** — bang mau Tachyons + tai cau truc luoi.
-- **v1.0.5** — ban phat hanh "ke thua" cuoi cung truoc dot quet WCAG 2.2.
-- **v1.0.0** — ban phat hanh cong khai dau tien (2018).
+- **v1.1.6** – don dep noi bo, cap nhat phu thuoc.
+- **v1.1.5** – them bang mau Material.
+- **v1.1.0** – bang mau Tachyons + tai cau truc luoi.
+- **v1.0.5** – ban phat hanh "ke thua" cuoi cung truoc dot quet WCAG 2.2.
+- **v1.0.0** – ban phat hanh cong khai dau tien (2018).
 
 De xem lich su commit-by-commit, truy cap
 [trang GitHub Releases ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

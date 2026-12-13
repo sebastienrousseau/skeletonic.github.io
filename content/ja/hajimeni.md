@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ja/hajimeni/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic インストール, stylus セットアップ, css cdn, はじめに"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -123,7 +123,7 @@ pnpm install
 pnpm run build
 ```
 
-> **ヒント:** コミットに署名してください — プロジェクトは CI で署名済みコミットを必須としています。`git commit -S -m "..."` を使うか、グローバル git 設定で `commit.gpgsign = true` を設定してください。
+> **ヒント:** コミットに署名してください – プロジェクトは CI で署名済みコミットを必須としています。`git commit -S -m "..."` を使うか、グローバル git 設定で `commit.gpgsign = true` を設定してください。
 
 ## 2. コンパイル済み CSS を使用する
 
@@ -137,7 +137,7 @@ pnpm run build
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons ユーティリティパレット | 7.3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | ウェブセーフパレット | 約4 KB |
 
-各モジュールは独立しています — 必要最小限の組み合わせを選んでください。
+各モジュールは独立しています – 必要最小限の組み合わせを選んでください。
 
 ## 3. Stylus から使用する
 
@@ -169,7 +169,7 @@ Skeletonic はデザイントークンを **CSS カスタムプロパティ** �
 }
 ```
 
-これだけです — プライマリカラーを使用するすべてのコンポーネントが追従します。
+これだけです – プライマリカラーを使用するすべてのコンポーネントが追従します。
 
 ## 5. インストールの確認
 
@@ -230,12 +230,12 @@ Skeletonic はデザイントークンを **CSS カスタムプロパティ** �
         └── skeletonic.styl  ← すべてを読み込む単一インポート
 ```
 
-各モジュールは独立しています — 必要なバンドルだけを取り込んで、CSS ペイロードを可能な限り小さく保ちましょう。
+各モジュールは独立しています – 必要なバンドルだけを取り込んで、CSS ペイロードを可能な限り小さく保ちましょう。
 
 ## よくある質問
 
 **Skeletonic はどのようにインストールしますか？**
-`pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます — ビルドステップは不要です。
+`pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます – ビルドステップは不要です。
 
 **JavaScript は必要ですか？**
 いいえ。コアスタイルシートは純粋な CSS であり、ランタイムコストはゼロです。コンポーネントは JavaScript なしで動作します。
@@ -247,7 +247,7 @@ Skeletonic はデザイントークンを **CSS カスタムプロパティ** �
 ミニファイ済みで38.8&nbsp;KB、**gzip圧縮で約7.7&nbsp;KB**、brotli で約6.7&nbsp;KB（フルコアスタイルシート）。8&nbsp;KB の上限は CI で強制されています。
 
 **どのライセンスを使用していますか？**
-MIT と Apache 2.0 のデュアルライセンスです — プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。
+MIT と Apache 2.0 のデュアルライセンスです – プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。
 
 <script type="application/ld+json">
 {
@@ -259,7 +259,7 @@ MIT と Apache 2.0 のデュアルライセンスです — プロジェクト�
       "name": "Skeletonic はどのようにインストールしますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます — ビルドステップは不要です。"
+        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます – ビルドステップは不要です。"
       }
     },
     {
@@ -291,7 +291,7 @@ MIT と Apache 2.0 のデュアルライセンスです — プロジェクト�
       "name": "Skeletonic はどのライセンスを使用していますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "MIT と Apache 2.0 のデュアルライセンスです — プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。"
+        "text": "MIT と Apache 2.0 のデュアルライセンスです – プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。"
       }
     }
   ]

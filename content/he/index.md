@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | ספריית CSS קלה לאתרים רספונסיביים"
-description: "מתחילים עם גיליון סגנונות בגודל של פחות מ־2.4 ק״ב בדחיסת gzip. אפשר להוסיף כפתורים, טפסים ורכיבים נוספים לפי הצורך."
+description: "מתחילים עם Skeletonic Starter, גיליון סגנונות בגודל של פחות מ־1 ק״ב בדחיסת gzip. אפשר להוסיף כפתורים, טפסים ורכיבים נוספים לפי הצורך."
 layout: index
 permalink: https://skeletonic.com/he/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, css נגיש, wcag 2.2, css קל משקל, שכבות קסקייד, מערכת עיצוב"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -52,7 +52,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
 headline: "CSS רספונסיבי עם ליבה קלה"
-lead: "מתחילים עם גיליון סגנונות בגודל של פחות מ־2.4 ק״ב בדחיסת gzip. אפשר להוסיף כפתורים, טפסים ורכיבים נוספים לפי הצורך."
+lead: "מתחילים עם Skeletonic Starter, גיליון סגנונות בגודל של פחות מ־1 ק״ב בדחיסת gzip. אפשר להוסיף כפתורים, טפסים ורכיבים נוספים לפי הצורך."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -70,7 +70,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">התחלה</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

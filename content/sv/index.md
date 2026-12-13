@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Lätt CSS-ramverk för responsiva webbplatser"
-description: "Börja med en kärna på under 2,4 kB efter gzip-komprimering. Lägg till knappar, formulär och andra komponenter när du behöver dem."
+description: "Börja med Skeletonic Starter, som är under 1 kB efter gzip-komprimering. Lägg till knappar, formulär och andra komponenter när du behöver dem."
 layout: index
 permalink: https://skeletonic.com/sv/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css ramverk, tillganglig css, wcag 2.2, lattiktat css, cascade layers, designsystem"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Responsiv CSS med en lätt kärna"
-lead: "Börja med en kärna på under 2,4 kB efter gzip-komprimering. Lägg till knappar, formulär och andra komponenter när du behöver dem."
+lead: "Börja med Skeletonic Starter, som är under 1 kB efter gzip-komprimering. Lägg till knappar, formulär och andra komponenter när du behöver dem."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Kom igang</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

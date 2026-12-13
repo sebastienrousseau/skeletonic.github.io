@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/th/kiao-kap/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, เกี่ยวกับ, stylus, css framework, ปรัชญา"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -99,13 +99,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="การเข้าถึง" width="64" height="64" loading="lazy" decoding="async">
     <h3>การเข้าถึง</h3>
-    <p>รองรับ WCAG&nbsp;2.2 ตั้งแต่แรก: วงแหวน focus-visible คอนทราสต์ระดับ AA ตัวช่วยลิงก์ข้าม ส่วนประกอบที่ใช้คีย์บอร์ดได้ รองรับลดการเคลื่อนไหว — ไม่ต้องเพิ่มสไตล์ชีตหรือเขียน <code>aria-*</code> เพิ่ม</p>
+    <p>รองรับ WCAG&nbsp;2.2 ตั้งแต่แรก: วงแหวน focus-visible คอนทราสต์ระดับ AA ตัวช่วยลิงก์ข้าม ส่วนประกอบที่ใช้คีย์บอร์ดได้ รองรับลดการเคลื่อนไหว – ไม่ต้องเพิ่มสไตล์ชีตหรือเขียน <code>aria-*</code> เพิ่ม</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="บล็อกส่วนประกอบ" width="64" height="64" loading="lazy" decoding="async">
     <h3>ไลบรารีส่วนประกอบ</h3>
-    <p>ส่วนประกอบ CSS แบบโมดูลและ Stylus mixins ปุ่ม ฟอร์ม การ์ด แจ้งเตือน ป้ายกำกับ ชุดสี และแอนิเมชัน — สะอาด เป็นโมดูล พร้อมใช้งาน</p>
+    <p>ส่วนประกอบ CSS แบบโมดูลและ Stylus mixins ปุ่ม ฟอร์ม การ์ด แจ้งเตือน ป้ายกำกับ ชุดสี และแอนิเมชัน – สะอาด เป็นโมดูล พร้อมใช้งาน</p>
   </article>
 
   <article class="feature-card">
@@ -139,7 +139,7 @@ build step ไม่มี peer dependencies กับ Bootstrap, Tailwind ห�
 2. **ทุกไบต์มีความสำคัญ** สไตล์ชีตที่ส่งออกเพียงไฟล์เดียวไม่ควรเกิน
    งบประมาณขนาดหน้าเว็บ เพดาน 8&nbsp;KB gzipped ถูกบังคับใน CI
 3. **Cascade layers ชนะสงคราม specificity** แก้ไขอะไรก็ได้อย่างมั่นใจ
-   — ไม่ต้อง `!important` ไม่ต้องเทคนิคลำดับ DOM
+   – ไม่ต้อง `!important` ไม่ต้องเทคนิคลำดับ DOM
 4. **Stylus ยังคงดี** กระชับ แสดงออกได้ดี และทำให้ไลบรารี
    อยู่ในขนาด ~3,000 บรรทัดที่อ่านง่าย
 5. **ความน่าเบื่อคือฟีเจอร์** ไม่มี JS dependencies ไม่มี build-time
@@ -170,5 +170,5 @@ Skeletonic ออกแบบ สร้าง และดูแลโดย
 ภายใต้ [MIT](https://opensource.org/licenses/MIT) และ
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0)
 
-ยินดีรับปัญหา แนวคิด และการมีส่วนร่วม —
+ยินดีรับปัญหา แนวคิด และการมีส่วนร่วม –
 [ดูคู่มือการมีส่วนร่วม](/th/mi-suan-ruam/)

@@ -5,7 +5,7 @@ language: yo
 layout: page
 permalink: https://skeletonic.com/yo/iwe-iyipada/
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "iwe iyipada skeletonic, awọn akiyesi itusilẹ, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (lọwọlọwọ)
+## v2.0.0 – 2026-04 (lọwọlọwọ)
 
 Ipari "imurasilẹ-itusilẹ": a11y, ẹwọn ipese, itọju ibi-ipamọ.
 
@@ -74,7 +74,7 @@ Ipari "imurasilẹ-itusilẹ": a11y, ẹwọn ipese, itọju ibi-ipamọ.
   awọn akọle didimu.
 
 ### Ikọ &amp; ẹwọn ipese
-- **Awọn ipele cascade** — gbogbo bulọọki ngbe ni bayi ninu
+- **Awọn ipele cascade** – gbogbo bulọọki ngbe ni bayi ninu
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** ti a ṣẹda gẹgẹ bi apakan ti tarball npm.
 - **Awọn isuna `size-limit`** ti a fi ipa mu ninu CI: opin 8 KB
@@ -93,11 +93,11 @@ Ipari "imurasilẹ-itusilẹ": a11y, ẹwọn ipese, itọju ibi-ipamọ.
 - `.github/workflows/npm-publish.yml` tuntun ni ami-akọle wakọ.
 
 ### Awọn atunṣe aṣiṣe (P0)
-- **Ipadabọ oluyẹwo obi `row $:after`** — a fi `&` rọpo `$` aṣiṣe
+- **Ipadabọ oluyẹwo obi `row $:after`** – a fi `&` rọpo `$` aṣiṣe
   ninu `src/stylus/components/_grid.styl`.
 - **`.alternate`** fi `animation-direction: reverse` ranṣẹ lairotẹlẹ
   dipo `alternate`.
-- **Orukọ `.alert-*`** — `.alert.success` → `.alert.alert-success`
+- **Orukọ `.alert-*`** – `.alert.success` → `.alert.alert-success`
   lati yẹra fun ikọlu pẹlu awọn kilasi ipo.
 
 [Gbogbo awọn akiyesi itusilẹ v2.0.0 lori GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -106,11 +106,11 @@ Ipari "imurasilẹ-itusilẹ": a11y, ẹwọn ipese, itọju ibi-ipamọ.
 
 ## Awọn itusilẹ atijọ
 
-- **v1.1.6** — imọtoto inu, awọn igbega igbarale.
-- **v1.1.5** — a fi palẹti Material kun.
-- **v1.1.0** — palẹti Tachyons + atunṣe grid.
-- **v1.0.5** — itusilẹ "atijọ" ti o kẹhin ṣaaju ayẹwo WCAG 2.2.
-- **v1.0.0** — itusilẹ gbogbo eniyan akọkọ (2018).
+- **v1.1.6** – imọtoto inu, awọn igbega igbarale.
+- **v1.1.5** – a fi palẹti Material kun.
+- **v1.1.0** – palẹti Tachyons + atunṣe grid.
+- **v1.0.5** – itusilẹ "atijọ" ti o kẹhin ṣaaju ayẹwo WCAG 2.2.
+- **v1.0.0** – itusilẹ gbogbo eniyan akọkọ (2018).
 
 Fun itan adehun-nipasẹ-adehun wo
 [Oju-iwe Awọn Itusilẹ GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fr/composants/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "composants skeletonic, boutons, cartes, formulaires, alertes, badges, en-tête, navbar, hamburger css"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,16 +61,16 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Chaque exemple ci-dessous est **rendu avec la feuille de style
 elle-même**. Aucun préprocesseur. Aucun JavaScript. Aucune dépendance
 supplémentaire. Copiez n'importe quel extrait dans un fichier HTML
-vierge — il fonctionne.
+vierge – il fonctionne.
 
 <nav aria-label="Sur cette page">
 <p><strong>Sur cette page</strong></p>
 <ul>
-<li><strong>Entrées</strong> — <a href="#buttons">Boutons</a> · <a href="#badges">Badges</a></li>
-<li><strong>Retour d'information</strong> — <a href="#alerts">Alertes</a></li>
-<li><strong>Surface</strong> — <a href="#cards">Cartes</a></li>
-<li><strong>Formulaires</strong> — <a href="#form-fields">Champs de formulaire</a></li>
-<li><strong>Mise en page</strong> — <a href="#grid">Grille</a> · <a href="#header">En-tête et navigation hamburger</a></li>
+<li><strong>Entrées</strong> – <a href="#buttons">Boutons</a> · <a href="#badges">Badges</a></li>
+<li><strong>Retour d'information</strong> – <a href="#alerts">Alertes</a></li>
+<li><strong>Surface</strong> – <a href="#cards">Cartes</a></li>
+<li><strong>Formulaires</strong> – <a href="#form-fields">Champs de formulaire</a></li>
+<li><strong>Mise en page</strong> – <a href="#grid">Grille</a> · <a href="#header">En-tête et navigation hamburger</a></li>
 </ul>
 </nav>
 
@@ -151,7 +151,7 @@ environnant.
 
 <h2 id="feedback">Retour d'information</h2>
 
-Surfaces qui informent le visiteur qu'une action s'est produite — ou est
+Surfaces qui informent le visiteur qu'une action s'est produite – ou est
 sur le point de se produire.
 
 <h3 id="alerts">Alertes</h3>
@@ -271,7 +271,7 @@ utilisateur.
 
 <h3 id="form-fields">Champs de formulaire</h3>
 
-Libellés, champs texte, zones de texte, fieldsets et légendes — tous
+Libellés, champs texte, zones de texte, fieldsets et légendes – tous
 dimensionnés de manière cohérente avec le reste du design system.
 
 ```html
@@ -313,7 +313,7 @@ dimensionnés de manière cohérente avec le reste du design system.
 
 <h2 id="layout">Mise en page</h2>
 
-Primitives structurelles — grille, conteneur, en-tête — qui encadrent
+Primitives structurelles – grille, conteneur, en-tête – qui encadrent
 la page entière.
 
 <h3 id="grid">Grille</h3>
@@ -349,14 +349,14 @@ retours à la ligne.
 
 > **Note d'accessibilité.** L'ordre visuel doit correspondre à l'ordre
 > du DOM. Évitez de réordonner les lignes avec
-> `flex-direction: row-reverse` ou `order:` — les lecteurs d'écran et
+> `flex-direction: row-reverse` ou `order:` – les lecteurs d'écran et
 > les utilisateurs au clavier suivent la source, pas l'affichage.
 
 <h3 id="header">En-tête et navigation hamburger</h3>
 
 Un en-tête complet, entièrement en CSS, avec un toggle hamburger
 responsive. **Zéro JavaScript.** Copiez l'extrait ci-dessous dans une
-page HTML vierge qui charge déjà `skeletonic.min.css` — le menu se
+page HTML vierge qui charge déjà `skeletonic.min.css` – le menu se
 réduit, s'ouvre et gère le focus correctement tout seul.
 
 ```html

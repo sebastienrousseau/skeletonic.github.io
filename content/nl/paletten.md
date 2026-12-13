@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/nl/paletten/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palet, material, tachyons, websafe, ontwerptokens"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -105,7 +105,7 @@ als `--cl-grey-100` … `--cl-grey-1000`.
 
 <hr class="hr-text" data-content="Merk">
 
-## Merkkleuren (v2.0.0 — AA-contrast)
+## Merkkleuren (v2.0.0 – AA-contrast)
 
 In v2.0.0 zijn de primaire en secundaire tokens donkerder gemaakt om
 **WCAG 4.5:1** contrast tegen witte tekst standaard te halen.
@@ -123,7 +123,7 @@ In v2.0.0 zijn de primaire en secundaire tokens donkerder gemaakt om
 </div>
 
 > **Let op.** `--cl-tertiary` (#757c8a) behaalt een contrastverhouding
-> van 4.71:1 ten opzichte van wit — AA-conform voor **grote tekst**
+> van 4.71:1 ten opzichte van wit – AA-conform voor **grote tekst**
 > (≥ 18 px vet / ≥ 24 px normaal) maar niet voor lopende tekst.
 > Combineer het met donkerdere achtergronden of gebruik het alleen voor
 > niet-essentiële decoratieve elementen.
@@ -133,7 +133,7 @@ In v2.0.0 zijn de primaire en secundaire tokens donkerder gemaakt om
 ## Tachyons-palet utilityklassen
 
 Wanneer je `skeletonic-tachyons.min.css` laadt, krijg je een volledige set
-eendoels kleurklassen — hetzelfde geleverde artefact, opt-in-module.
+eendoels kleurklassen – hetzelfde geleverde artefact, opt-in-module.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

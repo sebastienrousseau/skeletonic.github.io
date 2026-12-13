@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/cs/o-projektu/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, o projektu, stylus, css framework, filosofie"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -100,13 +100,13 @@ cile nezmeneny.
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Pristupnost" width="64" height="64" loading="lazy" decoding="async">
     <h3>Pristupnost</h3>
-    <p>WCAG&nbsp;2.2 integrovano: focus-visible ohraniceni, AA kontrast, skip-link pomocnici, ovladani klavesnici, podpora omezeneho pohybu — zadny extra stylesheet, zadny <code>aria-*</code> boilerplate.</p>
+    <p>WCAG&nbsp;2.2 integrovano: focus-visible ohraniceni, AA kontrast, skip-link pomocnici, ovladani klavesnici, podpora omezeneho pohybu – zadny extra stylesheet, zadny <code>aria-*</code> boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Bloky komponent" width="64" height="64" loading="lazy" decoding="async">
     <h3>Knihovna komponent</h3>
-    <p>Modularni CSS komponenty a Stylus mixiny. Tlacitka, formulare, karty, upozorneni, stitky, palety a animace — ciste, modularni, pripravene k pouziti.</p>
+    <p>Modularni CSS komponenty a Stylus mixiny. Tlacitka, formulare, karty, upozorneni, stitky, palety a animace – ciste, modularni, pripravene k pouziti.</p>
   </article>
 
   <article class="feature-card">
@@ -140,7 +140,7 @@ Zadny build krok. Zadne zavislosti na Bootstrap, Tailwind nebo Bulma.
 2. **Na bajtech zalezi.** Jeden dodavany stylesheet by nemel vybuchnout
    vas rozpocet na velikost stranky. Strop 8&nbsp;KB gzipped je vynucovan v CI.
 3. **Kaskadove vrstvy porazily valky o specificitu.** Cokoli prepiste
-   s jistotou — zadne `!important`, zadne triky s poradim v DOM.
+   s jistotou – zadne `!important`, zadne triky s poradim v DOM.
 4. **Stylus je stale skvely.** Strucny, expresivni a umoznuje knihovne
    zustat v ~3 000 citelnych radcich.
 5. **Nuda je vlastnost.** Zadne JS zavislosti. Zadna build magie.
@@ -171,5 +171,5 @@ Skeletonic je navrzen, vytvoren a spravovan
 pod [MIT](https://opensource.org/licenses/MIT) a
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Problemy, napady a prispevky jsou vitany —
+Problemy, napady a prispevky jsou vitany –
 [prectete si pruvodce pro prispevky](/cs/prispet/).

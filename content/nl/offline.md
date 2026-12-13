@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/nl/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 De pagina die je probeerde te openen is nog niet gecached, en je browser
 kan momenteel het netwerk niet bereiken.
 
-Je kunt nog steeds alles bekijken wat je al eerder hebt bezocht — die
+Je kunt nog steeds alles bekijken wat je al eerder hebt bezocht – die
 pagina's worden bewaard in je lokale **service worker-cache**.
 
 <p class="text-center margin-top-3">

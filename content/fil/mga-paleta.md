@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fil/mga-paleta/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palette, material, tachyons, websafe, design token"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -102,7 +102,7 @@ Ang core stylesheet ay nagpapadala ng isang accessible na 11-step na grey scale 
 
 <hr class="hr-text" data-content="Brand">
 
-## Mga kulay ng brand (v2.0.0 — AA contrast)
+## Mga kulay ng brand (v2.0.0 – AA contrast)
 
 Sa v2.0.0 ang mga primary at secondary na token ay pinaitim upang matugunan ang
 **WCAG 4.5:1** na contrast laban sa puting text agad mula sa kahon.
@@ -120,7 +120,7 @@ Sa v2.0.0 ang mga primary at secondary na token ay pinaitim upang matugunan ang
 </div>
 
 > **Paalala.** `--cl-tertiary` (#757c8a) ay nakakamit ng 4.71:1 na
-> contrast ratio laban sa puti — AA-conformant para sa **malaking teksto**
+> contrast ratio laban sa puti – AA-conformant para sa **malaking teksto**
 > (≥ 18 px bold / ≥ 24 px regular) ngunit hindi para sa body text.
 > Ipares ito sa mas madilim na background o gamitin lamang para sa mga
 > hindi esensyal na dekorasyong elemento.
@@ -130,7 +130,7 @@ Sa v2.0.0 ang mga primary at secondary na token ay pinaitim upang matugunan ang
 ## Mga Tachyons palette utility class
 
 Kapag nilo-load mo ang `skeletonic-tachyons.min.css` nakakakuha ka ng buong set ng
-single-purpose na colour class — parehong shipped na artefact, opt-in na module.
+single-purpose na colour class – parehong shipped na artefact, opt-in na module.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

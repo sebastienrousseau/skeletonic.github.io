@@ -1,12 +1,12 @@
 ---
-title: "无障碍 — v2.0.0 中的 WCAG 2.2"
-description: "v2.0.0 开箱即用的 WCAG 2.2 合规能力——焦点环、对比度、跳转链接、动效控制和深色模式。"
+title: "无障碍 – v2.0.0 中的 WCAG 2.2"
+description: "v2.0.0 开箱即用的 WCAG 2.2 合规能力––焦点环、对比度、跳转链接、动效控制和深色模式。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/wu-zhang-ai/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, 无障碍, focus visible, 跳转链接, prefers reduced motion, 对比度"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,14 +66,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | v2.0.0 的实现 | 验证方式 |
 |---|---|---|
-| **1.4.3 对比度（最低要求）— AA** | `--cl-primary` 和 `--cl-secondary` 加深至白色背景上 ≥ 4.5:1 | 开发者工具 → 对比度检查器 |
-| **1.4.11 非文本对比度 — AA** | 表单边框、按钮、徽章均 ≥ 3:1 | 同上 |
-| **2.4.7 焦点可见 — AA** | 每个可聚焦元素均有 `:focus-visible` 焦点环（深色背景上为黄色，浅色背景上为蓝色） | 使用 `Tab` 键遍历任意页面 |
-| **2.4.11 焦点不被遮挡 — AA（2.2 新增）** | 固定页头高度缩减 + 焦点 scroll-margin | 使用 `Tab` 键越过固定页头 |
-| **2.5.8 目标尺寸 — AA（2.2 新增）** | 按钮/链接：≥ 24×24 CSS px 点击区域 | 开发者工具盒模型 |
-| **1.4.12 文本间距 — AA** | 所有元素均遵循用户的 line-height / letter-spacing 覆盖 | 在开发者工具中覆盖 |
-| **2.3.3 交互动画 — AAA** | 所有动画类均包裹在 `@media (prefers-reduced-motion: no-preference)` 中 | 操作系统级减弱动效 |
-| **1.4.10 重排 — AA** | 在 320 px 宽度下布局正常，无水平滚动 | 开发者工具窄视口 |
+| **1.4.3 对比度（最低要求）– AA** | `--cl-primary` 和 `--cl-secondary` 加深至白色背景上 ≥ 4.5:1 | 开发者工具 → 对比度检查器 |
+| **1.4.11 非文本对比度 – AA** | 表单边框、按钮、徽章均 ≥ 3:1 | 同上 |
+| **2.4.7 焦点可见 – AA** | 每个可聚焦元素均有 `:focus-visible` 焦点环（深色背景上为黄色，浅色背景上为蓝色） | 使用 `Tab` 键遍历任意页面 |
+| **2.4.11 焦点不被遮挡 – AA（2.2 新增）** | 固定页头高度缩减 + 焦点 scroll-margin | 使用 `Tab` 键越过固定页头 |
+| **2.5.8 目标尺寸 – AA（2.2 新增）** | 按钮/链接：≥ 24×24 CSS px 点击区域 | 开发者工具盒模型 |
+| **1.4.12 文本间距 – AA** | 所有元素均遵循用户的 line-height / letter-spacing 覆盖 | 在开发者工具中覆盖 |
+| **2.3.3 交互动画 – AAA** | 所有动画类均包裹在 `@media (prefers-reduced-motion: no-preference)` 中 | 操作系统级减弱动效 |
+| **1.4.10 重排 – AA** | 在 320 px 宽度下布局正常，无水平滚动 | 开发者工具窄视口 |
 | **深色模式** | `prefers-color-scheme: dark` 自动切换令牌 | 操作系统深色模式切换 |
 
 <hr class="hr-text" data-content="混入">
@@ -110,7 +110,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <a href="#main-content" class="skip-link">跳转到主要内容</a>
 ```
 
-该类**不在**核心样式表中（因此不影响页面体积）；它是一个 4 行代码片段，你可以自行编写或使用内置的 `skip-link()` 混入。本站已使用该功能——聚焦页面并按 Tab 键即可在左上角看到它出现。
+该类**不在**核心样式表中（因此不影响页面体积）；它是一个 4 行代码片段，你可以自行编写或使用内置的 `skip-link()` 混入。本站已使用该功能––聚焦页面并按 Tab 键即可在左上角看到它出现。
 
 <hr class="hr-text" data-content="验证">
 

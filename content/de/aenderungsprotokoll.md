@@ -5,7 +5,7 @@ layout: page
 language: de
 permalink: https://skeletonic.com/de/aenderungsprotokoll/
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic aenderungsprotokoll, release notes, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (aktuell)
+## v2.0.0 – 2026-04 (aktuell)
 
 Der Release-Readiness-Durchlauf: Barrierefreiheit, Lieferkette, Repository-Hygiene.
 
@@ -73,7 +73,7 @@ Der Release-Readiness-Durchlauf: Barrierefreiheit, Lieferkette, Repository-Hygie
 - **focus-not-obscured**-scroll-margin-Helfer fuer Sticky-Header hinzugefuegt.
 
 ### Build und Lieferkette
-- **Cascade Layers** — jeder Block lebt nun in
+- **Cascade Layers** – jeder Block lebt nun in
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** als Teil des npm-Tarballs generiert.
 - **`size-limit`-Budgets** in CI erzwungen: 8-KB-gzipped-Obergrenze fuer das
@@ -91,11 +91,11 @@ Der Release-Readiness-Durchlauf: Barrierefreiheit, Lieferkette, Repository-Hygie
 - Neuer `.github/workflows/npm-publish.yml` ist Tag-gesteuert.
 
 ### Fehlerbehebungen (P0)
-- **`row $:after` Parent-Selector-Regression** — versehentliches `$` durch
+- **`row $:after` Parent-Selector-Regression** – versehentliches `$` durch
   `&` in `src/stylus/components/_grid.styl` ersetzt.
 - **`.alternate`** wendete faelschlicherweise `animation-direction: reverse`
   statt `alternate` an.
-- **`.alert-*`-Namensraeume** — `.alert.success` zu `.alert.alert-success`
+- **`.alert-*`-Namensraeume** – `.alert.success` zu `.alert.alert-success`
   geaendert, um Kollisionen mit Statusklassen zu vermeiden.
 
 [Vollstaendige v2.0.0-Release-Notes auf GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ Der Release-Readiness-Durchlauf: Barrierefreiheit, Lieferkette, Repository-Hygie
 
 ## Aeltere Releases
 
-- **v1.1.6** — interne Bereinigung, Abhaengigkeitsaktualisierungen.
-- **v1.1.5** — Material-Palette hinzugefuegt.
-- **v1.1.0** — Tachyons-Palette und Grid-Refactoring.
-- **v1.0.5** — letzter Legacy-Release vor dem WCAG-2.2-Durchlauf.
-- **v1.0.0** — erster oeffentlicher Release (2018).
+- **v1.1.6** – interne Bereinigung, Abhaengigkeitsaktualisierungen.
+- **v1.1.5** – Material-Palette hinzugefuegt.
+- **v1.1.0** – Tachyons-Palette und Grid-Refactoring.
+- **v1.0.5** – letzter Legacy-Release vor dem WCAG-2.2-Durchlauf.
+- **v1.0.0** – erster oeffentlicher Release (2018).
 
 Eine Commit-fuer-Commit-Historie findet sich auf der
 [GitHub-Releases-Seite](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

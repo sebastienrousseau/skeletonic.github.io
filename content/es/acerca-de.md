@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/es/acerca-de/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: es
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, acerca de, stylus, framework css, filosofia"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -100,13 +100,13 @@ despues, el objetivo sigue siendo el mismo.
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Persona con accesibilidad" width="64" height="64" loading="lazy" decoding="async">
     <h3>Accesibilidad</h3>
-    <p>WCAG&nbsp;2.2 integrado: anillos focus-visible, contraste AA, skip-link helpers, componentes accesibles por teclado, soporte de movimiento reducido — sin hoja de estilos adicional, sin boilerplate <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 integrado: anillos focus-visible, contraste AA, skip-link helpers, componentes accesibles por teclado, soporte de movimiento reducido – sin hoja de estilos adicional, sin boilerplate <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Bloques de componentes" width="64" height="64" loading="lazy" decoding="async">
     <h3>Biblioteca de componentes</h3>
-    <p>Componentes CSS modulares y mixins Stylus. Botones, formularios, tarjetas, alertas, insignias, paletas y animaciones — limpios, modulares, listos para integrar.</p>
+    <p>Componentes CSS modulares y mixins Stylus. Botones, formularios, tarjetas, alertas, insignias, paletas y animaciones – limpios, modulares, listos para integrar.</p>
   </article>
 
   <article class="feature-card">
@@ -141,7 +141,7 @@ o Bulma.
 2. **Cada byte cuenta.** Una sola hoja de estilos no deberia exceder tu
    presupuesto de peso de pagina. El limite de 8&nbsp;KB gzipped se aplica en CI.
 3. **Las capas de cascada superan las guerras de especificidad.** Sobrescribe
-   cualquier cosa con confianza — sin `!important`, sin trucos de orden DOM.
+   cualquier cosa con confianza – sin `!important`, sin trucos de orden DOM.
 4. **Stylus sigue siendo bueno.** Conciso, expresivo, y permite que la
    biblioteca se mantenga en ~3.000 lineas legibles.
 5. **Lo aburrido es una ventaja.** Sin dependencias JS. Sin magia en tiempo
@@ -173,5 +173,5 @@ Skeletonic esta disenado, construido y mantenido por
 [MIT](https://opensource.org/licenses/MIT) y
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Problemas, ideas y contribuciones son bienvenidos —
+Problemas, ideas y contribuciones son bienvenidos –
 [consulta la guia de contribucion](/es/contribuir/).

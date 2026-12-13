@@ -1,12 +1,12 @@
 ---
 title: "Contact"
-description: "Prendre contact au sujet de Skeletonic — signalement de bogues, propositions de fonctionnalités, partenariats ou retours."
+description: "Prendre contact au sujet de Skeletonic – signalement de bogues, propositions de fonctionnalités, partenariats ou retours."
 layout: contact
 permalink: https://skeletonic.com/fr/contact/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contact, assistance, retours, skeletonic"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,7 +61,7 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Le moyen le plus rapide de me joindre est le formulaire ci-dessous —
+Le moyen le plus rapide de me joindre est le formulaire ci-dessous –
 il arrive directement dans ma boîte de réception via
 [Formspree](https://formspree.io). Pour toute question liée au code,
 ouvrez plutôt un ticket sur
@@ -69,5 +69,5 @@ ouvrez plutôt un ticket sur
 afin que la discussion reste publique et consultable.
 
 Pour les **signalements de sécurité**, consultez la
-[page Sécurité](/fr/securite/) — ne créez pas de ticket public pour
+[page Sécurité](/fr/securite/) – ne créez pas de ticket public pour
 les vulnérabilités.

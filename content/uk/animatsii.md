@@ -1,12 +1,12 @@
 ---
 title: "Анімації"
-description: "Опціональний модуль анімацій Skeletonic v2.0.0 — bounce, pulse, fade, zoom, shake та інші, всі за перевіркою prefers-reduced-motion."
+description: "Опціональний модуль анімацій Skeletonic v2.0.0 – bounce, pulse, fade, zoom, shake та інші, всі за перевіркою prefers-reduced-motion."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/animatsii/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css анімації, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 name: "Skeletonic"
@@ -66,14 +66,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Кожен клас анімації загорнуто в блок
 **`@media (prefers-reduced-motion: no-preference)`** у v2.0.0, що
 означає: якщо користувач увімкнув «зменшити рух» на рівні ОС, він не
-побачить жодної анімації — макет працюватиме, просто рух буде
+побачить жодної анімації – макет працюватиме, просто рух буде
 придушений.
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -81,7 +81,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

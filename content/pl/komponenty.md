@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/pl/komponenty/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "komponenty skeletonic, przyciski, karty, formularze, alerty, odznaki, naglowek, nawigacja, hamburger css"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,11 +63,11 @@ Kazdy przyklad ponizej jest **renderowany z tym samym arkuszem stylow, ktory jes
 <nav aria-label="Na tej stronie">
 <p><strong>Na tej stronie</strong></p>
 <ul>
-<li><strong>Dane wejsciowe</strong> — <a href="#buttons">Przyciski</a> · <a href="#badges">Odznaki</a></li>
-<li><strong>Informacje zwrotne</strong> — <a href="#alerts">Alerty</a></li>
-<li><strong>Powierzchnia</strong> — <a href="#cards">Karty</a></li>
-<li><strong>Formularze</strong> — <a href="#form-fields">Pola formularzy</a></li>
-<li><strong>Uklad</strong> — <a href="#grid">Siatka</a> · <a href="#header">Naglowek &amp; nawigacja hamburger</a></li>
+<li><strong>Dane wejsciowe</strong> – <a href="#buttons">Przyciski</a> · <a href="#badges">Odznaki</a></li>
+<li><strong>Informacje zwrotne</strong> – <a href="#alerts">Alerty</a></li>
+<li><strong>Powierzchnia</strong> – <a href="#cards">Karty</a></li>
+<li><strong>Formularze</strong> – <a href="#form-fields">Pola formularzy</a></li>
+<li><strong>Uklad</strong> – <a href="#grid">Siatka</a> · <a href="#header">Naglowek &amp; nawigacja hamburger</a></li>
 </ul>
 </nav>
 
@@ -143,7 +143,7 @@ Kompaktowa etykieta dla statusu, licznika lub kategorii. Rozmiar tekstu jest sta
 
 <h2 id="feedback">Informacje zwrotne</h2>
 
-Powierzchnie informujace odwiedzajacego, ze cos sie wydarzylo — lub ma sie wydarzyc.
+Powierzchnie informujace odwiedzajacego, ze cos sie wydarzylo – lub ma sie wydarzyc.
 
 <h3 id="alerts">Alerty</h3>
 
@@ -254,7 +254,7 @@ Pola wejsciowe, etykiety i grupowania do zbierania danych uzytkownikow.
 
 <h3 id="form-fields">Pola formularzy</h3>
 
-Etykiety, pola tekstowe, textareas, fieldsety i legendy — wszystko spatne rozmiarowo z reszta systemu projektowego.
+Etykiety, pola tekstowe, textareas, fieldsety i legendy – wszystko spatne rozmiarowo z reszta systemu projektowego.
 
 ```html
 <form>
@@ -295,7 +295,7 @@ Etykiety, pola tekstowe, textareas, fieldsety i legendy — wszystko spatne rozm
 
 <h2 id="layout">Uklad</h2>
 
-Prymitywy strukturalne — siatka, kontener, naglowek — ktore ramuja cala strone.
+Prymitywy strukturalne – siatka, kontener, naglowek – ktore ramuja cala strone.
 
 <h3 id="grid">Siatka</h3>
 
@@ -327,7 +327,7 @@ Responsywna siatka `flex-N` (1 → 12 kolumn) zbudowana na flexbox. Rodzic `.row
 </section>
 
 > **Uwaga dot. dostepnosci.** Kolejnosc wizualna powinna odpowiadac kolejnosci w DOM. Unikaj
-> zmiany kolejnosci wierszy za pomoca `flex-direction: row-reverse` lub `order:` —
+> zmiany kolejnosci wierszy za pomoca `flex-direction: row-reverse` lub `order:` –
 > czytniki ekranu i uzytkownicy klawiatury podazaja za zrodlem, nie za wyswietlaniem.
 
 <h3 id="header">Naglowek &amp; nawigacja hamburger</h3>

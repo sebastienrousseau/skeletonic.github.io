@@ -1,12 +1,12 @@
 ---
 title: "Animacje"
-description: "Opcjonalny modul animacji dostarczany z Skeletonic v2.0.0 — bounce, pulse, fade, zoom, shake i inne, wszystkie za prefers-reduced-motion."
+description: "Opcjonalny modul animacji dostarczany z Skeletonic v2.0.0 – bounce, pulse, fade, zoom, shake i inne, wszystkie za prefers-reduced-motion."
 layout: page
 permalink: https://skeletonic.com/pl/animacje/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "animacje css, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 name: "Skeletonic"
@@ -62,13 +62,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   href="/css/skeletonic-animations.min.css">
 ```
 
-Kazda klasa animacji jest opakowana w blok **`@media (prefers-reduced-motion: no-preference)`** w v2.0.0, co oznacza, ze uzytkownik, ktory wlaczyl „ograniczenie ruchu" na poziomie systemu operacyjnego, nie zobaczy zadnej animacji — uklad nadal dziala, ruch jest po prostu stlumiony.
+Kazda klasa animacji jest opakowana w blok **`@media (prefers-reduced-motion: no-preference)`** w v2.0.0, co oznacza, ze uzytkownik, ktory wlaczyl „ograniczenie ruchu" na poziomie systemu operacyjnego, nie zobaczy zadnej animacji – uklad nadal dziala, ruch jest po prostu stlumiony.
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -76,7 +76,7 @@ Kazda klasa animacji jest opakowana w blok **`@media (prefers-reduced-motion: no
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

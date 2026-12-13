@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fr/a-propos/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, à propos, stylus, framework css, philosophie"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -100,13 +100,13 @@ Huit ans plus tard, l'objectif reste le même.
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Personne accessibilité" width="64" height="64" loading="lazy" decoding="async">
     <h3>Accessibilité</h3>
-    <p>WCAG 2.2 intégré : anneaux focus-visible, contraste AA, liens d'évitement, composants navigables au clavier, support du mouvement réduit — sans feuille de style supplémentaire, sans boilerplate <code>aria-*</code>.</p>
+    <p>WCAG 2.2 intégré : anneaux focus-visible, contraste AA, liens d'évitement, composants navigables au clavier, support du mouvement réduit – sans feuille de style supplémentaire, sans boilerplate <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Blocs de composants" width="64" height="64" loading="lazy" decoding="async">
     <h3>Bibliothèque de composants</h3>
-    <p>Composants CSS modulaires et mixins Stylus. Boutons, formulaires, cartes, alertes, badges, palettes et animations — propres, modulaires, prêts à intégrer.</p>
+    <p>Composants CSS modulaires et mixins Stylus. Boutons, formulaires, cartes, alertes, badges, palettes et animations – propres, modulaires, prêts à intégrer.</p>
   </article>
 
   <article class="feature-card">
@@ -143,7 +143,7 @@ build requise. Aucune dépendance pair sur Bootstrap, Tailwind ou Bulma.
    pas exploser votre budget de poids de page. Le plafond de 8 Ko
    gzippé est appliqué en CI.
 3. **Les couches de cascade battent les guerres de spécificité.**
-   Surcharger quoi que ce soit en confiance — pas de `!important`, pas
+   Surcharger quoi que ce soit en confiance – pas de `!important`, pas
    d'astuces d'ordre DOM.
 4. **Stylus reste pertinent.** Concis, expressif, et permet à la
    bibliothèque de tenir en ~3 000 lignes lisibles.
@@ -179,5 +179,5 @@ Skeletonic est conçu, développé et maintenu par
 [MIT](https://opensource.org/licenses/MIT) et
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Problèmes, idées et contributions sont les bienvenus —
+Problèmes, idées et contributions sont les bienvenus –
 [consulter le guide de contribution](/fr/contribuer/).

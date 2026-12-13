@@ -1,12 +1,12 @@
 ---
 title: "Про Skeletonic"
-description: "Skeletonic — це відкрита бібліотека CSS на базі Stylus для доступного, швидкого та модульного стилізування інтерфейсів."
+description: "Skeletonic – це відкрита бібліотека CSS на базі Stylus для доступного, швидкого та модульного стилізування інтерфейсів."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/pro-nas/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, про нас, stylus, css фреймворк, філософія"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Коротко
 
-**Skeletonic** — це відкрита бібліотека CSS на базі
+**Skeletonic** – це відкрита бібліотека CSS на базі
 [Stylus](https://stylus-lang.com) для доступного, швидкого та модульного
 стилізування інтерфейсів.
 
@@ -100,19 +100,19 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Доступність" width="64" height="64" loading="lazy" decoding="async">
     <h3>Доступність</h3>
-    <p>WCAG&nbsp;2.2 вбудовано: кільця focus-visible, контраст AA, skip-link хелпери, клавіатурно-дружні компоненти, підтримка зменшення руху — без додаткової таблиці стилів, без шаблонного коду <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 вбудовано: кільця focus-visible, контраст AA, skip-link хелпери, клавіатурно-дружні компоненти, підтримка зменшення руху – без додаткової таблиці стилів, без шаблонного коду <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Блоки компонентів" width="64" height="64" loading="lazy" decoding="async">
     <h3>Бібліотека компонентів</h3>
-    <p>Модульні CSS-компоненти та Stylus-міксини. Кнопки, форми, картки, сповіщення, значки, палітри та анімації — чисті, модульні, готові до інтеграції.</p>
+    <p>Модульні CSS-компоненти та Stylus-міксини. Кнопки, форми, картки, сповіщення, значки, палітри та анімації – чисті, модульні, готові до інтеграції.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/github.min.svg" alt="Логотип GitHub" width="64" height="64" loading="lazy" decoding="async">
     <h3>Безкоштовно та з відкритим кодом</h3>
-    <p>Спроєктовано, побудовано та підтримується Sebastien Rousseau. Подвійна ліцензія — <strong>MIT</strong> або <strong>Apache&nbsp;2.0</strong>. Без оплати, без ліцензійних витрат, навіть для комерційного використання.</p>
+    <p>Спроєктовано, побудовано та підтримується Sebastien Rousseau. Подвійна ліцензія – <strong>MIT</strong> або <strong>Apache&nbsp;2.0</strong>. Без оплати, без ліцензійних витрат, навіть для комерційного використання.</p>
   </article>
 </div>
 
@@ -136,16 +136,16 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Принципи
 
-1. **Доступність — це підлога, а не стеля.** Відповідність WCAG 2.2
+1. **Доступність – це підлога, а не стеля.** Відповідність WCAG 2.2
    вбудована в кожен компонент, а не прикручена як «тема».
 2. **Байти мають значення.** Одна відправлена таблиця стилів не повинна
    перевищувати бюджет ваги сторінки. Обмеження 8&nbsp;КБ gzip
    контролюється в CI.
 3. **Каскадні шари перемагають війни специфічності.** Перевизначайте
-   будь-що впевнено — без `!important`, без трюків з порядком DOM.
+   будь-що впевнено – без `!important`, без трюків з порядком DOM.
 4. **Stylus все ще хороший.** Лаконічний, виразний, і дозволяє
    бібліотеці вміщуватися в ~3000 читабельних рядків.
-5. **Нудність — це перевага.** Без JS-залежностей. Без магії збірки.
+5. **Нудність – це перевага.** Без JS-залежностей. Без магії збірки.
    Без зламаних перейменувань. CSS-класи роблять саме те, що обіцяють.
 6. **Тематизація за секунди.** Нативні CSS-змінні для кольорів,
    відступів, типографіки та радіусів.
@@ -169,9 +169,9 @@ Stylus-міксини є частиною публічного API. Зміна, 
 ## Управління проєктом
 
 Skeletonic спроєктовано, побудовано та підтримується
-[Sebastien Rousseau](https://sebastienrousseau.com). Подвійна ліцензія —
+[Sebastien Rousseau](https://sebastienrousseau.com). Подвійна ліцензія –
 [MIT](https://opensource.org/licenses/MIT) та
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Запитання, ідеї та внески вітаються —
+Запитання, ідеї та внески вітаються –
 [див. посібник із внеску](/uk/vnesok/).

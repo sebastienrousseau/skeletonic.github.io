@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fil/seguridad/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css security, sbom, cyclonedx, npm provenance, openssf scorecard, supply chain"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Performance
 
 - **38.8&nbsp;KB minified · 7.7&nbsp;KB gzipped · 6.7&nbsp;KB brotli** para sa buong core stylesheet.
-- **Walang JavaScript** — purong Stylus → purong CSS, walang runtime cost.
-- **Cascade-layered** — nananalo ang mga override nang walang `!important`.
+- **Walang JavaScript** – purong Stylus → purong CSS, walang runtime cost.
+- **Cascade-layered** – nananalo ang mga override nang walang `!important`.
 - **`size-limit` budget na ipinatutupad** sa CI sa bawat commit.
 
 Ang performance ay isang security control. Bawat byte na hindi ipinapadala ay isang byte na mas kaunti ang kailangang i-audit, lagdaan, at i-verify.

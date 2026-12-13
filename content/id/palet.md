@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/id/palet/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "palet css, material, tachyons, websafe, token desain"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -101,7 +101,7 @@ Stylesheet inti menyertakan skala abu-abu aksesibel 11 langkah yang diekspos seb
 
 <hr class="hr-text" data-content="Merek">
 
-## Warna merek (v2.0.0 — kontras AA)
+## Warna merek (v2.0.0 – kontras AA)
 
 Di v2.0.0, token primary dan secondary digelapkan untuk memenuhi **kontras WCAG 4,5:1** terhadap teks putih secara langsung.
 
@@ -118,7 +118,7 @@ Di v2.0.0, token primary dan secondary digelapkan untuk memenuhi **kontras WCAG 
 </div>
 
 > **Catatan.** `--cl-tertiary` (#757c8a) mencapai rasio kontras 4.71:1
-> terhadap putih — sesuai AA untuk **teks besar** (≥ 18 px tebal /
+> terhadap putih – sesuai AA untuk **teks besar** (≥ 18 px tebal /
 > ≥ 24 px reguler) tetapi tidak untuk teks isi. Padukan dengan latar
 > belakang yang lebih gelap atau gunakan hanya untuk elemen dekoratif
 > non-esensial.
@@ -127,7 +127,7 @@ Di v2.0.0, token primary dan secondary digelapkan untuk memenuhi **kontras WCAG 
 
 ## Kelas utilitas palet Tachyons
 
-Saat Anda memuat `skeletonic-tachyons.min.css`, Anda mendapatkan seperangkat lengkap kelas warna satu tujuan — artefak yang sama dikirimkan, modul opsional.
+Saat Anda memuat `skeletonic-tachyons.min.css`, Anda mendapatkan seperangkat lengkap kelas warna satu tujuan – artefak yang sama dikirimkan, modul opsional.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

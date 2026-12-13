@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/made-with-ssg/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, static site generator, ssg, rust, accessibility"
 language: en-GB
 name: "Skeletonic"

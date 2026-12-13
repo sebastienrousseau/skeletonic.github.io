@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Framework CSS ușor și adaptabil"
-description: "Începe cu un fișier CSS de sub 2,4 kB după comprimarea gzip. Adaugă butoane, formulare și alte componente când ai nevoie de ele."
+description: "Începe cu Skeletonic Starter, un fișier CSS de sub 1 kB după comprimarea gzip. Adaugă butoane, formulare și alte componente când ai nevoie de ele."
 layout: index
 permalink: https://skeletonic.com/ro/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, framework css, css accesibil, wcag 2.2, css ușor, cascade layers, sistem de design"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "CSS adaptabil cu un nucleu ușor"
-lead: "Începe cu un fișier CSS de sub 2,4 kB după comprimarea gzip. Adaugă butoane, formulare și alte componente când ai nevoie de ele."
+lead: "Începe cu Skeletonic Starter, un fișier CSS de sub 1 kB după comprimarea gzip. Adaugă butoane, formulare și alte componente când ai nevoie de ele."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Primii pași</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

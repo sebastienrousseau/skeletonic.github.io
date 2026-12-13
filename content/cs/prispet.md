@@ -1,12 +1,12 @@
 ---
-title: "Prispejte — Skeletonic"
+title: "Prispejte – Skeletonic"
 description: "Jak nahlasite problemy, navrhnout zmeny a odeslat pull requesty do Skeletonic."
 layout: page
 permalink: https://skeletonic.com/cs/prispet/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "prispet, open source, pull request, issue, konvence"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 Skeletonic je open-source projekt; prispevky vsech velikosti
-jsou vitany — od oprav preklepu po nove komponenty.
+jsou vitany – od oprav preklepu po nove komponenty.
 
 <hr class="hr-text" data-content="Rychly start">
 
@@ -96,7 +96,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requesty
 
-1. Nejprve otevrete issue pro cokoli netrivialniho — usetri to prepracovavani.
+1. Nejprve otevrete issue pro cokoli netrivialniho – usetri to prepracovavani.
 2. PR mějte fokusovane: jedna logicka zmena na PR.
 3. Aktualizujte `CHANGELOG.md` v sekci „Unreleased".
 4. Pred zadosti o kontrolu se ujistete, ze CI projde.

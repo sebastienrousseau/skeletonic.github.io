@@ -1,12 +1,12 @@
 ---
 title: "אנימציות"
-description: "מודול אנימציות אופציונלי הנשלח עם Skeletonic v2.0.0 — קפיצה, פעימה, דעיכה, זום, רעידה ועוד, הכול מאחורי prefers-reduced-motion."
+description: "מודול אנימציות אופציונלי הנשלח עם Skeletonic v2.0.0 – קפיצה, פעימה, דעיכה, זום, רעידה ועוד, הכול מאחורי prefers-reduced-motion."
 layout: page
 permalink: https://skeletonic.com/he/animatsyot/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "אנימציות css, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 name: "Skeletonic"
@@ -67,13 +67,13 @@ text_dir: "rtl"
 כל מחלקת אנימציה עטופה בבלוק
 **`@media (prefers-reduced-motion: no-preference)`** ב-v2.0.0, מה
 שאומר שמשתמש שהגדיר "הפחתת תנועה" ברמת מערכת ההפעלה לא יראה
-אנימציה כלל — הפריסה עדיין עובדת, רק התנועה מדוכאת.
+אנימציה כלל – הפריסה עדיין עובדת, רק התנועה מדוכאת.
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -81,7 +81,7 @@ text_dir: "rtl"
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

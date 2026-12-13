@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/it/iniziare/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "installare skeletonic, configurazione stylus, css cdn, iniziare"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -60,9 +60,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Introduzione
 
-Nuovo a Skeletonic? Con la **v2.0.0** e piu facile che mai scegliere solo le funzionalita di cui hai bisogno. Grazie alla sua impronta minima (8,3&nbsp;KB gzipped per il foglio di stile principale), si integra rapidamente in qualsiasi web app — nessun framework JavaScript richiesto, nessun build step se usi il CDN.
+Nuovo a Skeletonic? Con la **v2.0.0** e piu facile che mai scegliere solo le funzionalita di cui hai bisogno. Grazie alla sua impronta minima (8,3&nbsp;KB gzipped per il foglio di stile principale), si integra rapidamente in qualsiasi web app – nessun framework JavaScript richiesto, nessun build step se usi il CDN.
 
-Ogni percorso e descritto qui sotto — scegli quello che preferisci.
+Ogni percorso e descritto qui sotto – scegli quello che preferisci.
 
 ## 1. Download e installazione
 
@@ -125,7 +125,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Suggerimento:** firma i tuoi commit — il progetto impone commit firmati nella CI.
+> **Suggerimento:** firma i tuoi commit – il progetto impone commit firmati nella CI.
 > Usa `git commit -S -m "..."` (oppure imposta `commit.gpgsign = true` nella
 > configurazione globale di git).
 
@@ -142,7 +142,7 @@ La libreria distribuisce diversi bundle precompilati sotto
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Palette utility Tachyons | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Palette web-safe | ≈3.5 KB |
 
-Ogni modulo e indipendente — scegli la combinazione piu leggera che ti serve.
+Ogni modulo e indipendente – scegli la combinazione piu leggera che ti serve.
 
 ## 3. Usarlo da Stylus
 
@@ -174,7 +174,7 @@ Skeletonic espone i suoi design token come **proprieta CSS custom** cosi puoi pe
 }
 ```
 
-Fatto — ogni componente che usa il colore primario si adattera automaticamente.
+Fatto – ogni componente che usa il colore primario si adattera automaticamente.
 
 ## 5. Verifica l'installazione
 
@@ -235,12 +235,12 @@ All'interno del pacchetto troverai ogni file sorgente, i bundle CSS compilati e 
         └── skeletonic.styl  ← import singolo che include tutto
 ```
 
-Ogni modulo e indipendente — includi solo i bundle di cui hai bisogno per mantenere il payload CSS il piu leggero possibile.
+Ogni modulo e indipendente – includi solo i bundle di cui hai bisogno per mantenere il payload CSS il piu leggero possibile.
 
 ## Domande frequenti
 
 **Come si installa Skeletonic?**
-Esegui `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Oppure carica il CSS compilato direttamente da un CDN — nessun build step richiesto.
+Esegui `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Oppure carica il CSS compilato direttamente da un CDN – nessun build step richiesto.
 
 **Richiede JavaScript?**
 No. Il foglio di stile principale e puro CSS, con costo a runtime pari a zero. I componenti funzionano senza una singola riga di JS.
@@ -252,7 +252,7 @@ Si. La v2.0.0 include contrasto conforme AA, anelli focus-visible, helper skip-l
 45,7&nbsp;KB minificati, **8,3&nbsp;KB gzipped**, 6,9&nbsp;KB brotli per il foglio di stile principale completo. Il limite di 8&nbsp;KB e imposto nella CI.
 
 **Quale licenza utilizza?**
-Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gratuito per uso commerciale e personale.
+Doppia licenza MIT e Apache 2.0 – scegli quella che serve al tuo progetto. Gratuito per uso commerciale e personale.
 
 <script type="application/ld+json">
 {
@@ -264,7 +264,7 @@ Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gra
       "name": "Come si installa Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Esegui pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Oppure carica il CSS compilato direttamente da un CDN — nessun build step richiesto."
+        "text": "Esegui pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Oppure carica il CSS compilato direttamente da un CDN – nessun build step richiesto."
       }
     },
     {
@@ -296,7 +296,7 @@ Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gra
       "name": "Quale licenza utilizza Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gratuito per uso commerciale e personale."
+        "text": "Doppia licenza MIT e Apache 2.0 – scegli quella che serve al tuo progetto. Gratuito per uso commerciale e personale."
       }
     }
   ]

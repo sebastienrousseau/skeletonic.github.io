@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/hi/yogdan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "योगदान, ओपन सोर्स, पुल रिक्वेस्ट, मुद्दा, परंपराएँ"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 Skeletonic एक ओपन-सोर्स प्रोजेक्ट है; हर आकार के योगदान
-स्वागत है — टाइपो फ़िक्स से लेकर नए घटकों तक।
+स्वागत है – टाइपो फ़िक्स से लेकर नए घटकों तक।
 
 <hr class="hr-text" data-content="त्वरित शुरुआत">
 
@@ -97,7 +97,7 @@ node scripts/a11y-test.mjs
 
 ## पुल रिक्वेस्ट
 
-1. कुछ भी गैर-तुच्छ के लिए पहले एक मुद्दा खोलें — पुनर्कार्य बचता है।
+1. कुछ भी गैर-तुच्छ के लिए पहले एक मुद्दा खोलें – पुनर्कार्य बचता है।
 2. PR केंद्रित रखें: प्रति PR एक तार्किक बदलाव।
 3. "Unreleased" के अंतर्गत `CHANGELOG.md` अपडेट करें।
 4. समीक्षा अनुरोध से पहले सुनिश्चित करें कि CI हरा है।

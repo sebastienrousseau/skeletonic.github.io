@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/bn/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "অফলাইন, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 আপনি যে পেজটি খুলতে চেয়েছিলেন সেটি এখনও ক্যাশ হয়নি, এবং আপনার
 ব্রাউজার এই মুহূর্তে নেটওয়ার্কে পৌঁছাতে পারছে না।
 
-আপনি ইতিমধ্যে পরিদর্শন করা যেকোনো কিছু ব্রাউজ করতে পারেন — সেই
+আপনি ইতিমধ্যে পরিদর্শন করা যেকোনো কিছু ব্রাউজ করতে পারেন – সেই
 পেজগুলো আপনার স্থানীয় **service worker ক্যাশে** সংরক্ষিত।
 
 <p class="text-center margin-top-3">

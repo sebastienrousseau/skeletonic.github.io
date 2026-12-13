@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ar/al-khususiyya/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "الخصوصية, gdpr, ملفات تعريف الارتباط, بدون تتبع"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -67,7 +67,7 @@ text_dir: "rtl"
 
 1. **سجلات وصول GitHub Pages.** عند تحميل أي صفحة، يسجّل GitHub
    عنوان IP الخاص بك، وعنوان URL للطلب، والوقت. تنطبق سياسة خصوصية
-   GitHub — انظر
+   GitHub – انظر
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **نموذج الاتصال.** إذا أرسلت النموذج في `/ar/ittisal/`، تمر
    البيانات عبر [Formspree](https://formspree.io)، الذي يحوّلها إلى

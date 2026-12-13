@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic के बारे में"
-description: "Skeletonic एक ओपन-सोर्स Stylus CSS लाइब्रेरी है — सुलभ, तेज़ और मॉड्यूलर UI स्टाइलिंग के लिए।"
+description: "Skeletonic एक ओपन-सोर्स Stylus CSS लाइब्रेरी है – सुलभ, तेज़ और मॉड्यूलर UI स्टाइलिंग के लिए।"
 layout: page
 permalink: https://skeletonic.com/hi/parichay/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, परिचय, stylus, css framework, दर्शन"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -69,7 +69,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## संक्षिप्त परिचय
 
 **Skeletonic** एक ओपन-सोर्स [Stylus](https://stylus-lang.com)
-CSS लाइब्रेरी है — सुलभ, तेज़ और मॉड्यूलर UI स्टाइलिंग के लिए।
+CSS लाइब्रेरी है – सुलभ, तेज़ और मॉड्यूलर UI स्टाइलिंग के लिए।
 
 2018 में **कम CSS भेजने** के एक व्यक्तिगत प्रयोग के रूप में शुरू हुई,
 बिना किसी वास्तविक कंपोनेंट लाइब्रेरी की सुविधाओं को छोड़े। आठ साल
@@ -99,13 +99,13 @@ CSS लाइब्रेरी है — सुलभ, तेज़ और म
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="सुलभता" width="64" height="64" loading="lazy" decoding="async">
     <h3>सुलभता</h3>
-    <p>WCAG&nbsp;2.2 अंतर्निहित: focus-visible रिंग, AA कंट्रास्ट, skip-link हेल्पर, कीबोर्ड-अनुकूल घटक, reduced-motion सपोर्ट — कोई अतिरिक्त स्टाइलशीट नहीं, कोई <code>aria-*</code> बॉयलरप्लेट नहीं।</p>
+    <p>WCAG&nbsp;2.2 अंतर्निहित: focus-visible रिंग, AA कंट्रास्ट, skip-link हेल्पर, कीबोर्ड-अनुकूल घटक, reduced-motion सपोर्ट – कोई अतिरिक्त स्टाइलशीट नहीं, कोई <code>aria-*</code> बॉयलरप्लेट नहीं।</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="कंपोनेंट ब्लॉक" width="64" height="64" loading="lazy" decoding="async">
     <h3>कंपोनेंट लाइब्रेरी</h3>
-    <p>मॉड्यूलर CSS कंपोनेंट और Stylus मिक्सिन। बटन, फ़ॉर्म, कार्ड, अलर्ट, बैज, पैलेट और एनिमेशन — साफ़, मॉड्यूलर, तुरंत उपयोग के लिए तैयार।</p>
+    <p>मॉड्यूलर CSS कंपोनेंट और Stylus मिक्सिन। बटन, फ़ॉर्म, कार्ड, अलर्ट, बैज, पैलेट और एनिमेशन – साफ़, मॉड्यूलर, तुरंत उपयोग के लिए तैयार।</p>
   </article>
 
   <article class="feature-card">
@@ -141,7 +141,7 @@ Bulma पर कोई निर्भरता नहीं।
    पेज-वेट बजट को पार नहीं करना चाहिए। 8&nbsp;KB gzipped की सीमा
    CI में लागू है।
 3. **Cascade layers specificity युद्ध जीतती हैं।** विश्वास के साथ
-   कुछ भी ओवरराइड करें — कोई `!important` नहीं, कोई DOM-order ट्रिक
+   कुछ भी ओवरराइड करें – कोई `!important` नहीं, कोई DOM-order ट्रिक
    नहीं।
 4. **Stylus अभी भी अच्छा है।** संक्षिप्त, अभिव्यंजक, और लाइब्रेरी
    को ~3,000 पठनीय पंक्तियों में रखता है।
@@ -176,5 +176,5 @@ Skeletonic को
 और [Apache 2.0](https://opensource.org/licenses/Apache-2.0) के तहत दोहरा
 लाइसेंस।
 
-मुद्दे, विचार और योगदान स्वागत है —
+मुद्दे, विचार और योगदान स्वागत है –
 [योगदान गाइड देखें](/hi/yogdan/)।

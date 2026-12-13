@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/pl/o-projekcie/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, o projekcie, stylus, framework css, filozofia"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -70,7 +70,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 **Skeletonic** to biblioteka CSS open source oparta na [Stylus](https://stylus-lang.com) do dostepnego, szybkiego i modularnego stylowania interfejsow.
 
-Powstala w 2018 roku jako osobisty eksperyment w **dostarczaniu mniej CSS** — bez rezygnacji z ergonomii prawdziwej biblioteki komponentow. Osiem lat pozniej cel pozostaje niezmienny.
+Powstala w 2018 roku jako osobisty eksperyment w **dostarczaniu mniej CSS** – bez rezygnacji z ergonomii prawdziwej biblioteki komponentow. Osiem lat pozniej cel pozostaje niezmienny.
 
 ## Co oferuje
 
@@ -96,13 +96,13 @@ Powstala w 2018 roku jako osobisty eksperyment w **dostarczaniu mniej CSS** — 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Dostepnosc" width="64" height="64" loading="lazy" decoding="async">
     <h3>Dostepnosc</h3>
-    <p>WCAG&nbsp;2.2 wbudowany: pierscienie focus-visible, kontrast AA, helpery skip-link, komponenty przyjazne klawiaturze, obsluga ograniczonego ruchu — bez dodatkowego arkusza stylow, bez szablonowego <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 wbudowany: pierscienie focus-visible, kontrast AA, helpery skip-link, komponenty przyjazne klawiaturze, obsluga ograniczonego ruchu – bez dodatkowego arkusza stylow, bez szablonowego <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Bloki komponentow" width="64" height="64" loading="lazy" decoding="async">
     <h3>Biblioteka komponentow</h3>
-    <p>Modularne komponenty CSS i mixiny Stylus. Przyciski, formularze, karty, alerty, odznaki, palety i animacje — czyste, modularne, gotowe do uzycia.</p>
+    <p>Modularne komponenty CSS i mixiny Stylus. Przyciski, formularze, karty, alerty, odznaki, palety i animacje – czyste, modularne, gotowe do uzycia.</p>
   </article>
 
   <article class="feature-card">
@@ -131,7 +131,7 @@ Jeden, samodzielnie hostowany arkusz stylow obejmuje typografie, przyciski, form
 
 1. **Dostepnosc to fundament, nie nadbudowa.** Zgodnosc z WCAG 2.2 jest wbudowana w kazdy komponent, nigdy nie dokladana jako „motyw".
 2. **Kazdy bajt ma znaczenie.** Pojedynczy dostarczony arkusz stylow nie powinien przekraczac budzetu rozmiaru strony. Limit 8&nbsp;KB gzipped jest egzekwowany w CI.
-3. **Warstwy kaskadowe wygrywaja z wojnami specyficznosci.** Nadpisuj cokolwiek z pewnoscia — bez `!important`, bez trikow z kolejnoscia DOM.
+3. **Warstwy kaskadowe wygrywaja z wojnami specyficznosci.** Nadpisuj cokolwiek z pewnoscia – bez `!important`, bez trikow z kolejnoscia DOM.
 4. **Stylus wciaz jest dobry.** Zwiezly, ekspresyjny i pozwala utrzymac biblioteke w ~3000 czytelnych linii.
 5. **Nudziarstwo to zaleta.** Brak zaleznosci JS. Brak magii na etapie budowania. Brak lamianych zmian nazw. Klasy CSS, ktore robia dokladnie to, co mowia.
 6. **Dostosowalny w sekundy.** Natywne CSS custom properties dla kolorow, odstepow, typografii i zaokraglen.
@@ -156,5 +156,5 @@ Skeletonic jest projektowany, budowany i utrzymywany przez
 [MIT](https://opensource.org/licenses/MIT) i
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Zgloszenia, pomysly i wklad mile widziane —
+Zgloszenia, pomysly i wklad mile widziane –
 [zobacz przewodnik wspolpracy](/pl/wspolpraca/).

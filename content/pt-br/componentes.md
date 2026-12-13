@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/pt-br/componentes/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "componentes skeletonic, botoes, cards, formularios, alertas, badges, header, navbar, hamburger css"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,11 +65,11 @@ extras. Copie qualquer trecho em um arquivo HTML novo e funciona.
 <nav aria-label="Nesta pagina">
 <p><strong>Nesta pagina</strong></p>
 <ul>
-<li><strong>Entradas</strong> — <a href="#buttons">Botoes</a> · <a href="#badges">Badges</a></li>
-<li><strong>Feedback</strong> — <a href="#alerts">Alertas</a></li>
-<li><strong>Superficie</strong> — <a href="#cards">Cards</a></li>
-<li><strong>Formularios</strong> — <a href="#form-fields">Campos de formulario</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Grid</a> · <a href="#header">Header &amp; navegacao hamburger</a></li>
+<li><strong>Entradas</strong> – <a href="#buttons">Botoes</a> · <a href="#badges">Badges</a></li>
+<li><strong>Feedback</strong> – <a href="#alerts">Alertas</a></li>
+<li><strong>Superficie</strong> – <a href="#cards">Cards</a></li>
+<li><strong>Formularios</strong> – <a href="#form-fields">Campos de formulario</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Grid</a> · <a href="#header">Header &amp; navegacao hamburger</a></li>
 </ul>
 </nav>
 
@@ -148,7 +148,7 @@ texto e fixo para que os badges se alinhem com o texto ao redor.
 
 <h2 id="feedback">Feedback</h2>
 
-Superficies que informam ao visitante que algo aconteceu — ou esta
+Superficies que informam ao visitante que algo aconteceu – ou esta
 prestes a acontecer.
 
 <h3 id="alerts">Alertas</h3>
@@ -264,7 +264,7 @@ Entradas, rotulos e agrupamentos para coletar dados do usuario.
 
 <h3 id="form-fields">Campos de formulario</h3>
 
-Labels, inputs de texto, textareas, fieldsets e legends — todos
+Labels, inputs de texto, textareas, fieldsets e legends – todos
 dimensionados de forma consistente com o restante do design system.
 
 ```html
@@ -306,7 +306,7 @@ dimensionados de forma consistente com o restante do design system.
 
 <h2 id="layout">Layout</h2>
 
-Primitivas estruturais — grid, container, header — que enquadram toda
+Primitivas estruturais – grid, container, header – que enquadram toda
 a pagina.
 
 <h3 id="grid">Grid</h3>
@@ -341,7 +341,7 @@ O pai `.row` adiciona gaps e wraps automaticamente.
 
 > **Nota de acessibilidade.** A ordem visual deve corresponder a ordem
 > do DOM. Evite reordenar linhas com `flex-direction: row-reverse` ou
-> `order:` — leitores de tela e usuarios de teclado seguem o codigo-fonte,
+> `order:` – leitores de tela e usuarios de teclado seguem o codigo-fonte,
 > nao a renderizacao.
 
 <h3 id="header">Header &amp; navegacao hamburger</h3>

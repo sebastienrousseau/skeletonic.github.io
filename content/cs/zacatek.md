@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/cs/zacatek/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "instalace skeletonic, nastaveni stylus, css cdn, jak zacit"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,10 +63,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Jste noví ve Skeletonic? Ve **v2.0.0** je snazsi nez kdy predtim
 vybrat si jen funkce, ktere potrebujete. Diky malemu otisku (8,3&nbsp;KB
 gzipped pro zakladni stylesheet) se rychle integruje do libovolne webove
-aplikace — zadny JavaScript framework neni potreba, zadny build krok
+aplikace – zadny JavaScript framework neni potreba, zadny build krok
 neni nutny, pokud pouzivate CDN.
 
-Kazda cesta je popsana nize — vyberte si tu svou.
+Kazda cesta je popsana nize – vyberte si tu svou.
 
 ## 1. Stahnete a nainstalujte
 
@@ -133,7 +133,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Tip:** podepisujte sve commity — projekt vynucuje podepsane commity v CI.
+> **Tip:** podepisujte sve commity – projekt vynucuje podepsane commity v CI.
 > Pouzijte `git commit -S -m "..."` (nebo nastavte `commit.gpgsign = true`
 > ve sve globalni git konfiguraci).
 
@@ -150,7 +150,7 @@ Knihovna dodava nekolik predpripravenych svazku v
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Utilitni paleta Tachyons | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Web-safe paleta | ≈3.5 KB |
 
-Kazdy modul je nezavisly — vyberte si nejmensí kombinaci, kterou potrebujete.
+Kazdy modul je nezavisly – vyberte si nejmensí kombinaci, kterou potrebujete.
 
 ## 3. Pouzijte ve Stylus
 
@@ -184,7 +184,7 @@ takze tema muzete zmenit bez rekompilace Stylus:
 }
 ```
 
-To je vse — kazda komponenta pouzivajici primarni barvu se automaticky prizpusobi.
+To je vse – kazda komponenta pouzivajici primarni barvu se automaticky prizpusobi.
 
 ## 5. Overte instalaci
 
@@ -248,14 +248,14 @@ kategorii:
         └── skeletonic.styl  ← jediny import, ktery stahne vse
 ```
 
-Kazdy modul je nezavisly — pouzijte pouze svazky, ktere potrebujete,
+Kazdy modul je nezavisly – pouzijte pouze svazky, ktere potrebujete,
 aby vase CSS zustavalo co nejmensí.
 
 ## Casto kladene dotazy
 
 **Jak nainstaluji Skeletonic?**
 Spustte `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Nebo nactete
-zkompilovane CSS primo z CDN — zadny build krok neni potreba.
+zkompilovane CSS primo z CDN – zadny build krok neni potreba.
 
 **Vyzaduje JavaScript?**
 Ne. Zakladni stylesheet je ciste CSS, s nulovymi naklady za behu. Komponenty
@@ -270,7 +270,7 @@ pomocniky, podporu omezeneho pohybu a tmavy rezim ve vychozim nastaveni.
 kompletni zakladni stylesheet. Strop 8&nbsp;KB je vynucovan v CI.
 
 **Jakou licenci pouziva?**
-Dualni licence pod MIT a Apache 2.0 — vyberte si tu, kterou vas projekt
+Dualni licence pod MIT a Apache 2.0 – vyberte si tu, kterou vas projekt
 potrebuje. Zdarma pro komercni i osobni pouziti.
 
 <script type="application/ld+json">
@@ -283,7 +283,7 @@ potrebuje. Zdarma pro komercni i osobni pouziti.
       "name": "Jak nainstaluji Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Spustte pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Nebo nactete zkompilovane CSS primo z CDN — zadny build krok neni potreba."
+        "text": "Spustte pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Nebo nactete zkompilovane CSS primo z CDN – zadny build krok neni potreba."
       }
     },
     {
@@ -315,7 +315,7 @@ potrebuje. Zdarma pro komercni i osobni pouziti.
       "name": "Jakou licenci Skeletonic pouziva?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dualni licence pod MIT a Apache 2.0 — vyberte si tu, kterou vas projekt potrebuje. Zdarma pro komercni i osobni pouziti."
+        "text": "Dualni licence pod MIT a Apache 2.0 – vyberte si tu, kterou vas projekt potrebuje. Zdarma pro komercni i osobni pouziti."
       }
     }
   ]

@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/ha/tarihin-canje-canje/
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "tarihin canje-canje na skeletonic, bayanan sakin, v2.0.0, semver"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (na yanzu)
+## v2.0.0 – 2026-04 (na yanzu)
 
 Aikin "shirye-shiryen sakin": samun dama, sarkar samarwa, tsaftar ma'ajiya.
 
@@ -71,7 +71,7 @@ Aikin "shirye-shiryen sakin": samun dama, sarkar samarwa, tsaftar ma'ajiya.
 - An ƙara taimakon **focus-not-obscured** scroll-margin don kanun shafi masu manne.
 
 ### Gini &amp; sarkar samarwa
-- **Cascade layers** — kowane tubali yanzu yana cikin `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
+- **Cascade layers** – kowane tubali yanzu yana cikin `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** an ƙirƙira shi a matsayin wani ɓangare na tarball ɗin npm.
 - **Kasafin `size-limit`** an tilasta su a CI: iyakar 8 KB gzipped a kan stylesheet na tushe.
 - **CVE-2023-44270** (sakin layin postcss) an gyara ta hanyar `pnpm.overrides`.
@@ -85,9 +85,9 @@ Aikin "shirye-shiryen sakin": samun dama, sarkar samarwa, tsaftar ma'ajiya.
 - Sabon `.github/workflows/npm-publish.yml` yana gudana ta alamar.
 
 ### Gyaran kurakurai (P0)
-- **Rashin daidaituwar `row $:after` parent-selector** — an maye gurbin `$` da bai dace ba da `&` a cikin `src/stylus/components/_grid.styl`.
+- **Rashin daidaituwar `row $:after` parent-selector** – an maye gurbin `$` da bai dace ba da `&` a cikin `src/stylus/components/_grid.styl`.
 - **`.alternate`** da kuskure ya sanya `animation-direction: reverse` maimakon `alternate`.
-- **Sunan yankin `.alert-*`** — `.alert.success` → `.alert.alert-success` don guje wa karo da azuzuwan yanayi.
+- **Sunan yankin `.alert-*`** – `.alert.success` → `.alert.alert-success` don guje wa karo da azuzuwan yanayi.
 
 [Cikakken bayanan sakin v2.0.0 a GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
 
@@ -95,10 +95,10 @@ Aikin "shirye-shiryen sakin": samun dama, sarkar samarwa, tsaftar ma'ajiya.
 
 ## Tsofaffin sakinsu
 
-- **v1.1.6** — tsaftacewa na ciki, sabuntar abubuwan dogaro.
-- **v1.1.5** — an ƙara tsarin launuka na Material.
-- **v1.1.0** — tsarin launuka na Tachyons + sake fasalin grid.
-- **v1.0.5** — sakin "na gargajiya" na ƙarshe kafin tsaftacewar WCAG 2.2.
-- **v1.0.0** — sakin farko na jama'a (2018).
+- **v1.1.6** – tsaftacewa na ciki, sabuntar abubuwan dogaro.
+- **v1.1.5** – an ƙara tsarin launuka na Material.
+- **v1.1.0** – tsarin launuka na Tachyons + sake fasalin grid.
+- **v1.0.5** – sakin "na gargajiya" na ƙarshe kafin tsaftacewar WCAG 2.2.
+- **v1.0.0** – sakin farko na jama'a (2018).
 
 Don tarihin commit-da-commit duba [Shafin Sakinsu na GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

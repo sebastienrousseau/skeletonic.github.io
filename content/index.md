@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS | Lightweight Responsive CSS Framework"
-description: "Build responsive sites with Skeletonic CSS. Start with a core under 2.4 kB gzipped, then add styled forms, buttons and components as needed."
+description: "Build responsive sites with Skeletonic Starter under 1 kB gzipped. Get fluid type and flexible layouts, with forms and components available separately."
 layout: index
 permalink: https://skeletonic.com/
 date: 2026-05-01
@@ -67,8 +67,8 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
   </div>
   <section class="roots-benefits" aria-label="What you get">
     <div>
-      <h2>Under 2.4 kB gzipped</h2>
-      <p>The core gives you a reset, layout helpers and fluid type. Link it in your HTML to start.</p>
+      <h2>Under 1 kB gzipped</h2>
+      <p>Skeletonic Starter gives you fluid type, responsive layouts and basic controls from one stylesheet.</p>
     </div>
     <div>
       <h2>Optional UI components</h2>
@@ -88,10 +88,10 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
   </nav>
   <section id="start" aria-labelledby="install-heading">
     <h2 id="install-heading">Install Skeletonic CSS</h2>
-    <p>Paste this link into your HTML head. The page is ready to style without a build step.</p>
+    <p><a href="/css/skeletonic-starter.min.css" download>Download Skeletonic Starter</a> and save it beside your HTML file. Add this link inside your page’s <code>&lt;head&gt;</code>.</p>
     <pre tabindex="0" role="region" aria-label="Stylesheet link"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
-    <p>For the UI bundle, npm or Stylus, see the <a href="/getting-started/">installation guide</a>.</p>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
+    <p>For the full Core, optional UI bundle or Stylus source, see the <a href="/getting-started/">installation guide</a>.</p>
   </section>
   <section id="grid" aria-labelledby="grid-heading">
     <h2 id="grid-heading">Responsive grid</h2>
@@ -105,7 +105,7 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
   <section id="type" aria-labelledby="type-heading">
     <h2 id="type-heading">Fluid typography</h2>
     <h3 class="roots-type">Room to read on every screen.</h3>
-    <p>Headings scale with the viewport and body text uses your device’s system font. HTML elements like <strong>strong text</strong>, <em>emphasis</em> and <code>inline code</code> come styled.</p>
+    <p>Text, spacing and controls grow together as the viewport changes. Images fit their containers and keep their proportions. Body text uses your device’s system font.</p>
   </section>
   <section id="forms" aria-labelledby="forms-heading">
     <h2 id="forms-heading">Forms</h2>

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/es/terminos/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: es
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "terminos de uso, licencia, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -71,7 +71,7 @@ comerciabilidad, adecuacion para un proposito particular y no infraccion.
 El contenido de `skeletonic.com` (texto, ejemplos, capturas de pantalla,
 layouts) es Copyright © 2021 - 2026 Skeletonic CSS, todos los derechos reservados,
 y esta bajo licencia
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — puedes
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – puedes
 citar, traducir o remezclar siempre que acredites la fuente.
 
 ## 3. Marcas comerciales

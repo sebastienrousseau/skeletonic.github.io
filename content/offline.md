@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
 language: en-GB
 name: "Skeletonic"
@@ -63,7 +63,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 The page you tried to open hasn't been cached yet, and your browser
 can't reach the network right now.
 
-You can still browse anything you've already visited — those pages are
+You can still browse anything you've already visited – those pages are
 held in your local **service worker cache**.
 
 <p class="text-center margin-top-3">

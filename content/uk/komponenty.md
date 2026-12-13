@@ -1,12 +1,12 @@
 ---
 title: "Компоненти"
-description: "Живі HTML-приклади кожного компонента Skeletonic — згруповані, з якорями та відрендерені тією самою таблицею стилів, що демонструється."
+description: "Живі HTML-приклади кожного компонента Skeletonic – згруповані, з якорями та відрендерені тією самою таблицею стилів, що демонструється."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/komponenty/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "компоненти skeletonic, кнопки, картки, форми, сповіщення, значки, заголовок, навігація, css-only гамбургер"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -60,17 +60,17 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 Кожен приклад нижче **відрендерений тією самою таблицею стилів, що
 демонструється**. Без препроцесора. Без JavaScript. Без додаткових
-залежностей. Скопіюйте будь-який фрагмент у свіжий HTML-файл — і він
+залежностей. Скопіюйте будь-який фрагмент у свіжий HTML-файл – і він
 працюватиме.
 
 <nav aria-label="На цій сторінці">
 <p><strong>На цій сторінці</strong></p>
 <ul>
-<li><strong>Елементи введення</strong> — <a href="#buttons">Кнопки</a> · <a href="#badges">Значки</a></li>
-<li><strong>Зворотний зв'язок</strong> — <a href="#alerts">Сповіщення</a></li>
-<li><strong>Поверхні</strong> — <a href="#cards">Картки</a></li>
-<li><strong>Форми</strong> — <a href="#form-fields">Поля форми</a></li>
-<li><strong>Макет</strong> — <a href="#grid">Сітка</a> · <a href="#header">Заголовок та гамбургер-навігація</a></li>
+<li><strong>Елементи введення</strong> – <a href="#buttons">Кнопки</a> · <a href="#badges">Значки</a></li>
+<li><strong>Зворотний зв'язок</strong> – <a href="#alerts">Сповіщення</a></li>
+<li><strong>Поверхні</strong> – <a href="#cards">Картки</a></li>
+<li><strong>Форми</strong> – <a href="#form-fields">Поля форми</a></li>
+<li><strong>Макет</strong> – <a href="#grid">Сітка</a> · <a href="#header">Заголовок та гамбургер-навігація</a></li>
 </ul>
 </nav>
 
@@ -115,7 +115,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > **Примітка щодо доступності.** Кожен варіант `.button` постачається з
 > кільцем `:focus-visible` та **мінімальною зоною дотику 24×24&nbsp;пкс**
 > (WCAG&nbsp;2.2 SC&nbsp;2.5.8). Використовуйте `<button type="button">` для
-> дій на сторінці, а `<a href>` — лише для навігації.
+> дій на сторінці, а `<a href>` – лише для навігації.
 
 <h3 id="badges">Значки</h3>
 
@@ -149,7 +149,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="feedback">Зворотний зв'язок</h2>
 
-Поверхні, що повідомляють відвідувачу про те, що щось сталося — або
+Поверхні, що повідомляють відвідувачу про те, що щось сталося – або
 збирається статися.
 
 <h3 id="alerts">Сповіщення</h3>
@@ -265,7 +265,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h3 id="form-fields">Поля форми</h3>
 
-Мітки, текстові поля, textarea, fieldset і legend — все масштабовано
+Мітки, текстові поля, textarea, fieldset і legend – все масштабовано
 однаково з рештою дизайн-системи.
 
 ```html
@@ -307,7 +307,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="layout">Макет</h2>
 
-Структурні примітиви — сітка, контейнер, заголовок — що формують
+Структурні примітиви – сітка, контейнер, заголовок – що формують
 каркас всієї сторінки.
 
 <h3 id="grid">Сітка</h3>
@@ -342,14 +342,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 > **Примітка щодо доступності.** Візуальний порядок повинен відповідати
 > порядку DOM. Уникайте перегрупування рядків за допомогою
-> `flex-direction: row-reverse` або `order:` — скрінрідери та користувачі
+> `flex-direction: row-reverse` або `order:` – скрінрідери та користувачі
 > клавіатури слідують за вихідним кодом, а не за відображенням.
 
 <h3 id="header">Заголовок та гамбургер-навігація</h3>
 
 Повноцінний заголовок на чистому CSS з адаптивним гамбургер-перемикачем.
 **Нуль JavaScript.** Скопіюйте наведений фрагмент у свіжу HTML-сторінку,
-що вже завантажує `skeletonic.min.css`, — і меню згортається,
+що вже завантажує `skeletonic.min.css`, – і меню згортається,
 розгортається та утримує фокус коректно саме по собі.
 
 ```html

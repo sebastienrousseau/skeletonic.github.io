@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/pt-br/seguranca/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "seguranca css, sbom, cyclonedx, procedencia npm, openssf scorecard, cadeia de suprimentos"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Performance
 
 - **45,7&nbsp;KB minificado · 8,3&nbsp;KB gzipped · 6,9&nbsp;KB brotli** para a folha de estilos principal completa.
-- **Zero JavaScript** — Stylus puro → CSS puro, sem custo de execucao.
-- **Cascade-layered** — sobrescrita vence sem `!important`.
+- **Zero JavaScript** – Stylus puro → CSS puro, sem custo de execucao.
+- **Cascade-layered** – sobrescrita vence sem `!important`.
 - **Budget `size-limit` aplicado** no CI em cada commit.
 
 Performance e um controle de seguranca. Cada byte nao enviado e um byte

@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hant/gong-xian/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "貢獻, 開源, 拉取請求, issue, 慣例"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic 是一個開源專案；歡迎各種規模的貢獻——從錯字修正到新組件。
+Skeletonic 是一個開源專案；歡迎各種規模的貢獻––從錯字修正到新組件。
 
 <hr class="hr-text" data-content="快速開始">
 
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## 拉取請求
 
-1. 對於非瑣碎的變更，請先開啟 issue——避免重複工作。
+1. 對於非瑣碎的變更，請先開啟 issue––避免重複工作。
 2. 保持 PR 聚焦：每個 PR 一個邏輯變更。
 3. 在「未發行」下方更新 `CHANGELOG.md`。
 4. 在請求審查前確保 CI 為綠色。

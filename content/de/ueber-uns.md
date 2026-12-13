@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/de/ueber-uns/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: de
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, über uns, stylus, css framework, philosophie"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -70,7 +70,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 **Skeletonic** ist eine Open-Source-[Stylus](https://stylus-lang.com)-CSS-Bibliothek für barrierefreies, schnelles und modulares UI-Styling.
 
-Entstanden 2018 als persönliches Experiment im **Ausliefern von weniger CSS** — ohne auf die Ergonomie einer echten Komponentenbibliothek zu verzichten. Acht Jahre später ist das Ziel unverändert.
+Entstanden 2018 als persönliches Experiment im **Ausliefern von weniger CSS** – ohne auf die Ergonomie einer echten Komponentenbibliothek zu verzichten. Acht Jahre später ist das Ziel unverändert.
 
 ## Was Skeletonic bietet
 
@@ -96,13 +96,13 @@ Entstanden 2018 als persönliches Experiment im **Ausliefern von weniger CSS** �
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Barrierefreiheit" width="64" height="64" loading="lazy" decoding="async">
     <h3>Barrierefreiheit</h3>
-    <p>WCAG&nbsp;2.2 fest integriert: focus-visible-Ringe, AA-Kontrast, Skip-Link-Helfer, tastaturfreundliche Komponenten, Unterstützung für reduzierte Bewegung — kein zusätzliches Stylesheet, kein <code>aria-*</code>-Boilerplate.</p>
+    <p>WCAG&nbsp;2.2 fest integriert: focus-visible-Ringe, AA-Kontrast, Skip-Link-Helfer, tastaturfreundliche Komponenten, Unterstützung für reduzierte Bewegung – kein zusätzliches Stylesheet, kein <code>aria-*</code>-Boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Komponentenblöcke" width="64" height="64" loading="lazy" decoding="async">
     <h3>Komponentenbibliothek</h3>
-    <p>Modulare CSS-Komponenten und Stylus-Mixins. Buttons, Formulare, Cards, Alerts, Badges, Paletten und Animationen — sauber, modular, sofort einsatzbereit.</p>
+    <p>Modulare CSS-Komponenten und Stylus-Mixins. Buttons, Formulare, Cards, Alerts, Badges, Paletten und Animationen – sauber, modular, sofort einsatzbereit.</p>
   </article>
 
   <article class="feature-card">
@@ -131,7 +131,7 @@ Ein einziges, selbst gehostetes Stylesheet deckt Typografie, Buttons, Formulare,
 
 1. **Barrierefreiheit ist die Basis, nicht die Kür.** WCAG-2.2-Konformität ist in jede Komponente eingebaut, nicht als „Theme" nachgerüstet.
 2. **Jedes Byte zählt.** Ein einziges ausgeliefertes Stylesheet darf das Seitengewicht-Budget nicht sprengen. Das 8&nbsp;KB-gzipped-Limit wird in der CI durchgesetzt.
-3. **Cascade Layers schlagen Spezifitätskriege.** Alles gezielt überschreiben — ohne `!important`, ohne DOM-Reihenfolge-Tricks.
+3. **Cascade Layers schlagen Spezifitätskriege.** Alles gezielt überschreiben – ohne `!important`, ohne DOM-Reihenfolge-Tricks.
 4. **Stylus ist nach wie vor eine gute Wahl.** Prägnant, ausdrucksstark und ermöglicht, die Bibliothek in ~3.000 lesbaren Zeilen zu halten.
 5. **Langweilig ist ein Feature.** Keine JS-Abhängigkeiten. Keine Build-Zeit-Magie. Keine brechenden Umbenennungen. CSS-Klassen, die genau das tun, was ihr Name sagt.
 6. **In Sekunden anpassbar.** Native CSS Custom Properties für Farben, Abstände, Typografie und Radien.
@@ -156,5 +156,5 @@ Skeletonic wird entworfen, entwickelt und gepflegt von
 unter [MIT](https://opensource.org/licenses/MIT) und
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Issues, Ideen und Beiträge sind willkommen —
+Issues, Ideen und Beiträge sind willkommen –
 [zum Beitragsleitfaden](/de/mitwirken/).

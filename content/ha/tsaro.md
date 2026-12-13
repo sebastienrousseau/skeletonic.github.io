@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ha/tsaro/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "tsaron css, sbom, cyclonedx, tabbacin npm, openssf scorecard, sarkar samarwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Aiki
 
 - **38.8&nbsp;KB da aka ƙaranta · 7.7&nbsp;KB gzipped · 6.7&nbsp;KB brotli** don dukan stylesheet na tushe.
-- **Babu JavaScript** — Stylus tsantsa → CSS tsantsa, babu kuɗin lokacin aiki.
-- **Cascade-layered** — soke suna cin nasara ba tare da `!important` ba.
+- **Babu JavaScript** – Stylus tsantsa → CSS tsantsa, babu kuɗin lokacin aiki.
+- **Cascade-layered** – soke suna cin nasara ba tare da `!important` ba.
 - **An tilasta kasafin `size-limit`** a CI a kan kowanne commit.
 
 Aiki ikon tsaro ne. Kowane byte da ba a aika shi ba ɗaya ne da ba za a duba shi ba, a sanya hannu, kuma a tabbatar.

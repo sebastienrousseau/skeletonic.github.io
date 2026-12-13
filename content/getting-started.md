@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/getting-started/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "oklch(0.55 0.2 250)"
+theme_color: "#315777"
 keywords: "install skeletonic, stylus setup, css cdn, getting started"
 language: en-GB
 name: "Skeletonic"
@@ -57,6 +57,10 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Install Skeletonic CSS"
 ---
+
+For a small CSS foundation, [download Skeletonic Starter](/css/skeletonic-starter.min.css).
+The stylesheet is under 1 kB gzipped and includes fluid type, responsive layouts
+and basic controls. The instructions below install the full Core or UI bundle.
 
 ## Choose a bundle
 
@@ -154,7 +158,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Tip:** sign your commits — the project enforces signed commits in CI.
+> **Tip:** sign your commits – the project enforces signed commits in CI.
 > Use `git commit -S -m "..."` (or set `commit.gpgsign = true` in your
 > global git config).
 
@@ -202,7 +206,7 @@ can theme it without recompiling Stylus:
 }
 ```
 
-That's it — every component that uses the primary colour will follow.
+That's it – every component that uses the primary colour will follow.
 
 ## 5. Verify the install
 
@@ -252,7 +256,7 @@ CycloneDX SBOM.
 
 **How do I install Skeletonic?**
 Run `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.1`. Or load the
-compiled CSS straight from a CDN — no build step required.
+compiled CSS straight from a CDN – no build step required.
 
 **Does it require JavaScript?**
 No. The core stylesheet is pure CSS, with zero runtime cost. Components
@@ -267,7 +271,7 @@ The 3.0.1 core is 2.29 KiB gzipped. The UI stylesheet adds
 16.19 KiB when loaded alongside it.
 
 **What licence does it use?**
-Dual-licensed under MIT and Apache 2.0 — pick whichever your project
+Dual-licensed under MIT and Apache 2.0 – pick whichever your project
 needs. Free for commercial and personal use.
 
 <script type="application/ld+json">
@@ -280,7 +284,7 @@ needs. Free for commercial and personal use.
       "name": "How do I install Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Run pnpm add @sebastienrousseau/skeletonic-stylus@3.0.1. Or load the compiled CSS straight from a CDN — no build step required."
+        "text": "Run pnpm add @sebastienrousseau/skeletonic-stylus@3.0.1. Or load the compiled CSS straight from a CDN – no build step required."
       }
     },
     {
@@ -312,7 +316,7 @@ needs. Free for commercial and personal use.
       "name": "What licence does Skeletonic use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dual-licensed under MIT and Apache 2.0 — pick whichever your project needs. Free for commercial and personal use."
+        "text": "Dual-licensed under MIT and Apache 2.0 – pick whichever your project needs. Free for commercial and personal use."
       }
     }
   ]

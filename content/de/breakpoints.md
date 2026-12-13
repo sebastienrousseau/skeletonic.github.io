@@ -1,12 +1,13 @@
 ---
 language: "de"
-title: "Breakpoints — Skeletonic"
+title: "Breakpoints – Skeletonic"
 description: "Skeletonic doesn't ship the usual xs/sm/md/lg ladder. The container width adapts continuously through 38 min-width media queries from 220 px to 7680 px."
 layout: page
 permalink: https://skeletonic.com/de/breakpoints/
+canonical_guide: https://skeletonic.com/breakpoints/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css breakpoints, responsive design, mobile first, container queries, em breakpoints"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -76,7 +77,7 @@ Two reasons:
    small steps makes the wrong choice less wrong than picking 4 big
    ones.
 2. **`em`-based queries adapt to user preference.** Each query is
-   `em`-relative — a user who has set their root font-size to 24 px
+   `em`-relative – a user who has set their root font-size to 24 px
    gets larger thresholds automatically, so the layout reflows when
    *their* text needs more room, not when your designer thought it
    would.
@@ -87,7 +88,7 @@ Two reasons:
 
 The 38 steps are a default the `.container` uses internally. If you
 write your own component CSS, prefer **container queries** for
-component-level responsiveness — they're now Baseline (Chrome 105+,
+component-level responsiveness – they're now Baseline (Chrome 105+,
 Safari 16+, Firefox 110+):
 
 ```css
@@ -109,8 +110,8 @@ absorbs all of these, plus the cracks between them.
 
 ## The full range
 
-The lowest threshold is `13.75em` (220 px — feature phones, smartwatch
-detail views). The highest is `480em` (7680 px — 8K projection or
+The lowest threshold is `13.75em` (220 px – feature phones, smartwatch
+detail views). The highest is `480em` (7680 px – 8K projection or
 billboard displays). Between them, every sensible web viewport size
 has at least one matching step.
 

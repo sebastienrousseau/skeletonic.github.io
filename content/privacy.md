@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/privacy/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "privacy, gdpr, cookies, no tracking"
 language: en-GB
 name: "Skeletonic"
@@ -71,7 +71,7 @@ headline: "Privacy policy"
 
 1. **GitHub Pages access logs.** When you load any page, GitHub records
    your IP address, the request URL, and the time. GitHub's privacy
-   policy applies — see
+   policy applies – see
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **The contact form.** If you submit the form on `/contact/`, the
    data goes through [Formspree](https://formspree.io), which forwards

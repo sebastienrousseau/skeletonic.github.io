@@ -6,7 +6,7 @@ language: vi
 permalink: https://skeletonic.com/vi/bat-dau/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "cai dat skeletonic, thiet lap stylus, css cdn, bat dau"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,10 +63,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Moi lam quen voi Skeletonic? Trong **v2.0.0** viec chon dung
 nhung tinh nang ban can de dang hon bao gio het. Nho dung luong nho
 (8,3&nbsp;KB gzip cho stylesheet chinh), no tich hop nhanh chong vao
-bat ky ung dung web nao — khong can JavaScript framework, khong can
+bat ky ung dung web nao – khong can JavaScript framework, khong can
 buoc build neu ban su dung CDN.
 
-San sang cai dat? Moi cach deu duoc trinh bay ben duoi — chon cach phu hop voi ban.
+San sang cai dat? Moi cach deu duoc trinh bay ben duoi – chon cach phu hop voi ban.
 
 ## 1. Tai va cai dat
 
@@ -132,7 +132,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Meo:** ky cac commit cua ban — du an yeu cau commit duoc ky trong CI.
+> **Meo:** ky cac commit cua ban – du an yeu cau commit duoc ky trong CI.
 > Su dung `git commit -S -m "..."` (hoac dat `commit.gpgsign = true` trong
 > cau hinh git toan cuc).
 
@@ -149,7 +149,7 @@ Thu vien cung cap mot so goi CSS tien tao trong
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Bang mau tien ich Tachyons | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Bang mau web-safe | ≈3.5 KB |
 
-Moi mo-dun deu doc lap — chon to hop nho nhat ma ban can.
+Moi mo-dun deu doc lap – chon to hop nho nhat ma ban can.
 
 ## 3. Su dung tu Stylus
 
@@ -183,7 +183,7 @@ de ban co the tuy chinh giao dien ma khong can bien dich lai Stylus:
 }
 ```
 
-Vay thoi — moi thanh phan su dung mau chinh se tu dong cap nhat.
+Vay thoi – moi thanh phan su dung mau chinh se tu dong cap nhat.
 
 ## 5. Kiem tra cai dat
 
@@ -246,14 +246,14 @@ va nen, source map, va mot cay Stylus day du duoc to chuc theo danh muc:
         └── skeletonic.styl  ← mot import duy nhat keo tat ca
 ```
 
-Moi mo-dun deu doc lap — chi keo nhung goi ban can de giu CSS
+Moi mo-dun deu doc lap – chi keo nhung goi ban can de giu CSS
 nho nhat co the.
 
 ## Cau hoi thuong gap
 
 **Lam the nao de cai dat Skeletonic?**
 Chay `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Hoac tai
-CSS da bien dich truc tiep tu CDN — khong can buoc build.
+CSS da bien dich truc tiep tu CDN – khong can buoc build.
 
 **No co yeu cau JavaScript khong?**
 Khong. Stylesheet chinh la CSS thuan, khong ton chi phi thoi gian chay.
@@ -268,7 +268,7 @@ tro giup skip-link, ho tro giam chuyen dong va che do toi mac dinh.
 stylesheet chinh day du. Gioi han 8&nbsp;KB duoc thuc thi trong CI.
 
 **Su dung giay phep nao?**
-Cap phep kep theo MIT va Apache 2.0 — chon giay phep phu hop voi du an
+Cap phep kep theo MIT va Apache 2.0 – chon giay phep phu hop voi du an
 cua ban. Mien phi cho ca muc dich thuong mai va ca nhan.
 
 <script type="application/ld+json">
@@ -281,7 +281,7 @@ cua ban. Mien phi cho ca muc dich thuong mai va ca nhan.
       "name": "Lam the nao de cai dat Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chay pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Hoac tai CSS da bien dich truc tiep tu CDN — khong can buoc build."
+        "text": "Chay pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Hoac tai CSS da bien dich truc tiep tu CDN – khong can buoc build."
       }
     },
     {
@@ -313,7 +313,7 @@ cua ban. Mien phi cho ca muc dich thuong mai va ca nhan.
       "name": "Skeletonic su dung giay phep nao?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cap phep kep theo MIT va Apache 2.0 — chon giay phep phu hop voi du an cua ban. Mien phi cho ca muc dich thuong mai va ca nhan."
+        "text": "Cap phep kep theo MIT va Apache 2.0 – chon giay phep phu hop voi du an cua ban. Mien phi cho ca muc dich thuong mai va ca nhan."
       }
     }
   ]

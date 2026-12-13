@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hant/se-ban/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css 色板, material, tachyons, websafe, 設計 token"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -101,7 +101,7 @@ Skeletonic v2.0.0 隨附**三套可選色板**，每套均以獨立的壓縮樣�
 
 <hr class="hr-text" data-content="品牌色">
 
-## 品牌色彩（v2.0.0 — AA 對比度）
+## 品牌色彩（v2.0.0 – AA 對比度）
 
 在 v2.0.0 中，主色與次色 token 加深處理，以在白色文字背景下開箱即達 **WCAG 4.5:1** 對比度。
 
@@ -118,7 +118,7 @@ Skeletonic v2.0.0 隨附**三套可選色板**，每套均以獨立的壓縮樣�
 </div>
 
 > **注意。** `--cl-tertiary` (#757c8a) 相對於白色的對比度為 4.71:1
-> ——符合 AA 標準的**大號文字**（粗體不小於 18 px /
+> ––符合 AA 標準的**大號文字**（粗體不小於 18 px /
 > 常規不小於 24 px），但不���用於內文。請搭配深色背景使用，
 > 或僅將其用於非必要的裝飾性元素。
 
@@ -126,7 +126,7 @@ Skeletonic v2.0.0 隨附**三套可選色板**，每套均以獨立的壓縮樣�
 
 ## Tachyons 色板工具類別
 
-當您載入 `skeletonic-tachyons.min.css` 後，即可獲得一整套單一用途的色彩類別——同一發行產物，選擇性啟用模組。
+當您載入 `skeletonic-tachyons.min.css` 後，即可獲得一整套單一用途的色彩類別––同一發行產物，選擇性啟用模組。
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

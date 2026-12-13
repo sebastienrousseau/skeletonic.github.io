@@ -6,7 +6,7 @@ language: vi
 permalink: https://skeletonic.com/vi/quyen-rieng-tu/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "quyen rieng tu, gdpr, cookie, khong theo doi"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **Nhat ky truy cap GitHub Pages.** Khi ban tai bat ky trang nao,
    GitHub ghi lai dia chi IP, URL yeu cau va thoi gian. Chinh sach
-   quyen rieng tu cua GitHub ap dung — xem
+   quyen rieng tu cua GitHub ap dung – xem
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Bieu mau lien he.** Neu ban gui bieu mau tren `/vi/lien-he/`, du
    lieu di qua [Formspree](https://formspree.io), chuyen tiep den email

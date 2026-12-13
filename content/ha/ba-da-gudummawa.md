@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ha/ba-da-gudummawa/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ba da gudummawa, buɗaɗɗen tushe, buƙatar jawo, matsala, al'adu"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic aikin buɗaɗɗen tushe ne; ana maraba da gudummawar kowane girma — daga gyaran kuskuren bugu zuwa sababbin abubuwan hadi.
+Skeletonic aikin buɗaɗɗen tushe ne; ana maraba da gudummawar kowane girma – daga gyaran kuskuren bugu zuwa sababbin abubuwan hadi.
 
 <hr class="hr-text" data-content="Saurin farawa">
 
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## Buƙatun jawo
 
-1. Buɗe matsala da farko don duk abin da ba ƙarami ba — yana adana sake aiki.
+1. Buɗe matsala da farko don duk abin da ba ƙarami ba – yana adana sake aiki.
 2. Ci gaba da mayar da hankali kan PR: canjin tunani guda ɗaya a kowanne PR.
 3. Sabunta `CHANGELOG.md` a ƙarƙashin "Ba a saki ba".
 4. Tabbatar cewa CI kore ne kafin neman bita.

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ar/al-shurut/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "شروط الاستخدام, ترخيص, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -70,7 +70,7 @@ text_dir: "rtl"
 
 محتوى `skeletonic.com` (النصوص والأمثلة ولقطات الشاشة والتخطيطات)
 حقوق النشر © 2021 - 2026 Skeletonic CSS، جميع الحقوق محفوظة، ومرخّص تحت
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — يمكنك
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – يمكنك
 الاقتباس أو الترجمة أو إعادة الخلط بشرط ذكر المصدر.
 
 ## 3. العلامات التجارية

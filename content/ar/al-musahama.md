@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ar/al-musahama/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "المساهمة, مفتوح المصدر, طلب سحب, مشكلة, اتفاقيات"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -55,7 +55,7 @@ text_dir: "rtl"
 ---
 
 Skeletonic هو مشروع مفتوح المصدر؛ نرحب بالمساهمات من جميع
-الأحجام — من إصلاحات الأخطاء المطبعية إلى المكوّنات الجديدة.
+الأحجام – من إصلاحات الأخطاء المطبعية إلى المكوّنات الجديدة.
 
 <hr class="hr-text" data-content="بداية سريعة">
 
@@ -96,7 +96,7 @@ node scripts/a11y-test.mjs
 
 ## طلبات السحب
 
-1. افتح مشكلة أولًا لأي تغيير غير بسيط — يوفّر إعادة العمل.
+1. افتح مشكلة أولًا لأي تغيير غير بسيط – يوفّر إعادة العمل.
 2. اجعل طلبات السحب مركّزة: تغيير منطقي واحد لكل طلب سحب.
 3. حدّث `CHANGELOG.md` تحت "غير مُصدر".
 4. تأكد أن CI أخضر قبل طلب المراجعة.

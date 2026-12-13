@@ -6,7 +6,7 @@ language: de
 permalink: https://skeletonic.com/de/sicherheit/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css sicherheit, sbom, cyclonedx, npm provenance, openssf scorecard, supply chain"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Leistung
 
 - **45,7&nbsp;KB minifiziert, 8,3&nbsp;KB gzipped, 6,9&nbsp;KB brotli** fuer das gesamte Core-Stylesheet.
-- **Kein JavaScript** — pures Stylus zu purem CSS, keine Laufzeitkosten.
-- **Cascade-Layered** — Ueberschreibungen greifen ohne `!important`.
+- **Kein JavaScript** – pures Stylus zu purem CSS, keine Laufzeitkosten.
+- **Cascade-Layered** – Ueberschreibungen greifen ohne `!important`.
 - **`size-limit`-Budget in CI erzwungen** bei jedem Commit.
 
 Leistung ist eine Sicherheitskontrolle. Jedes nicht ausgelieferte Byte ist ein Byte weniger, das auditiert, signiert und verifiziert werden muss.

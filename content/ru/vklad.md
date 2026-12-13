@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ru/vklad/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "участие, open source, pull request, issue, соглашения"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic — проект с открытым исходным кодом; приветствуются вклады любого масштаба — от исправления опечаток до новых компонентов.
+Skeletonic – проект с открытым исходным кодом; приветствуются вклады любого масштаба – от исправления опечаток до новых компонентов.
 
 <hr class="hr-text" data-content="Быстрый старт">
 
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## Pull request
 
-1. Сначала создайте issue для нетривиальных изменений — это экономит время.
+1. Сначала создайте issue для нетривиальных изменений – это экономит время.
 2. Делайте PR сфокусированными: одно логическое изменение на PR.
 3. Обновите `CHANGELOG.md` в разделе «Unreleased».
 4. Убедитесь, что CI успешно завершён, прежде чем запрашивать ревью.

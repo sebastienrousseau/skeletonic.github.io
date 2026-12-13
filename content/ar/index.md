@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | إطار CSS خفيف للمواقع المتجاوبة"
-description: "ابدأ بورقة أنماط أساسية يقل حجمها عن 2.4 كيلوبايت بعد ضغط gzip. أضف الأزرار والنماذج والمكوّنات عند الحاجة."
+description: "ابدأ باستخدام Skeletonic Starter، بحجم أقل من 1 كيلوبايت بعد ضغط gzip. أضف الأزرار والنماذج والمكوّنات عند الحاجة."
 layout: index
 permalink: https://skeletonic.com/ar/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, إطار عمل css, css سهل الوصول, wcag 2.2, css خفيف, طبقات التسلسل, نظام تصميم"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -52,7 +52,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
 headline: "CSS متجاوب وخفيف"
-lead: "ابدأ بورقة أنماط أساسية يقل حجمها عن 2.4 كيلوبايت بعد ضغط gzip. أضف الأزرار والنماذج والمكوّنات عند الحاجة."
+lead: "ابدأ باستخدام Skeletonic Starter، بحجم أقل من 1 كيلوبايت بعد ضغط gzip. أضف الأزرار والنماذج والمكوّنات عند الحاجة."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -70,7 +70,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">ابدأ الآن</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

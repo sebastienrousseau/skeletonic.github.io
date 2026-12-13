@@ -6,7 +6,7 @@ language: vi
 permalink: https://skeletonic.com/vi/gioi-thieu/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, gioi thieu, stylus, css framework, triet ly"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -99,13 +99,13 @@ nam sau, muc tieu van khong thay doi.
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Tro nang" width="64" height="64" loading="lazy" decoding="async">
     <h3>Tro nang</h3>
-    <p>WCAG&nbsp;2.2 duoc tich hop: vong focus-visible, do tuong phan AA, tro giup skip-link, thanh phan than thien ban phim, ho tro giam chuyen dong — khong can stylesheet bo sung, khong can <code>aria-*</code> mau.</p>
+    <p>WCAG&nbsp;2.2 duoc tich hop: vong focus-visible, do tuong phan AA, tro giup skip-link, thanh phan than thien ban phim, ho tro giam chuyen dong – khong can stylesheet bo sung, khong can <code>aria-*</code> mau.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Khoi thanh phan" width="64" height="64" loading="lazy" decoding="async">
     <h3>Thu vien thanh phan</h3>
-    <p>Cac thanh phan CSS mo-dun va Stylus mixin. Nut bam, bieu mau, the, canh bao, huy hieu, bang mau va hieu ung dong — sach se, mo-dun, san sang su dung.</p>
+    <p>Cac thanh phan CSS mo-dun va Stylus mixin. Nut bam, bieu mau, the, canh bao, huy hieu, bang mau va hieu ung dong – sach se, mo-dun, san sang su dung.</p>
   </article>
 
   <article class="feature-card">
@@ -139,7 +139,7 @@ Khong can buoc build. Khong phu thuoc Bootstrap, Tailwind hay Bulma.
 2. **Byte rat quan trong.** Mot stylesheet duoc giao khong nen vuot qua
    ngan sach trong luong trang. Gioi han 8&nbsp;KB gzip duoc thuc thi trong CI.
 3. **Cascade layers thang cuoc chien do uu tien.** Ghi de bat cu dieu gi
-   voi su tu tin — khong `!important`, khong thu thuat thu tu DOM.
+   voi su tu tin – khong `!important`, khong thu thuat thu tu DOM.
 4. **Stylus van tot.** Ngan gon, bieu cam va cho phep thu vien
    nam trong ~3.000 dong doc duoc.
 5. **Don gian la mot tinh nang.** Khong phu thuoc JS. Khong phep mau build-time.
@@ -170,5 +170,5 @@ Skeletonic duoc thiet ke, xay dung va bao tri boi
 theo [MIT](https://opensource.org/licenses/MIT) va
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Van de, y tuong va dong gop deu duoc chao don —
+Van de, y tuong va dong gop deu duoc chao don –
 [xem huong dan dong gop](/vi/dong-gop/).

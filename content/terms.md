@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/terms/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "terms of use, license, mit, apache 2"
 language: en-GB
 name: "Skeletonic"
@@ -74,7 +74,7 @@ merchantability, fitness for a particular purpose, and non-infringement.
 
 The content of `skeletonic.com` (text, examples, screenshots, layouts)
 is Copyright © 2021 - 2026 Skeletonic CSS, all rights reserved, and licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — you may
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – you may
 quote, translate, or remix it provided you credit the source.
 
 ## 3. Trademarks

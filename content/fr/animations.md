@@ -1,12 +1,12 @@
 ---
 title: "Animations"
-description: "Module d'animations optionnel livré avec Skeletonic v2.0.0 — rebond, pulsation, fondu, zoom, secousse et autres, tous protégés par prefers-reduced-motion."
+description: "Module d'animations optionnel livré avec Skeletonic v2.0.0 – rebond, pulsation, fondu, zoom, secousse et autres, tous protégés par prefers-reduced-motion."
 layout: page
 permalink: https://skeletonic.com/fr/animations/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "animations css, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 name: "Skeletonic"
@@ -66,14 +66,14 @@ afin que la feuille de style principale reste sous 8 Ko gzippé.
 Chaque classe d'animation est encapsulée dans un bloc
 **`@media (prefers-reduced-motion: no-preference)`** dans la v2.0.0,
 ce qui signifie qu'un utilisateur ayant activé « réduire les animations »
-au niveau du système d'exploitation ne verra aucune animation — la mise
+au niveau du système d'exploitation ne verra aucune animation – la mise
 en page fonctionne toujours, seul le mouvement est supprimé.
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -81,7 +81,7 @@ en page fonctionne toujours, seul le mouvement est supprimé.
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

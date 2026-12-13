@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/bidra/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "bidra, oppen kallkod, pull request, arende, konventioner"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 Skeletonic ar ett projekt med oppen kallkod; bidrag av alla storlekar
-ar valkomna — fran stavfelsrattningar till nya komponenter.
+ar valkomna – fran stavfelsrattningar till nya komponenter.
 
 <hr class="hr-text" data-content="Snabbstart">
 
@@ -95,7 +95,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requests
 
-1. Oppna ett arende forst for allt som inte ar trivialt — sparar omarbete.
+1. Oppna ett arende forst for allt som inte ar trivialt – sparar omarbete.
 2. Hall PR:er fokuserade: en logisk andring per PR.
 3. Uppdatera `CHANGELOG.md` under "Unreleased".
 4. Se till att CI ar gront innan du begjar granskning.

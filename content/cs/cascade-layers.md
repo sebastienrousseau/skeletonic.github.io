@@ -1,12 +1,13 @@
 ---
 language: "cs"
-title: "Cascade-layers — Skeletonic"
+title: "Cascade-layers – Skeletonic"
 description: "Skeletonic ships inside @layer skeletonic so any CSS you write outside that layer wins, regardless of selector specificity. No more !important, no more order tricks."
 layout: page
 permalink: https://skeletonic.com/cs/cascade-layers/
+canonical_guide: https://skeletonic.com/cascade-layers/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css cascade layers, @layer, css specificity, !important, override css, framework override"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -73,7 +74,7 @@ reset → tokens → layout → elements → components → utilities.
 ## Why this matters
 
 **Anything you write outside a layer always wins.** That includes
-your component CSS, your dark-mode tweaks, your one-off page styles —
+your component CSS, your dark-mode tweaks, your one-off page styles –
 they take effect without specificity tricks, without `!important`,
 without trying to out-specify the framework's selectors.
 
@@ -86,7 +87,7 @@ Try it. Drop this into any page that already loads Skeletonic:
 }
 ```
 
-The button override applies — even though Skeletonic's own `.button`
+The button override applies – even though Skeletonic's own `.button`
 selector targets exactly the same element. The unlayered rule wins
 because **the unlayered cascade tier is always above any named layer**.
 
@@ -130,7 +131,7 @@ dead`, all of which support `@layer`.
 
 In the unlikely case you need to support an older browser, an
 unsupported browser will see Skeletonic's rules with their natural
-specificity — the rules still apply, you just can't override with
+specificity – the rules still apply, you just can't override with
 unlayered CSS. That's a graceful degradation, not a breakage.
 
 [Read the @layer spec on MDN ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer) ·

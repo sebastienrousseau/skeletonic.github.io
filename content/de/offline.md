@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/de/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: de
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 Die aufgerufene Seite wurde noch nicht zwischengespeichert und der Browser kann das Netzwerk derzeit nicht erreichen.
 
-Alle bereits besuchten Seiten lassen sich weiterhin aufrufen — sie befinden sich im lokalen **Service-Worker-Cache**.
+Alle bereits besuchten Seiten lassen sich weiterhin aufrufen – sie befinden sich im lokalen **Service-Worker-Cache**.
 
 <p class="text-center margin-top-3">
   <a href="/de/" class="button primary">← Zurück zur Startseite</a>

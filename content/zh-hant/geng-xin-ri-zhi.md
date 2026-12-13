@@ -5,7 +5,7 @@ language: zh-hant
 layout: page
 permalink: https://skeletonic.com/zh-hant/geng-xin-ri-zhi/
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic 更新日誌, 發行說明, v2.0.0, 語意化版本"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04（當前版本）
+## v2.0.0 – 2026-04（當前版本）
 
 「發行就緒」審查：無障礙、供應鏈、儲存庫整理。
 
@@ -71,7 +71,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - 添加 **focus-not-obscured** scroll-margin 輔助，用於固定頁首。
 
 ### 建置與供應鏈
-- **級聯層** — 每個區塊現在都位於 `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}` 中。
+- **級聯層** – 每個區塊現在都位於 `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}` 中。
 - **CycloneDX SBOM** 作為 npm 壓縮檔的一部分生成。
 - **`size-limit` 預算**在 CI 中強制執行：核心樣式表 8 KB gzip 上限。
 - **CVE-2023-44270**（postcss 換行解析）透過 `pnpm.overrides` 修補。
@@ -85,9 +85,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - 新的 `.github/workflows/npm-publish.yml` 由標籤驅動。
 
 ### 錯誤修正（P0）
-- **`row $:after` 父選擇器回歸** — 將 `src/stylus/components/_grid.styl` 中的雜散 `$` 替換為 `&`。
+- **`row $:after` 父選擇器回歸** – 將 `src/stylus/components/_grid.styl` 中的雜散 `$` 替換為 `&`。
 - **`.alternate`** 錯誤地套用 `animation-direction: reverse` 而非 `alternate`。
-- **`.alert-*` 命名空間化** — `.alert.success` → `.alert.alert-success`，避免與狀態類別衝突。
+- **`.alert-*` 命名空間化** – `.alert.success` → `.alert.alert-success`，避免與狀態類別衝突。
 
 [GitHub 上的完整 v2.0.0 發行說明 ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
 
@@ -95,10 +95,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 舊版發行
 
-- **v1.1.6** — 內部清理、依賴更新。
-- **v1.1.5** — 新增 Material 色板。
-- **v1.1.0** — Tachyons 色板 + 格線重構。
-- **v1.0.5** — WCAG 2.2 全面審查前的最後一個「舊版」發行。
-- **v1.0.0** — 首次公開發行（2018）。
+- **v1.1.6** – 內部清理、依賴更新。
+- **v1.1.5** – 新增 Material 色板。
+- **v1.1.0** – Tachyons 色板 + 格線重構。
+- **v1.0.5** – WCAG 2.2 全面審查前的最後一個「舊版」發行。
+- **v1.0.0** – 首次公開發行（2018）。
 
 逐提交歷史請參閱 [GitHub Releases 頁面 ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)。

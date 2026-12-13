@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/he/odot/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, אודות, stylus, css framework, פילוסופיה"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -101,13 +101,13 @@ text_dir: "rtl"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="נגישות" width="64" height="64" loading="lazy" decoding="async">
     <h3>נגישות</h3>
-    <p>WCAG&nbsp;2.2 מובנה: טבעות focus-visible, ניגודיות AA, קישורי דילוג, רכיבים ידידותיים למקלדת, תמיכה בתנועה מופחתת — ללא גיליון סגנונות נוסף, ללא תבנית <code>aria-*</code> מיותרת.</p>
+    <p>WCAG&nbsp;2.2 מובנה: טבעות focus-visible, ניגודיות AA, קישורי דילוג, רכיבים ידידותיים למקלדת, תמיכה בתנועה מופחתת – ללא גיליון סגנונות נוסף, ללא תבנית <code>aria-*</code> מיותרת.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="בלוקי רכיבים" width="64" height="64" loading="lazy" decoding="async">
     <h3>ספריית רכיבים</h3>
-    <p>רכיבי CSS מודולריים ומיקסינים של Stylus. כפתורים, טפסים, כרטיסים, התראות, תגיות, פלטות ואנימציות — נקיים, מודולריים, מוכנים לשילוב.</p>
+    <p>רכיבי CSS מודולריים ומיקסינים של Stylus. כפתורים, טפסים, כרטיסים, התראות, תגיות, פלטות ואנימציות – נקיים, מודולריים, מוכנים לשילוב.</p>
   </article>
 
   <article class="feature-card">
@@ -141,7 +141,7 @@ text_dir: "rtl"
 2. **בתים חשובים.** גיליון סגנונות בודד שנשלח לא צריך לפוצץ את
    תקציב משקל הדף. תקרת 8&nbsp;KB בדחיסת gzip נאכפת ב-CI.
 3. **שכבות קסקייד מנצחות מלחמות ספציפיות.** דרסו כל דבר בביטחון
-   — ללא `!important`, ללא טריקים של סדר DOM.
+   – ללא `!important`, ללא טריקים של סדר DOM.
 4. **Stylus עדיין טוב.** תמציתי, אקספרסיבי, ומאפשר לספרייה
    להישאר בכ-3,000 שורות קריאות.
 5. **שעמום הוא תכונה.** אפס תלויות JS. אפס קסם בזמן בנייה.
@@ -172,5 +172,5 @@ Skeletonic מעוצב, נבנה ומתוחזק על ידי
 תחת [MIT](https://opensource.org/licenses/MIT)
 ו-[Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-בעיות, רעיונות ותרומות מוזמנים —
+בעיות, רעיונות ותרומות מוזמנים –
 [ראו את מדריך התרומה](/he/truma/).

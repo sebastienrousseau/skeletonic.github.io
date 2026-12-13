@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/it/privacy/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "privacy, gdpr, cookie, nessun tracciamento"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **Log di accesso di GitHub Pages.** Quando carichi una pagina, GitHub
    registra il tuo indirizzo IP, l'URL della richiesta e l'orario. Si
-   applica l'informativa sulla privacy di GitHub — vedi
+   applica l'informativa sulla privacy di GitHub – vedi
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Il modulo di contatto.** Se invii il modulo su `/it/contatti/`, i
    dati passano attraverso [Formspree](https://formspree.io), che li

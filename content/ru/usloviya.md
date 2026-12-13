@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ru/usloviya/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "условия использования, лицензия, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,7 +65,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 Содержание `skeletonic.com` (текст, примеры, скриншоты, макеты)
 защищено авторским правом © 2021 - 2026 Skeletonic CSS, все права защищены, и лицензировано по
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — вы можете цитировать, переводить или перерабатывать его при условии указания источника.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – вы можете цитировать, переводить или перерабатывать его при условии указания источника.
 
 ## 3. Товарные знаки
 

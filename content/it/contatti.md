@@ -1,12 +1,12 @@
 ---
 title: "Contatti"
-description: "Mettiti in contatto per Skeletonic — segnalazioni di bug, idee per nuove funzionalita, partnership o feedback generale."
+description: "Mettiti in contatto per Skeletonic – segnalazioni di bug, idee per nuove funzionalita, partnership o feedback generale."
 layout: contact
 permalink: https://skeletonic.com/it/contatti/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contatti, supporto, feedback, skeletonic"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,6 +61,6 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Il modo piu rapido per contattarmi e il modulo qui sotto — arriva direttamente nella mia casella di posta tramite [Formspree](https://formspree.io). Per qualsiasi questione relativa al codice, apri invece una issue su [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues), cosi la conversazione e pubblica e ricercabile.
+Il modo piu rapido per contattarmi e il modulo qui sotto – arriva direttamente nella mia casella di posta tramite [Formspree](https://formspree.io). Per qualsiasi questione relativa al codice, apri invece una issue su [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues), cosi la conversazione e pubblica e ricercabile.
 
-Per le **segnalazioni di sicurezza**, consulta la [pagina sulla sicurezza](/it/sicurezza/) — per favore non aprire issue pubbliche per le vulnerabilita.
+Per le **segnalazioni di sicurezza**, consulta la [pagina sulla sicurezza](/it/sicurezza/) – per favore non aprire issue pubbliche per le vulnerabilita.

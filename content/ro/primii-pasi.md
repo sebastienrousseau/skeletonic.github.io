@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ro/primii-pasi/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "instalare skeletonic, configurare stylus, css cdn, primii pași"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,10 +63,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Nou cu Skeletonic? În **v2.0.0** este mai ușor ca niciodată să
 alegi doar funcționalitățile de care ai nevoie. Datorită amprentei
 minuscule (8,3&nbsp;KB gzipped pentru stylesheet-ul principal), se
-integrează rapid în orice aplicație web — fără framework JavaScript,
+integrează rapid în orice aplicație web – fără framework JavaScript,
 fără pas de build dacă folosești CDN-ul.
 
-Fiecare cale este descrisă mai jos — alege-o pe cea potrivită.
+Fiecare cale este descrisă mai jos – alege-o pe cea potrivită.
 
 ## 1. Descarcă și instalează
 
@@ -131,7 +131,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Sfat:** semnează-ți commit-urile — proiectul impune commit-uri semnate în CI.
+> **Sfat:** semnează-ți commit-urile – proiectul impune commit-uri semnate în CI.
 > Folosește `git commit -S -m "..."` (sau setează `commit.gpgsign = true` în
 > configurația globală git).
 
@@ -148,7 +148,7 @@ Biblioteca furnizează mai multe bundle-uri pre-compilate sub
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Paleta utilitară Tachyons | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Paleta web-safe | ≈3.5 KB |
 
-Fiecare modul este independent — alege combinația minimă de care ai nevoie.
+Fiecare modul este independent – alege combinația minimă de care ai nevoie.
 
 ## 3. Folosește-l din Stylus
 
@@ -180,7 +180,7 @@ Skeletonic expune token-urile de design ca **proprietăți CSS personalizate**, 
 }
 ```
 
-Atât — fiecare componentă care folosește culoarea primară va prelua modificarea.
+Atât – fiecare componentă care folosește culoarea primară va prelua modificarea.
 
 ## 5. Verifică instalarea
 
@@ -241,12 +241,12 @@ Dacă titlul este dimensionat fluid și butonul are o formă albastră de pastil
         └── skeletonic.styl  ← import unic care include totul
 ```
 
-Fiecare modul este independent — include doar bundle-urile de care ai nevoie pentru a menține CSS-ul livrat cât mai mic posibil.
+Fiecare modul este independent – include doar bundle-urile de care ai nevoie pentru a menține CSS-ul livrat cât mai mic posibil.
 
 ## Întrebări frecvente
 
 **Cum instalez Skeletonic?**
-Rulează `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Sau încarcă CSS-ul compilat direct de pe un CDN — fără pas de build necesar.
+Rulează `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Sau încarcă CSS-ul compilat direct de pe un CDN – fără pas de build necesar.
 
 **Necesită JavaScript?**
 Nu. Stylesheet-ul principal este CSS pur, cu zero costuri la runtime. Componentele funcționează fără o singură linie de JS.
@@ -258,7 +258,7 @@ Da. v2.0.0 include contrast AA conform, inele focus-visible, helpere skip-link, 
 45,7&nbsp;KB minificat, **8,3&nbsp;KB gzipped**, 6,9&nbsp;KB brotli pentru stylesheet-ul principal complet. Limita de 8&nbsp;KB este impusă în CI.
 
 **Ce licență folosește?**
-Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului tău. Gratuit pentru uz comercial și personal.
+Licență duală sub MIT și Apache 2.0 – alege pe cea potrivită proiectului tău. Gratuit pentru uz comercial și personal.
 
 <script type="application/ld+json">
 {
@@ -270,7 +270,7 @@ Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului 
       "name": "Cum instalez Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rulează pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Sau încarcă CSS-ul compilat direct de pe un CDN — fără pas de build necesar."
+        "text": "Rulează pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Sau încarcă CSS-ul compilat direct de pe un CDN – fără pas de build necesar."
       }
     },
     {
@@ -302,7 +302,7 @@ Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului 
       "name": "Ce licență folosește Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului tău. Gratuit pentru uz comercial și personal."
+        "text": "Licență duală sub MIT și Apache 2.0 – alege pe cea potrivită proiectului tău. Gratuit pentru uz comercial și personal."
       }
     }
   ]

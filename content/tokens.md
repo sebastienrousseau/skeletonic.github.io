@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/tokens/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css custom properties, design tokens, theme, dark mode, css variables, retheme"
 language: en-GB
 name: "Skeletonic"
@@ -73,7 +73,7 @@ Every component that resolves these tokens through the cascade picks
 up the override automatically.
 
 > **OKLCH since v2.0.** Every brand, status, and grey token is
-> defined in [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/oklch) —
+> defined in [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/oklch) –
 > perceptually uniform contrast, native wide-gamut (P3) support, and
 > a single colour space that behaves the same way under
 > `prefers-color-scheme: dark`.
@@ -113,7 +113,7 @@ declared on `:root` so native form controls and scrollbars also flip.
 
 ## Greyscale (10 stops)
 
-`--cl-grey-100` … `--cl-grey-1000` — single-hue ladder used for borders,
+`--cl-grey-100` … `--cl-grey-1000` – single-hue ladder used for borders,
 shadows, neutral backgrounds.
 
 ## Link colours
@@ -139,7 +139,7 @@ shadows, neutral backgrounds.
 
 ## Heading scale (consumed by `<h1>`–`<h6>`)
 
-These are the tokens that actually drive heading sizes in v2.0.0 — set
+These are the tokens that actually drive heading sizes in v2.0.0 – set
 them on any ancestor to retheme typography.
 
 | Token | Default |
@@ -151,7 +151,7 @@ them on any ancestor to retheme typography.
 | `--gr-h5` | `1.6rem` |
 | `--gr-h6` | `1.3rem` |
 
-The default scale uses a 1.27 (minor third) ratio — chosen for visual
+The default scale uses a 1.27 (minor third) ratio – chosen for visual
 rhythm at every size, not for Φⁿ purity.
 
 ## Line heights

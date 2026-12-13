@@ -1,12 +1,12 @@
 ---
-title: "Erisilebilirlik — v2.0.0'de WCAG 2.2"
-description: "v2.0.0'nin WCAG 2.2 uyumlulugu icin kutudan ne gonderdigini — odak halkalari, kontrast, atlama baglantilari, hareket ve karanlik mod."
+title: "Erisilebilirlik – v2.0.0'de WCAG 2.2"
+description: "v2.0.0'nin WCAG 2.2 uyumlulugu icin kutudan ne gonderdigini – odak halkalari, kontrast, atlama baglantilari, hareket ve karanlik mod."
 layout: page
 permalink: https://skeletonic.com/tr/erisilebilirlik/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, erisilebilirlik, focus visible, atlama baglantisi, prefers reduced motion, kontrast"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -69,14 +69,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | v2.0.0 ne yapar | Nasil dogrulanir |
 |---|---|---|
-| **1.4.3 Kontrast (Minimum) — AA** | `--cl-primary` ve `--cl-secondary` beyaza karsi ≥ 4,5:1 icin karartildi | DevTools → kontrast denetleyicisi |
-| **1.4.11 Metin-Disi Kontrast — AA** | Form kenarliklari, butonlar, rozetlerin tamami ≥ 3:1 | Ayni |
-| **2.4.7 Gorunur Odak — AA** | Her odaklanabilir ogenin `:focus-visible` halkasi var (koyu arka planlarda sari, aciklarda mavi) | Herhangi bir sayfada `Tab` ile gezin |
-| **2.4.11 Odak Kapanmadi — AA (2.2'de yeni)** | Yapisan baslik azaltilmis yukseklik + odak scroll-margin'e sahip | Yapisan basligin otesinde `Tab` ile ilerleyin |
-| **2.5.8 Hedef Boyutu — AA (2.2'de yeni)** | Butonlar / baglantilar: ≥ 24x24 CSS px tiklanabilir alan | DevTools kutu modeli |
-| **1.4.12 Metin Boslugu — AA** | Tum ogeler kullanicinin satir yuksekligi / harf araligi gecersiz kilmalarini destekler | DevTools'ta gecersiz kilin |
-| **2.3.3 Etkilesimlerden Animasyon — AAA** | Tum animasyon siniflari `@media (prefers-reduced-motion: no-preference)` icine sarilmistir | IS duzeyinde hareket azaltma |
-| **1.4.10 Yeniden Akis — AA** | Duzen 320 px'de yatay kayma olmadan calisir | DevTools dar gorunum alani |
+| **1.4.3 Kontrast (Minimum) – AA** | `--cl-primary` ve `--cl-secondary` beyaza karsi ≥ 4,5:1 icin karartildi | DevTools → kontrast denetleyicisi |
+| **1.4.11 Metin-Disi Kontrast – AA** | Form kenarliklari, butonlar, rozetlerin tamami ≥ 3:1 | Ayni |
+| **2.4.7 Gorunur Odak – AA** | Her odaklanabilir ogenin `:focus-visible` halkasi var (koyu arka planlarda sari, aciklarda mavi) | Herhangi bir sayfada `Tab` ile gezin |
+| **2.4.11 Odak Kapanmadi – AA (2.2'de yeni)** | Yapisan baslik azaltilmis yukseklik + odak scroll-margin'e sahip | Yapisan basligin otesinde `Tab` ile ilerleyin |
+| **2.5.8 Hedef Boyutu – AA (2.2'de yeni)** | Butonlar / baglantilar: ≥ 24x24 CSS px tiklanabilir alan | DevTools kutu modeli |
+| **1.4.12 Metin Boslugu – AA** | Tum ogeler kullanicinin satir yuksekligi / harf araligi gecersiz kilmalarini destekler | DevTools'ta gecersiz kilin |
+| **2.3.3 Etkilesimlerden Animasyon – AAA** | Tum animasyon siniflari `@media (prefers-reduced-motion: no-preference)` icine sarilmistir | IS duzeyinde hareket azaltma |
+| **1.4.10 Yeniden Akis – AA** | Duzen 320 px'de yatay kayma olmadan calisir | DevTools dar gorunum alani |
 | **Karanlik mod** | `prefers-color-scheme: dark` token'lari otomatik degistirir | IS karanlik mod gecisi |
 
 <hr class="hr-text" data-content="Mixin'ler">
@@ -116,7 +116,7 @@ Bunu **`<body>` icerisindeki ilk oge olarak** yerlestirin:
 
 Sinif cekirdek stil sayfasinda **degildir** (bu sayede sayfa agirligi
 degismez); kendiniz olusturdugunuz 4 satirlik bir kod parcasi veya
-dahil edilen `skip-link()` mixin'idir. Bu site bunu kullaniyor —
+dahil edilen `skip-link()` mixin'idir. Bu site bunu kullaniyor –
 sayfayi odaklayip Tab tusuna basarak sol ustte belirmesini gorun.
 
 <hr class="hr-text" data-content="Dogrulama">

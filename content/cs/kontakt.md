@@ -1,12 +1,12 @@
 ---
-title: "Kontakt — Skeletonic"
-description: "Spojte se s nami ohledne Skeletonic — hlaseni chyb, napady na funkce, partnerstvi nebo obecna zpetna vazba."
+title: "Kontakt – Skeletonic"
+description: "Spojte se s nami ohledne Skeletonic – hlaseni chyb, napady na funkce, partnerstvi nebo obecna zpetna vazba."
 layout: contact
 permalink: https://skeletonic.com/cs/kontakt/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "kontakt, podpora, zpetna vazba, skeletonic"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,11 +61,11 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Nejrychlejsi zpusob, jak se spojit, je formular nize — zprava putuje
+Nejrychlejsi zpusob, jak se spojit, je formular nize – zprava putuje
 primo do me schranky pres [Formspree](https://formspree.io). Pro cokoli
 souvisejiciho s kodem prosim otevrete issue na
 [GitHubu](https://github.com/sebastienrousseau/skeletonic-stylus/issues),
 aby byla konverzace verejna a dohledatelna.
 
-Pro **bezpecnostni hlasenÍ** viz [stranka bezpecnosti](/cs/bezpecnost/) —
+Pro **bezpecnostni hlasenÍ** viz [stranka bezpecnosti](/cs/bezpecnost/) –
 prosim neotvirejte verejne issues pro zranitelnosti.

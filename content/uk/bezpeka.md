@@ -6,7 +6,7 @@ language: uk
 permalink: https://skeletonic.com/uk/bezpeka/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css безпека, sbom, cyclonedx, npm provenance, openssf scorecard, ланцюг постачання"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,11 +56,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Продуктивність
 
 - **45,7&nbsp;КБ мініфіковано · 8,3&nbsp;КБ gzip · 6,9&nbsp;КБ brotli** для повної основної таблиці стилів.
-- **Нуль JavaScript** — чистий Stylus → чистий CSS, нульова вартість в рантаймі.
-- **Каскадні шари** — перевизначення перемагають без `!important`.
+- **Нуль JavaScript** – чистий Stylus → чистий CSS, нульова вартість в рантаймі.
+- **Каскадні шари** – перевизначення перемагають без `!important`.
 - **Бюджет `size-limit`** контролюється в CI при кожному коміті.
 
-Продуктивність — це елемент безпеки. Кожен невідправлений байт — це
+Продуктивність – це елемент безпеки. Кожен невідправлений байт – це
 на один байт менше для аудиту, підпису та верифікації.
 
 ## Ланцюг постачання: коротко
@@ -71,7 +71,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 | **npm provenance** | Увімкнено (`--provenance --access public`) |
 | **Підписані git-теги** | SSH-підпис ключем мейнтейнера |
 | **Закріплений Dependabot** | Щотижневі оновлення, автоматична перевірка |
-| **Бюджети розміру** | `size-limit` — обмеження 8 КБ gzip, ламає CI при регресії |
+| **Бюджети розміру** | `size-limit` – обмеження 8 КБ gzip, ламає CI при регресії |
 | **Лінтинг** | `stylelint` + a11y-перевірки при кожному push |
 | **CodeQL** | Увімкнено для `javascript` та конфігураційних файлів |
 | **CVE-2023-44270** | **Виправлено** через `pnpm.overrides`, що оновлює `postcss@7` |
@@ -116,7 +116,7 @@ npm view @sebastienrousseau/skeletonic-stylus@3.0.0 --json | \
 
 | CVE | Серйозність | Статус |
 |---|---|---|
-| **CVE-2023-44270** (postcss — парсинг переносу рядка) | Помірна | **Виправлено** у v2.0.0 через `pnpm.overrides`, що оновлює `postcss` до ≥ 8.4.31 |
+| **CVE-2023-44270** (postcss – парсинг переносу рядка) | Помірна | **Виправлено** у v2.0.0 через `pnpm.overrides`, що оновлює `postcss` до ≥ 8.4.31 |
 
 База рекомендацій Snyk та стрічка GitHub Security Advisories
 моніторяться безперервно; виправлення безпеки виходять як **патч-релізи**.

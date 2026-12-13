@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/pt-br/contribuir/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contribuir, codigo aberto, pull request, issue, convencoes"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 Skeletonic e um projeto de codigo aberto; contribuicoes de todos
-os tamanhos sao bem-vindas — de correcoes de digitacao a novos
+os tamanhos sao bem-vindas – de correcoes de digitacao a novos
 componentes.
 
 <hr class="hr-text" data-content="Inicio rapido">
@@ -100,7 +100,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requests
 
-1. Abra uma issue primeiro para qualquer coisa nao trivial — economiza retrabalho.
+1. Abra uma issue primeiro para qualquer coisa nao trivial – economiza retrabalho.
 2. Mantenha os PRs focados: uma mudanca logica por PR.
 3. Atualize o `CHANGELOG.md` na secao "Unreleased".
 4. Certifique-se de que o CI esteja verde antes de solicitar revisao.

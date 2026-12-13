@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/villkor/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "anvandningsvillkor, licens, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -69,7 +69,7 @@ saljbarhet, lamplighet for ett visst andamal och icke-intrang.
 
 Innehallet pa `skeletonic.com` (text, exempel, skarmdumpar, layouter)
 ar Copyright © 2021 - 2026 Skeletonic CSS, alla rattigheter forbehallna, och licensierat under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — du far
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – du far
 citera, oversatta eller bearbeta det under forutsattning att du anger kallan.
 
 ## 3. Varumarken

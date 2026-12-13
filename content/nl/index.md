@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Lichtgewicht en responsief CSS-framework"
-description: "Begin met een kern van minder dan 2,4 kB na gzip-compressie. Voeg knoppen, formulieren en andere componenten toe wanneer je ze nodig hebt."
+description: "Begin met Skeletonic Starter, minder dan 1 kB na gzip-compressie. Voeg knoppen, formulieren en andere componenten toe wanneer je ze nodig hebt."
 layout: index
 permalink: https://skeletonic.com/nl/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, toegankelijke css, wcag 2.2, lichtgewicht css, cascade layers, ontwerpsysteem"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Responsieve CSS met een lichte kern"
-lead: "Begin met een kern van minder dan 2,4 kB na gzip-compressie. Voeg knoppen, formulieren en andere componenten toe wanneer je ze nodig hebt."
+lead: "Begin met Skeletonic Starter, minder dan 1 kB na gzip-compressie. Voeg knoppen, formulieren en andere componenten toe wanneer je ze nodig hebt."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Aan de slag</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

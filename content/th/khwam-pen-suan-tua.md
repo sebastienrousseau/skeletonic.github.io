@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/th/khwam-pen-suan-tua/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ความเป็นส่วนตัว, gdpr, คุกกี้, ไม่มีการติดตาม"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **Access logs ของ GitHub Pages** เมื่อคุณโหลดหน้าใดก็ตาม GitHub
    จะบันทึกที่อยู่ IP ของคุณ URL ของคำขอ และเวลา นโยบายความเป็นส่วนตัว
-   ของ GitHub มีผลบังคับใช้ — ดู
+   ของ GitHub มีผลบังคับใช้ – ดู
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 2. **แบบฟอร์มติดต่อ** หากคุณส่งแบบฟอร์มบน `/th/tittoe/` ข้อมูล
    จะส่งผ่าน [Formspree](https://formspree.io) ซึ่งส่งต่อไปยัง

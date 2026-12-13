@@ -5,7 +5,7 @@ layout: contact
 permalink: https://skeletonic.com/contact/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contact, support, feedback, skeletonic"
 language: en-GB
 name: "Skeletonic"

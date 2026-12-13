@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fil/pagsisimula/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "install skeletonic, stylus setup, css cdn, pagsisimula"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -60,9 +60,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Panimula
 
-Bago ka sa Skeletonic? Sa **v2.0.0** mas madali na kaysa dati ang pumili ng mga tampok na kailangan mo lamang. Dahil sa maliit na footprint nito (7.7&nbsp;KB gzipped para sa core stylesheet), mabilis itong nag-integrate sa anumang web app — hindi kailangan ng JavaScript framework, hindi kailangan ng build step kung gagamitin mo ang CDN.
+Bago ka sa Skeletonic? Sa **v2.0.0** mas madali na kaysa dati ang pumili ng mga tampok na kailangan mo lamang. Dahil sa maliit na footprint nito (7.7&nbsp;KB gzipped para sa core stylesheet), mabilis itong nag-integrate sa anumang web app – hindi kailangan ng JavaScript framework, hindi kailangan ng build step kung gagamitin mo ang CDN.
 
-Bawat paraan ay nakadokumento sa ibaba — piliin ang naaangkop sa iyo.
+Bawat paraan ay nakadokumento sa ibaba – piliin ang naaangkop sa iyo.
 
 ## 1. I-download at i-install
 
@@ -125,7 +125,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Tip:** lagdaan ang iyong mga commit — ipinatutupad ng proyekto ang signed commit sa CI.
+> **Tip:** lagdaan ang iyong mga commit – ipinatutupad ng proyekto ang signed commit sa CI.
 > Gamitin ang `git commit -S -m "..."` (o itakda ang `commit.gpgsign = true` sa iyong
 > global git config).
 
@@ -142,7 +142,7 @@ Nagpapadala ang library ng ilang pre-built na bundle sa ilalim ng
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons utility palette | 7.3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Web-safe na palette | ≈3.5 KB |
 
-Independiyente ang bawat module — piliin ang pinakamaliit na kombinasyon na kailangan mo.
+Independiyente ang bawat module – piliin ang pinakamaliit na kombinasyon na kailangan mo.
 
 ## 3. Gamitin ito mula sa Stylus
 
@@ -174,7 +174,7 @@ Inilalantad ng Skeletonic ang mga design token nito bilang **CSS custom property
 }
 ```
 
-Iyon lang — susundin ng bawat component na gumagamit ng pangunahing kulay.
+Iyon lang – susundin ng bawat component na gumagamit ng pangunahing kulay.
 
 ## 5. I-verify ang pag-install
 
@@ -235,12 +235,12 @@ Sa loob ng package ay makikita mo ang bawat source file, ang compiled at minifie
         └── skeletonic.styl  ← isang import na kumukuha ng lahat
 ```
 
-Independiyente ang bawat module — i-pull in lang ang mga bundle na kailangan mo upang mapanatiling maliit ang iyong CSS payload.
+Independiyente ang bawat module – i-pull in lang ang mga bundle na kailangan mo upang mapanatiling maliit ang iyong CSS payload.
 
 ## Mga madalas itanong
 
 **Paano ko i-install ang Skeletonic?**
-Patakbuhin ang `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. O i-load ang compiled CSS nang diretso mula sa isang CDN — hindi kailangan ng build step.
+Patakbuhin ang `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. O i-load ang compiled CSS nang diretso mula sa isang CDN – hindi kailangan ng build step.
 
 **Kailangan ba nito ang JavaScript?**
 Hindi. Ang core stylesheet ay purong CSS, na walang runtime cost. Gumagana ang mga component nang walang kahit isang linya ng JS.
@@ -252,7 +252,7 @@ Oo. Nagpapadala ang v2.0.0 ng AA-conformant na contrast, focus-visible ring, ski
 38.8&nbsp;KB minified, **7.7&nbsp;KB gzipped**, 6.7&nbsp;KB brotli para sa buong core stylesheet. Ang 8&nbsp;KB na limitasyon ay ipinatutupad sa CI.
 
 **Anong lisensya ang ginagamit nito?**
-Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong proyekto. Libre para sa komersyal at personal na paggamit.
+Dual-licensed sa ilalim ng MIT at Apache 2.0 – piliin ang kailangan ng iyong proyekto. Libre para sa komersyal at personal na paggamit.
 
 <script type="application/ld+json">
 {
@@ -264,7 +264,7 @@ Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong p
       "name": "Paano ko i-install ang Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Patakbuhin ang pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. O i-load ang compiled CSS nang diretso mula sa isang CDN — hindi kailangan ng build step."
+        "text": "Patakbuhin ang pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. O i-load ang compiled CSS nang diretso mula sa isang CDN – hindi kailangan ng build step."
       }
     },
     {
@@ -296,7 +296,7 @@ Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong p
       "name": "Anong lisensya ang ginagamit ng Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong proyekto. Libre para sa komersyal at personal na paggamit."
+        "text": "Dual-licensed sa ilalim ng MIT at Apache 2.0 – piliin ang kailangan ng iyong proyekto. Libre para sa komersyal at personal na paggamit."
       }
     }
   ]

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ar/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "غير متصل, service worker, pwa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -59,7 +59,7 @@ text_dir: "rtl"
 الصفحة التي حاولت فتحها لم يتم تخزينها مؤقتًا بعد، ومتصفحك لا
 يستطيع الوصول إلى الشبكة حاليًا.
 
-لا يزال بإمكانك تصفّح أي شيء زرته سابقًا — تلك الصفحات محفوظة في
+لا يزال بإمكانك تصفّح أي شيء زرته سابقًا – تلك الصفحات محفوظة في
 **ذاكرة التخزين المؤقت لـ service worker** المحلية.
 
 <p class="text-center margin-top-3">

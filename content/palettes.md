@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/palettes/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palette, material, tachyons, websafe, design tokens"
 language: en-GB
 name: "Skeletonic"
@@ -135,7 +135,7 @@ The core stylesheet ships an accessible 11-step grey scale exposed as
 
 <hr class="hr-text" data-content="Brand">
 
-## Brand colours (v2.0.0 — AA contrast)
+## Brand colours (v2.0.0 – AA contrast)
 
 In v2.0.0 the primary and secondary tokens were darkened to meet
 **WCAG 4.5:1** contrast against white text out of the box.
@@ -153,7 +153,7 @@ In v2.0.0 the primary and secondary tokens were darkened to meet
 </div>
 
 > **Note.** `--cl-tertiary` (#757c8a) achieves a 4.71:1 contrast ratio
-> against white — AA-conformant for **large text** (≥ 18 px bold /
+> against white – AA-conformant for **large text** (≥ 18 px bold /
 > ≥ 24 px regular) but not for body text. Pair it with darker
 > backgrounds or use it only for non-essential decorative elements.
 
@@ -162,7 +162,7 @@ In v2.0.0 the primary and secondary tokens were darkened to meet
 ## Tachyons palette utility classes
 
 When you load `skeletonic-tachyons.min.css` you get a full set of
-single-purpose colour classes — same shipped artefact, opt-in module.
+single-purpose colour classes – same shipped artefact, opt-in module.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

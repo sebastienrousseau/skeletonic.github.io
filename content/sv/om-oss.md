@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/om-oss/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, om oss, stylus, css ramverk, filosofi"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -96,13 +96,13 @@ Det foddes 2018 som ett personligt experiment i att **leverera mindre CSS** utan
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Tillganglighet" width="64" height="64" loading="lazy" decoding="async">
     <h3>Tillganglighet</h3>
-    <p>WCAG&nbsp;2.2 inbyggt: focus-visible-ringar, AA-kontrast, skip-link-hjalp, tangentbordsvanliga komponenter, stod for reducerad rorelse — inget extra stylesheet, inget <code>aria-*</code>-boilerplate.</p>
+    <p>WCAG&nbsp;2.2 inbyggt: focus-visible-ringar, AA-kontrast, skip-link-hjalp, tangentbordsvanliga komponenter, stod for reducerad rorelse – inget extra stylesheet, inget <code>aria-*</code>-boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Komponentblock" width="64" height="64" loading="lazy" decoding="async">
     <h3>Komponentbibliotek</h3>
-    <p>Modulara CSS-komponenter och Stylus-mixins. Knappar, formular, kort, notiser, marken, paletter och animationer — rent, modulart, redo att anvanda.</p>
+    <p>Modulara CSS-komponenter och Stylus-mixins. Knappar, formular, kort, notiser, marken, paletter och animationer – rent, modulart, redo att anvanda.</p>
   </article>
 
   <article class="feature-card">
@@ -131,7 +131,7 @@ Ett enda, egenhostat stylesheet tacker typografi, knappar, formular, kort, tabel
 
 1. **Tillganglighet ar golvet, inte taket.** WCAG 2.2-uppfyllnad ar inbyggt i varje komponent, inte paklistrat som ett "tema".
 2. **Varje byte raknas.** Ett enda utlevererat stylesheet ska inte spranga sidviktsbudgeten. Taket pa 8&nbsp;KB gzippat tillapas i CI.
-3. **Cascade layers slar specificitetskrig.** Overskriv vad som helst med sjalvfortroende — inget `!important`, inga DOM-ordningstrick.
+3. **Cascade layers slar specificitetskrig.** Overskriv vad som helst med sjalvfortroende – inget `!important`, inga DOM-ordningstrick.
 4. **Stylus ar fortfarande bra.** Koncist, uttrycksfullt och haller biblioteket pa ~3 000 lasbara rader.
 5. **Tradigt ar en funktion.** Inga JS-beroenden. Ingen magi vid byggtid. Inga brotande namnbyten. CSS-klasser som gor exakt det deras namn sager.
 6. **Anpassningsbart pa sekunder.** Nativa CSS custom properties for farger, avstand, typografi och radier.
@@ -156,5 +156,5 @@ Skeletonic ar designat, byggt och underhallet av
 under [MIT](https://opensource.org/licenses/MIT) och
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Arenden, ideer och bidrag ar valkomna —
+Arenden, ideer och bidrag ar valkomna –
 [se bidragsguiden](/sv/bidra/).

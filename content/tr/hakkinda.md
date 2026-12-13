@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/tr/hakkinda/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, hakkinda, stylus, css framework, felsefe"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -100,13 +100,13 @@ yil sonra hedef degismedi.
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Erisilebilirlik simgesi" width="64" height="64" loading="lazy" decoding="async">
     <h3>Erisilebilirlik</h3>
-    <p>WCAG&nbsp;2.2 yerlesik: focus-visible halkalari, AA kontrast, atlama baglantisi yardimcilari, klavye dostu bilesenler, azaltilmis hareket destegi — ekstra stil sayfasi yok, <code>aria-*</code> sablonu yok.</p>
+    <p>WCAG&nbsp;2.2 yerlesik: focus-visible halkalari, AA kontrast, atlama baglantisi yardimcilari, klavye dostu bilesenler, azaltilmis hareket destegi – ekstra stil sayfasi yok, <code>aria-*</code> sablonu yok.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Bilesen bloklari" width="64" height="64" loading="lazy" decoding="async">
     <h3>Bilesen kutuphanesi</h3>
-    <p>Moduler CSS bilesenleri ve Stylus mixin'leri. Butonlar, formlar, kartlar, uyarilar, rozetler, paletler ve animasyonlar — temiz, moduler, kullanima hazir.</p>
+    <p>Moduler CSS bilesenleri ve Stylus mixin'leri. Butonlar, formlar, kartlar, uyarilar, rozetler, paletler ve animasyonlar – temiz, moduler, kullanima hazir.</p>
   </article>
 
   <article class="feature-card">
@@ -141,7 +141,7 @@ yok.
 2. **Baytlar onemlidir.** Tek gonderilen stil sayfasi sayfa agirligi
    butcenizi asmamaldir. 8&nbsp;KB gzipped tavani CI'da zorunlu kilindi.
 3. **Cascade layer'lar ozgunluk savaslarini yener.** Herhangi bir seyi
-   guvenle gecersiz kilin — `!important` yok, DOM sirasi hileleri yok.
+   guvenle gecersiz kilin – `!important` yok, DOM sirasi hileleri yok.
 4. **Stylus hala iyidir.** Ozlu, ifadeli ve kutuphanenin ~3.000 okunabilir
    satirda kalmasini saglar.
 5. **Sikici olmak bir ozelliktir.** JS bagimliligi yok. Derleme zamani
@@ -173,5 +173,5 @@ tarafindan tasarlanmis, gelistirilmis ve bakimi yapilmaktadir.
 [MIT](https://opensource.org/licenses/MIT) ve
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0) cift lisanslidir.
 
-Sorunlar, fikirler ve katkilar memnuniyetle karsilanir —
+Sorunlar, fikirler ve katkilar memnuniyetle karsilanir –
 [katki rehberine bakin](/tr/katki/).

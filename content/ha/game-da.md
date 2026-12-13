@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ha/game-da/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, game da, stylus, css framework, falsafa"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -96,13 +96,13 @@ An haife shi a shekarar 2018 a matsayin gwaji na sirri kan **aika ƙaramin CSS**
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Samun dama" width="64" height="64" loading="lazy" decoding="async">
     <h3>Samun dama</h3>
-    <p>WCAG&nbsp;2.2 an gina shi a ciki: zoben focus-visible, bambancin AA, taimakon skip-link, abubuwan da ke aiki da maɓalli, tallafin rage motsi — babu ƙarin stylesheet, babu sakewar <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 an gina shi a ciki: zoben focus-visible, bambancin AA, taimakon skip-link, abubuwan da ke aiki da maɓalli, tallafin rage motsi – babu ƙarin stylesheet, babu sakewar <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Tubalan abubuwan hadi" width="64" height="64" loading="lazy" decoding="async">
     <h3>Dakin karatu na abubuwan hadi</h3>
-    <p>Abubuwan hadi na CSS masu tsari da Stylus mixins. Maballin, sifofi, katunan, faɗakarwa, alamomi, launuka da motsin rai — tsabta, masu tsari, shirye don saka.</p>
+    <p>Abubuwan hadi na CSS masu tsari da Stylus mixins. Maballin, sifofi, katunan, faɗakarwa, alamomi, launuka da motsin rai – tsabta, masu tsari, shirye don saka.</p>
   </article>
 
   <article class="feature-card">
@@ -131,7 +131,7 @@ Takarda ɗaya ta stylesheet da aka saukar ta rufe typography, maballin, sifofi, 
 
 1. **Samun dama ita ce ƙasa, ba saman ba.** Daidaiton WCAG 2.2 an gina shi a cikin kowane abun hadi, ba a liƙa shi ba a matsayin "jigo".
 2. **Bytes suna da mahimmanci.** Takarda ɗaya ta stylesheet da aka aika ba za ta ƙara nauyi a shafin ku ba. An tilasta iyakar 8&nbsp;KB gzipped a CI.
-3. **Cascade layers sun fi yaƙin specificity.** Ku soke komai cikin kwarin gwiwa — babu `!important`, babu dabaru na tsarin DOM.
+3. **Cascade layers sun fi yaƙin specificity.** Ku soke komai cikin kwarin gwiwa – babu `!important`, babu dabaru na tsarin DOM.
 4. **Stylus har yanzu yana da kyau.** Taƙaitacce, mai iya bayyana, kuma yana ba da damar dakin karatu ya kasance a cikin ~3,000 layukan da ake iya karantawa.
 5. **Gundura fasali ne.** Babu abubuwan dogaro na JS. Babu sihiri na gini. Babu sake sunan da ke karye. Azuzuwan CSS da ke yin ainihin abin da suke faɗa.
 6. **Ana iya canza yanayi a cikin daƙiƙu.** CSS custom properties na asali don launuka, tazara, rubutu da radii.
@@ -153,4 +153,4 @@ Duk sunayen azuzuwan jama'a, duk CSS custom properties, da duk Stylus mixins da 
 
 Sebastien Rousseau ne ya tsara, gina, kuma yana kula da Skeletonic [Sebastien Rousseau](https://sebastienrousseau.com). An ba da lasisin biyu a ƙarƙashin [MIT](https://opensource.org/licenses/MIT) da [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Matsaloli, ra'ayoyi, da gudummawar da ake maraba da su — [duba jagorar gudummawa](/ha/ba-da-gudummawa/).
+Matsaloli, ra'ayoyi, da gudummawar da ake maraba da su – [duba jagorar gudummawa](/ha/ba-da-gudummawa/).

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/id/tentang/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, tentang, stylus, css framework, filosofi"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -96,13 +96,13 @@ Lahir pada 2018 sebagai eksperimen pribadi dalam **mengirimkan lebih sedikit CSS
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Aksesibilitas" width="64" height="64" loading="lazy" decoding="async">
     <h3>Aksesibilitas</h3>
-    <p>WCAG&nbsp;2.2 sudah terintegrasi: cincin focus-visible, kontras AA, pembantu skip-link, komponen ramah keyboard, dukungan reduced-motion — tanpa stylesheet tambahan, tanpa boilerplate <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 sudah terintegrasi: cincin focus-visible, kontras AA, pembantu skip-link, komponen ramah keyboard, dukungan reduced-motion – tanpa stylesheet tambahan, tanpa boilerplate <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Blok komponen" width="64" height="64" loading="lazy" decoding="async">
     <h3>Pustaka komponen</h3>
-    <p>Komponen CSS modular dan mixin Stylus. Tombol, formulir, kartu, peringatan, badge, palet, dan animasi — bersih, modular, siap pakai.</p>
+    <p>Komponen CSS modular dan mixin Stylus. Tombol, formulir, kartu, peringatan, badge, palet, dan animasi – bersih, modular, siap pakai.</p>
   </article>
 
   <article class="feature-card">
@@ -131,7 +131,7 @@ Satu stylesheet mandiri mencakup tipografi, tombol, formulir, kartu, tabel, pale
 
 1. **Aksesibilitas adalah fondasi, bukan tambahan.** Kesesuaian WCAG 2.2 tertanam di setiap komponen, tidak pernah ditempelkan sebagai "tema".
 2. **Setiap byte penting.** Satu stylesheet yang dikirimkan tidak boleh membengkakkan anggaran berat halaman. Batas 8&nbsp;KB gzipped ditegakkan di CI.
-3. **Cascade layers mengalahkan perang spesifisitas.** Timpa apa pun dengan percaya diri — tanpa `!important`, tanpa trik urutan DOM.
+3. **Cascade layers mengalahkan perang spesifisitas.** Timpa apa pun dengan percaya diri – tanpa `!important`, tanpa trik urutan DOM.
 4. **Stylus tetap bagus.** Ringkas, ekspresif, dan memungkinkan pustaka tetap dalam ~3.000 baris yang mudah dibaca.
 5. **Membosankan itu fitur.** Tanpa dependensi JS. Tanpa sihir build-time. Tanpa perubahan nama yang merusak. Kelas CSS yang melakukan persis seperti namanya.
 6. **Dapat disesuaikan dalam hitungan detik.** CSS custom properties native untuk warna, spasi, tipografi, dan radius.
@@ -156,5 +156,5 @@ Skeletonic dirancang, dibangun, dan dipelihara oleh
 di bawah [MIT](https://opensource.org/licenses/MIT) dan
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Isu, ide, dan kontribusi dipersilakan —
+Isu, ide, dan kontribusi dipersilakan –
 [lihat panduan kontribusi](/id/kontribusi/).

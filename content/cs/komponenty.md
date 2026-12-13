@@ -1,12 +1,12 @@
 ---
-title: "Komponenty — Skeletonic"
-description: "Zive HTML priklady vsech komponent Skeletonic — seskupene, ukotvene a vykreslovane presne tim stylesheetem, ktery je zde prezentovan."
+title: "Komponenty – Skeletonic"
+description: "Zive HTML priklady vsech komponent Skeletonic – seskupene, ukotvene a vykreslovane presne tim stylesheetem, ktery je zde prezentovan."
 layout: page
 permalink: https://skeletonic.com/cs/komponenty/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic komponenty, tlacitka, karty, formulare, upozorneni, stitky, zahlavi, navigace, css hamburger menu"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,11 +66,11 @@ a funguje.
 <nav aria-label="Na teto strance">
 <p><strong>Na teto strance</strong></p>
 <ul>
-<li><strong>Vstupy</strong> — <a href="#buttons">Tlacitka</a> · <a href="#badges">Stitky</a></li>
-<li><strong>Zpetna vazba</strong> — <a href="#alerts">Upozorneni</a></li>
-<li><strong>Povrchy</strong> — <a href="#cards">Karty</a></li>
-<li><strong>Formulare</strong> — <a href="#form-fields">Formularova pole</a></li>
-<li><strong>Rozvrzeni</strong> — <a href="#grid">Mrizka</a> · <a href="#header">Zahlavi &amp; hamburger navigace</a></li>
+<li><strong>Vstupy</strong> – <a href="#buttons">Tlacitka</a> · <a href="#badges">Stitky</a></li>
+<li><strong>Zpetna vazba</strong> – <a href="#alerts">Upozorneni</a></li>
+<li><strong>Povrchy</strong> – <a href="#cards">Karty</a></li>
+<li><strong>Formulare</strong> – <a href="#form-fields">Formularova pole</a></li>
+<li><strong>Rozvrzeni</strong> – <a href="#grid">Mrizka</a> · <a href="#header">Zahlavi &amp; hamburger navigace</a></li>
 </ul>
 </nav>
 
@@ -150,7 +150,7 @@ fixni, aby se stitky zarovnaly s okolnim textem.
 
 <h2 id="feedback">Zpetna vazba</h2>
 
-Povrchy, ktere navstevnika informuji, ze se neco stalo — nebo se brzy
+Povrchy, ktere navstevnika informuji, ze se neco stalo – nebo se brzy
 stane.
 
 <h3 id="alerts">Upozorneni</h3>
@@ -265,7 +265,7 @@ Vstupy, popisky a seskupeni pro sber uzivatelsych dat.
 
 <h3 id="form-fields">Formularova pole</h3>
 
-Popisky, textove vstupy, textove oblasti, fieldsety a legendy — vse
+Popisky, textove vstupy, textove oblasti, fieldsety a legendy – vse
 dimenzovane konzistentne se zbytkem navrhoveho systemu.
 
 ```html
@@ -307,7 +307,7 @@ dimenzovane konzistentne se zbytkem navrhoveho systemu.
 
 <h2 id="layout">Rozvrzeni</h2>
 
-Strukturalni primitivy — mrizka, kontejner, zahlavi — ktere tvorí
+Strukturalni primitivy – mrizka, kontejner, zahlavi – ktere tvorí
 celkovy ramec stranky.
 
 <h3 id="grid">Mrizka</h3>
@@ -342,14 +342,14 @@ Rodicovsky `.row` automaticky pridava mezery a zalamuje.
 
 > **Poznamka k pristupnosti.** Vizualni poradi by melo odpovidat
 > poradi v DOM. Neprehazujte radky pomoci `flex-direction: row-reverse`
-> nebo `order:` — screen readery a uzivatele klavesnice nasleduji
+> nebo `order:` – screen readery a uzivatele klavesnice nasleduji
 > zdrojovy kod, ne vizualni zobrazeni.
 
 <h3 id="header">Zahlavi &amp; hamburger navigace</h3>
 
 Kompletni zahlavi ciste v CSS s responzivnim hamburger prepinacem. **Zadny
 JavaScript.** Zkopirujte nasledujici ukazku do prazdne HTML stranky, ktera
-jiz nacita `skeletonic.min.css` — menu se spravne sklada, rozklada
+jiz nacita `skeletonic.min.css` – menu se spravne sklada, rozklada
 a spravuje fokus samo.
 
 ```html

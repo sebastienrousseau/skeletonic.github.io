@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/yo/nipa/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, nipa, stylus, ilana css, imọran"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -99,13 +99,13 @@ o kere** laisi fifun awọn ọna iṣẹ ti ile-ikawe paati gidi silẹ. Lẹhi
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Eniyan irayẹ-si" width="64" height="64" loading="lazy" decoding="async">
     <h3>Irayẹ-si</h3>
-    <p>WCAG&nbsp;2.2 ti a fi sinu: awọn oruka focus-visible, iyatọ AA, awọn oluranlọwọ skip-link, awọn paati ti o rọrun fun itẹwe, atilẹyin idinku-iṣipopada — ko si iwe-aṣa afikun, ko si <code>aria-*</code> boilerplate.</p>
+    <p>WCAG&nbsp;2.2 ti a fi sinu: awọn oruka focus-visible, iyatọ AA, awọn oluranlọwọ skip-link, awọn paati ti o rọrun fun itẹwe, atilẹyin idinku-iṣipopada – ko si iwe-aṣa afikun, ko si <code>aria-*</code> boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Awọn bulọọki paati" width="64" height="64" loading="lazy" decoding="async">
     <h3>Ile-ikawe paati</h3>
-    <p>Awọn paati CSS modulu ati awọn adalu Stylus. Awọn bọtini, awọn fọọmu, awọn kaadi, awọn itaniji, awọn aami, awọn palẹti ati awọn ere idasọnu — mimọ, modulu, ti setan lati fi sii.</p>
+    <p>Awọn paati CSS modulu ati awọn adalu Stylus. Awọn bọtini, awọn fọọmu, awọn kaadi, awọn itaniji, awọn aami, awọn palẹti ati awọn ere idasọnu – mimọ, modulu, ti setan lati fi sii.</p>
   </article>
 
   <article class="feature-card">
@@ -141,7 +141,7 @@ igbarale ẹlẹgbẹ lori Bootstrap, Tailwind tabi Bulma.
    bọ isuna iwuwo oju-iwe rẹ. Opin 8&nbsp;KB gzipped ni a fi ipa mu
    ninu CI.
 3. **Awọn ipele cascade bori ogun specificity.** Ṣe atunṣe ohunkohun
-   pẹlu igboya — ko si `!important`, ko si awọn ẹtan aṣẹ-DOM.
+   pẹlu igboya – ko si `!important`, ko si awọn ẹtan aṣẹ-DOM.
 4. **Stylus si dara.** Kukuru, ifarahan, o si jẹ ki ile-ikawe wa ninu
    ~3,000 awọn ila ti a le ka.
 5. **Aibikita jẹ ẹya.** Ko si awọn igbarale JS. Ko si idan akoko-ikọ.
@@ -174,5 +174,5 @@ Skeletonic ni a ṣe apẹrẹ, kọ, ati ṣe itọju nipasẹ
 iwe-aṣẹ meji labẹ [MIT](https://opensource.org/licenses/MIT) ati
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Awọn ọran, awọn ero, ati awọn ilowosi ni a kaabo —
+Awọn ọran, awọn ero, ati awọn ilowosi ni a kaabo –
 [wo itọsọna ilowosi](/yo/se-alabapin/).

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/hi/niyam/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "उपयोग की शर्तें, लाइसेंस, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -72,7 +72,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 `skeletonic.com` की सामग्री (टेक्स्ट, उदाहरण, स्क्रीनशॉट, लेआउट)
 Copyright © 2021 - 2026 Skeletonic CSS, सर्वाधिकार सुरक्षित है, और
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) के तहत
-लाइसेंस प्राप्त है — आप स्रोत का श्रेय देते हुए इसे उद्धृत,
+लाइसेंस प्राप्त है – आप स्रोत का श्रेय देते हुए इसे उद्धृत,
 अनुवाद या रीमिक्स कर सकते हैं।
 
 ## 3. ट्रेडमार्क

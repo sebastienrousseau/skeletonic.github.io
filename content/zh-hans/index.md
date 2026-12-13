@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | 轻量级响应式 CSS 框架"
-description: "核心样式表经 gzip 压缩后不到 2.4 kB。先搭建响应式布局，再按需添加按钮、表单和其他组件。"
+description: "Skeletonic Starter 经 gzip 压缩后不到 1 kB。 先搭建响应式布局，再按需添加按钮、表单和其他组件。"
 language: zh-hans
 layout: index
 permalink: https://skeletonic.com/zh-hans/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css 框架, 无障碍 css, wcag 2.2, 轻量级 css, 级联层, 设计系统"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "轻量 CSS，让布局适应屏幕"
-lead: "核心样式表经 gzip 压缩后不到 2.4 kB。先搭建响应式布局，再按需添加按钮、表单和其他组件。"
+lead: "Skeletonic Starter 经 gzip 压缩后不到 1 kB。 先搭建响应式布局，再按需添加按钮、表单和其他组件。"
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">快速入门</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

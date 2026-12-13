@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/nl/beveiliging/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css beveiliging, sbom, cyclonedx, npm herkomst, openssf scorecard, toeleveringsketen"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Prestaties
 
 - **45,7&nbsp;KB geminificeerd · 8,3&nbsp;KB gzipped · 6,9&nbsp;KB brotli** voor het volledige kernstylesheet.
-- **Geen JavaScript** — pure Stylus → pure CSS, geen runtime-kosten.
-- **Cascade-layered** — overschrijvingen winnen zonder `!important`.
+- **Geen JavaScript** – pure Stylus → pure CSS, geen runtime-kosten.
+- **Cascade-layered** – overschrijvingen winnen zonder `!important`.
 - **`size-limit`-budget afgedwongen** in CI bij elke commit.
 
 Prestaties zijn een beveiligingsmaatregel. Elke byte die niet wordt verstuurd

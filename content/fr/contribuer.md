@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/fr/contribuer/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contribuer, open source, pull request, ticket, conventions"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 Skeletonic est un projet open source; toutes les contributions
-sont les bienvenues — des corrections de coquilles aux nouveaux
+sont les bienvenues – des corrections de coquilles aux nouveaux
 composants.
 
 <hr class="hr-text" data-content="Démarrage rapide">
@@ -99,7 +99,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requests
 
-1. Ouvrir d'abord un ticket pour toute modification non triviale —
+1. Ouvrir d'abord un ticket pour toute modification non triviale –
    cela évite le travail inutile.
 2. Garder les PR ciblées : une modification logique par PR.
 3. Mettre à jour le `CHANGELOG.md` dans la section « Unreleased ».

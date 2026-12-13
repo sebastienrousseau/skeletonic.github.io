@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/es/componentes/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: es
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "componentes skeletonic, botones, tarjetas, formularios, alertas, insignias, encabezado, navbar, hamburguesa css"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -65,11 +65,11 @@ adicionales. Copia cualquier fragmento en un archivo HTML nuevo y funciona.
 <nav aria-label="En esta pagina">
 <p><strong>En esta pagina</strong></p>
 <ul>
-<li><strong>Entradas</strong> — <a href="#buttons">Botones</a> · <a href="#badges">Insignias</a></li>
-<li><strong>Retroalimentacion</strong> — <a href="#alerts">Alertas</a></li>
-<li><strong>Superficie</strong> — <a href="#cards">Tarjetas</a></li>
-<li><strong>Formularios</strong> — <a href="#form-fields">Campos de formulario</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Cuadricula</a> · <a href="#header">Encabezado y nav hamburguesa</a></li>
+<li><strong>Entradas</strong> – <a href="#buttons">Botones</a> · <a href="#badges">Insignias</a></li>
+<li><strong>Retroalimentacion</strong> – <a href="#alerts">Alertas</a></li>
+<li><strong>Superficie</strong> – <a href="#cards">Tarjetas</a></li>
+<li><strong>Formularios</strong> – <a href="#form-fields">Campos de formulario</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Cuadricula</a> · <a href="#header">Encabezado y nav hamburguesa</a></li>
 </ul>
 </nav>
 
@@ -148,7 +148,7 @@ texto es fijo para que las insignias se alineen con el texto circundante.
 
 <h2 id="feedback">Retroalimentacion</h2>
 
-Superficies que informan al visitante de que algo ocurrio — o esta a
+Superficies que informan al visitante de que algo ocurrio – o esta a
 punto de ocurrir.
 
 <h3 id="alerts">Alertas</h3>
@@ -264,7 +264,7 @@ Entradas, etiquetas y agrupaciones para recopilar datos del usuario.
 
 <h3 id="form-fields">Campos de formulario</h3>
 
-Etiquetas, campos de texto, textareas, fieldsets y legends — todo
+Etiquetas, campos de texto, textareas, fieldsets y legends – todo
 dimensionado de forma consistente con el resto del sistema de diseno.
 
 ```html
@@ -306,7 +306,7 @@ dimensionado de forma consistente con el resto del sistema de diseno.
 
 <h2 id="layout">Layout</h2>
 
-Primitivas estructurales — cuadricula, contenedor, encabezado — que
+Primitivas estructurales – cuadricula, contenedor, encabezado – que
 enmarcan toda la pagina.
 
 <h3 id="grid">Cuadricula</h3>
@@ -341,7 +341,7 @@ flexbox. El padre `.row` gestiona espaciado y ajuste automaticamente.
 
 > **Nota de accesibilidad.** El orden visual debe coincidir con el orden
 > del DOM. Evita reordenar filas con `flex-direction: row-reverse` u
-> `order:` — los lectores de pantalla y los usuarios de teclado siguen
+> `order:` – los lectores de pantalla y los usuarios de teclado siguen
 > el codigo fuente, no la representacion visual.
 
 <h3 id="header">Encabezado y nav hamburguesa</h3>

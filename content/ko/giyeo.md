@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ko/giyeo/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "기여, 오픈소스, 풀 리퀘스트, 이슈, 규칙"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"

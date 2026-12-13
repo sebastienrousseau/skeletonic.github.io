@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/components/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic components, buttons, cards, forms, alerts, badges, header, navbar, css only hamburger"
 language: en-GB
 name: "Skeletonic"
@@ -60,8 +60,7 @@ headline: "CSS Components and Forms"
 
 Add styled controls and components with the
 [core and UI stylesheets](/getting-started/). Try the examples below, then
-copy the HTML into your page. Native elements handle interactions such
-as expanding a section or opening a dialog.
+copy the HTML into your page. Open the [full component reference](https://docs.skeletonic.com/components/) for the complete set.
 
 <div class="component-guide">
 
@@ -98,34 +97,33 @@ A semantic, themable action trigger. Solid and outline variants ship
 six brand colours each.
 
 ```html
-<a href="#" class="button primary">Primary</a>
-<a href="#" class="button secondary">Secondary</a>
-<a href="#" class="button tertiary">Tertiary</a>
+<button type="button" class="button primary">Primary</button>
+<button type="button" class="button secondary">Secondary</button>
+<button type="button" class="button tertiary">Tertiary</button>
 ```
 
 <section aria-labelledby="buttons">
 <p>
-  <a href="#" class="button primary">Primary</a>
-  <a href="#" class="button secondary">Secondary</a>
-  <a href="#" class="button tertiary">Tertiary</a>
+  <button type="button" class="button primary">Primary</button>
+  <button type="button" class="button secondary">Secondary</button>
+  <button type="button" class="button tertiary">Tertiary</button>
 </p>
 </section>
 
 Outline variants:
 
 ```html
-<a href="#" class="button primary-outline">Outline</a>
-<a href="#" class="button secondary-outline">Outline</a>
+<button type="button" class="button primary-outline">Primary outline</button>
+<button type="button" class="button secondary-outline">Secondary outline</button>
 ```
 
-<p>
-  <a href="#" class="button primary-outline">Outline</a>
-  <a href="#" class="button secondary-outline">Outline</a>
+<p class="button-variants">
+  <button type="button" class="button primary-outline">Primary outline</button>
+  <button type="button" class="button secondary-outline">Secondary outline</button>
 </p>
 
 > **Accessibility note.** Every `.button` variant ships with a
-> `:focus-visible` ring and a **24×24&nbsp;px minimum hit area**
-> (WCAG&nbsp;2.2 SC&nbsp;2.5.8). Use `<button type="button">` for
+> `:focus-visible` ring and a **44 px minimum height**. Use `<button type="button">` for
 > in-page actions and `<a href>` only for navigation.
 
 <h3 id="button-shapes">Button shapes</h3>
@@ -136,7 +134,7 @@ button instead of the default pill.
 
 ```html
 <button type="button" class="btn">Square</button>
-<button type="button" class="btn btn-round">●</button>
+<button type="button" class="btn btn-round" aria-label="Round button">●</button>
 <button type="button" class="btn btn-oval">Oval</button>
 <button type="button" class="btn btn-outline">Outline</button>
 ```
@@ -144,22 +142,20 @@ button instead of the default pill.
 <section aria-labelledby="button-shapes">
 <p>
   <button type="button" class="btn">Square</button>
-  <button type="button" class="btn btn-round">●</button>
+  <button type="button" class="btn btn-round" aria-label="Round button">●</button>
   <button type="button" class="btn btn-oval">Oval</button>
   <button type="button" class="btn btn-outline">Outline</button>
 </p>
 </section>
 
-> **When to use.** `.btn-round` makes a 60×60 px circular button —
-> ideal for a single-character icon (close, like, share). `.btn-oval`
-> is a softer pill for short verbs ("Buy", "Send"). `.btn-outline`
-> reads as a secondary action — pair it with a solid `.btn` for the
-> primary call to action.
+Give an icon-only round button an accessible name. Use an oval for a
+short action such as Save. Pair the outline style with a filled button
+to distinguish the secondary action.
 
 <h3 id="button-groups">Button groups</h3>
 
 Use `.button-group` to render a set of related buttons as a single
-visual unit. `.block` makes a single button stretch full-width — handy
+visual unit. `.block` makes a single button stretch full-width – handy
 for forms on narrow viewports.
 
 ```html
@@ -220,7 +216,7 @@ badges align with surrounding text.
 
 <h2 id="feedback">Feedback</h2>
 
-Surfaces that tell the visitor something happened — or is about to
+Surfaces that tell the visitor something happened – or is about to
 happen.
 
 <h3 id="alerts">Alerts</h3>
@@ -278,16 +274,16 @@ same colour language.
 
 ```html
 <code class="primary">npm install @sebastienrousseau/skeletonic-stylus</code>
-<code class="success">2026-04-30 — build passed</code>
-<code class="warning">deprecated since v1.1.0 — removed in v2.0</code>
+<code class="success">2026-04-30 – build passed</code>
+<code class="warning">deprecated since v1.1.0 – removed in v2.0</code>
 <code class="error">CVE-2023-44270 patched via overrides</code>
 <code class="info">use `--gr-h1` to override the heading scale</code>
 ```
 
 <section aria-labelledby="code-blocks">
 <p><code class="primary">npm install @sebastienrousseau/skeletonic-stylus</code></p>
-<p><code class="success">2026-04-30 — build passed</code></p>
-<p><code class="warning">deprecated since v1.1.0 — removed in v2.0</code></p>
+<p><code class="success">2026-04-30 – build passed</code></p>
+<p><code class="warning">deprecated since v1.1.0 – removed in v2.0</code></p>
 <p><code class="error">CVE-2023-44270 patched via overrides</code></p>
 <p><code class="info">use --gr-h1 to override the heading scale</code></p>
 </section>
@@ -303,7 +299,7 @@ Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to focus the search.
 </section>
 
 > **RTL note.** Code blocks intentionally retain `direction: ltr` even
-> on `<html dir="rtl">` pages — code is conventionally left-to-right.
+> on `<html dir="rtl">` pages – code is conventionally left-to-right.
 > What flips is the inline-start accent stripe, so the visual anchor
 > stays on the *reading-start* edge of the block.
 
@@ -370,7 +366,7 @@ A bordered, padded container for a single coherent unit. Pair with the
 <h3 id="tables">Tables</h3>
 
 Plain `<table>` elements get bordered cells and a contrast-flipped
-`<thead>` automatically — no class soup needed.
+`<thead>` automatically – no class soup needed.
 
 ```html
 <table>
@@ -399,7 +395,7 @@ Plain `<table>` elements get bordered cells and a contrast-flipped
 </section>
 
 > **Accessibility note.** Always use `<thead>` and `<th>` for header
-> cells (not `<td>` styled to look like a header) — assistive tech
+> cells (not `<td>` styled to look like a header) – assistive tech
 > announces the column header before each cell so users can navigate
 > the data grid.
 
@@ -527,7 +523,7 @@ Plain HTML, lifted to typographic standard via the cascade.
 
 <h3 id="lists">Lists</h3>
 
-Three bullet styles ship as modifiers on `<ul>` — `square`, `circle`,
+Three bullet styles ship as modifiers on `<ul>` – `square`, `circle`,
 `disc`. Plus the default unstyled list-reset.
 
 ```html
@@ -566,55 +562,49 @@ Three bullet styles ship as modifiers on `<ul>` — `square`, `circle`,
 
 <h3 id="dividers">Dividers</h3>
 
-Ten visual variants of `<hr>` — solid, dashed, dotted, doubled,
-rounded, blurred, small, vertical, plus a centred-icon and a centred
-text-on-rule used throughout this site for the section separators
-above.
-
-```html
-<hr class="hr-solid">
-<hr class="hr-dashed">
-<hr class="hr-dotted">
-<hr class="hr-doubled">
-<hr class="hr-rounded">
-<hr class="hr-blurred">
-<hr class="hr-small">
-<hr class="hr-icon">
-<hr class="hr-text" data-content="Section title">
-<hr class="hr-vertical">
-```
+Use a divider to mark a change of topic or separate related items.
+The gallery shows ten treatments. Use spacing alone for a purely visual gap.
 
 <section aria-labelledby="dividers">
-<p><strong>Solid</strong></p>
-<hr class="hr-solid">
-<p><strong>Dashed</strong></p>
-<hr class="hr-dashed">
-<p><strong>Dotted</strong></p>
-<hr class="hr-dotted">
-<p><strong>Doubled</strong></p>
-<hr class="hr-doubled">
-<p><strong>Rounded</strong></p>
-<hr class="hr-rounded">
-<p><strong>Blurred</strong></p>
-<hr class="hr-blurred">
-<p><strong>Small (centred)</strong></p>
-<hr class="hr-small">
-<p><strong>Centred icon</strong></p>
-<hr class="hr-icon">
-<p><strong>Centred text</strong></p>
-<hr class="hr-text" data-content="Section title">
+<div class="divider-gallery">
+  <figure><figcaption><strong>Solid</strong><span>Mark a change of topic.</span></figcaption>
+    <hr class="hr-solid"></figure>
+  <figure><figcaption><strong>Dashed</strong><span>Separate related groups.</span></figcaption>
+    <hr class="hr-dashed"></figure>
+  <figure><figcaption><strong>Dotted</strong><span>Add a light break in a dense list.</span></figcaption>
+    <hr class="hr-dotted"></figure>
+  <figure><figcaption><strong>Double</strong><span>Mark a stronger boundary.</span></figcaption>
+    <hr class="hr-doubled"></figure>
+  <figure><figcaption><strong>Rounded</strong><span>Use a thicker rule with soft ends.</span></figcaption>
+    <hr class="hr-rounded"></figure>
+  <figure><figcaption><strong>Soft fade</strong><span>Separate low-priority content.</span></figcaption>
+    <hr class="hr-blurred"></figure>
+  <figure><figcaption><strong>Short</strong><span>Place a short break between centred blocks.</span></figcaption>
+    <hr class="hr-small"></figure>
+  <figure><figcaption><strong>Centred circle</strong><span>Use a decorative circle on the line.</span></figcaption>
+    <hr class="hr-icon"></figure>
+  <figure><figcaption><strong>Labelled</strong><span>Name the next section.</span></figcaption>
+    <hr class="hr-text" aria-label="Details" data-content="Details"></figure>
+  <figure><figcaption><strong>Vertical</strong><span>Divide items on the same row.</span></figcaption>
+    <div class="divider-inline"><span>Label</span><hr class="hr-vertical" aria-orientation="vertical"><span>Value</span></div></figure>
+</div>
 </section>
 
-> **Note.** `<hr>` is a semantic, paragraph-level *thematic break*.
-> Don't use it for purely decorative spacing — use a `<div>` or CSS
-> `margin` instead. Assistive tech announces every `<hr>` as a section
-> change.
+```html
+<hr class="hr-dashed">
+<hr class="hr-text" aria-label="Details" data-content="Details">
+<hr class="hr-vertical" aria-orientation="vertical">
+```
+
+Use a visible heading when readers need to navigate to a section. The
+labelled rule provides a short caption, while a heading adds document
+structure.
 
 <h3 id="link-effects">Link hover effects</h3>
 
 Twelve named hover-effect classes for inline links, ranging from
 classic underline reveals to bracket animations. They're independent
-of colour — pair with any text colour.
+of colour – pair with any text colour.
 
 ```html
 <a href="#" class="link-1">Underline left → right</a>
@@ -650,14 +640,14 @@ of colour — pair with any text colour.
 
 > **RTL note.** Effects 1, 2, 5, 6, 8, and 11 have explicit `[dir="rtl"]`
 > overrides so "left → right" reveals semantically become "start → end"
-> reveals on RTL pages — meaning the underline grows from the same
+> reveals on RTL pages – meaning the underline grows from the same
 > side the reader is already starting from.
 
 <hr class="hr-text" data-content="Layout">
 
 <h2 id="layout">Layout</h2>
 
-Structural primitives — grid, container, header — that frame the
+Structural primitives – grid, container, header – that frame the
 whole page.
 
 <h3 id="grid">Grid</h3>
@@ -706,7 +696,7 @@ gap; `.grid-cols-N` (1–12) generates the column tracks; `.col-span-N`
 
 > **Accessibility note.** Visual order should match DOM order. Avoid
 > reordering with `grid-auto-flow: dense` or explicit `grid-row` /
-> `grid-column` shuffling — screen readers and keyboard users follow
+> `grid-column` shuffling – screen readers and keyboard users follow
 > the source, not the paint.
 
 > **Migrating from v1.x.** The `.flex-N` / `.row` flexbox grid is
@@ -780,35 +770,35 @@ and traps focus correctly on its own.
 Zero-JavaScript collapsible disclosure containers leveraging the HTML5 `<details>` and `<summary>` elements with native `@interpolate-size` smooth height transitions.
 
 ```html
-<details class="accordion">
-  <summary>What makes Skeletonic unique?</summary>
-  <div class="content">
-    <p>Skeletonic is a zero-dependency, cascade-layered CSS library engineered for the post-bundler web. It delivers WCAG AAA compliance, OKLCH colours, and 100% native browser baselines in under 7.7 KB gzip.</p>
-  </div>
-</details>
+<div class="accordion">
+  <details class="accordion-item">
+    <summary class="accordion-trigger">What does the core include?</summary>
+    <div class="accordion-content"><p>The core provides type, layout utilities and theme tokens.</p></div>
+  </details>
+</div>
 ```
 
 <section aria-labelledby="accordions">
-<details class="accordion">
-  <summary>What makes Skeletonic unique?</summary>
-  <div class="content">
-    <p>Skeletonic is a zero-dependency, cascade-layered CSS library engineered for the post-bundler web. It delivers WCAG AAA compliance, OKLCH colours, and 100% native browser baselines in under 7.7 KB gzip.</p>
-  </div>
-</details>
+<div class="accordion">
+  <details class="accordion-item">
+    <summary class="accordion-trigger">What does the core include?</summary>
+    <div class="accordion-content"><p>The core provides type, layout utilities and theme tokens.</p></div>
+  </details>
+</div>
 </section>
 
 > **Accessibility note.** Native `<details>` elements inherently communicate state (`aria-expanded`) to screen readers and offer full keyboard control (`Space` / `Enter` toggle) without needing custom JavaScript event handlers.
 
 <h3 id="modals">Modals &amp; Dialogs</h3>
 
-Accessible overlay windows utilizing the native HTML `<dialog>` element, discrete view transitions, and custom backdrop blurs.
+Use a modal when a decision needs attention before the reader continues. The browser manages focus and the backdrop.
 
 ```html
 <dialog class="modal" id="demoModal" aria-labelledby="demoModalTitle">
   <div class="modal-header">
-    <h3 id="demoModalTitle">System Update</h3>
+    <h3 id="demoModalTitle">Preview dialog</h3>
   </div>
-  <p>Skeletonic 2.0 has successfully initialized native cascade layers and OKLCH color spaces.</p>
+  <p>Choose Confirm or Cancel to close this example.</p>
   <div class="modal-footer">
     <button type="button" class="button secondary" commandfor="demoModal" command="close">Cancel</button>
     <button type="button" class="button primary" commandfor="demoModal" command="close">Confirm</button>
@@ -821,9 +811,9 @@ Accessible overlay windows utilizing the native HTML `<dialog>` element, discret
 <section aria-labelledby="modals">
 <dialog class="modal" id="demoModal" aria-labelledby="demoModalTitle">
   <div class="modal-header">
-    <h3 id="demoModalTitle">System Update</h3>
+    <h3 id="demoModalTitle">Preview dialog</h3>
   </div>
-  <p>Skeletonic 2.0 has successfully initialized native cascade layers and OKLCH color spaces.</p>
+  <p>Choose Confirm or Cancel to close this example.</p>
   <div class="modal-footer">
     <button type="button" class="button secondary" commandfor="demoModal" command="close">Cancel</button>
     <button type="button" class="button primary" commandfor="demoModal" command="close">Confirm</button>
@@ -836,39 +826,57 @@ Accessible overlay windows utilizing the native HTML `<dialog>` element, discret
 
 <h3 id="dropdowns">Dropdowns</h3>
 
-Pure CSS context menus built on top of the HTML Popover API and CSS Anchor Positioning.
+A dropdown keeps related links together. Open the menu to browse the guides,
+or press Escape to close it.
+
+<section aria-labelledby="dropdowns">
+<button type="button" class="button primary" popovertarget="demoDropdown" id="demo-dropdown-trigger">
+  Browse documentation
+</button>
+<div id="demoDropdown" popover class="dropdown">
+  <ul>
+    <li><a href="/getting-started/" class="dropdown-item">Get started</a></li>
+    <li><a href="/examples/" class="dropdown-item">Examples</a></li>
+    <li><a href="/tokens/" class="dropdown-item">Theme tokens</a></li>
+  </ul>
+</div>
+</section>
 
 ```html
 <button type="button" class="button primary" popovertarget="demoDropdown" id="demo-dropdown-trigger">
-  Options Menu
+  Browse documentation
 </button>
-
 <div id="demoDropdown" popover class="dropdown">
   <ul>
-    <li><a href="#" class="dropdown-item">Account Settings</a></li>
-    <li><a href="#" class="dropdown-item">Preferences</a></li>
-    <li><a href="#" class="dropdown-item">Documentation</a></li>
+    <li><a href="/getting-started/" class="dropdown-item">Get started</a></li>
+    <li><a href="/examples/" class="dropdown-item">Examples</a></li>
+    <li><a href="/tokens/" class="dropdown-item">Theme tokens</a></li>
   </ul>
 </div>
 ```
 
 <h3 id="tooltips">Tooltips</h3>
 
-Zero-JavaScript informational tooltips leveraging the HTML Popover API with automated positioning.
+Use a short hint for help that fits beside a control. This example opens
+when you tap or press the button, so it works on touch screens.
+
+<section aria-labelledby="tooltips">
+<button type="button" class="button secondary" popovertarget="demoTooltip" id="demo-tooltip-trigger">
+  Show keyboard hint
+</button>
+<div id="demoTooltip" popover class="tooltip">Press Escape to dismiss.</div>
+</section>
 
 ```html
 <button type="button" class="button secondary" popovertarget="demoTooltip" id="demo-tooltip-trigger">
-  Hover or Focus Me
+  Show keyboard hint
 </button>
-
-<div id="demoTooltip" popover class="tooltip">
-  WCAG AAA Compliant Tooltip Content
-</div>
+<div id="demoTooltip" popover class="tooltip">Press Escape to dismiss.</div>
 ```
 
 <h3 id="loaders">Loaders &amp; Spinners</h3>
 
-Hardware-accelerated CSS spinners for visual status feedback during async processing.
+Show a loader while work is in progress. Give it a short label that explains what is loading.
 
 ```html
 <span class="loader loader-sm" role="status" aria-label="Loading small"></span>
@@ -889,16 +897,16 @@ Hardware-accelerated CSS spinners for visual status feedback during async proces
 Native, accessible switch toggles using HTML checkboxes with `role="switch"`.
 
 ```html
-<label class="demo-toggle-label">
-  <input type="checkbox" role="switch" class="toggle" checked>
+<label class="demo-toggle-label" for="updates-demo">
+  <input id="updates-demo" type="checkbox" role="switch" class="toggle" checked>
   <span>Enable Automatic Updates</span>
 </label>
 ```
 
 <section aria-labelledby="toggles">
 <p>
-  <label class="demo-toggle-label">
-    <input type="checkbox" role="switch" class="toggle" checked>
+  <label class="demo-toggle-label" for="updates-demo">
+    <input id="updates-demo" type="checkbox" role="switch" class="toggle" checked>
     <span>Enable Automatic Updates</span>
   </label>
 </p>
@@ -906,11 +914,20 @@ Native, accessible switch toggles using HTML checkboxes with `role="switch"`.
 
 <h3 id="avatars">Avatars &amp; Media</h3>
 
-Responsive image containers, thumbnails, and circular avatar profiles.
+Use a proportional frame to reserve space before an image loads.
+The golden-ratio frame keeps a 1.618:1 shape as it grows. The contain
+option shows the whole image.
+
+<section aria-labelledby="avatars">
+<div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain">
+  <img src="/images/logo.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy">
+</div>
+</section>
 
 ```html
-<img src="/images/logo.svg" alt="User avatar" class="avatar" width="48" height="48">
-<img src="/images/banner.svg" alt="Product banner" class="img-fluid img-rounded">
+<div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain">
+  <img src="/images/logo.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy">
+</div>
 ```
 
 [See full a11y notes →](/accessibility/) · [Browse palettes →](/palettes/) · [Framework benchmarks →](/benchmarks/)
@@ -924,7 +941,7 @@ Responsive image containers, thumbnails, and circular avatar profiles.
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Skeletonic components",
-  "description": "Every component, element and effect shipped in Skeletonic v2.0.0.",
+  "description": "Live examples and HTML snippets for Skeletonic CSS controls, components and layout.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 21,
   "itemListElement": [

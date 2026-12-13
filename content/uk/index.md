@@ -1,12 +1,12 @@
 ---
 title: "Skeletonic CSS | Легкий CSS-фреймворк для адаптивних сайтів"
-description: "Почніть із базових стилів розміром менш ніж 2,4 КБ після стиснення gzip. Додавайте кнопки, форми й інші компоненти за потреби."
+description: "Почніть зі стилів Skeletonic Starter розміром менш ніж 1 КБ після стиснення gzip. Додавайте кнопки, форми й інші компоненти за потреби."
 layout: index
 language: uk
 permalink: https://skeletonic.com/uk/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css фреймворк, доступний css, wcag 2.2, легкий css, каскадні шари, дизайн-система"
 name: "Skeletonic"
 logo: "/images/logo.svg"
@@ -51,7 +51,7 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Адаптивні сторінки з легким CSS"
-lead: "Почніть із базових стилів розміром менш ніж 2,4 КБ після стиснення gzip. Додавайте кнопки, форми й інші компоненти за потреби."
+lead: "Почніть зі стилів Skeletonic Starter розміром менш ніж 1 КБ після стиснення gzip. Додавайте кнопки, форми й інші компоненти за потреби."
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
@@ -69,7 +69,8 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Початок роботи</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
     <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  href="skeletonic-starter.min.css"&gt;</code></pre>
   </section>
 </div>

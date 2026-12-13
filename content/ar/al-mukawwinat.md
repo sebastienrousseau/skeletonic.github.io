@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ar/al-mukawwinat/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "مكوّنات skeletonic, أزرار, بطاقات, نماذج, تنبيهات, شارات, ترويسة, قائمة تنقل, hamburger css فقط"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -66,11 +66,11 @@ text_dir: "rtl"
 <nav aria-label="في هذه الصفحة">
 <p><strong>في هذه الصفحة</strong></p>
 <ul>
-<li><strong>المدخلات</strong> — <a href="#buttons">الأزرار</a> · <a href="#badges">الشارات</a></li>
-<li><strong>التغذية الراجعة</strong> — <a href="#alerts">التنبيهات</a></li>
-<li><strong>الأسطح</strong> — <a href="#cards">البطاقات</a></li>
-<li><strong>النماذج</strong> — <a href="#form-fields">حقول النموذج</a></li>
-<li><strong>التخطيط</strong> — <a href="#grid">الشبكة</a> · <a href="#header">الترويسة وقائمة hamburger</a></li>
+<li><strong>المدخلات</strong> – <a href="#buttons">الأزرار</a> · <a href="#badges">الشارات</a></li>
+<li><strong>التغذية الراجعة</strong> – <a href="#alerts">التنبيهات</a></li>
+<li><strong>الأسطح</strong> – <a href="#cards">البطاقات</a></li>
+<li><strong>النماذج</strong> – <a href="#form-fields">حقول النموذج</a></li>
+<li><strong>التخطيط</strong> – <a href="#grid">الشبكة</a> · <a href="#header">الترويسة وقائمة hamburger</a></li>
 </ul>
 </nav>
 
@@ -149,7 +149,7 @@ text_dir: "rtl"
 
 <h2 id="feedback">التغذية الراجعة</h2>
 
-أسطح تخبر الزائر أن شيئًا حدث — أو على وشك الحدوث.
+أسطح تخبر الزائر أن شيئًا حدث – أو على وشك الحدوث.
 
 <h3 id="alerts">التنبيهات</h3>
 
@@ -262,7 +262,7 @@ text_dir: "rtl"
 
 <h3 id="form-fields">حقول النموذج</h3>
 
-التسميات، مدخلات النص، مناطق النص، مجموعات الحقول والعناوين التوضيحية —
+التسميات، مدخلات النص، مناطق النص، مجموعات الحقول والعناوين التوضيحية –
 جميعها بحجم متسق مع بقية نظام التصميم.
 
 ```html
@@ -304,7 +304,7 @@ text_dir: "rtl"
 
 <h2 id="layout">التخطيط</h2>
 
-البنى الأساسية — الشبكة، الحاوية، الترويسة — التي تؤطّر الصفحة بأكملها.
+البنى الأساسية – الشبكة، الحاوية، الترويسة – التي تؤطّر الصفحة بأكملها.
 
 <h3 id="grid">الشبكة</h3>
 
@@ -337,7 +337,7 @@ text_dir: "rtl"
 </section>
 
 > **ملاحظة إمكانية الوصول.** يجب أن يتطابق الترتيب المرئي مع ترتيب DOM.
-> تجنّب إعادة ترتيب الصفوف بـ `flex-direction: row-reverse` أو `order:` —
+> تجنّب إعادة ترتيب الصفوف بـ `flex-direction: row-reverse` أو `order:` –
 > قارئات الشاشة ومستخدمو لوحة المفاتيح يتبعون المصدر، وليس العرض.
 
 <h3 id="header">الترويسة وقائمة hamburger</h3>

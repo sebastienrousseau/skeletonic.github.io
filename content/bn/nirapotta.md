@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/bn/nirapotta/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css নিরাপত্তা, sbom, cyclonedx, npm provenance, openssf scorecard, সাপ্লাই চেইন"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## পারফরম্যান্স
 
 - **38.8&nbsp;KB মিনিফাইড · 7.7&nbsp;KB gzipped · 6.7&nbsp;KB brotli** সম্পূর্ণ মূল স্টাইলশিটের জন্য।
-- **শূন্য জাভাস্ক্রিপ্ট** — বিশুদ্ধ Stylus → বিশুদ্ধ CSS, কোনো রানটাইম খরচ নেই।
-- **Cascade-layered** — `!important` ছাড়াই ওভাররাইড জেতে।
+- **শূন্য জাভাস্ক্রিপ্ট** – বিশুদ্ধ Stylus → বিশুদ্ধ CSS, কোনো রানটাইম খরচ নেই।
+- **Cascade-layered** – `!important` ছাড়াই ওভাররাইড জেতে।
 - **`size-limit` বাজেট** প্রতিটি কমিটে CI-তে বাধ্যতামূলক।
 
 পারফরম্যান্স একটি নিরাপত্তা নিয়ন্ত্রণ। প্রতিটি বাইট যা শিপ করা হয় না

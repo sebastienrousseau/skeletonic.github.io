@@ -1,12 +1,12 @@
 ---
-title: "Irayẹ-si — WCAG 2.2 ninu v2.0.0"
-description: "Ohun ti v2.0.0 fi ranṣẹ lẹsẹkẹsẹ fun ibamu WCAG 2.2 — awọn oruka idojukọ, iyatọ, awọn ọna asọye, iṣipopada, ati ipo dudu."
+title: "Irayẹ-si – WCAG 2.2 ninu v2.0.0"
+description: "Ohun ti v2.0.0 fi ranṣẹ lẹsẹkẹsẹ fun ibamu WCAG 2.2 – awọn oruka idojukọ, iyatọ, awọn ọna asọye, iṣipopada, ati ipo dudu."
 language: yo
 layout: page
 permalink: https://skeletonic.com/yo/iraye-si/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, irayẹ-si, focus visible, skip link, prefers reduced motion, iyatọ"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -68,14 +68,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Ohun ti v2.0.0 ṣe | Bawo ni a ṣe le ṣayẹwo |
 |---|---|---|
-| **1.4.3 Iyatọ (Ti o kere julọ) — AA** | `--cl-primary` ati `--cl-secondary` ni a ṣe dudu si ≥ 4.5:1 si funfun | DevTools → olutọ iyatọ |
-| **1.4.11 Iyatọ ti kii ṣe ọrọ — AA** | Awọn ala fọọmu, awọn bọtini, awọn aami gbogbo ≥ 3:1 | Kanna |
-| **2.4.7 Idojukọ ti a le ri — AA** | Gbogbo ẹya ti a le dojukọ ni oruka `:focus-visible` (ofeefee lori ipilẹ dudu, buluu lori ina) | `Tab` nipasẹ oju-iwe eyikeyi |
-| **2.4.11 Idojukọ ti ko pamọ — AA (tuntun ninu 2.2)** | Akọle didimu ni giga ti a dinku + scroll-margin idojukọ | `Tab` kọja akọle didimu |
-| **2.5.8 Iwọn Ibi-afẹde — AA (tuntun ninu 2.2)** | Awọn bọtini / awọn ọna asopọ: ≥ 24×24 CSS px agbegbe tẹ | DevTools awoṣe apoti |
-| **1.4.12 Aaye Ọrọ — AA** | Gbogbo awọn ẹya bu ọla fun awọn atunṣe line-height / letter-spacing olumulo | Ṣe atunṣe ninu DevTools |
-| **2.3.3 Ere idasọnu lati Awọn ibaraṣepọ — AAA** | Gbogbo awọn kilasi ere idasọnu ni a fi sinu `@media (prefers-reduced-motion: no-preference)` | Idinku-iṣipopada ipele-OS |
-| **1.4.10 Atunṣan — AA** | Eto ṣiṣẹ ni 320 px laisi iyipo petele | DevTools viewport dín |
+| **1.4.3 Iyatọ (Ti o kere julọ) – AA** | `--cl-primary` ati `--cl-secondary` ni a ṣe dudu si ≥ 4.5:1 si funfun | DevTools → olutọ iyatọ |
+| **1.4.11 Iyatọ ti kii ṣe ọrọ – AA** | Awọn ala fọọmu, awọn bọtini, awọn aami gbogbo ≥ 3:1 | Kanna |
+| **2.4.7 Idojukọ ti a le ri – AA** | Gbogbo ẹya ti a le dojukọ ni oruka `:focus-visible` (ofeefee lori ipilẹ dudu, buluu lori ina) | `Tab` nipasẹ oju-iwe eyikeyi |
+| **2.4.11 Idojukọ ti ko pamọ – AA (tuntun ninu 2.2)** | Akọle didimu ni giga ti a dinku + scroll-margin idojukọ | `Tab` kọja akọle didimu |
+| **2.5.8 Iwọn Ibi-afẹde – AA (tuntun ninu 2.2)** | Awọn bọtini / awọn ọna asopọ: ≥ 24×24 CSS px agbegbe tẹ | DevTools awoṣe apoti |
+| **1.4.12 Aaye Ọrọ – AA** | Gbogbo awọn ẹya bu ọla fun awọn atunṣe line-height / letter-spacing olumulo | Ṣe atunṣe ninu DevTools |
+| **2.3.3 Ere idasọnu lati Awọn ibaraṣepọ – AAA** | Gbogbo awọn kilasi ere idasọnu ni a fi sinu `@media (prefers-reduced-motion: no-preference)` | Idinku-iṣipopada ipele-OS |
+| **1.4.10 Atunṣan – AA** | Eto ṣiṣẹ ni 320 px laisi iyipo petele | DevTools viewport dín |
 | **Ipo dudu** | `prefers-color-scheme: dark` yi awọn ami pada ni aifọwọyi | Iyipada ipo dudu OS |
 
 <hr class="hr-text" data-content="Awọn adalu">
@@ -115,7 +115,7 @@ Fi eyi **ni akọkọ ninu `<body>`**:
 
 Kilasi naa **ko si** ninu iwe-aṣa ipilẹ (nitorinaa iwuwo oju-iwe ko
 yipada); o jẹ apakan ila-4 ti o ṣajọ funrararẹ tabi lo adalu
-`skip-link()` ti a pese. Aaye yii lo o — dojukọ oju-iwe ki o tẹ Tab
+`skip-link()` ti a pese. Aaye yii lo o – dojukọ oju-iwe ki o tẹ Tab
 lati ri i han ni apa osi-oke.
 
 <hr class="hr-text" data-content="Idaniloju">

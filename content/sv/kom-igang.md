@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/sv/kom-igang/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "installera skeletonic, stylus installation, css cdn, kom igang"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -63,10 +63,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Ny med Skeletonic? I **v2.0.0** ar det enklare an nagonsin att valja
 just de funktioner du behover. Tack vare det lilla fotavtrycket (8,3&nbsp;KB
 gzippat for karn-stylesheetet) integreras det snabbt i vilken webbapp som
-helst — inget JavaScript-ramverk kravs, inget byggsteg behov om du
+helst – inget JavaScript-ramverk kravs, inget byggsteg behov om du
 anvander CDN.
 
-Redo att installera? Alla vagar beskrivs nedan — valj den som passar.
+Redo att installera? Alla vagar beskrivs nedan – valj den som passar.
 
 ## 1. Ladda ner och installera
 
@@ -132,7 +132,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Tips:** signera dina commits — projektet kraver signerade commits i CI.
+> **Tips:** signera dina commits – projektet kraver signerade commits i CI.
 > Anvand `git commit -S -m "..."` (eller satt `commit.gpgsign = true` i din
 > globala git-konfiguration).
 
@@ -149,7 +149,7 @@ Biblioteket levererar flera forbyggda paket under
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons utility-palett | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Webbsaker palett | ≈3.5 KB |
 
-Varje modul ar oberoende — valj den minsta kombinationen du behover.
+Varje modul ar oberoende – valj den minsta kombinationen du behover.
 
 ## 3. Anvand det fran Stylus
 
@@ -183,7 +183,7 @@ att du kan tematisera utan att kompilera om Stylus:
 }
 ```
 
-Det ar allt — varje komponent som anvander primarfargen foljer med.
+Det ar allt – varje komponent som anvander primarfargen foljer med.
 
 ## 5. Verifiera installationen
 
@@ -247,14 +247,14 @@ organiserat efter kategori:
         └── skeletonic.styl  ← enkel import som drar in allt
 ```
 
-Varje modul ar oberoende — ta bara med de paket du behover for att
+Varje modul ar oberoende – ta bara med de paket du behover for att
 halla din CSS-payload sa liten som mojligt.
 
 ## Vanliga fragor
 
 **Hur installerar jag Skeletonic?**
 Kor `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Eller ladda den
-kompilerade CSS:en direkt fran ett CDN — inget byggsteg kravs.
+kompilerade CSS:en direkt fran ett CDN – inget byggsteg kravs.
 
 **Kraver det JavaScript?**
 Nej. Karn-stylesheetet ar ren CSS, utan nagra runtimekostnader. Komponenter
@@ -269,7 +269,7 @@ skip-link-hjalp, stod for reducerad rorelse och morkt lage som standard.
 det fullstandiga karn-stylesheetet. Taket pa 8&nbsp;KB tillapas i CI.
 
 **Vilken licens anvands?**
-Dubbellicensierad under MIT och Apache 2.0 — valj den som passar ditt
+Dubbellicensierad under MIT och Apache 2.0 – valj den som passar ditt
 projekt. Gratis for kommersiellt och personligt bruk.
 
 <script type="application/ld+json">
@@ -282,7 +282,7 @@ projekt. Gratis for kommersiellt och personligt bruk.
       "name": "Hur installerar jag Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Kor pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Eller ladda den kompilerade CSS:en direkt fran ett CDN — inget byggsteg kravs."
+        "text": "Kor pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Eller ladda den kompilerade CSS:en direkt fran ett CDN – inget byggsteg kravs."
       }
     },
     {
@@ -314,7 +314,7 @@ projekt. Gratis for kommersiellt och personligt bruk.
       "name": "Vilken licens anvander Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dubbellicensierad under MIT och Apache 2.0 — valj den som passar ditt projekt. Gratis for kommersiellt och personligt bruk."
+        "text": "Dubbellicensierad under MIT och Apache 2.0 – valj den som passar ditt projekt. Gratis for kommersiellt och personligt bruk."
       }
     }
   ]

@@ -5,7 +5,7 @@ layout: page
 permalink: https://skeletonic.com/contribute/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contribute, open source, pull request, issue, conventions"
 language: en-GB
 name: "Skeletonic"
@@ -101,7 +101,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requests
 
-1. Open an issue first for anything non-trivial — saves rework.
+1. Open an issue first for anything non-trivial – saves rework.
 2. Keep PRs focused: one logical change per PR.
 3. Update the `CHANGELOG.md` under "Unreleased".
 4. Make sure CI is green before requesting review.

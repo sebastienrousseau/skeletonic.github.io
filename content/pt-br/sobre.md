@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/pt-br/sobre/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, sobre, stylus, css framework, filosofia"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -96,13 +96,13 @@ Nasceu em 2018 como um experimento pessoal em **entregar menos CSS** sem abrir m
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Acessibilidade" width="64" height="64" loading="lazy" decoding="async">
     <h3>Acessibilidade</h3>
-    <p>WCAG&nbsp;2.2 integrado: aneis focus-visible, contraste AA, helpers de skip-link, componentes amigaveis ao teclado, suporte a movimento reduzido — sem stylesheet extra, sem boilerplate <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 integrado: aneis focus-visible, contraste AA, helpers de skip-link, componentes amigaveis ao teclado, suporte a movimento reduzido – sem stylesheet extra, sem boilerplate <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Blocos de componentes" width="64" height="64" loading="lazy" decoding="async">
     <h3>Biblioteca de componentes</h3>
-    <p>Componentes CSS modulares e mixins Stylus. Botoes, formularios, cards, alertas, badges, paletas e animacoes — limpos, modulares, prontos para usar.</p>
+    <p>Componentes CSS modulares e mixins Stylus. Botoes, formularios, cards, alertas, badges, paletas e animacoes – limpos, modulares, prontos para usar.</p>
   </article>
 
   <article class="feature-card">
@@ -131,7 +131,7 @@ Uma unica folha de estilos auto-hospedada cobre tipografia, botoes, formularios,
 
 1. **Acessibilidade e o piso, nao o teto.** A conformidade com WCAG 2.2 esta integrada em cada componente, nunca adicionada como um "tema".
 2. **Cada byte importa.** Uma unica folha de estilos entregue nao deve estourar seu orcamento de peso de pagina. O limite de 8&nbsp;KB gzipped e aplicado no CI.
-3. **Cascade layers vencem guerras de especificidade.** Sobrescreva qualquer coisa com confianca — sem `!important`, sem truques de ordem no DOM.
+3. **Cascade layers vencem guerras de especificidade.** Sobrescreva qualquer coisa com confianca – sem `!important`, sem truques de ordem no DOM.
 4. **Stylus continua sendo uma otima opcao.** Conciso, expressivo e permite manter a biblioteca em ~3.000 linhas legiveis.
 5. **Chato e um recurso.** Sem dependencias JS. Sem magica em tempo de build. Sem renomeacoes que quebram compatibilidade. Classes CSS que fazem exatamente o que dizem.
 6. **Personalizavel em segundos.** CSS custom properties nativas para cores, espacamento, tipografia e bordas arredondadas.
@@ -156,5 +156,5 @@ Skeletonic e projetado, desenvolvido e mantido por
 [MIT](https://opensource.org/licenses/MIT) e
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Issues, ideias e contribuicoes sao bem-vindas —
+Issues, ideias e contribuicoes sao bem-vindas –
 [veja o guia de contribuicao](/pt-br/contribuir/).

@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ro/termeni/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "termeni de utilizare, licență, mit, apache 2"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -70,7 +70,7 @@ comercializare, adecvare la un anumit scop și neîncălcare a drepturilor.
 
 Conținutul `skeletonic.com` (text, exemple, capturi de ecran, layout-uri)
 este Copyright © 2021 - 2026 Skeletonic CSS, toate drepturile rezervate, și licențiat sub
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — poți cita,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – poți cita,
 traduce sau remixa cu condiția să menționezi sursa.
 
 ## 3. Mărci comerciale

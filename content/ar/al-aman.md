@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/ar/al-aman/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "أمان css, sbom, cyclonedx, مصدر npm, openssf scorecard, سلسلة التوريد"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -57,8 +57,8 @@ text_dir: "rtl"
 ## الأداء
 
 - **39.9&nbsp;كيلوبايت مصغّر · 7.5&nbsp;كيلوبايت مضغوط · 6.3&nbsp;كيلوبايت brotli** لورقة الأنماط الأساسية الكاملة.
-- **بدون JavaScript** — Stylus خالص ← CSS خالص، بدون تكلفة تشغيل.
-- **طبقات التسلسل** — التجاوزات تفوز بدون `!important`.
+- **بدون JavaScript** – Stylus خالص ← CSS خالص، بدون تكلفة تشغيل.
+- **طبقات التسلسل** – التجاوزات تفوز بدون `!important`.
 - **ميزانية `size-limit`** تُفرض في CI مع كل التزام.
 
 الأداء هو ضابط أمني. كل بايت لا يُرسل هو بايت أقل للتدقيق والتوقيع والتحقق.

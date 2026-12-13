@@ -6,7 +6,7 @@ language: vi
 permalink: https://skeletonic.com/vi/bao-mat/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "bao mat css, sbom, cyclonedx, npm provenance, openssf scorecard, chuoi cung ung"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Hieu suat
 
 - **45,7&nbsp;KB nen · 8,3&nbsp;KB gzip · 6,9&nbsp;KB brotli** cho stylesheet chinh day du.
-- **Khong JavaScript** — Stylus thuan → CSS thuan, khong ton chi phi thoi gian chay.
-- **Phan tang cascade** — ghi de thang ma khong can `!important`.
+- **Khong JavaScript** – Stylus thuan → CSS thuan, khong ton chi phi thoi gian chay.
+- **Phan tang cascade** – ghi de thang ma khong can `!important`.
 - **Ngan sach `size-limit` duoc thuc thi** trong CI moi commit.
 
 Hieu suat la mot kiem soat bao mat. Moi byte khong duoc giao la mot

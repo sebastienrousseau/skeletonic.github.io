@@ -6,7 +6,7 @@ permalink: https://skeletonic.com/he/hatkhala/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "התקנת skeletonic, הגדרת stylus, css cdn, התחלה"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -64,10 +64,10 @@ text_dir: "rtl"
 חדשים ב-Skeletonic? ב-**v2.0.0** קל מתמיד לבחור רק את
 התכונות שאתם צריכים. הודות לטביעת רגל זעירה (כ-7.7&nbsp;KB בדחיסת
 gzip עבור גיליון הסגנונות הליבתי), היא משתלבת במהירות בכל יישום
-אינטרנט — ללא צורך ב-framework של JavaScript, ללא שלב בנייה אם
+אינטרנט – ללא צורך ב-framework של JavaScript, ללא שלב בנייה אם
 אתם משתמשים ב-CDN.
 
-כל דרך מתועדת להלן — בחרו את המתאימה לכם.
+כל דרך מתועדת להלן – בחרו את המתאימה לכם.
 
 ## 1. הורדה והתקנה
 
@@ -134,7 +134,7 @@ pnpm install
 pnpm run build
 ```
 
-> **טיפ:** חתמו על ה-commits שלכם — הפרויקט אוכף commits חתומים ב-CI.
+> **טיפ:** חתמו על ה-commits שלכם – הפרויקט אוכף commits חתומים ב-CI.
 > השתמשו ב-`git commit -S -m "..."` (או הגדירו `commit.gpgsign = true`
 > בתצורת git הגלובלית שלכם).
 
@@ -151,7 +151,7 @@ pnpm run build
 | `palettes/tachyons/skeletonic-tachyons.min.css` | פלטת שירות Tachyons | 7.3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | פלטה בטוחה לאינטרנט | כ-4 KB |
 
-כל מודול עצמאי — בחרו את השילוב הקטן ביותר שאתם צריכים.
+כל מודול עצמאי – בחרו את השילוב הקטן ביותר שאתם צריכים.
 
 ## 3. שימוש מתוך Stylus
 
@@ -185,7 +185,7 @@ Skeletonic חושפת את טוקני העיצוב שלה כ-**משתני CSS** 
 }
 ```
 
-זהו — כל רכיב שמשתמש בצבע הראשי ילך בעקבותיו.
+זהו – כל רכיב שמשתמש בצבע הראשי ילך בעקבותיו.
 
 ## 5. אימות ההתקנה
 
@@ -247,14 +247,14 @@ Skeletonic חושפת את טוקני העיצוב שלה כ-**משתני CSS** 
         └── skeletonic.styl  ← ייבוא יחיד שמושך הכול
 ```
 
-כל מודול עצמאי — שלבו רק את החבילות שאתם צריכים כדי לשמור על
+כל מודול עצמאי – שלבו רק את החבילות שאתם צריכים כדי לשמור על
 משקל ה-CSS נמוך ככל האפשר.
 
 ## שאלות נפוצות
 
 **כיצד מתקינים את Skeletonic?**
 הריצו `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. או
-טענו את ה-CSS המהודר ישירות מ-CDN — ללא צורך בשלב בנייה.
+טענו את ה-CSS המהודר ישירות מ-CDN – ללא צורך בשלב בנייה.
 
 **האם נדרש JavaScript?**
 לא. גיליון הסגנונות הליבתי הוא CSS טהור, ללא עלות ריצה. הרכיבים
@@ -269,7 +269,7 @@ Skeletonic חושפת את טוקני העיצוב שלה כ-**משתני CSS** 
 brotli עבור גיליון הסגנונות הליבתי המלא. תקרת 8&nbsp;KB נאכפת ב-CI.
 
 **באיזה רישיון היא משתמשת?**
-רישיון כפול תחת MIT ו-Apache 2.0 — בחרו את מה שהפרויקט שלכם צריך.
+רישיון כפול תחת MIT ו-Apache 2.0 – בחרו את מה שהפרויקט שלכם צריך.
 חינם לשימוש מסחרי ואישי.
 
 <script type="application/ld+json">
@@ -282,7 +282,7 @@ brotli עבור גיליון הסגנונות הליבתי המלא. תקרת 8&
       "name": "כיצד מתקינים את Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "הריצו pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. או טענו את ה-CSS המהודר ישירות מ-CDN — ללא צורך בשלב בנייה."
+        "text": "הריצו pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. או טענו את ה-CSS המהודר ישירות מ-CDN – ללא צורך בשלב בנייה."
       }
     },
     {
@@ -314,7 +314,7 @@ brotli עבור גיליון הסגנונות הליבתי המלא. תקרת 8&
       "name": "באיזה רישיון Skeletonic משתמשת?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "רישיון כפול תחת MIT ו-Apache 2.0 — בחרו את מה שהפרויקט שלכם צריך. חינם לשימוש מסחרי ואישי."
+        "text": "רישיון כפול תחת MIT ו-Apache 2.0 – בחרו את מה שהפרויקט שלכם צריך. חינם לשימוש מסחרי ואישי."
       }
     }
   ]

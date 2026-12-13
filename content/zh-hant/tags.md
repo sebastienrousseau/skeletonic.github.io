@@ -6,7 +6,7 @@ layout: page
 permalink: https://skeletonic.com/zh-hant/tags/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, 標籤, 索引, 分類"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"

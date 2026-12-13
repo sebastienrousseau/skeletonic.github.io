@@ -1,12 +1,12 @@
 ---
 title: "संपर्क"
-description: "Skeletonic के बारे में संपर्क करें — बग रिपोर्ट, फ़ीचर आइडिया, साझेदारी, या सामान्य फ़ीडबैक।"
+description: "Skeletonic के बारे में संपर्क करें – बग रिपोर्ट, फ़ीचर आइडिया, साझेदारी, या सामान्य फ़ीडबैक।"
 layout: contact
 permalink: https://skeletonic.com/hi/sampark/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "संपर्क, सहायता, फ़ीडबैक, skeletonic"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
@@ -61,11 +61,11 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-संपर्क करने का सबसे तेज़ तरीक़ा नीचे दिया गया फ़ॉर्म है — यह
+संपर्क करने का सबसे तेज़ तरीक़ा नीचे दिया गया फ़ॉर्म है – यह
 [Formspree](https://formspree.io) के माध्यम से सीधे मेरे इनबॉक्स में
 जाता है। कोड-संबंधी किसी भी बात के लिए कृपया
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues)
 पर मुद्दा खोलें, ताकि बातचीत सार्वजनिक और खोजने योग्य रहे।
 
-**सुरक्षा रिपोर्ट** के लिए, [सुरक्षा पेज](/hi/suraksha/) देखें —
+**सुरक्षा रिपोर्ट** के लिए, [सुरक्षा पेज](/hi/suraksha/) देखें –
 कमज़ोरियों के लिए कृपया सार्वजनिक मुद्दा न दर्ज करें।
