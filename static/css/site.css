@@ -561,8 +561,9 @@ body:has(.roots-guide) .back-to-top a {
 }
 
 .form-example {
+  --panel-seam: 1px;
   display: grid;
-  gap: 1px;
+  gap: var(--panel-seam);
   overflow: hidden;
   border: 1px solid var(--line-soft);
   border-radius: 1.125rem;
@@ -673,7 +674,7 @@ body:has(.roots-guide) .back-to-top a {
 
 @media (min-width: 58rem) {
   .form-example {
-    grid-template-columns: minmax(0, calc(var(--phi) * 1fr)) minmax(0, 1fr);
+    grid-template-columns: minmax(0, calc((100% - var(--panel-seam)) / var(--phi))) minmax(0, 1fr);
   }
 }
 
