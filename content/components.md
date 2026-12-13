@@ -55,53 +55,155 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "CSS Components and Forms"
+headline: "Components"
+lead: "Try each component, then copy its HTML."
 ---
-
-Add styled controls and components with the
-[core and UI stylesheets](/getting-started/). Try the examples below, then
-copy the HTML into your page. Open the [full component reference](https://docs.skeletonic.com/components/) for the complete set.
 
 <div class="component-guide">
 
+<div class="component-rail"><nav aria-label="Component examples">
+<div class="component-nav-group">
+<a class="component-nav-category" href="#inputs">Buttons and badges</a>
+<ul>
+<li><a href="#buttons">Buttons</a></li>
+<li><a href="#button-shapes">Button shapes</a></li>
+<li><a href="#button-groups">Button groups</a></li>
+<li><a href="#badges">Badges</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#forms">Forms</a>
+<ul>
+<li><a href="#form-fields">Form fields</a></li>
+<li><a href="#status-inputs">Validation states</a></li>
+<li><a href="#fieldsets">Fieldsets</a></li>
+<li><a href="#toggles">Switches</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#feedback">Feedback</a>
+<ul>
+<li><a href="#alerts">Alerts</a></li>
+<li><a href="#loaders">Loaders</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#surface">Cards and tables</a>
+<ul>
+<li><a href="#cards">Cards</a></li>
+<li><a href="#tables">Tables</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#typography">Content</a>
+<ul>
+<li><a href="#code-blocks">Code and keyboard shortcuts</a></li>
+<li><a href="#lists">Lists</a></li>
+<li><a href="#dividers">Dividers</a></li>
+<li><a href="#link-effects">Link effects</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#layout">Layout and media</a>
+<ul>
+<li><a href="#grid">Grid</a></li>
+<li><a href="#header">Responsive header</a></li>
+<li><a href="#avatars">Media frames</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#overlays">Overlays and disclosure</a>
+<ul>
+<li><a href="#accordions">Accordions</a></li>
+<li><a href="#dropdowns">Dropdowns</a></li>
+<li><a href="#modals">Dialogs</a></li>
+<li><a href="#tooltips">Tooltips</a></li>
+</ul>
+</div>
+</nav></div>
+
+<div class="component-toolbar">
 <details class="component-index">
-  <summary>On this page</summary>
-  <nav aria-label="On this page">
-    <ul>
-      <li><a href="#inputs">Inputs</a></li>
-      <li><a href="#feedback">Feedback</a></li>
-      <li><a href="#surface">Surfaces</a></li>
-      <li><a href="#forms">Forms</a></li>
-      <li class="component-index-detail"><a href="#form-fields">Form fields</a></li>
-      <li class="component-index-detail"><a href="#status-inputs">Validation states</a></li>
-      <li class="component-index-detail"><a href="#fieldsets">Fieldsets</a></li>
-      <li><a href="#typography">Typography</a></li>
-      <li><a href="#layout">Layout</a></li>
-      <li><a href="#accordions">Disclosure and dialogs</a></li>
-    </ul>
-  </nav>
+<summary>Browse components</summary>
+<nav aria-label="Component examples">
+<div class="component-nav-group">
+<a class="component-nav-category" href="#inputs">Buttons and badges</a>
+<ul>
+<li><a href="#buttons">Buttons</a></li>
+<li><a href="#button-shapes">Button shapes</a></li>
+<li><a href="#button-groups">Button groups</a></li>
+<li><a href="#badges">Badges</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#forms">Forms</a>
+<ul>
+<li><a href="#form-fields">Form fields</a></li>
+<li><a href="#status-inputs">Validation states</a></li>
+<li><a href="#fieldsets">Fieldsets</a></li>
+<li><a href="#toggles">Switches</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#feedback">Feedback</a>
+<ul>
+<li><a href="#alerts">Alerts</a></li>
+<li><a href="#loaders">Loaders</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#surface">Cards and tables</a>
+<ul>
+<li><a href="#cards">Cards</a></li>
+<li><a href="#tables">Tables</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#typography">Content</a>
+<ul>
+<li><a href="#code-blocks">Code and keyboard shortcuts</a></li>
+<li><a href="#lists">Lists</a></li>
+<li><a href="#dividers">Dividers</a></li>
+<li><a href="#link-effects">Link effects</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#layout">Layout and media</a>
+<ul>
+<li><a href="#grid">Grid</a></li>
+<li><a href="#header">Responsive header</a></li>
+<li><a href="#avatars">Media frames</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#overlays">Overlays and disclosure</a>
+<ul>
+<li><a href="#accordions">Accordions</a></li>
+<li><a href="#dropdowns">Dropdowns</a></li>
+<li><a href="#modals">Dialogs</a></li>
+<li><a href="#tooltips">Tooltips</a></li>
+</ul>
+</div>
+</nav>
 </details>
+<a href="https://docs.skeletonic.com/components/">Full reference</a>
+</div>
 
 <div class="component-content">
 
-<hr class="hr-text" data-content="Inputs">
+<section class="component-category" aria-labelledby="inputs">
 
-<h2 id="inputs">Inputs</h2>
+<header class="component-category-header">
+<h2 id="inputs">Buttons and badges</h2>
+<p>Actions and status labels.</p>
+</header>
 
-Interactive elements the visitor clicks, taps, or focuses to drive the
-page.
+<article class="component-entry" aria-labelledby="buttons">
 
 <h3 id="buttons">Buttons</h3>
+<p class="component-description">Give the primary action a filled button. Use an outline for a quieter action.</p>
 
-A semantic, themable action trigger. Solid and outline variants ship
-six brand colours each.
-
-```html
-<button type="button" class="button primary">Primary</button>
-<button type="button" class="button secondary">Secondary</button>
-<button type="button" class="button tertiary">Tertiary</button>
-```
-
+<div class="component-preview">
 <section aria-labelledby="buttons">
 <p>
   <button type="button" class="button primary">Primary</button>
@@ -109,36 +211,28 @@ six brand colours each.
   <button type="button" class="button tertiary">Tertiary</button>
 </p>
 </section>
-
-Outline variants:
-
-```html
-<button type="button" class="button primary-outline">Primary outline</button>
-<button type="button" class="button secondary-outline">Secondary outline</button>
-```
-
 <p class="button-variants">
   <button type="button" class="button primary-outline">Primary outline</button>
   <button type="button" class="button secondary-outline">Secondary outline</button>
 </p>
+</div>
 
-> **Accessibility note.** Every `.button` variant ships with a
-> `:focus-visible` ring and a **44 px minimum height**. Use `<button type="button">` for
-> in-page actions and `<a href>` only for navigation.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;button type="button" class="button primary"&gt;Primary&lt;/button&gt;&#10;&lt;button type="button" class="button secondary"&gt;Secondary&lt;/button&gt;&#10;&lt;button type="button" class="button tertiary"&gt;Tertiary&lt;/button&gt;&#10;&#10;&lt;button type="button" class="button primary-outline"&gt;Primary outline&lt;/button&gt;&#10;&lt;button type="button" class="button secondary-outline"&gt;Secondary outline&lt;/button&gt;</code></pre>
+</details>
+
+<p class="component-note">Use <code>&lt;button&gt;</code> for actions and <code>&lt;a href&gt;</code> for destinations.</p>
+
+</article>
+
+<article class="component-entry" aria-labelledby="button-shapes">
 
 <h3 id="button-shapes">Button shapes</h3>
+<p class="component-description">Choose a shape to suit the label or icon. Give icon-only buttons an accessible name.</p>
 
-The `.btn` family is a parallel shape system on top of the `.button`
-colour family. Use it when you want a square, round, or oval icon
-button instead of the default pill.
-
-```html
-<button type="button" class="btn">Square</button>
-<button type="button" class="btn btn-round" aria-label="Round button">●</button>
-<button type="button" class="btn btn-oval">Oval</button>
-<button type="button" class="btn btn-outline">Outline</button>
-```
-
+<div class="component-preview">
 <section aria-labelledby="button-shapes">
 <p>
   <button type="button" class="btn">Square</button>
@@ -147,56 +241,48 @@ button instead of the default pill.
   <button type="button" class="btn btn-outline">Outline</button>
 </p>
 </section>
+</div>
 
-Give an icon-only round button an accessible name. Use an oval for a
-short action such as Save. Pair the outline style with a filled button
-to distinguish the secondary action.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;button type="button" class="btn"&gt;Square&lt;/button&gt;&#10;&lt;button type="button" class="btn btn-round" aria-label="Round button"&gt;●&lt;/button&gt;&#10;&lt;button type="button" class="btn btn-oval"&gt;Oval&lt;/button&gt;&#10;&lt;button type="button" class="btn btn-outline"&gt;Outline&lt;/button&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="button-groups">
 
 <h3 id="button-groups">Button groups</h3>
+<p class="component-description">Keep related actions together. Add the block class when an action should fill its row.</p>
 
-Use `.button-group` to render a set of related buttons as a single
-visual unit. `.block` makes a single button stretch full-width – handy
-for forms on narrow viewports.
-
-```html
-<div class="button-group">
-  <a href="#" class="button primary">Save</a>
-  <a href="#" class="button secondary">Save as draft</a>
-  <a href="#" class="button warning">Discard</a>
-</div>
-
-<a href="#" class="button primary block">Full-width call to action</a>
-```
-
+<div class="component-preview">
 <section aria-labelledby="button-groups">
 <div class="button-group">
-  <a href="#" class="button primary">Save</a>
-  <a href="#" class="button secondary">Save as draft</a>
-  <a href="#" class="button warning">Discard</a>
+  <a href="#button-groups" class="button primary">Save</a>
+  <a href="#button-groups" class="button secondary">Save as draft</a>
+  <a href="#button-groups" class="button warning">Discard</a>
 </div>
 <p class="demo-spaced">
-  <a href="#" class="button primary block">Full-width call to action</a>
+  <a href="#button-groups" class="button primary block">Full-width call to action</a>
 </p>
 </section>
+</div>
 
-> **Accessibility note.** Wrap a button group in
-> `role="group"` with an `aria-label` describing what the buttons do
-> together (e.g. "Document actions"). Without that, assistive tech
-> announces each button as if it were unrelated.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div class="button-group"&gt;&#10;  &lt;a href="#button-groups" class="button primary"&gt;Save&lt;/a&gt;&#10;  &lt;a href="#button-groups" class="button secondary"&gt;Save as draft&lt;/a&gt;&#10;  &lt;a href="#button-groups" class="button warning"&gt;Discard&lt;/a&gt;&#10;&lt;/div&gt;&#10;&#10;&lt;a href="#button-groups" class="button primary block"&gt;Full-width call to action&lt;/a&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="badges">
 
 <h3 id="badges">Badges</h3>
+<p class="component-description">Name a status or category with a short label.</p>
 
-A compact label for status, count, or category. Text size is fixed so
-badges align with surrounding text.
-
-```html
-<span class="badge">Default</span>
-<span class="badge primary">Primary</span>
-<span class="badge success">Success</span>
-<span class="badge warning">Warning</span>
-<span class="badge danger">Danger</span>
-```
-
+<div class="component-preview">
 <section aria-labelledby="badges">
 <p>
   <span class="badge">Default</span>
@@ -206,41 +292,157 @@ badges align with surrounding text.
   <span class="badge danger">Danger</span>
 </p>
 </section>
+</div>
 
-> **Accessibility note.** Badges are decorative by default. When the
-> badge carries the only signal (e.g. an unread count), wrap it in a
-> visually-hidden helper: `<span class="visually-hidden">3 unread
-> messages</span>`.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;span class="badge"&gt;Default&lt;/span&gt;&#10;&lt;span class="badge primary"&gt;Primary&lt;/span&gt;&#10;&lt;span class="badge success"&gt;Success&lt;/span&gt;&#10;&lt;span class="badge warning"&gt;Warning&lt;/span&gt;&#10;&lt;span class="badge danger"&gt;Danger&lt;/span&gt;</code></pre>
+</details>
 
-<hr class="hr-text" data-content="Feedback">
+</article>
 
+</section>
+
+<section class="component-category" aria-labelledby="forms">
+
+<header class="component-category-header">
+<h2 id="forms">Forms</h2>
+<p>Fields, labels and input states.</p>
+</header>
+
+<article class="component-entry" aria-labelledby="form-fields">
+
+<h3 id="form-fields">Form fields</h3>
+<p class="component-description">Put a visible label above each field. Keep the controls aligned on the same edge.</p>
+
+<div class="component-preview">
+<div class="form-preview">
+  <div class="form-preview-fields">
+    <div>
+      <label for="demo-name">Name</label>
+      <input id="demo-name" type="text" placeholder="Alex Morgan" autocomplete="name">
+    </div>
+    <div>
+      <label for="demo-email">Email</label>
+      <input id="demo-email" type="email" placeholder="alex@example.com" autocomplete="email">
+    </div>
+    <div>
+      <label for="demo-msg">Message</label>
+      <textarea id="demo-msg" rows="3" placeholder="How can we help?"></textarea>
+    </div>
+    <button type="button" class="form-preview-send" popovertarget="form-preview-note">Send preview</button>
+  </div>
+  <div id="form-preview-note" class="form-preview-note" popover>
+    <p>This is a demo. Your message was not sent.</p>
+    <button type="button" popovertarget="form-preview-note" popovertargetaction="hide">Close</button>
+  </div>
+</div>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;form&gt;&#10;  &lt;p&gt;* Required&lt;/p&gt;&#10;  &lt;label&gt;Name *&#10;    &lt;input name="name"&#10;      required&gt;&#10;  &lt;/label&gt;&#10;  &lt;label&gt;Email *&#10;    &lt;input type="email"&#10;      name="email" required&gt;&#10;  &lt;/label&gt;&#10;  &lt;label&gt;Message&#10;    &lt;textarea name="message"&#10;      rows="3"&gt;&lt;/textarea&gt;&#10;  &lt;/label&gt;&#10;  &lt;button&gt;Send&lt;/button&gt;&#10;&lt;/form&gt;</code></pre>
+</details>
+
+<p class="component-note">Explain any required-field marker and use text to describe validation errors.</p>
+
+</article>
+
+<article class="component-entry" aria-labelledby="status-inputs">
+
+<h3 id="status-inputs">Validation states</h3>
+<p class="component-description">Pair the colour of a field with a message that explains its state.</p>
+
+<div class="component-preview">
+<section aria-labelledby="status-inputs">
+<div class="status-examples" role="group" aria-label="Status inputs demo">
+  <div><label for="status-primary">Primary</label><input id="status-primary" type="text" class="input-primary" placeholder="Order reference"></div>
+  <div><label for="status-success">Saved</label><input id="status-success" type="text" class="input-success" value="Alex Morgan"></div>
+  <div><label for="status-warning">Check this</label><input id="status-warning" type="text" class="input-warning" placeholder="Postal code"></div>
+  <div><label for="status-error">Invalid email</label><input id="status-error" type="email" class="input-error" aria-invalid="true" value="not-an-email"></div>
+  <div><label for="status-info">Optional</label><input id="status-info" type="text" class="input-info" placeholder="Company name"></div>
+</div>
+</section>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;input type="text"  class="input-primary"   placeholder="Primary"&gt;&#10;&lt;input type="text"  class="input-success"   placeholder="Saved"&gt;&#10;&lt;input type="text"  class="input-warning"   placeholder="Check this"&gt;&#10;&lt;input type="email" class="input-error"     value="not-an-email"&gt;&#10;&lt;input type="text"  class="input-info"      placeholder="FYI"&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="fieldsets">
+
+<h3 id="fieldsets">Fieldsets</h3>
+<p class="component-description">Wrap related controls in a fieldset and give the group a legend.</p>
+
+<div class="component-preview">
+<section aria-labelledby="fieldsets">
+<fieldset>
+  <legend>Notification preferences</legend>
+  <p>
+    <input id="demo-email-pref" type="checkbox" checked>
+    <label for="demo-email-pref">Email digest</label>
+  </p>
+  <p>
+    <input id="demo-sms-pref" type="checkbox">
+    <label for="demo-sms-pref">SMS alerts</label>
+  </p>
+</fieldset>
+</section>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;fieldset&gt;&#10;  &lt;legend&gt;Notification preferences&lt;/legend&gt;&#10;  &lt;p&gt;&#10;    &lt;input id="email-pref" type="checkbox" checked&gt;&#10;    &lt;label for="email-pref"&gt;Email digest&lt;/label&gt;&#10;  &lt;/p&gt;&#10;  &lt;p&gt;&#10;    &lt;input id="sms-pref" type="checkbox"&gt;&#10;    &lt;label for="sms-pref"&gt;SMS alerts&lt;/label&gt;&#10;  &lt;/p&gt;&#10;&lt;/fieldset&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="toggles">
+
+<h3 id="toggles">Switches</h3>
+<p class="component-description">Use a switch when a setting can be on or off.</p>
+
+<div class="component-preview">
+<section aria-labelledby="toggles">
+<p>
+  <label class="demo-toggle-label" for="updates-demo">
+    <input id="updates-demo" type="checkbox" role="switch" class="toggle" checked>
+    <span>Enable Automatic Updates</span>
+  </label>
+</p>
+</section>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;label class="demo-toggle-label" for="updates-demo"&gt;&#10;  &lt;input id="updates-demo" type="checkbox" role="switch" class="toggle" checked&gt;&#10;  &lt;span&gt;Enable Automatic Updates&lt;/span&gt;&#10;&lt;/label&gt;</code></pre>
+</details>
+
+</article>
+
+</section>
+
+<section class="component-category" aria-labelledby="feedback">
+
+<header class="component-category-header">
 <h2 id="feedback">Feedback</h2>
+<p>Messages and loading states.</p>
+</header>
 
-Surfaces that tell the visitor something happened – or is about to
-happen.
+<article class="component-entry" aria-labelledby="alerts">
 
 <h3 id="alerts">Alerts</h3>
+<p class="component-description">Confirm a result, flag a problem or explain what needs attention.</p>
 
-Status messages with semantic intent. **In v2.0.0 every variant is
-explicitly namespaced** under `.alert-{primary,secondary,info,success,warning,error}`
-so the variant class cannot collide with state classes elsewhere on
-the page.
-
-```html
-<div class="alert alert-primary" role="alert">
-  <strong>Heads up.</strong> This is a primary alert.
-</div>
-<div class="alert alert-success" role="status">
-  <strong>Saved.</strong> Your changes are persisted.
-</div>
-<div class="alert alert-warning" role="alert">
-  <strong>Careful.</strong> This action affects shared state.
-</div>
-<div class="alert alert-error" role="alert">
-  <strong>Error.</strong> Could not save the form.
-</div>
-```
-
+<div class="component-preview">
 <section aria-labelledby="alerts">
 <div class="alert alert-primary" role="alert">
 <strong>Heads up.</strong> This is a primary alert.
@@ -258,85 +460,56 @@ the page.
 <strong>Error.</strong> Could not save the form.
 </div>
 </section>
+</div>
 
-> **Accessibility note.** Use `role="alert"` for messages that demand
-> immediate attention (errors, warnings) and `role="status"` for
-> non-urgent confirmations. Both expose the message to assistive tech
-> the moment it appears.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div class="alert alert-primary" role="alert"&gt;&#10;  &lt;strong&gt;Heads up.&lt;/strong&gt; This is a primary alert.&#10;&lt;/div&gt;&#10;&lt;div class="alert alert-success" role="status"&gt;&#10;  &lt;strong&gt;Saved.&lt;/strong&gt; Your changes are persisted.&#10;&lt;/div&gt;&#10;&lt;div class="alert alert-warning" role="alert"&gt;&#10;  &lt;strong&gt;Careful.&lt;/strong&gt; This action affects shared state.&#10;&lt;/div&gt;&#10;&lt;div class="alert alert-error" role="alert"&gt;&#10;  &lt;strong&gt;Error.&lt;/strong&gt; Could not save the form.&#10;&lt;/div&gt;</code></pre>
+</details>
 
-<h3 id="code-blocks">Code blocks</h3>
+<p class="component-note">Use <code>role=status</code> for routine updates. Reserve <code>role=alert</code> for problems that need immediate attention.</p>
 
-`<code>`, `<kbd>`, `<pre>`, and `<samp>` get monospace styling and a
-thick inline-start accent stripe (which flips automatically under
-`<html dir="rtl">` thanks to logical properties). Status modifiers
-match the alert palette so callouts and code samples can speak the
-same colour language.
+</article>
 
-```html
-<code class="primary">npm install @sebastienrousseau/skeletonic-stylus</code>
-<code class="success">2026-04-30 – build passed</code>
-<code class="warning">deprecated since v1.1.0 – removed in v2.0</code>
-<code class="error">CVE-2023-44270 patched via overrides</code>
-<code class="info">use `--gr-h1` to override the heading scale</code>
-```
+<article class="component-entry" aria-labelledby="loaders">
 
-<section aria-labelledby="code-blocks">
-<p><code class="primary">npm install @sebastienrousseau/skeletonic-stylus</code></p>
-<p><code class="success">2026-04-30 – build passed</code></p>
-<p><code class="warning">deprecated since v1.1.0 – removed in v2.0</code></p>
-<p><code class="error">CVE-2023-44270 patched via overrides</code></p>
-<p><code class="info">use --gr-h1 to override the heading scale</code></p>
+<h3 id="loaders">Loaders</h3>
+<p class="component-description">Show a loading indicator while work is in progress. Label it so assistive technology can identify it.</p>
+
+<div class="component-preview">
+<section aria-labelledby="loaders">
+<p class="demo-controls-row">
+  <span class="loader loader-sm" role="status" aria-label="Loading small"></span>
+  <span class="loader" role="status" aria-label="Loading default"></span>
+  <span class="loader loader-lg" role="status" aria-label="Loading large"></span>
+</p>
+</section>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;span class="loader loader-sm" role="status" aria-label="Loading small"&gt;&lt;/span&gt;&#10;&lt;span class="loader" role="status" aria-label="Loading default"&gt;&lt;/span&gt;&#10;&lt;span class="loader loader-lg" role="status" aria-label="Loading large"&gt;&lt;/span&gt;</code></pre>
+</details>
+
+</article>
+
 </section>
 
-To render a keyboard shortcut, use `<kbd>`:
+<section class="component-category" aria-labelledby="surface">
 
-```html
-Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to focus the search.
-```
+<header class="component-category-header">
+<h2 id="surface">Cards and tables</h2>
+<p>Group content and compare values.</p>
+</header>
 
-<section>
-<p>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to focus the search.</p>
-</section>
-
-> **RTL note.** Code blocks intentionally retain `direction: ltr` even
-> on `<html dir="rtl">` pages – code is conventionally left-to-right.
-> What flips is the inline-start accent stripe, so the visual anchor
-> stays on the *reading-start* edge of the block.
-
-<hr class="hr-text" data-content="Surface">
-
-<h2 id="surface">Surface</h2>
-
-Containers that frame and group related content.
+<article class="component-entry" aria-labelledby="cards">
 
 <h3 id="cards">Cards</h3>
+<p class="component-description">Use a card to group a heading, its supporting copy and a related action.</p>
 
-A bordered, padded container for a single coherent unit. Pair with the
-`flex-N` grid for responsive card walls.
-
-```html
-<section class="row">
-  <article class="card flex-1">
-    <div class="card-content">
-      <h3 class="card-title">Lightweight</h3>
-      <p>The core is under 2.4 kB gzipped.</p>
-    </div>
-  </article>
-  <article class="card flex-1">
-    <div class="card-content">
-      <h3 class="card-title">Accessible</h3>
-      <p>Visible focus and reduced-motion support.</p>
-    </div>
-  </article>
-  <article class="card flex-1">
-    <div class="card-content">
-      <h3 class="card-title">Modular</h3>
-      <p>Cascade-layered for easy overrides.</p>
-    </div>
-  </article>
-</section>
-```
-
+<div class="component-preview">
 <section class="row" aria-labelledby="cards">
   <article class="card flex-1">
     <div class="card-content">
@@ -357,30 +530,22 @@ A bordered, padded container for a single coherent unit. Pair with the
     </div>
   </article>
 </section>
+</div>
 
-> **Accessibility note.** Wrap each card in a semantic landmark
-> (`<article>`, `<section>`) and start its content with a heading
-> (`<h3>`). Screen-reader users can then traverse the card list as
-> first-class navigable regions.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;section class="row"&gt;&#10;  &lt;article class="card flex-1"&gt;&#10;    &lt;div class="card-content"&gt;&#10;      &lt;h3 class="card-title"&gt;Lightweight&lt;/h3&gt;&#10;      &lt;p&gt;The core is under 2.4 kB gzipped.&lt;/p&gt;&#10;    &lt;/div&gt;&#10;  &lt;/article&gt;&#10;  &lt;article class="card flex-1"&gt;&#10;    &lt;div class="card-content"&gt;&#10;      &lt;h3 class="card-title"&gt;Accessible&lt;/h3&gt;&#10;      &lt;p&gt;Visible focus and reduced-motion support.&lt;/p&gt;&#10;    &lt;/div&gt;&#10;  &lt;/article&gt;&#10;  &lt;article class="card flex-1"&gt;&#10;    &lt;div class="card-content"&gt;&#10;      &lt;h3 class="card-title"&gt;Modular&lt;/h3&gt;&#10;      &lt;p&gt;Cascade-layered for easy overrides.&lt;/p&gt;&#10;    &lt;/div&gt;&#10;  &lt;/article&gt;&#10;&lt;/section&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="tables">
 
 <h3 id="tables">Tables</h3>
+<p class="component-description">Use column headings so readers can compare the same value across rows.</p>
 
-Plain `<table>` elements get bordered cells and a contrast-flipped
-`<thead>` automatically – no class soup needed.
-
-```html
-<table>
-  <thead>
-    <tr><th>Framework</th><th>Brotli</th><th>JS-free</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Skeletonic</td><td>6.7 KB</td><td>Yes</td></tr>
-    <tr><td>Pico CSS</td><td>10.1 KB</td><td>Yes</td></tr>
-    <tr><td>Bootstrap</td><td>23.0 KB</td><td>No (Popper)</td></tr>
-  </tbody>
-</table>
-```
-
+<div class="component-preview">
 <section aria-labelledby="tables">
 <table>
   <thead>
@@ -393,156 +558,57 @@ Plain `<table>` elements get bordered cells and a contrast-flipped
   </tbody>
 </table>
 </section>
-
-> **Accessibility note.** Always use `<thead>` and `<th>` for header
-> cells (not `<td>` styled to look like a header) – assistive tech
-> announces the column header before each cell so users can navigate
-> the data grid.
-
-<hr class="hr-text" data-content="Forms">
-
-<h2 id="forms">Forms</h2>
-
-Inputs, labels, and groupings for collecting user data.
-
-<section class="form-guide" aria-labelledby="form-fields">
-  <h3 id="form-fields">Form fields</h3>
-  <p>Align fields on one edge and keep each label close to its control. Give the message field space to write.</p>
-  <div class="form-example">
-    <div class="form-preview">
-      <h4>Contact form preview</h4>
-      <div class="form-preview-fields">
-        <div>
-          <label for="demo-name">Name</label>
-          <input id="demo-name" type="text" placeholder="Alex Morgan" autocomplete="name">
-        </div>
-        <div>
-          <label for="demo-email">Email</label>
-          <input id="demo-email" type="email" placeholder="alex@example.com" autocomplete="email">
-        </div>
-        <div>
-          <label for="demo-msg">Message</label>
-          <textarea id="demo-msg" rows="3" placeholder="How can we help?"></textarea>
-        </div>
-        <button type="button" class="form-preview-send" popovertarget="form-preview-note">Send preview</button>
-      </div>
-      <div id="form-preview-note" class="form-preview-note" popover>
-        <p>This is a demo. Your message was not sent.</p>
-        <button type="button" popovertarget="form-preview-note" popovertargetaction="hide">Close</button>
-      </div>
-    </div>
-    <div class="form-source">
-      <h4>Form markup</h4>
-      <pre tabindex="0" role="region" aria-label="Contact form HTML"><code>&lt;form&gt;
-  &lt;p&gt;* Required&lt;/p&gt;
-  &lt;label&gt;Name *
-    &lt;input name="name"
-      required&gt;
-  &lt;/label&gt;
-  &lt;label&gt;Email *
-    &lt;input type="email"
-      name="email" required&gt;
-  &lt;/label&gt;
-  &lt;label&gt;Message
-    &lt;textarea name="message"
-      rows="3"&gt;&lt;/textarea&gt;
-  &lt;/label&gt;
-  &lt;button&gt;Send&lt;/button&gt;
-&lt;/form&gt;</code></pre>
-    </div>
-  </div>
-  <p class="form-guidance">Explain that an asterisk marks a required field. Use text to explain validation errors.</p>
-</section>
-
-<h3 id="status-inputs">Status inputs</h3>
-
-Tint a single input to communicate validation state without rebuilding
-the form. The status modifier classes pair with any `<input type="">`
-that already has element styling.
-
-```html
-<input type="text"  class="input-primary"   placeholder="Primary">
-<input type="text"  class="input-success"   placeholder="Saved">
-<input type="text"  class="input-warning"   placeholder="Check this">
-<input type="email" class="input-error"     value="not-an-email">
-<input type="text"  class="input-info"      placeholder="FYI">
-```
-
-<section aria-labelledby="status-inputs">
-<div class="status-examples" role="group" aria-label="Status inputs demo">
-  <div><label for="status-primary">Primary</label><input id="status-primary" type="text" class="input-primary" placeholder="Order reference"></div>
-  <div><label for="status-success">Saved</label><input id="status-success" type="text" class="input-success" value="Alex Morgan"></div>
-  <div><label for="status-warning">Check this</label><input id="status-warning" type="text" class="input-warning" placeholder="Postal code"></div>
-  <div><label for="status-error">Invalid email</label><input id="status-error" type="email" class="input-error" aria-invalid="true" value="not-an-email"></div>
-  <div><label for="status-info">Optional</label><input id="status-info" type="text" class="input-info" placeholder="Company name"></div>
 </div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;table&gt;&#10;  &lt;thead&gt;&#10;    &lt;tr&gt;&lt;th&gt;Framework&lt;/th&gt;&lt;th&gt;Brotli&lt;/th&gt;&lt;th&gt;JS-free&lt;/th&gt;&lt;/tr&gt;&#10;  &lt;/thead&gt;&#10;  &lt;tbody&gt;&#10;    &lt;tr&gt;&lt;td&gt;Skeletonic&lt;/td&gt;&lt;td&gt;6.7 KB&lt;/td&gt;&lt;td&gt;Yes&lt;/td&gt;&lt;/tr&gt;&#10;    &lt;tr&gt;&lt;td&gt;Pico CSS&lt;/td&gt;&lt;td&gt;10.1 KB&lt;/td&gt;&lt;td&gt;Yes&lt;/td&gt;&lt;/tr&gt;&#10;    &lt;tr&gt;&lt;td&gt;Bootstrap&lt;/td&gt;&lt;td&gt;23.0 KB&lt;/td&gt;&lt;td&gt;No (Popper)&lt;/td&gt;&lt;/tr&gt;&#10;  &lt;/tbody&gt;&#10;&lt;/table&gt;</code></pre>
+</details>
+
+</article>
+
 </section>
 
-> **Accessibility note.** Colour alone never carries meaning. Pair
-> `.input-error` with `aria-invalid="true"`, an inline message linked
-> via `aria-describedby`, and a visible icon or text label.
+<section class="component-category" aria-labelledby="typography">
 
-<h3 id="fieldsets">Fieldsets</h3>
+<header class="component-category-header">
+<h2 id="typography">Content</h2>
+<p>Code, lists, links and dividers.</p>
+</header>
 
-`<fieldset>` groups related controls; `<legend>` names the group. Both
-inherit Skeletonic's spacing and border tokens automatically.
+<article class="component-entry" aria-labelledby="code-blocks">
 
-```html
-<fieldset>
-  <legend>Notification preferences</legend>
-  <p>
-    <input id="email-pref" type="checkbox" checked>
-    <label for="email-pref">Email digest</label>
-  </p>
-  <p>
-    <input id="sms-pref" type="checkbox">
-    <label for="sms-pref">SMS alerts</label>
-  </p>
-</fieldset>
-```
+<h3 id="code-blocks">Code and keyboard shortcuts</h3>
+<p class="component-description">Style technical output with code and keyboard shortcuts with kbd.</p>
 
-<section aria-labelledby="fieldsets">
-<fieldset>
-  <legend>Notification preferences</legend>
-  <p>
-    <input id="demo-email-pref" type="checkbox" checked>
-    <label for="demo-email-pref">Email digest</label>
-  </p>
-  <p>
-    <input id="demo-sms-pref" type="checkbox">
-    <label for="demo-sms-pref">SMS alerts</label>
-  </p>
-</fieldset>
+<div class="component-preview">
+<section aria-labelledby="code-blocks">
+<p><code class="primary">npm install @sebastienrousseau/skeletonic-stylus</code></p>
+<p><code class="success">Build complete</code></p>
+<p><code class="warning">This option will be removed in the next release</code></p>
+<p><code class="error">Could not save the changes</code></p>
+<p><code class="info">use --gr-h1 to override the heading scale</code></p>
 </section>
+<section>
+<p>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to focus the search.</p>
+</section>
+</div>
 
-<hr class="hr-text" data-content="Typography">
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;code class="primary"&gt;npm install @sebastienrousseau/skeletonic-stylus&lt;/code&gt;&#10;&lt;code class="success"&gt;Build complete&lt;/code&gt;&#10;&lt;code class="warning"&gt;This option will be removed in the next release&lt;/code&gt;&#10;&lt;code class="error"&gt;Could not save the changes&lt;/code&gt;&#10;&lt;code class="info"&gt;use `--gr-h1` to override the heading scale&lt;/code&gt;&#10;&#10;Press &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;K&lt;/kbd&gt; to focus the search.</code></pre>
+</details>
 
-<h2 id="typography">Typography</h2>
+</article>
 
-Plain HTML, lifted to typographic standard via the cascade.
+<article class="component-entry" aria-labelledby="lists">
 
 <h3 id="lists">Lists</h3>
+<p class="component-description">Choose a marker for related items. Use numbered lists when order matters.</p>
 
-Three bullet styles ship as modifiers on `<ul>` – `square`, `circle`,
-`disc`. Plus the default unstyled list-reset.
-
-```html
-<ul class="square">
-  <li>Square bullets</li>
-  <li>Square bullets</li>
-</ul>
-
-<ul class="circle">
-  <li>Circle bullets</li>
-  <li>Circle bullets</li>
-</ul>
-
-<ul class="disc">
-  <li>Disc bullets</li>
-  <li>Disc bullets</li>
-</ul>
-```
-
+<div class="component-preview">
 <section aria-labelledby="lists">
 <ul class="square">
   <li>Square bullets</li>
@@ -559,12 +625,22 @@ Three bullet styles ship as modifiers on `<ul>` – `square`, `circle`,
   <li>Disc bullets</li>
 </ul>
 </section>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;ul class="square"&gt;&#10;  &lt;li&gt;Square bullets&lt;/li&gt;&#10;  &lt;li&gt;Square bullets&lt;/li&gt;&#10;&lt;/ul&gt;&#10;&#10;&lt;ul class="circle"&gt;&#10;  &lt;li&gt;Circle bullets&lt;/li&gt;&#10;  &lt;li&gt;Circle bullets&lt;/li&gt;&#10;&lt;/ul&gt;&#10;&#10;&lt;ul class="disc"&gt;&#10;  &lt;li&gt;Disc bullets&lt;/li&gt;&#10;  &lt;li&gt;Disc bullets&lt;/li&gt;&#10;&lt;/ul&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="dividers">
 
 <h3 id="dividers">Dividers</h3>
+<p class="component-description">Mark a change of topic or separate related items. Choose a rule that suits the boundary.</p>
 
-Use a divider to mark a change of topic or separate related items.
-The gallery shows ten treatments. Use spacing alone for a purely visual gap.
-
+<div class="component-preview">
 <section aria-labelledby="dividers">
 <div class="divider-gallery">
   <figure><figcaption><strong>Solid</strong><span>Mark a change of topic.</span></figcaption>
@@ -589,38 +665,24 @@ The gallery shows ten treatments. Use spacing alone for a purely visual gap.
     <div class="divider-inline"><span>Label</span><hr class="hr-vertical" aria-orientation="vertical"><span>Value</span></div></figure>
 </div>
 </section>
+</div>
 
-```html
-<hr class="hr-dashed">
-<hr class="hr-text" aria-label="Details" data-content="Details">
-<hr class="hr-vertical" aria-orientation="vertical">
-```
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;hr class="hr-dashed"&gt;&#10;&lt;hr class="hr-text" aria-label="Details" data-content="Details"&gt;&#10;&lt;hr class="hr-vertical" aria-orientation="vertical"&gt;</code></pre>
+</details>
 
-Use a visible heading when readers need to navigate to a section. The
-labelled rule provides a short caption, while a heading adds document
-structure.
+<p class="component-note">Use a heading when readers need to navigate to a section. A labelled rule adds a short caption.</p>
 
-<h3 id="link-effects">Link hover effects</h3>
+</article>
 
-Twelve named hover-effect classes for inline links, ranging from
-classic underline reveals to bracket animations. They're independent
-of colour – pair with any text colour.
+<article class="component-entry" aria-labelledby="link-effects">
 
-```html
-<a href="#" class="link-1">Underline left → right</a>
-<a href="#" class="link-2">Underline right → left</a>
-<a href="#" class="link-3">Underline grow from centre</a>
-<a href="#" class="link-4">Underline shrink to centre</a>
-<a href="#" class="link-5">Top + bottom, left → right</a>
-<a href="#" class="link-6">Top + bottom, right → left</a>
-<a href="#" class="link-7">Top + bottom, grow from centre</a>
-<a href="#" class="link-8">Top + bottom, opposite start</a>
-<a href="#" class="link-9">Underline going up</a>
-<a href="#" class="link-10">Underline going down</a>
-<a href="#" class="link-11">Expanding brackets</a>
-<a href="#" class="link-12">Shrinking brackets</a>
-```
+<h3 id="link-effects">Link effects</h3>
+<p class="component-description">Choose an underline or bracket treatment that makes the link easy to find.</p>
 
+<div class="component-preview">
 <section aria-labelledby="link-effects">
 <p class="demo-tags">
   <a href="#link-effects" class="link-1">link-1</a> ·
@@ -637,43 +699,31 @@ of colour – pair with any text colour.
   <a href="#link-effects" class="link-12">link-12</a>
 </p>
 </section>
+</div>
 
-> **RTL note.** Effects 1, 2, 5, 6, 8, and 11 have explicit `[dir="rtl"]`
-> overrides so "left → right" reveals semantically become "start → end"
-> reveals on RTL pages – meaning the underline grows from the same
-> side the reader is already starting from.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;a href="#" class="link-1"&gt;Underline left → right&lt;/a&gt;&#10;&lt;a href="#" class="link-2"&gt;Underline right → left&lt;/a&gt;&#10;&lt;a href="#" class="link-3"&gt;Underline grow from centre&lt;/a&gt;&#10;&lt;a href="#" class="link-4"&gt;Underline shrink to centre&lt;/a&gt;&#10;&lt;a href="#" class="link-5"&gt;Top + bottom, left → right&lt;/a&gt;&#10;&lt;a href="#" class="link-6"&gt;Top + bottom, right → left&lt;/a&gt;&#10;&lt;a href="#" class="link-7"&gt;Top + bottom, grow from centre&lt;/a&gt;&#10;&lt;a href="#" class="link-8"&gt;Top + bottom, opposite start&lt;/a&gt;&#10;&lt;a href="#" class="link-9"&gt;Underline going up&lt;/a&gt;&#10;&lt;a href="#" class="link-10"&gt;Underline going down&lt;/a&gt;&#10;&lt;a href="#" class="link-11"&gt;Expanding brackets&lt;/a&gt;&#10;&lt;a href="#" class="link-12"&gt;Shrinking brackets&lt;/a&gt;</code></pre>
+</details>
 
-<hr class="hr-text" data-content="Layout">
+</article>
 
-<h2 id="layout">Layout</h2>
+</section>
 
-Structural primitives – grid, container, header – that frame the
-whole page.
+<section class="component-category" aria-labelledby="layout">
+
+<header class="component-category-header">
+<h2 id="layout">Layout and media</h2>
+<p>Grids, navigation and responsive images.</p>
+</header>
+
+<article class="component-entry" aria-labelledby="grid">
 
 <h3 id="grid">Grid</h3>
+<p class="component-description">Place related items in columns and let them reflow on narrower screens.</p>
 
-Native CSS Grid since v2.0. `.grid` sets `display: grid` and a
-gap; `.grid-cols-N` (1–12) generates the column tracks; `.col-span-N`
-(1–12) lets a single child span multiple cells.
-
-```html
-<div class="grid grid-cols-2">
-  <div>Half</div>
-  <div>Half</div>
-</div>
-
-<div class="grid grid-cols-3">
-  <div>Third</div>
-  <div>Third</div>
-  <div>Third</div>
-</div>
-
-<div class="grid grid-cols-3">
-  <div class="col-span-2">Two thirds</div>
-  <div>Third</div>
-</div>
-```
-
+<div class="component-preview">
 <section aria-labelledby="grid">
 <div class="grid grid-cols-2 demo-grid">
   <div class="demo-cell">Half</div>
@@ -693,56 +743,22 @@ gap; `.grid-cols-N` (1–12) generates the column tracks; `.col-span-N`
   <div class="demo-cell demo-cell-alt">Third</div>
 </div>
 </section>
+</div>
 
-> **Accessibility note.** Visual order should match DOM order. Avoid
-> reordering with `grid-auto-flow: dense` or explicit `grid-row` /
-> `grid-column` shuffling – screen readers and keyboard users follow
-> the source, not the paint.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div class="grid grid-cols-2"&gt;&#10;  &lt;div&gt;Half&lt;/div&gt;&#10;  &lt;div&gt;Half&lt;/div&gt;&#10;&lt;/div&gt;&#10;&#10;&lt;div class="grid grid-cols-3"&gt;&#10;  &lt;div&gt;Third&lt;/div&gt;&#10;  &lt;div&gt;Third&lt;/div&gt;&#10;  &lt;div&gt;Third&lt;/div&gt;&#10;&lt;/div&gt;&#10;&#10;&lt;div class="grid grid-cols-3"&gt;&#10;  &lt;div class="col-span-2"&gt;Two thirds&lt;/div&gt;&#10;  &lt;div&gt;Third&lt;/div&gt;&#10;&lt;/div&gt;</code></pre>
+</details>
 
-> **Migrating from v1.x.** The `.flex-N` / `.row` flexbox grid is
-> gone. Replace `<div class="row"><div class="flex-6">…` with
-> `<div class="grid grid-cols-2"><div>…`. The new system is shorter,
-> uses native CSS Grid, and avoids margin-collapse quirks.
+</article>
 
-<h3 id="header">Header &amp; hamburger nav</h3>
+<article class="component-entry" aria-labelledby="header">
 
-A complete CSS-only header with a responsive hamburger toggle. **Zero
-JavaScript.** Copy the snippet below into a fresh HTML page that
-already loads `skeletonic.min.css` and the menu collapses, expands,
-and traps focus correctly on its own.
+<h3 id="header">Responsive header</h3>
+<p class="component-description">Keep primary links together and give the menu a compact layout on a small screen.</p>
 
-```html
-&lt;style&gt;
-  /* Demo uses light-dark() so it adapts to colour-scheme. */
-  .sk-header{position:relative;display:flex;align-items:center;gap:1rem;padding:.75rem 1rem;border:1px solid var(--c-border);border-radius:.5rem;background:light-dark(#fff,#1a1a1a);color:light-dark(#1a1a1a,#f5f5f5);}
-  .sk-header .sk-brand{font-weight:600;color:light-dark(#0a0a0a,#f5f5f5) !important;text-decoration:none;}
-  .sk-header .sk-toggle{position:absolute;left:-9999px;}
-  .sk-header .sk-burger{display:none;margin-left:auto;cursor:pointer;padding:.625rem .75rem;border:1px solid var(--c-border);border-radius:.375rem;font-size:1.125rem;line-height:1;min-width:2.75rem;min-height:2.75rem;color:inherit;background:transparent;}
-  .sk-header .sk-burger:focus-within,.sk-header .sk-toggle:focus-visible+.sk-burger{outline:2px solid hsl(210,100%,42%);outline-offset:2px;}
-  .sk-header .sk-menu{list-style:none;display:flex;gap:.25rem;margin:0 0 0 auto;padding:0;}
-  .sk-header .sk-menu a{display:inline-flex;align-items:center;min-height:2.75rem;padding:.5rem .875rem;border-radius:.375rem;color:light-dark(#1a1a1a,#f5f5f5) !important;text-decoration:none;}
-  .sk-header .sk-menu a:hover{background:light-dark(#f4f4f5,#262629);}
-  @media (max-width:640px){
-    .sk-header .sk-burger{display:inline-flex;align-items:center;justify-content:center;}
-    .sk-header .sk-menu{display:none;flex-direction:column;gap:0;position:absolute;top:calc(100% + .25rem);left:0;right:0;background:light-dark(#fff,#1a1a1a);border:1px solid var(--c-border);border-radius:.5rem;padding:.375rem;box-shadow:0 4px 24px rgba(0,0,0,.18);z-index:10;}
-    .sk-header .sk-menu a{padding:.75rem 1rem;border-bottom:1px solid var(--c-border);}
-    .sk-header .sk-menu li:last-child a{border-bottom:0;}
-    .sk-header .sk-toggle:checked ~ .sk-menu{display:flex;}
-  }
-&lt;/style&gt;
-<header class="sk-header">
-  <a class="sk-brand" href="#">Brand</a>
-  <input class="sk-toggle" id="sk-nav-toggle" type="checkbox" aria-label="Toggle navigation">
-  <label class="sk-burger" for="sk-nav-toggle" aria-hidden="true">☰</label>
-  <ul class="sk-menu">
-    <li><a href="#">Home</a></li>
-    <li><a href="#">Docs</a></li>
-    <li><a href="#">Components</a></li>
-    <li><a href="#">About</a></li>
-  </ul>
-</header>
-```
-
+<div class="component-preview">
 <section aria-labelledby="header">
 <header class="sk-header">
   <a class="sk-brand" href="#">Brand</a>
@@ -756,28 +772,52 @@ and traps focus correctly on its own.
   </ul>
 </header>
 </section>
-
-> **Accessibility note.** The hidden checkbox stays in the tab order
-> so keyboard users can open the menu with `Space` or `Enter`. The
-> `<label>` carries `aria-hidden` because the checkbox itself is the
-> accessible name source. Resize the window below 640&nbsp;px to see
-> the burger toggle take over.
-
-<hr class="hr-text" data-content="2026 Baseline Components">
-
-<h2 id="accordions">Accordions</h2>
-
-Zero-JavaScript collapsible disclosure containers leveraging the HTML5 `<details>` and `<summary>` elements with native `@interpolate-size` smooth height transitions.
-
-```html
-<div class="accordion">
-  <details class="accordion-item">
-    <summary class="accordion-trigger">What does the core include?</summary>
-    <div class="accordion-content"><p>The core provides type, layout utilities and theme tokens.</p></div>
-  </details>
 </div>
-```
 
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&amp;lt;style&amp;gt;&#10;  /* Demo uses light-dark() so it adapts to colour-scheme. */&#10;  .sk-header{position:relative;display:flex;align-items:center;gap:1rem;padding:.75rem 1rem;border:1px solid var(--c-border);border-radius:.5rem;background:light-dark(#fff,#1a1a1a);color:light-dark(#1a1a1a,#f5f5f5);}&#10;  .sk-header .sk-brand{font-weight:600;color:light-dark(#0a0a0a,#f5f5f5) !important;text-decoration:none;}&#10;  .sk-header .sk-toggle{position:absolute;left:-9999px;}&#10;  .sk-header .sk-burger{display:none;margin-left:auto;cursor:pointer;padding:.625rem .75rem;border:1px solid var(--c-border);border-radius:.375rem;font-size:1.125rem;line-height:1;min-width:2.75rem;min-height:2.75rem;color:inherit;background:transparent;}&#10;  .sk-header .sk-burger:focus-within,.sk-header .sk-toggle:focus-visible+.sk-burger{outline:2px solid hsl(210,100%,42%);outline-offset:2px;}&#10;  .sk-header .sk-menu{list-style:none;display:flex;gap:.25rem;margin:0 0 0 auto;padding:0;}&#10;  .sk-header .sk-menu a{display:inline-flex;align-items:center;min-height:2.75rem;padding:.5rem .875rem;border-radius:.375rem;color:light-dark(#1a1a1a,#f5f5f5) !important;text-decoration:none;}&#10;  .sk-header .sk-menu a:hover{background:light-dark(#f4f4f5,#262629);}&#10;  @media (max-width:640px){&#10;    .sk-header .sk-burger{display:inline-flex;align-items:center;justify-content:center;}&#10;    .sk-header .sk-menu{display:none;flex-direction:column;gap:0;position:absolute;top:calc(100% + .25rem);left:0;right:0;background:light-dark(#fff,#1a1a1a);border:1px solid var(--c-border);border-radius:.5rem;padding:.375rem;box-shadow:0 4px 24px rgba(0,0,0,.18);z-index:10;}&#10;    .sk-header .sk-menu a{padding:.75rem 1rem;border-bottom:1px solid var(--c-border);}&#10;    .sk-header .sk-menu li:last-child a{border-bottom:0;}&#10;    .sk-header .sk-toggle:checked ~ .sk-menu{display:flex;}&#10;  }&#10;&amp;lt;/style&amp;gt;&#10;&lt;header class="sk-header"&gt;&#10;  &lt;a class="sk-brand" href="#"&gt;Brand&lt;/a&gt;&#10;  &lt;input class="sk-toggle" id="sk-nav-toggle" type="checkbox" aria-label="Toggle navigation"&gt;&#10;  &lt;label class="sk-burger" for="sk-nav-toggle" aria-hidden="true"&gt;☰&lt;/label&gt;&#10;  &lt;ul class="sk-menu"&gt;&#10;    &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;&#10;    &lt;li&gt;&lt;a href="#"&gt;Docs&lt;/a&gt;&lt;/li&gt;&#10;    &lt;li&gt;&lt;a href="#"&gt;Components&lt;/a&gt;&lt;/li&gt;&#10;    &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;&#10;  &lt;/ul&gt;&#10;&lt;/header&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="avatars">
+
+<h3 id="avatars">Media frames</h3>
+<p class="component-description">Reserve space before an image loads. The golden-ratio frame keeps its proportions and shows the whole image.</p>
+
+<div class="component-preview">
+<section aria-labelledby="avatars">
+<div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain">
+  <img src="/images/logo.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy">
+</div>
+</section>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain"&gt;&#10;  &lt;img src="/images/logo.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy"&gt;&#10;&lt;/div&gt;</code></pre>
+</details>
+
+</article>
+
+</section>
+
+<section class="component-category" aria-labelledby="overlays">
+
+<header class="component-category-header">
+<h2 id="overlays">Overlays and disclosure</h2>
+<p>Reveal detail or keep it close to a control.</p>
+</header>
+
+<article class="component-entry" aria-labelledby="accordions">
+
+<h3 id="accordions">Accordions</h3>
+<p class="component-description">Let readers open a section for more detail without leaving the page.</p>
+
+<div class="component-preview">
 <section aria-labelledby="accordions">
 <div class="accordion">
   <details class="accordion-item">
@@ -786,28 +826,50 @@ Zero-JavaScript collapsible disclosure containers leveraging the HTML5 `<details
   </details>
 </div>
 </section>
+</div>
 
-> **Accessibility note.** Native `<details>` elements inherently communicate state (`aria-expanded`) to screen readers and offer full keyboard control (`Space` / `Enter` toggle) without needing custom JavaScript event handlers.
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div class="accordion"&gt;&#10;  &lt;details class="accordion-item"&gt;&#10;    &lt;summary class="accordion-trigger"&gt;What does the core include?&lt;/summary&gt;&#10;    &lt;div class="accordion-content"&gt;&lt;p&gt;The core provides type, layout utilities and theme tokens.&lt;/p&gt;&lt;/div&gt;&#10;  &lt;/details&gt;&#10;&lt;/div&gt;</code></pre>
+</details>
 
-<h3 id="modals">Modals &amp; Dialogs</h3>
+</article>
 
-Use a modal when a decision needs attention before the reader continues. The browser manages focus and the backdrop.
+<article class="component-entry" aria-labelledby="dropdowns">
 
-```html
-<dialog class="modal" id="demoModal" aria-labelledby="demoModalTitle">
-  <div class="modal-header">
-    <h3 id="demoModalTitle">Preview dialog</h3>
-  </div>
-  <p>Choose Confirm or Cancel to close this example.</p>
-  <div class="modal-footer">
-    <button type="button" class="button secondary" commandfor="demoModal" command="close">Cancel</button>
-    <button type="button" class="button primary" commandfor="demoModal" command="close">Confirm</button>
-  </div>
-</dialog>
+<h3 id="dropdowns">Dropdowns</h3>
+<p class="component-description">Offer related destinations from a single button. Press Escape to close the menu.</p>
 
-<button type="button" class="button primary" commandfor="demoModal" command="show-modal">Open Dialog</button>
-```
+<div class="component-preview">
+<section aria-labelledby="dropdowns">
+<button type="button" class="button primary" popovertarget="demoDropdown" id="demo-dropdown-trigger">
+  Browse documentation
+</button>
+<div id="demoDropdown" popover class="dropdown">
+  <ul>
+    <li><a href="/getting-started/" class="dropdown-item">Get started</a></li>
+    <li><a href="/examples/" class="dropdown-item">Examples</a></li>
+    <li><a href="/tokens/" class="dropdown-item">Theme tokens</a></li>
+  </ul>
+</div>
+</section>
+</div>
 
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;button type="button" class="button primary" popovertarget="demoDropdown" id="demo-dropdown-trigger"&gt;&#10;  Browse documentation&#10;&lt;/button&gt;&#10;&lt;div id="demoDropdown" popover class="dropdown"&gt;&#10;  &lt;ul&gt;&#10;    &lt;li&gt;&lt;a href="/getting-started/" class="dropdown-item"&gt;Get started&lt;/a&gt;&lt;/li&gt;&#10;    &lt;li&gt;&lt;a href="/examples/" class="dropdown-item"&gt;Examples&lt;/a&gt;&lt;/li&gt;&#10;    &lt;li&gt;&lt;a href="/tokens/" class="dropdown-item"&gt;Theme tokens&lt;/a&gt;&lt;/li&gt;&#10;  &lt;/ul&gt;&#10;&lt;/div&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="modals">
+
+<h3 id="modals">Dialogs</h3>
+<p class="component-description">Ask for a decision before the reader continues. The browser keeps focus inside the modal.</p>
+
+<div class="component-preview">
 <section aria-labelledby="modals">
 <dialog class="modal" id="demoModal" aria-labelledby="demoModalTitle">
   <div class="modal-header">
@@ -821,120 +883,47 @@ Use a modal when a decision needs attention before the reader continues. The bro
 </dialog>
 <button type="button" class="button primary" commandfor="demoModal" command="show-modal">Open Dialog</button>
 </section>
-
-> **Accessibility note.** The native modal keeps keyboard focus within the dialog and closes with Escape.
-
-<h3 id="dropdowns">Dropdowns</h3>
-
-A dropdown keeps related links together. Open the menu to browse the guides,
-or press Escape to close it.
-
-<section aria-labelledby="dropdowns">
-<button type="button" class="button primary" popovertarget="demoDropdown" id="demo-dropdown-trigger">
-  Browse documentation
-</button>
-<div id="demoDropdown" popover class="dropdown">
-  <ul>
-    <li><a href="/getting-started/" class="dropdown-item">Get started</a></li>
-    <li><a href="/examples/" class="dropdown-item">Examples</a></li>
-    <li><a href="/tokens/" class="dropdown-item">Theme tokens</a></li>
-  </ul>
 </div>
-</section>
 
-```html
-<button type="button" class="button primary" popovertarget="demoDropdown" id="demo-dropdown-trigger">
-  Browse documentation
-</button>
-<div id="demoDropdown" popover class="dropdown">
-  <ul>
-    <li><a href="/getting-started/" class="dropdown-item">Get started</a></li>
-    <li><a href="/examples/" class="dropdown-item">Examples</a></li>
-    <li><a href="/tokens/" class="dropdown-item">Theme tokens</a></li>
-  </ul>
-</div>
-```
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;dialog class="modal" id="demoModal" aria-labelledby="demoModalTitle"&gt;&#10;  &lt;div class="modal-header"&gt;&#10;    &lt;h3 id="demoModalTitle"&gt;Preview dialog&lt;/h3&gt;&#10;  &lt;/div&gt;&#10;  &lt;p&gt;Choose Confirm or Cancel to close this example.&lt;/p&gt;&#10;  &lt;div class="modal-footer"&gt;&#10;    &lt;button type="button" class="button secondary" commandfor="demoModal" command="close"&gt;Cancel&lt;/button&gt;&#10;    &lt;button type="button" class="button primary" commandfor="demoModal" command="close"&gt;Confirm&lt;/button&gt;&#10;  &lt;/div&gt;&#10;&lt;/dialog&gt;&#10;&#10;&lt;button type="button" class="button primary" commandfor="demoModal" command="show-modal"&gt;Open Dialog&lt;/button&gt;</code></pre>
+</details>
+
+<p class="component-note">The native dialog closes with Escape and returns focus to its trigger.</p>
+
+</article>
+
+<article class="component-entry" aria-labelledby="tooltips">
 
 <h3 id="tooltips">Tooltips</h3>
+<p class="component-description">Keep a short hint beside a control. This example opens on tap or by keyboard.</p>
 
-Use a short hint for help that fits beside a control. This example opens
-when you tap or press the button, so it works on touch screens.
-
+<div class="component-preview">
 <section aria-labelledby="tooltips">
 <button type="button" class="button secondary" popovertarget="demoTooltip" id="demo-tooltip-trigger">
   Show keyboard hint
 </button>
 <div id="demoTooltip" popover class="tooltip">Press Escape to dismiss.</div>
 </section>
+</div>
 
-```html
-<button type="button" class="button secondary" popovertarget="demoTooltip" id="demo-tooltip-trigger">
-  Show keyboard hint
-</button>
-<div id="demoTooltip" popover class="tooltip">Press Escape to dismiss.</div>
-```
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;button type="button" class="button secondary" popovertarget="demoTooltip" id="demo-tooltip-trigger"&gt;&#10;  Show keyboard hint&#10;&lt;/button&gt;&#10;&lt;div id="demoTooltip" popover class="tooltip"&gt;Press Escape to dismiss.&lt;/div&gt;</code></pre>
+</details>
 
-<h3 id="loaders">Loaders &amp; Spinners</h3>
+</article>
 
-Show a loader while work is in progress. Give it a short label that explains what is loading.
-
-```html
-<span class="loader loader-sm" role="status" aria-label="Loading small"></span>
-<span class="loader" role="status" aria-label="Loading default"></span>
-<span class="loader loader-lg" role="status" aria-label="Loading large"></span>
-```
-
-<section aria-labelledby="loaders">
-<p class="demo-controls-row">
-  <span class="loader loader-sm" role="status" aria-label="Loading small"></span>
-  <span class="loader" role="status" aria-label="Loading default"></span>
-  <span class="loader loader-lg" role="status" aria-label="Loading large"></span>
-</p>
 </section>
 
-<h3 id="toggles">Switches &amp; Toggles</h3>
-
-Native, accessible switch toggles using HTML checkboxes with `role="switch"`.
-
-```html
-<label class="demo-toggle-label" for="updates-demo">
-  <input id="updates-demo" type="checkbox" role="switch" class="toggle" checked>
-  <span>Enable Automatic Updates</span>
-</label>
-```
-
-<section aria-labelledby="toggles">
-<p>
-  <label class="demo-toggle-label" for="updates-demo">
-    <input id="updates-demo" type="checkbox" role="switch" class="toggle" checked>
-    <span>Enable Automatic Updates</span>
-  </label>
-</p>
-</section>
-
-<h3 id="avatars">Avatars &amp; Media</h3>
-
-Use a proportional frame to reserve space before an image loads.
-The golden-ratio frame keeps a 1.618:1 shape as it grows. The contain
-option shows the whole image.
-
-<section aria-labelledby="avatars">
-<div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain">
-  <img src="/images/logo.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy">
-</div>
-</section>
-
-```html
-<div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain">
-  <img src="/images/logo.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy">
-</div>
-```
-
-[See full a11y notes →](/accessibility/) · [Browse palettes →](/palettes/) · [Framework benchmarks →](/benchmarks/)
-
 </div>
 
 </div>
+
+<script src="/js/component-guide.js" defer></script>
 
 <script type="application/ld+json">
 {
@@ -943,29 +932,146 @@ option shows the whole image.
   "name": "Skeletonic components",
   "description": "Live examples and HTML snippets for Skeletonic CSS controls, components and layout.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
-  "numberOfItems": 21,
+  "numberOfItems": 23,
   "itemListElement": [
-    { "@type": "ListItem", "position": 1,  "name": "Buttons",                  "url": "https://skeletonic.com/components/#buttons" },
-    { "@type": "ListItem", "position": 2,  "name": "Button shapes",            "url": "https://skeletonic.com/components/#button-shapes" },
-    { "@type": "ListItem", "position": 3,  "name": "Button groups",            "url": "https://skeletonic.com/components/#button-groups" },
-    { "@type": "ListItem", "position": 4,  "name": "Badges",                   "url": "https://skeletonic.com/components/#badges" },
-    { "@type": "ListItem", "position": 5,  "name": "Switches & Toggles",       "url": "https://skeletonic.com/components/#toggles" },
-    { "@type": "ListItem", "position": 6,  "name": "Alerts",                   "url": "https://skeletonic.com/components/#alerts" },
-    { "@type": "ListItem", "position": 7,  "name": "Loaders & Spinners",       "url": "https://skeletonic.com/components/#loaders" },
-    { "@type": "ListItem", "position": 8,  "name": "Tooltips",                 "url": "https://skeletonic.com/components/#tooltips" },
-    { "@type": "ListItem", "position": 9,  "name": "Code blocks",              "url": "https://skeletonic.com/components/#code-blocks" },
-    { "@type": "ListItem", "position": 10, "name": "Cards",                    "url": "https://skeletonic.com/components/#cards" },
-    { "@type": "ListItem", "position": 11, "name": "Accordions",               "url": "https://skeletonic.com/components/#accordions" },
-    { "@type": "ListItem", "position": 12, "name": "Modals & Dialogs",         "url": "https://skeletonic.com/components/#modals" },
-    { "@type": "ListItem", "position": 13, "name": "Dropdowns",                "url": "https://skeletonic.com/components/#dropdowns" },
-    { "@type": "ListItem", "position": 14, "name": "Tables",                   "url": "https://skeletonic.com/components/#tables" },
-    { "@type": "ListItem", "position": 15, "name": "Form fields",              "url": "https://skeletonic.com/components/#form-fields" },
-    { "@type": "ListItem", "position": 16, "name": "Status inputs",            "url": "https://skeletonic.com/components/#status-inputs" },
-    { "@type": "ListItem", "position": 17, "name": "Fieldsets",                "url": "https://skeletonic.com/components/#fieldsets" },
-    { "@type": "ListItem", "position": 18, "name": "Lists",                    "url": "https://skeletonic.com/components/#lists" },
-    { "@type": "ListItem", "position": 19, "name": "Dividers",                 "url": "https://skeletonic.com/components/#dividers" },
-    { "@type": "ListItem", "position": 20, "name": "Avatars & Images",         "url": "https://skeletonic.com/components/#avatars" },
-    { "@type": "ListItem", "position": 21, "name": "Link hover effects",       "url": "https://skeletonic.com/components/#link-effects" }
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Buttons",
+      "url": "https://skeletonic.com/components/#buttons"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Button shapes",
+      "url": "https://skeletonic.com/components/#button-shapes"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Button groups",
+      "url": "https://skeletonic.com/components/#button-groups"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Badges",
+      "url": "https://skeletonic.com/components/#badges"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Form fields",
+      "url": "https://skeletonic.com/components/#form-fields"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Validation states",
+      "url": "https://skeletonic.com/components/#status-inputs"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Fieldsets",
+      "url": "https://skeletonic.com/components/#fieldsets"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Switches",
+      "url": "https://skeletonic.com/components/#toggles"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Alerts",
+      "url": "https://skeletonic.com/components/#alerts"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Loaders",
+      "url": "https://skeletonic.com/components/#loaders"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Cards",
+      "url": "https://skeletonic.com/components/#cards"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Tables",
+      "url": "https://skeletonic.com/components/#tables"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Code and keyboard shortcuts",
+      "url": "https://skeletonic.com/components/#code-blocks"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Lists",
+      "url": "https://skeletonic.com/components/#lists"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Dividers",
+      "url": "https://skeletonic.com/components/#dividers"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Link effects",
+      "url": "https://skeletonic.com/components/#link-effects"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Grid",
+      "url": "https://skeletonic.com/components/#grid"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Responsive header",
+      "url": "https://skeletonic.com/components/#header"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Media frames",
+      "url": "https://skeletonic.com/components/#avatars"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Accordions",
+      "url": "https://skeletonic.com/components/#accordions"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Dropdowns",
+      "url": "https://skeletonic.com/components/#dropdowns"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Dialogs",
+      "url": "https://skeletonic.com/components/#modals"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Tooltips",
+      "url": "https://skeletonic.com/components/#tooltips"
+    }
   ]
 }
 </script>

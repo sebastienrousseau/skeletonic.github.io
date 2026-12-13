@@ -7,6 +7,9 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- Group the Components guide by purpose, with live previews, expandable HTML
+  and a directory that fits both touchscreens and wide displays.
+
 - Publish the framework’s Starter stylesheet and verify the homepage’s
   under 1 kB gzip claim against the built file.
 - Use the same framework builds in both component references, including ten
@@ -15,8 +18,7 @@ All notable changes to Skeletonic Stylus are documented in this file.
   contain English copies. Keep the preview out of search results.
 
 
-- Reserve scrollbar space and keep the Components index in one place at every
-  width. Buttons animate colour changes without animating size.
+- Reserve scrollbar space. Buttons animate colour changes without animating size.
 
 
 - Typography, gutters, gaps and control sizes scale together with the viewport.
