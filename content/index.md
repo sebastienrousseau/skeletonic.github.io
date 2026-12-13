@@ -90,7 +90,7 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
   <section id="start" aria-labelledby="install-heading">
     <h2 id="install-heading">Install Skeletonic CSS</h2>
     <p>Paste this link into your HTML head. The page is ready to style without a build step.</p>
-    <pre tabindex="0" aria-label="Stylesheet link"><code>&lt;link rel="stylesheet"
+    <pre tabindex="0" role="region" aria-label="Stylesheet link"><code>&lt;link rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
     <p>For the UI bundle, npm or Stylus, see the <a href="/getting-started/">installation guide</a>.</p>
   </section>

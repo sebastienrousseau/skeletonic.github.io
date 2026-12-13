@@ -69,7 +69,7 @@ banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
   </nav>
   <section aria-labelledby="install-heading">
     <h2 id="install-heading">Baslarken</h2>
-    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+    <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
   </section>
 </div>

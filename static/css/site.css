@@ -116,7 +116,7 @@ body {
   --surface: light-dark(#fff, #151e22);
   --surface-soft: light-dark(#f1f5f3, #1c282d);
   --ink: light-dark(#172321, #edf5f2);
-  --ink-muted: light-dark(#49605b, #adc2bd);
+  --ink-muted: light-dark(#405650, #adc2bd);
   --line: light-dark(#778d86, #728983);
   --line-soft: light-dark(#d6e0dc, #34464a);
   --accent: light-dark(#075b59, #91e1d4);
@@ -201,11 +201,6 @@ body {
   font-weight: 650;
   letter-spacing: -.055em;
   text-wrap: balance;
-}
-
-body:has(.roots-guide) {
-  background: radial-gradient(ellipse 48rem 32rem at 50% 9rem,
-      light-dark(#e6f4ee, #172b2e), transparent 77%), var(--bg);
 }
 
 .page-home:has(.roots-guide) {

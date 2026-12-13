@@ -433,7 +433,7 @@ Inputs, labels, and groupings for collecting user data.
     </div>
     <div class="form-source">
       <h4>HTML</h4>
-      <pre tabindex="0" aria-label="Contact form HTML"><code>&lt;form&gt;
+      <pre tabindex="0" role="region" aria-label="Contact form HTML"><code>&lt;form&gt;
   &lt;p&gt;* Required&lt;/p&gt;
   &lt;label for="name"&gt;Name *&lt;/label&gt;
   &lt;input id="name" name="name"
