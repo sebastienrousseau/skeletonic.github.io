@@ -8,7 +8,8 @@ All notable changes to Skeletonic Stylus are documented in this file.
 ### Changed
 
 - Align breadcrumb text and separators, contain the full media frame image
-  and show the native accordion after the SSG transform.
+  and show the native accordion after the SSG transform. Keep the preview
+  table inside its keyboard-scrollable region when text is enlarged.
 - Add an assistant, a CloudCDN photo carousel, a frosted bento grid and a
   review workbench. Browse 59 SSG themes from Templates.
 

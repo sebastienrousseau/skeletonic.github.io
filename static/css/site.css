@@ -785,6 +785,11 @@ body:has(.component-guide) .page-header .lead {
   font-size: var(--site-unit);
 }
 
+.component-preview .ssg-table-scroll {
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+
 .prose .component-preview .breadcrumb-link {
   padding-block: 0;
   line-height: inherit;

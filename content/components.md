@@ -744,13 +744,12 @@ lead: "Try each component, then copy its HTML."
 <div class="component-preview">
 <section aria-labelledby="tables">
 <table>
-  <thead>
-    <tr><th>Framework</th><th>Brotli</th><th>JS-free</th></tr>
-  </thead>
+  <caption>Project status by owner</caption>
+  <thead><tr><th scope="col">Project</th><th scope="col">Status</th><th scope="col">Owner</th></tr></thead>
   <tbody>
-    <tr><td>Skeletonic</td><td>6.7 KB</td><td>Yes</td></tr>
-    <tr><td>Pico CSS</td><td>10.1 KB</td><td>Yes</td></tr>
-    <tr><td>Bootstrap</td><td>23.0 KB</td><td>No (Popper)</td></tr>
+    <tr><th scope="row">Field guide</th><td>Ready</td><td>Marin</td></tr>
+    <tr><th scope="row">Release notes</th><td>In review</td><td>Sam</td></tr>
+    <tr><th scope="row">API reference</th><td>Draft</td><td>Ari</td></tr>
   </tbody>
 </table>
 </section>
@@ -759,7 +758,7 @@ lead: "Try each component, then copy its HTML."
 <details class="component-code">
 <summary>Show HTML</summary>
 <div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
-<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;table&gt;&#10;  &lt;thead&gt;&#10;    &lt;tr&gt;&lt;th&gt;Framework&lt;/th&gt;&lt;th&gt;Brotli&lt;/th&gt;&lt;th&gt;JS-free&lt;/th&gt;&lt;/tr&gt;&#10;  &lt;/thead&gt;&#10;  &lt;tbody&gt;&#10;    &lt;tr&gt;&lt;td&gt;Skeletonic&lt;/td&gt;&lt;td&gt;6.7 KB&lt;/td&gt;&lt;td&gt;Yes&lt;/td&gt;&lt;/tr&gt;&#10;    &lt;tr&gt;&lt;td&gt;Pico CSS&lt;/td&gt;&lt;td&gt;10.1 KB&lt;/td&gt;&lt;td&gt;Yes&lt;/td&gt;&lt;/tr&gt;&#10;    &lt;tr&gt;&lt;td&gt;Bootstrap&lt;/td&gt;&lt;td&gt;23.0 KB&lt;/td&gt;&lt;td&gt;No (Popper)&lt;/td&gt;&lt;/tr&gt;&#10;  &lt;/tbody&gt;&#10;&lt;/table&gt;</code></pre>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;table&gt;&#10;  &lt;caption&gt;Project status by owner&lt;/caption&gt;&#10;  &lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;Project&lt;/th&gt;&lt;th scope="col"&gt;Status&lt;/th&gt;&lt;th scope="col"&gt;Owner&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&#10;  &lt;tbody&gt;&#10;    &lt;tr&gt;&lt;th scope="row"&gt;Field guide&lt;/th&gt;&lt;td&gt;Ready&lt;/td&gt;&lt;td&gt;Marin&lt;/td&gt;&lt;/tr&gt;&#10;    &lt;tr&gt;&lt;th scope="row"&gt;Release notes&lt;/th&gt;&lt;td&gt;In review&lt;/td&gt;&lt;td&gt;Sam&lt;/td&gt;&lt;/tr&gt;&#10;    &lt;tr&gt;&lt;th scope="row"&gt;API reference&lt;/th&gt;&lt;td&gt;Draft&lt;/td&gt;&lt;td&gt;Ari&lt;/td&gt;&lt;/tr&gt;&#10;  &lt;/tbody&gt;&#10;&lt;/table&gt;</code></pre>
 </details>
 
 </article>
