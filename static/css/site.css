@@ -100,3 +100,140 @@
 .sk-header .sk-menu li:last-child a{border-bottom:0;}
 .sk-header .sk-toggle:checked ~ .sk-menu{display:flex;}
 }
+
+/* Documentation landing page */
+.page-home:has(.home-actions) .page-header {
+  max-inline-size: 49rem;
+  margin-inline: 0;
+  text-align: start;
+}
+
+.page-home:has(.home-actions) .page-header h1 {
+  font-size: clamp(2.6rem, 1.6rem + 4.5vw, 5rem);
+  letter-spacing: -.045em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.page-home:has(.home-actions) .card-surface {
+  max-inline-size: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-block-end: clamp(2.5rem, 7vw, 5rem);
+}
+
+.home-install,
+.home-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  padding: clamp(1rem, 4vw, 2.5rem);
+  margin-block-end: clamp(2rem, 6vw, 4rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface-soft);
+}
+
+.home-install h2,
+.home-demo h2,
+.home-install p,
+.home-install pre,
+.home-demo pre {
+  margin: 0;
+}
+
+.home-install h2,
+.home-demo h2 {
+  margin-block-end: .75rem;
+}
+
+.home-install code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.demo-controls {
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+
+.demo-controls :is(input, select) {
+  display: block;
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+}
+
+.demo-controls input {
+  margin-block-end: 1rem;
+}
+
+.prose .home-topics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  padding: 1px;
+  border-radius: 1rem;
+  background: var(--line);
+  overflow: clip;
+  list-style: none;
+}
+
+.prose .home-topics li {
+  margin: 0;
+  padding: 1.25rem;
+  background: var(--surface);
+}
+
+.home-topics a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  font-weight: 650;
+}
+
+.prose .home-topics p {
+  margin: 0;
+  color: var(--ink-muted);
+}
+
+.example-grid {
+  gap: .75rem;
+  margin-block-end: 1.5rem;
+}
+
+.example-grid p {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+}
+
+@media (max-width: 48rem) {
+  .home-install,
+  .home-demo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 60rem) {
+  .prose .home-topics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 36rem) {
+  .prose .home-topics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

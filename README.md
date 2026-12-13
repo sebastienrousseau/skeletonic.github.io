@@ -65,10 +65,10 @@ git clone https://github.com/sebastienrousseau/skeletonic.github.io.git
 cd skeletonic.github.io
 
 # Build every locale into public/ and run every check (ssg audit)
-make build
+mise exec -- make build
 
 # Or build, then serve public/ on http://127.0.0.1:8000
-make serve
+mise exec -- make serve
 ```
 
 The site is served from Cloudflare Workers static assets
@@ -89,7 +89,7 @@ kept in step with `make theme-sync`. The per-site checklist is
 - **Content Security Policy (CSP)**: Hardened security headers restricting unvetted origins while permitting high-performance execution.
 - **Full Client Search Engine**: Instant multi-term indexing and live modal search via `search-index.json`.
 - **System Theme Auto-Detection**: Instant switching between Light, Dark, and System modes with zero visual flash.
-- **100% WCAG AAA Compliance**: High contrast ratios, full keyboard navigation, ARIA landmarks, and semantic heading hierarchies.
+- **Accessible navigation**: Keyboard controls, semantic landmarks, light and dark themes, and automated accessibility checks.
 
 ---
 
@@ -98,11 +98,26 @@ kept in step with `make theme-sync`. The per-site checklist is
 | Component | Technology | Description |
 |---|---|---|
 | **Static Engine** | [Static Site Generator (SSG)](https://static-site-generator.com/) | High-speed Rust static site generator |
-| **Design Framework** | [Skeletonic CSS](https://skeletonic.io) | Minimalist, zero-dependency layout engine |
+| **Design Framework** | [Skeletonic Stylus](https://github.com/sebastienrousseau/skeletonic-stylus) | Minimalist, zero-dependency layout engine |
 | **Icons & Assets** | [CloudCDN](https://cloudcdn.pro) | Distributed edge CDN for SVG vector assets |
 | **Runtime** | Vanilla ECMAScript | Zero runtime framework overhead |
 
 ---
+
+## Ecosystem
+
+| Repository | Owns |
+| --- | --- |
+| [skeletonic.github.io][site-source] | Project website, installation guides, examples, translations and the deployment to skeletonic.com |
+| [skeletonic-stylus][library-source] | Stylesheets, CLI, published npm package and generated component reference |
+
+The website shows compiled CSS from the [npm package][npm-package]. Keep the
+bundles in `static/css/` and the install snippets on the same published
+version when updating the demos.
+
+[site-source]: https://github.com/sebastienrousseau/skeletonic.github.io
+[library-source]: https://github.com/sebastienrousseau/skeletonic-stylus
+[npm-package]: https://www.npmjs.com/package/@sebastienrousseau/skeletonic-stylus
 
 ## Development
 

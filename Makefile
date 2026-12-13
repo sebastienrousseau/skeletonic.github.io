@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-# Semantic Version: v0.0.3
 .PHONY: all build serve audit contrast validate compress prune theme-sync clean help
 
 all: build

@@ -3,8 +3,13 @@ Changelog
 
 All notable changes to Skeletonic Stylus are documented in this file.
 
-v0.0.3 - 2026-12 (current)
---------------------------
+## [Unreleased]
+
+### Added
+
+- The home page introduces installation with a one-line CSS link, a form
+  preview and direct links to the component documentation. The examples page
+  shows working grid, form and alert patterns alongside their HTML.
 
 ### Fixed
 
@@ -26,9 +31,6 @@ v0.0.3 - 2026-12 (current)
   `oklch(0.55 0.2 250)`).
 - The footer reads `© 2021-2026 Sebastien Rousseau`, from the year the
   project started on GitHub (skeletonic.github.io, May 2021).
-
-v0.0.2 - 2026-12
-----------------
 
 ### Hosting and build
 
@@ -80,7 +82,7 @@ v0.0.2 - 2026-12
 - Dependabot: codeql-action 4.39.5 (PR #81); the `bundler` entry, for a
   Gemfile the repository does not have, is removed.
 
-v1.1.8 — 2026-08
+v1.1.8 - 2026-08
 ---------------------------
 
 ### Build & supply chain
