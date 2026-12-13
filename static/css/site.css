@@ -526,6 +526,7 @@ body:has(.roots-guide) .back-to-top a {
 }
 
 .form-source {
+  padding-inline: clamp(1rem, 2vw, 1.25rem);
   background: var(--code-bg);
 }
 
@@ -568,7 +569,6 @@ body:has(.roots-guide) .back-to-top a {
   background: transparent;
   font-size: .825rem;
   line-height: 1.4;
-  white-space: pre;
 }
 
 .prose .form-source pre code {

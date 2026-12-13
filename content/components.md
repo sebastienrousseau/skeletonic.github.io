@@ -435,18 +435,17 @@ Inputs, labels, and groupings for collecting user data.
       <h4>HTML</h4>
       <pre tabindex="0" role="region" aria-label="Contact form HTML"><code>&lt;form&gt;
   &lt;p&gt;* Required&lt;/p&gt;
-  &lt;label for="name"&gt;Name *&lt;/label&gt;
-  &lt;input id="name" name="name"
-         required&gt;
-
-  &lt;label for="email"&gt;Email *&lt;/label&gt;
-  &lt;input id="email" name="email"
-         type="email" required&gt;
-
-  &lt;label for="msg"&gt;Message&lt;/label&gt;
-  &lt;textarea id="msg" name="message"
-            rows="3"&gt;&lt;/textarea&gt;
-
+  &lt;label&gt;Name *
+    &lt;input name="name" required&gt;
+  &lt;/label&gt;
+  &lt;label&gt;Email *
+    &lt;input name="email" required
+           type="email"&gt;
+  &lt;/label&gt;
+  &lt;label&gt;Message
+    &lt;textarea name="message"
+              rows="3"&gt;&lt;/textarea&gt;
+  &lt;/label&gt;
   &lt;button&gt;Send&lt;/button&gt;
 &lt;/form&gt;</code></pre>
     </div>
