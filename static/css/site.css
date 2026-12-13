@@ -794,7 +794,7 @@ body:has(.component-guide) .page-header .lead {
   display: none;
 }
 
-.prose .component-code-tools .component-copy {
+.prose .component-code-tools :is(.component-copy, .example-download) {
   background: var(--surface-soft);
   border-color: var(--line);
   color: var(--ink);
@@ -802,7 +802,7 @@ body:has(.component-guide) .page-header .lead {
   font-size: .95em;
 }
 
-.prose .component-code-tools .component-copy:hover {
+.prose .component-code-tools :is(.component-copy, .example-download):hover {
   background: var(--surface);
   text-decoration: underline;
 }

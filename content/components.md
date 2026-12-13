@@ -78,6 +78,10 @@ lead: "Try each component, then copy its HTML."
 <li><a href="#status-inputs">Validation states</a></li>
 <li><a href="#fieldsets">Fieldsets</a></li>
 <li><a href="#toggles">Switches</a></li>
+<li><a href="#checkboxes">Checkboxes</a></li>
+<li><a href="#radios">Radio buttons</a></li>
+<li><a href="#range">Range input</a></li>
+<li><a href="#file-upload">File input</a></li>
 </ul>
 </div>
 <div class="component-nav-group">
@@ -85,6 +89,10 @@ lead: "Try each component, then copy its HTML."
 <ul>
 <li><a href="#alerts">Alerts</a></li>
 <li><a href="#loaders">Loaders</a></li>
+<li><a href="#progress">Progress</a></li>
+<li><a href="#meter">Meter</a></li>
+<li><a href="#skeleton">Loading placeholders</a></li>
+<li><a href="#empty">Empty states</a></li>
 </ul>
 </div>
 <div class="component-nav-group">
@@ -92,6 +100,8 @@ lead: "Try each component, then copy its HTML."
 <ul>
 <li><a href="#cards">Cards</a></li>
 <li><a href="#tables">Tables</a></li>
+<li><a href="#summary-list">Summary lists</a></li>
+<li><a href="#avatar">Avatars</a></li>
 </ul>
 </div>
 <div class="component-nav-group">
@@ -109,6 +119,13 @@ lead: "Try each component, then copy its HTML."
 <li><a href="#grid">Grid</a></li>
 <li><a href="#header">Responsive header</a></li>
 <li><a href="#avatars">Media frames</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#navigation">Navigation</a>
+<ul>
+<li><a href="#breadcrumb">Breadcrumbs</a></li>
+<li><a href="#steps">Steps</a></li>
 </ul>
 </div>
 <div class="component-nav-group">
@@ -142,6 +159,10 @@ lead: "Try each component, then copy its HTML."
 <li><a href="#status-inputs">Validation states</a></li>
 <li><a href="#fieldsets">Fieldsets</a></li>
 <li><a href="#toggles">Switches</a></li>
+<li><a href="#checkboxes">Checkboxes</a></li>
+<li><a href="#radios">Radio buttons</a></li>
+<li><a href="#range">Range input</a></li>
+<li><a href="#file-upload">File input</a></li>
 </ul>
 </div>
 <div class="component-nav-group">
@@ -149,6 +170,10 @@ lead: "Try each component, then copy its HTML."
 <ul>
 <li><a href="#alerts">Alerts</a></li>
 <li><a href="#loaders">Loaders</a></li>
+<li><a href="#progress">Progress</a></li>
+<li><a href="#meter">Meter</a></li>
+<li><a href="#skeleton">Loading placeholders</a></li>
+<li><a href="#empty">Empty states</a></li>
 </ul>
 </div>
 <div class="component-nav-group">
@@ -156,6 +181,8 @@ lead: "Try each component, then copy its HTML."
 <ul>
 <li><a href="#cards">Cards</a></li>
 <li><a href="#tables">Tables</a></li>
+<li><a href="#summary-list">Summary lists</a></li>
+<li><a href="#avatar">Avatars</a></li>
 </ul>
 </div>
 <div class="component-nav-group">
@@ -173,6 +200,13 @@ lead: "Try each component, then copy its HTML."
 <li><a href="#grid">Grid</a></li>
 <li><a href="#header">Responsive header</a></li>
 <li><a href="#avatars">Media frames</a></li>
+</ul>
+</div>
+<div class="component-nav-group">
+<a class="component-nav-category" href="#navigation">Navigation</a>
+<ul>
+<li><a href="#breadcrumb">Breadcrumbs</a></li>
+<li><a href="#steps">Steps</a></li>
 </ul>
 </div>
 <div class="component-nav-group">
@@ -428,6 +462,87 @@ lead: "Try each component, then copy its HTML."
 
 </article>
 
+<article class="component-entry" aria-labelledby="checkboxes">
+
+<h3 id="checkboxes">Checkboxes</h3>
+<p class="component-description">Let people select as many options as they need. Group related choices under one legend.</p>
+
+<div class="component-preview">
+<fieldset>
+  <legend>Release updates</legend>
+  <label><input type="checkbox" name="updates" value="features" checked> New features</label>
+  <label><input type="checkbox" name="updates" value="maintenance"> Maintenance notices</label>
+</fieldset>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;fieldset&gt;&#10;  &lt;legend&gt;Release updates&lt;/legend&gt;&#10;  &lt;label&gt;&lt;input type="checkbox" name="updates" value="features" checked&gt; New features&lt;/label&gt;&#10;  &lt;label&gt;&lt;input type="checkbox" name="updates" value="maintenance"&gt; Maintenance notices&lt;/label&gt;&#10;&lt;/fieldset&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="radios">
+
+<h3 id="radios">Radio buttons</h3>
+<p class="component-description">Use radio buttons for one choice from a short list.</p>
+
+<div class="component-preview">
+<fieldset>
+  <legend>Delivery method</legend>
+  <label><input type="radio" name="delivery" value="email" checked> Email</label>
+  <label><input type="radio" name="delivery" value="workspace"> Workspace inbox</label>
+</fieldset>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;fieldset&gt;&#10;  &lt;legend&gt;Delivery method&lt;/legend&gt;&#10;  &lt;label&gt;&lt;input type="radio" name="delivery" value="email" checked&gt; Email&lt;/label&gt;&#10;  &lt;label&gt;&lt;input type="radio" name="delivery" value="workspace"&gt; Workspace inbox&lt;/label&gt;&#10;&lt;/fieldset&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="range">
+
+<h3 id="range">Range input</h3>
+<p class="component-description">Let people choose an approximate value between visible limits.</p>
+
+<div class="component-preview">
+<label for="preview-range">Preview zoom</label>
+<input class="slider" id="preview-range" type="range" min="50" max="150" step="10" value="100">
+<p>50% to 150%</p>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;label for="preview-range"&gt;Preview zoom&lt;/label&gt;&#10;&lt;input class="slider" id="preview-range" type="range" min="50" max="150" step="10" value="100"&gt;&#10;&lt;p&gt;50% to 150%&lt;/p&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="file-upload">
+
+<h3 id="file-upload">File input</h3>
+<p class="component-description">Show accepted formats next to the native file chooser.</p>
+
+<div class="component-preview">
+<label for="document-file">Project brief</label>
+<p id="document-formats">PDF files only.</p>
+<input class="file-upload" type="file" id="document-file"
+  name="brief" accept=".pdf,application/pdf" aria-describedby="document-formats">
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;label for="document-file"&gt;Project brief&lt;/label&gt;&#10;&lt;p id="document-formats"&gt;PDF files only.&lt;/p&gt;&#10;&lt;input class="file-upload" type="file" id="document-file"&#10;  name="brief" accept=".pdf,application/pdf" aria-describedby="document-formats"&gt;</code></pre>
+</details>
+
+</article>
+
 </section>
 
 <section class="component-category" aria-labelledby="feedback">
@@ -491,6 +606,85 @@ lead: "Try each component, then copy its HTML."
 <summary>Show HTML</summary>
 <div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
 <pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;span class="loader loader-sm" role="status" aria-label="Loading small"&gt;&lt;/span&gt;&#10;&lt;span class="loader" role="status" aria-label="Loading default"&gt;&lt;/span&gt;&#10;&lt;span class="loader loader-lg" role="status" aria-label="Loading large"&gt;&lt;/span&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="progress">
+
+<h3 id="progress">Progress</h3>
+<p class="component-description">Show how much work is complete and put the value in text.</p>
+
+<div class="component-preview">
+<label for="import-progress">Importing contacts: 7 of 10</label>
+<progress class="progress" id="import-progress" value="7" max="10">70%</progress>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;label for="import-progress"&gt;Importing contacts: 7 of 10&lt;/label&gt;&#10;&lt;progress class="progress" id="import-progress" value="7" max="10"&gt;70%&lt;/progress&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="meter">
+
+<h3 id="meter">Meter</h3>
+<p class="component-description">Show how much of a known capacity is in use.</p>
+
+<div class="component-preview">
+<label for="storage-meter">Storage used: 42 of 100 GB</label>
+<meter class="meter" id="storage-meter" min="0" max="100"
+  low="70" high="90" optimum="0" value="42">42 GB</meter>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;label for="storage-meter"&gt;Storage used: 42 of 100 GB&lt;/label&gt;&#10;&lt;meter class="meter" id="storage-meter" min="0" max="100"&#10;  low="70" high="90" optimum="0" value="42"&gt;42 GB&lt;/meter&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="skeleton">
+
+<h3 id="skeleton">Loading placeholders</h3>
+<p class="component-description">Reserve the space a result will occupy so the page stays steady as it loads.</p>
+
+<div class="component-preview">
+<div role="status">
+  <p>Loading project details</p>
+  <div class="skeleton skeleton-title" aria-hidden="true"></div>
+  <div class="skeleton skeleton-text" aria-hidden="true"></div>
+</div>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div role="status"&gt;&#10;  &lt;p&gt;Loading project details&lt;/p&gt;&#10;  &lt;div class="skeleton skeleton-title" aria-hidden="true"&gt;&lt;/div&gt;&#10;  &lt;div class="skeleton skeleton-text" aria-hidden="true"&gt;&lt;/div&gt;&#10;&lt;/div&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="empty">
+
+<h3 id="empty">Empty states</h3>
+<p class="component-description">Explain an empty result and offer a clear next action.</p>
+
+<div class="component-preview">
+<div class="empty empty-state">
+  <p class="empty-title">No saved projects</p>
+  <p class="empty-description">Save a project to find it here later.</p>
+  <div class="empty-actions"><a class="button secondary" href="/examples/">Browse examples</a></div>
+</div>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div class="empty empty-state"&gt;&#10;  &lt;p class="empty-title"&gt;No saved projects&lt;/p&gt;&#10;  &lt;p class="empty-description"&gt;Save a project to find it here later.&lt;/p&gt;&#10;  &lt;div class="empty-actions"&gt;&lt;a class="button secondary" href="/examples/"&gt;Browse examples&lt;/a&gt;&lt;/div&gt;&#10;&lt;/div&gt;</code></pre>
 </details>
 
 </article>
@@ -564,6 +758,47 @@ lead: "Try each component, then copy its HTML."
 <summary>Show HTML</summary>
 <div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
 <pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;table&gt;&#10;  &lt;thead&gt;&#10;    &lt;tr&gt;&lt;th&gt;Framework&lt;/th&gt;&lt;th&gt;Brotli&lt;/th&gt;&lt;th&gt;JS-free&lt;/th&gt;&lt;/tr&gt;&#10;  &lt;/thead&gt;&#10;  &lt;tbody&gt;&#10;    &lt;tr&gt;&lt;td&gt;Skeletonic&lt;/td&gt;&lt;td&gt;6.7 KB&lt;/td&gt;&lt;td&gt;Yes&lt;/td&gt;&lt;/tr&gt;&#10;    &lt;tr&gt;&lt;td&gt;Pico CSS&lt;/td&gt;&lt;td&gt;10.1 KB&lt;/td&gt;&lt;td&gt;Yes&lt;/td&gt;&lt;/tr&gt;&#10;    &lt;tr&gt;&lt;td&gt;Bootstrap&lt;/td&gt;&lt;td&gt;23.0 KB&lt;/td&gt;&lt;td&gt;No (Popper)&lt;/td&gt;&lt;/tr&gt;&#10;  &lt;/tbody&gt;&#10;&lt;/table&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="summary-list">
+
+<h3 id="summary-list">Summary lists</h3>
+<p class="component-description">Pair labels and values in a review screen, receipt or settings panel.</p>
+
+<div class="component-preview">
+<dl class="summary-list">
+  <div><dt>Recipient</dt><dd>Sam Taylor</dd></div>
+  <div><dt>Delivery</dt><dd>Thursday, 10 am to noon</dd></div>
+  <div><dt>Instructions</dt><dd>Leave at reception</dd></div>
+</dl>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;dl class="summary-list"&gt;&#10;  &lt;div&gt;&lt;dt&gt;Recipient&lt;/dt&gt;&lt;dd&gt;Sam Taylor&lt;/dd&gt;&lt;/div&gt;&#10;  &lt;div&gt;&lt;dt&gt;Delivery&lt;/dt&gt;&lt;dd&gt;Thursday, 10 am to noon&lt;/dd&gt;&lt;/div&gt;&#10;  &lt;div&gt;&lt;dt&gt;Instructions&lt;/dt&gt;&lt;dd&gt;Leave at reception&lt;/dd&gt;&lt;/div&gt;&#10;&lt;/dl&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="avatar">
+
+<h3 id="avatar">Avatars</h3>
+<p class="component-description">Show initials when a profile has no photo. Keep the person’s name visible nearby.</p>
+
+<div class="component-preview">
+<div class="flex flex-middle gap-md">
+  <span class="avatar rounded" aria-hidden="true"><span class="avatar-fallback">MT</span></span>
+  <span><strong>Marin Taylor</strong><br>Design lead</span>
+</div>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;div class="flex flex-middle gap-md"&gt;&#10;  &lt;span class="avatar rounded" aria-hidden="true"&gt;&lt;span class="avatar-fallback"&gt;MT&lt;/span&gt;&lt;/span&gt;&#10;  &lt;span&gt;&lt;strong&gt;Marin Taylor&lt;/strong&gt;&lt;br&gt;Design lead&lt;/span&gt;&#10;&lt;/div&gt;</code></pre>
 </details>
 
 </article>
@@ -805,6 +1040,59 @@ lead: "Try each component, then copy its HTML."
 
 </section>
 
+<section class="component-category" aria-labelledby="navigation">
+
+<header class="component-category-header">
+<h2 id="navigation">Navigation</h2>
+<p>Help people find their place and see what comes next.</p>
+</header>
+
+<article class="component-entry" aria-labelledby="breadcrumb">
+
+<h3 id="breadcrumb">Breadcrumbs</h3>
+<p class="component-description">Show the path back to a parent page and mark the current location.</p>
+
+<div class="component-preview">
+<nav class="breadcrumb" aria-label="Sample breadcrumb">
+  <ol class="breadcrumb-list">
+    <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Home</a></li>
+    <li class="breadcrumb-separator" aria-hidden="true">/</li>
+    <li class="breadcrumb-item"><span class="breadcrumb-page" aria-current="page">Components</span></li>
+  </ol>
+</nav>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;nav class="breadcrumb" aria-label="Sample breadcrumb"&gt;&#10;  &lt;ol class="breadcrumb-list"&gt;&#10;    &lt;li class="breadcrumb-item"&gt;&lt;a class="breadcrumb-link" href="/"&gt;Home&lt;/a&gt;&lt;/li&gt;&#10;    &lt;li class="breadcrumb-separator" aria-hidden="true"&gt;/&lt;/li&gt;&#10;    &lt;li class="breadcrumb-item"&gt;&lt;span class="breadcrumb-page" aria-current="page"&gt;Components&lt;/span&gt;&lt;/li&gt;&#10;  &lt;/ol&gt;&#10;&lt;/nav&gt;</code></pre>
+</details>
+
+</article>
+
+<article class="component-entry" aria-labelledby="steps">
+
+<h3 id="steps">Steps</h3>
+<p class="component-description">Mark the current stage in a process that spans several screens.</p>
+
+<div class="component-preview">
+<ol class="steps" role="list" aria-label="Publishing steps">
+  <li>Draft</li>
+  <li aria-current="step">Review</li>
+  <li>Publish</li>
+</ol>
+</div>
+
+<details class="component-code">
+<summary>Show HTML</summary>
+<div class="component-code-tools"><button type="button" class="component-copy" hidden>Copy HTML</button><span role="status"></span></div>
+<pre tabindex="0" role="region" aria-label="Example HTML"><code>&lt;ol class="steps" role="list" aria-label="Publishing steps"&gt;&#10;  &lt;li&gt;Draft&lt;/li&gt;&#10;  &lt;li aria-current="step"&gt;Review&lt;/li&gt;&#10;  &lt;li&gt;Publish&lt;/li&gt;&#10;&lt;/ol&gt;</code></pre>
+</details>
+
+</article>
+
+</section>
+
 <section class="component-category" aria-labelledby="overlays">
 
 <header class="component-category-header">
@@ -929,10 +1217,7 @@ lead: "Try each component, then copy its HTML."
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic components",
-  "description": "Live examples and HTML snippets for Skeletonic CSS controls, components and layout.",
-  "itemListOrder": "https://schema.org/ItemListOrderAscending",
-  "numberOfItems": 23,
+  "name": "Skeletonic CSS components",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -985,90 +1270,162 @@ lead: "Try each component, then copy its HTML."
     {
       "@type": "ListItem",
       "position": 9,
+      "name": "Checkboxes",
+      "url": "https://skeletonic.com/components/#checkboxes"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Radio buttons",
+      "url": "https://skeletonic.com/components/#radios"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Range input",
+      "url": "https://skeletonic.com/components/#range"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "File input",
+      "url": "https://skeletonic.com/components/#file-upload"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
       "name": "Alerts",
       "url": "https://skeletonic.com/components/#alerts"
     },
     {
       "@type": "ListItem",
-      "position": 10,
+      "position": 14,
       "name": "Loaders",
       "url": "https://skeletonic.com/components/#loaders"
     },
     {
       "@type": "ListItem",
-      "position": 11,
+      "position": 15,
+      "name": "Progress",
+      "url": "https://skeletonic.com/components/#progress"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Meter",
+      "url": "https://skeletonic.com/components/#meter"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Loading placeholders",
+      "url": "https://skeletonic.com/components/#skeleton"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Empty states",
+      "url": "https://skeletonic.com/components/#empty"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
       "name": "Cards",
       "url": "https://skeletonic.com/components/#cards"
     },
     {
       "@type": "ListItem",
-      "position": 12,
+      "position": 20,
       "name": "Tables",
       "url": "https://skeletonic.com/components/#tables"
     },
     {
       "@type": "ListItem",
-      "position": 13,
+      "position": 21,
+      "name": "Summary lists",
+      "url": "https://skeletonic.com/components/#summary-list"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Avatars",
+      "url": "https://skeletonic.com/components/#avatar"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
       "name": "Code and keyboard shortcuts",
       "url": "https://skeletonic.com/components/#code-blocks"
     },
     {
       "@type": "ListItem",
-      "position": 14,
+      "position": 24,
       "name": "Lists",
       "url": "https://skeletonic.com/components/#lists"
     },
     {
       "@type": "ListItem",
-      "position": 15,
+      "position": 25,
       "name": "Dividers",
       "url": "https://skeletonic.com/components/#dividers"
     },
     {
       "@type": "ListItem",
-      "position": 16,
+      "position": 26,
       "name": "Link effects",
       "url": "https://skeletonic.com/components/#link-effects"
     },
     {
       "@type": "ListItem",
-      "position": 17,
+      "position": 27,
       "name": "Grid",
       "url": "https://skeletonic.com/components/#grid"
     },
     {
       "@type": "ListItem",
-      "position": 18,
+      "position": 28,
       "name": "Responsive header",
       "url": "https://skeletonic.com/components/#header"
     },
     {
       "@type": "ListItem",
-      "position": 19,
+      "position": 29,
       "name": "Media frames",
       "url": "https://skeletonic.com/components/#avatars"
     },
     {
       "@type": "ListItem",
-      "position": 20,
+      "position": 30,
+      "name": "Breadcrumbs",
+      "url": "https://skeletonic.com/components/#breadcrumb"
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "Steps",
+      "url": "https://skeletonic.com/components/#steps"
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
       "name": "Accordions",
       "url": "https://skeletonic.com/components/#accordions"
     },
     {
       "@type": "ListItem",
-      "position": 21,
+      "position": 33,
       "name": "Dropdowns",
       "url": "https://skeletonic.com/components/#dropdowns"
     },
     {
       "@type": "ListItem",
-      "position": 22,
+      "position": 34,
       "name": "Dialogs",
       "url": "https://skeletonic.com/components/#modals"
     },
     {
       "@type": "ListItem",
-      "position": 23,
+      "position": 35,
       "name": "Tooltips",
       "url": "https://skeletonic.com/components/#tooltips"
     }

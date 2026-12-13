@@ -21,6 +21,38 @@ if (guide) {
     });
   }
 
+  for (const button of guide.querySelectorAll(".example-download")) {
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      const article = button.closest("article");
+      const heading = article.querySelector("h2");
+      const page = document.implementation.createHTMLDocument(heading.textContent);
+      page.documentElement.lang = "en";
+      const viewport = page.createElement("meta");
+      viewport.name = "viewport";
+      viewport.content = "width=device-width, initial-scale=1";
+      page.head.prepend(viewport);
+      for (const stylesheet of ["skeletonic.min.css", "skeletonic-ui.min.css", "examples.css"]) {
+        const link = page.createElement("link");
+        link.rel = "stylesheet";
+        link.href = new URL(`/css/${stylesheet}`, location.origin).href;
+        page.head.append(link);
+      }
+      const layout = page.createElement("main");
+      layout.className = "recipe-document";
+      layout.append(article.querySelector(".recipe").cloneNode(true));
+      page.body.append(layout);
+
+      const file = new Blob(["<!doctype html>\n", page.documentElement.outerHTML], { type: "text/html" });
+      const url = URL.createObjectURL(file);
+      const download = document.createElement("a");
+      download.href = url;
+      download.download = `${heading.id}.html`;
+      download.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+  }
+
   const links = [...guide.querySelectorAll(".component-nav-group a")];
   function markLocation() {
     for (const link of links) {

@@ -7,6 +7,11 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- Add live examples for file input, meters, steps and summary lists, alongside
+  more form controls, navigation and empty or loading states.
+- Replace isolated snippets on Examples with four responsive layouts readers
+  can explore, copy or download.
+
 - Group the Components guide by purpose, with live previews, expandable HTML
   and a directory that fits both touchscreens and wide displays.
 
