@@ -1,6 +1,6 @@
 ---
-title: "Pagsisimula sa Skeletonic Stylus"
-description: "I-install ang Skeletonic Stylus mula sa npm o CDN, i-import ito sa iyong Stylus build, at i-override ang mga variable sa ilang segundo."
+title: "Pagsisimula sa Skeletonic"
+description: "I-install ang Skeletonic mula sa npm o CDN, i-import ito sa iyong Stylus build, at i-override ang mga variable sa ilang segundo."
 layout: page
 permalink: https://skeletonic.com/fil/pagsisimula/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: fil
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "install skeletonic, stylus setup, css cdn, pagsisimula"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,13 +60,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Panimula
 
-Bago ka sa Skeletonic Stylus? Sa **v2.0.0** mas madali na kaysa dati ang pumili ng mga tampok na kailangan mo lamang. Dahil sa maliit na footprint nito (7.7&nbsp;KB gzipped para sa core stylesheet), mabilis itong nag-integrate sa anumang web app — hindi kailangan ng JavaScript framework, hindi kailangan ng build step kung gagamitin mo ang CDN.
+Bago ka sa Skeletonic? Sa **v2.0.0** mas madali na kaysa dati ang pumili ng mga tampok na kailangan mo lamang. Dahil sa maliit na footprint nito (7.7&nbsp;KB gzipped para sa core stylesheet), mabilis itong nag-integrate sa anumang web app — hindi kailangan ng JavaScript framework, hindi kailangan ng build step kung gagamitin mo ang CDN.
 
 Bawat paraan ay nakadokumento sa ibaba — piliin ang naaangkop sa iyo.
 
 ## 1. I-download at i-install
 
-Maaari mong i-install ang Skeletonic Stylus sa pamamagitan ng **pnpm**, **npm** o **yarn**, o i-load ito nang diretso mula sa isang CDN. Maaari mo ring i-self-host ang mga distribution file nang lokal kung gusto mo.
+Maaari mong i-install ang Skeletonic sa pamamagitan ng **pnpm**, **npm** o **yarn**, o i-load ito nang diretso mula sa isang CDN. Maaari mo ring i-self-host ang mga distribution file nang lokal kung gusto mo.
 
 ### Mula sa isang package manager (inirerekomenda)
 
@@ -239,7 +239,7 @@ Independiyente ang bawat module — i-pull in lang ang mga bundle na kailangan m
 
 ## Mga madalas itanong
 
-**Paano ko i-install ang Skeletonic Stylus?**
+**Paano ko i-install ang Skeletonic?**
 Patakbuhin ang `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. O i-load ang compiled CSS nang diretso mula sa isang CDN — hindi kailangan ng build step.
 
 **Kailangan ba nito ang JavaScript?**
@@ -261,7 +261,7 @@ Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong p
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Paano ko i-install ang Skeletonic Stylus?",
+      "name": "Paano ko i-install ang Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Patakbuhin ang pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. O i-load ang compiled CSS nang diretso mula sa isang CDN — hindi kailangan ng build step."
@@ -269,7 +269,7 @@ Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong p
     },
     {
       "@type": "Question",
-      "name": "Kailangan ba ng Skeletonic Stylus ang JavaScript?",
+      "name": "Kailangan ba ng Skeletonic ang JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hindi. Ang core stylesheet ay purong CSS, na walang runtime cost. Gumagana ang mga component nang walang kahit isang linya ng JavaScript."
@@ -277,7 +277,7 @@ Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong p
     },
     {
       "@type": "Question",
-      "name": "Handa ba ang Skeletonic Stylus sa WCAG 2.2?",
+      "name": "Handa ba ang Skeletonic sa WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Oo. Nagpapadala ang v2.0.0 ng AA-conformant na contrast, focus-visible ring, skip-link helper, reduced-motion support at dark mode bilang default."
@@ -285,7 +285,7 @@ Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong p
     },
     {
       "@type": "Question",
-      "name": "Ano ang laki ng Skeletonic Stylus kapag gzipped?",
+      "name": "Ano ang laki ng Skeletonic kapag gzipped?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "38.8 KB minified, 7.7 KB gzipped, 6.7 KB brotli para sa buong core stylesheet. Ang 8 KB na limitasyon ay ipinatutupad sa CI sa bawat commit."
@@ -293,7 +293,7 @@ Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong p
     },
     {
       "@type": "Question",
-      "name": "Anong lisensya ang ginagamit ng Skeletonic Stylus?",
+      "name": "Anong lisensya ang ginagamit ng Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Dual-licensed sa ilalim ng MIT at Apache 2.0 — piliin ang kailangan ng iyong proyekto. Libre para sa komersyal at personal na paggamit."

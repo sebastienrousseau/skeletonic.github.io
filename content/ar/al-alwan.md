@@ -1,6 +1,6 @@
 ---
 title: "لوحات الألوان"
-description: "لوحات ألوان Material وTachyons والألوان الآمنة للويب المُشحونة مع Skeletonic Stylus الإصدار 2.0.0."
+description: "لوحات ألوان Material وTachyons والألوان الآمنة للويب المُشحونة مع Skeletonic الإصدار 2.0.0."
 layout: page
 permalink: https://skeletonic.com/ar/al-alwan/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ar
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "لوحة ألوان css, material, tachyons, websafe, رموز التصميم"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
 ---
 
-يشحن Skeletonic Stylus الإصدار 2.0.0 **ثلاث لوحات ألوان اختيارية**، كل
+يشحن Skeletonic الإصدار 2.0.0 **ثلاث لوحات ألوان اختيارية**، كل
 منها موزّعة كورقة أنماط مصغّرة خاصة بها حتى لا تدفع إلا ثمن ما تستخدمه.
 
 | اللوحة | الملف | الحجم (min) |

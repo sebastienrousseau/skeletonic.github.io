@@ -1,6 +1,6 @@
 ---
 title: "Paletten"
-description: "Material-, Tachyons- en webveilige kleurenpaletten geleverd in Skeletonic Stylus v2.0.0."
+description: "Material-, Tachyons- en webveilige kleurenpaletten geleverd in Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/nl/paletten/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: nl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css palet, material, tachyons, websafe, ontwerptokens"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 levert **drie optionele kleurenpaletten**, elk
+Skeletonic v2.0.0 levert **drie optionele kleurenpaletten**, elk
 gedistribueerd als een eigen geminificeerd stylesheet zodat je alleen betaalt
 voor wat je gebruikt.
 

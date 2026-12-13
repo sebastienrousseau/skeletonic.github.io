@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus 快速入门"
-description: "通过 npm 或 CDN 安装 Skeletonic Stylus，将其导入到你的 Stylus 构建中，秒级覆盖变量。"
+title: "Skeletonic 快速入门"
+description: "通过 npm 或 CDN 安装 Skeletonic，将其导入到你的 Stylus 构建中，秒级覆盖变量。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/kuai-su-ru-men/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "安装 skeletonic, stylus 配置, css cdn, 快速入门"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,13 +60,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 简介
 
-初次使用 Skeletonic Stylus？在 **v2.0.0** 中，按需选取功能变得前所未有的简单。得益于极小的体积（核心样式表 gzip 后约 7.7&nbsp;KB），它能快速集成到任何 Web 应用——无需 JavaScript 框架，使用 CDN 时也无需构建步骤。
+初次使用 Skeletonic？在 **v2.0.0** 中，按需选取功能变得前所未有的简单。得益于极小的体积（核心样式表 gzip 后约 7.7&nbsp;KB），它能快速集成到任何 Web 应用——无需 JavaScript 框架，使用 CDN 时也无需构建步骤。
 
 准备好安装了吗？所有路径均在下方说明——选择适合的即可。
 
 ## 1. 下载与安装
 
-你可以通过 **pnpm**、**npm** 或 **yarn** 安装 Skeletonic Stylus，也可以直接从 CDN 加载。如果你愿意，还可以将分发文件本地自托管。
+你可以通过 **pnpm**、**npm** 或 **yarn** 安装 Skeletonic，也可以直接从 CDN 加载。如果你愿意，还可以将分发文件本地自托管。
 
 ### 通过包管理器安装（推荐）
 
@@ -235,7 +235,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
 
 ## 常见问题
 
-**如何安装 Skeletonic Stylus？**
+**如何安装 Skeletonic？**
 运行 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`。或直接从 CDN 加载编译后的 CSS——无需构建步骤。
 
 **需要 JavaScript 吗？**
@@ -257,7 +257,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "如何安装 Skeletonic Stylus？",
+      "name": "如何安装 Skeletonic？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "运行 pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0。或直接从 CDN 加载编译后的 CSS——无需构建步骤。"
@@ -265,7 +265,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus 需要 JavaScript 吗？",
+      "name": "Skeletonic 需要 JavaScript 吗？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "不需要。核心样式表是纯 CSS，运行时零开销。所有组件无需任何一行 JavaScript 即可运行。"
@@ -273,7 +273,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus 支持 WCAG 2.2 吗？",
+      "name": "Skeletonic 支持 WCAG 2.2 吗？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "支持。v2.0.0 默认提供 AA 合规的对比度、focus-visible 焦点环、跳转链接辅助、减弱动效支持和深色模式。"
@@ -281,7 +281,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus gzip 后体积是多少？",
+      "name": "Skeletonic gzip 后体积是多少？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "38.8 KB 压缩后，约 7.7 KB gzip，约 6.7 KB brotli（完整核心样式表）。8 KB 上限在 CI 的每次提交中强制执行。"
@@ -289,7 +289,7 @@ Skeletonic 以 **CSS 自定义属性**的形式暴露设计令牌，你无需重
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus 使用什么许可证？",
+      "name": "Skeletonic 使用什么许可证？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "双重许可：MIT 和 Apache 2.0——根据项目需要选择。个人和商业用途均免费。"

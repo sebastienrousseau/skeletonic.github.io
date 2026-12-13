@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus সম্পর্কে"
-description: "Skeletonic Stylus একটি ওপেন-সোর্স Stylus CSS লাইব্রেরি, অ্যাক্সেসিবল, দ্রুত ও মডুলার UI স্টাইলিংয়ের জন্য।"
+title: "Skeletonic সম্পর্কে"
+description: "Skeletonic একটি ওপেন-সোর্স Stylus CSS লাইব্রেরি, অ্যাক্সেসিবল, দ্রুত ও মডুলার UI স্টাইলিংয়ের জন্য।"
 layout: page
 permalink: https://skeletonic.com/bn/somporke/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: bn
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, সম্পর্কে, stylus, css framework, দর্শন"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## সংক্ষেপে
 
-**Skeletonic Stylus** একটি ওপেন-সোর্স [Stylus](https://stylus-lang.com)
+**Skeletonic** একটি ওপেন-সোর্স [Stylus](https://stylus-lang.com)
 CSS লাইব্রেরি, অ্যাক্সেসিবল, দ্রুত ও মডুলার UI স্টাইলিংয়ের জন্য।
 
 ২০১৮ সালে **কম CSS শিপ করা**র ব্যক্তিগত পরীক্ষা-নিরীক্ষা হিসেবে
@@ -122,7 +122,7 @@ CSS লাইব্রেরি, অ্যাক্সেসিবল, দ্র
 জাভাস্ক্রিপ্ট নেই। কোনো বিল্ড স্টেপ লাগে না। Bootstrap, Tailwind বা
 Bulma-র উপর কোনো নির্ভরতা নেই।
 
-| বৈশিষ্ট্য | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| বৈশিষ্ট্য | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Gzipped আকার | **~৭.৫&nbsp;KB** | ~৩০&nbsp;KB | ~১০&nbsp;KB (varies) | ~৩০&nbsp;KB |
 | WCAG 2.2 সামঞ্জস্য | **অন্তর্নির্মিত** | আংশিক | ম্যানুয়াল | আংশিক |
@@ -152,7 +152,7 @@ Bulma-র উপর কোনো নির্ভরতা নেই।
 
 ## সংস্করণ ও semver
 
-Skeletonic Stylus [Semantic Versioning 2.0](https://semver.org) অনুসরণ করে।
+Skeletonic [Semantic Versioning 2.0](https://semver.org) অনুসরণ করে।
 
 | বাম্প | কখন | উদাহরণ |
 |---|---|---|
@@ -166,7 +166,7 @@ major বাম্প এবং একটি মাইগ্রেশন গা�
 
 ## তত্ত্বাবধান
 
-Skeletonic Stylus ডিজাইন, নির্মাণ ও রক্ষণাবেক্ষণ করেন
+Skeletonic ডিজাইন, নির্মাণ ও রক্ষণাবেক্ষণ করেন
 [Sebastien Rousseau](https://sebastienrousseau.com)। দ্বৈত লাইসেন্সপ্রাপ্ত
 [MIT](https://opensource.org/licenses/MIT) এবং
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0)-এর অধীনে।

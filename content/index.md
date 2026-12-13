@@ -5,14 +5,13 @@ layout: index
 permalink: https://skeletonic.com/
 date: 2026-05-01
 author: Sebastien Rousseau
-theme_color: "oklch(0.55 0.2 250)"
-# manifest.json reads these two keys; theme-color is the sRGB colour
-# Chrome paints for oklch(0.55 0.2 250).
+theme_color: "#315777"
+# The manifest uses these keys for the short name and toolbar colour.
 short_name: "Skeletonic"
-theme-color: "#0071df"
+theme-color: "#315777"
 keywords: "css, stylus, css framework, oklch, css grid, container queries, view transitions, css cascade layers, accessible css, wcag 2.2, rtl, no javascript, htmx"
 language: en-GB
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "/images/logo.svg"
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
@@ -25,7 +24,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"

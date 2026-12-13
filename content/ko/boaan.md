@@ -1,6 +1,6 @@
 ---
 title: "보안 &amp; 공급망"
-description: "Skeletonic Stylus v2.0.0이 빌드 파이프라인을 보호하고, 릴리스에 서명하며, SBOM을 제공하는 방법입니다."
+description: "Skeletonic v2.0.0이 빌드 파이프라인을 보호하고, 릴리스에 서명하며, SBOM을 제공하는 방법입니다."
 layout: page
 permalink: https://skeletonic.com/ko/boaan/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ko
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css 보안, sbom, cyclonedx, npm 출처 증명, openssf scorecard, 공급망"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"

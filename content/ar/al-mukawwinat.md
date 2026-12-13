@@ -1,6 +1,6 @@
 ---
 title: "المكوّنات"
-description: "أمثلة HTML حية لكل مكوّن في Skeletonic Stylus، مجمّعة ومثبّتة ومعروضة بورقة الأنماط نفسها التي يتم عرضها."
+description: "أمثلة HTML حية لكل مكوّن في Skeletonic، مجمّعة ومثبّتة ومعروضة بورقة الأنماط نفسها التي يتم عرضها."
 layout: page
 permalink: https://skeletonic.com/ar/al-mukawwinat/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ar
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "مكوّنات skeletonic, أزرار, بطاقات, نماذج, تنبيهات, شارات, ترويسة, قائمة تنقل, hamburger css فقط"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -421,8 +421,8 @@ text_dir: "rtl"
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "مكوّنات Skeletonic Stylus",
-  "description": "كل مكوّن يُشحن في Skeletonic Stylus الإصدار 2.0.0.",
+  "name": "مكوّنات Skeletonic",
+  "description": "كل مكوّن يُشحن في Skeletonic الإصدار 2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

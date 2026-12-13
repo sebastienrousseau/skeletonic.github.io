@@ -1,6 +1,6 @@
 ---
-title: "Про Skeletonic Stylus"
-description: "Skeletonic Stylus — це відкрита бібліотека CSS на базі Stylus для доступного, швидкого та модульного стилізування інтерфейсів."
+title: "Про Skeletonic"
+description: "Skeletonic — це відкрита бібліотека CSS на базі Stylus для доступного, швидкого та модульного стилізування інтерфейсів."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/pro-nas/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, про нас, stylus, css фреймворк, філософія"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Коротко
 
-**Skeletonic Stylus** — це відкрита бібліотека CSS на базі
+**Skeletonic** — це відкрита бібліотека CSS на базі
 [Stylus](https://stylus-lang.com) для доступного, швидкого та модульного
 стилізування інтерфейсів.
 
@@ -123,7 +123,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Без обов'язкового кроку збірки. Без залежностей від Bootstrap, Tailwind
 чи Bulma.
 
-| Функція | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Функція | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Розмір gzip | **8,3&nbsp;КБ** | ~30&nbsp;КБ | ~10&nbsp;КБ JIT | ~30&nbsp;КБ |
 | Відповідність WCAG 2.2 | **Вбудовано** | Частково | Ручне | Частково |
@@ -154,7 +154,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Версіонування та semver
 
-Skeletonic Stylus дотримується [Семантичного версіонування 2.0](https://semver.org).
+Skeletonic дотримується [Семантичного версіонування 2.0](https://semver.org).
 
 | Зміна | Коли | Приклад |
 |---|---|---|
@@ -168,7 +168,7 @@ Stylus-міксини є частиною публічного API. Зміна, 
 
 ## Управління проєктом
 
-Skeletonic Stylus спроєктовано, побудовано та підтримується
+Skeletonic спроєктовано, побудовано та підтримується
 [Sebastien Rousseau](https://sebastienrousseau.com). Подвійна ліцензія —
 [MIT](https://opensource.org/licenses/MIT) та
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).

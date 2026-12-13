@@ -7,6 +7,11 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- The site uses Skeletonic as the brand name, with the logo’s blue-grey
+  palette. The form preview uses a single aligned column of fields and
+  larger touch controls. Shared type, spacing and colour tints derive from
+  the golden ratio. The form and markup stack on narrow screens.
+
 - The component reference pairs the live contact form with its HTML and adds
   a section index. The site uses a shared spacing scale and light and dark
   palettes. Code tokens stay inline even when they share names with utilities.

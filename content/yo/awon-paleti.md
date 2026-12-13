@@ -1,6 +1,6 @@
 ---
 title: "Awọn Palẹti"
-description: "Awọn palẹti awọ Material, Tachyons ati aabo wẹẹbu ti a fi ranṣẹ ninu Skeletonic Stylus v2.0.0."
+description: "Awọn palẹti awọ Material, Tachyons ati aabo wẹẹbu ti a fi ranṣẹ ninu Skeletonic v2.0.0."
 language: yo
 layout: page
 permalink: https://skeletonic.com/yo/awon-paleti/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "palẹti css, material, tachyons, websafe, awọn ami apẹrẹ"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 fi **awọn palẹti awọ yan mẹta** ranṣẹ, ọkọọkan
+Skeletonic v2.0.0 fi **awọn palẹti awọ yan mẹta** ranṣẹ, ọkọọkan
 ni a pin bi iwe-aṣa ti a dinku tirẹ nitorinaa o san fun ohun ti o lo nikan.
 
 | Palẹti | Faili | Iwọn (min) |

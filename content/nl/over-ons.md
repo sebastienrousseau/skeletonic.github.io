@@ -1,6 +1,6 @@
 ---
-title: "Over Skeletonic Stylus"
-description: "Skeletonic Stylus is een open-source Stylus CSS-bibliotheek voor toegankelijke, snelle en modulaire UI-styling."
+title: "Over Skeletonic"
+description: "Skeletonic is een open-source Stylus CSS-bibliotheek voor toegankelijke, snelle en modulaire UI-styling."
 layout: page
 permalink: https://skeletonic.com/nl/over-ons/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: nl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, over ons, stylus, css framework, filosofie"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## De korte versie
 
-**Skeletonic Stylus** is een open-source [Stylus](https://stylus-lang.com) CSS-bibliotheek voor toegankelijke, snelle en modulaire UI-styling.
+**Skeletonic** is een open-source [Stylus](https://stylus-lang.com) CSS-bibliotheek voor toegankelijke, snelle en modulaire UI-styling.
 
 Ontstaan in 2018 als een persoonlijk experiment in **minder CSS leveren** zonder de ergonomie van een echte componentenbibliotheek op te geven. Acht jaar later is het doel onveranderd.
 
@@ -116,7 +116,7 @@ Ontstaan in 2018 als een persoonlijk experiment in **minder CSS leveren** zonder
 
 Eén zelfgehost stylesheet dekt typografie, knoppen, formulieren, kaarten, tabellen, paletten, animaties en utility-klassen. Geen JavaScript. Geen buildstap vereist. Geen peer-afhankelijkheden van Bootstrap, Tailwind of Bulma.
 
-| Kenmerk | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Kenmerk | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Gzipped-grootte | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | WCAG-2.2-conformiteit | **Ingebouwd** | Gedeeltelijk | Handmatig | Gedeeltelijk |
@@ -139,7 +139,7 @@ Eén zelfgehost stylesheet dekt typografie, knoppen, formulieren, kaarten, tabel
 
 ## Versiebeheer &amp; semver
 
-Skeletonic Stylus volgt [Semantic Versioning 2.0](https://semver.org).
+Skeletonic volgt [Semantic Versioning 2.0](https://semver.org).
 
 | Stap | Wanneer | Voorbeeld |
 |---|---|---|
@@ -151,7 +151,7 @@ Alle publieke klassenamen, alle CSS custom properties en alle geëxporteerde Sty
 
 ## Beheer
 
-Skeletonic Stylus wordt ontworpen, gebouwd en onderhouden door
+Skeletonic wordt ontworpen, gebouwd en onderhouden door
 [Sebastien Rousseau](https://sebastienrousseau.com). Dubbel gelicentieerd
 onder [MIT](https://opensource.org/licenses/MIT) en
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).

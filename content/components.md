@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic components, buttons, cards, forms, alerts, badges, header, navbar, css only hamburger"
 language: en-GB
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -409,11 +409,11 @@ Inputs, labels, and groupings for collecting user data.
 
 <section class="form-guide" aria-labelledby="form-fields">
   <h3 id="form-fields">Form fields</h3>
-  <p>Give each field a visible label. A shared control height keeps short inputs aligned, and the message field spans the available width.</p>
+  <p>Align fields on one edge and keep each label close to its control. Give the message field space to write.</p>
   <div class="form-example">
     <div class="form-preview">
       <h4>Contact form preview</h4>
-      <div class="form-preview-row">
+      <div class="form-preview-fields">
         <div>
           <label for="demo-name">Name</label>
           <input id="demo-name" type="text" placeholder="Alex Morgan" autocomplete="name">
@@ -422,17 +422,19 @@ Inputs, labels, and groupings for collecting user data.
           <label for="demo-email">Email</label>
           <input id="demo-email" type="email" placeholder="alex@example.com" autocomplete="email">
         </div>
+        <div>
+          <label for="demo-msg">Message</label>
+          <textarea id="demo-msg" rows="3" placeholder="How can we help?"></textarea>
+        </div>
+        <button type="button" class="form-preview-send" popovertarget="form-preview-note">Send preview</button>
       </div>
-      <label for="demo-msg">Message</label>
-      <textarea id="demo-msg" rows="3" placeholder="How can we help?"></textarea>
-      <button type="button" class="button primary form-preview-send" popovertarget="form-preview-note">Send preview</button>
       <div id="form-preview-note" class="form-preview-note" popover>
         <p>This is a demo. Your message was not sent.</p>
         <button type="button" popovertarget="form-preview-note" popovertargetaction="hide">Close</button>
       </div>
     </div>
     <div class="form-source">
-      <h4>HTML</h4>
+      <h4>Form markup</h4>
       <pre tabindex="0" role="region" aria-label="Contact form HTML"><code>&lt;form&gt;
   &lt;p&gt;* Required&lt;/p&gt;
   &lt;label&gt;Name *
@@ -469,11 +471,11 @@ that already has element styling.
 
 <section aria-labelledby="status-inputs">
 <div class="status-examples" role="group" aria-label="Status inputs demo">
-  <p><input type="text" class="input-primary" placeholder="Primary" aria-label="primary status example"></p>
-  <p><input type="text" class="input-success" placeholder="Saved" aria-label="success status example"></p>
-  <p><input type="text" class="input-warning" placeholder="Check this" aria-label="warning status example"></p>
-  <p><input type="email" class="input-error" value="not-an-email" aria-label="error status example"></p>
-  <p><input type="text" class="input-info" placeholder="FYI" aria-label="info status example"></p>
+  <div><label for="status-primary">Primary</label><input id="status-primary" type="text" class="input-primary" placeholder="Order reference"></div>
+  <div><label for="status-success">Saved</label><input id="status-success" type="text" class="input-success" value="Alex Morgan"></div>
+  <div><label for="status-warning">Check this</label><input id="status-warning" type="text" class="input-warning" placeholder="Postal code"></div>
+  <div><label for="status-error">Invalid email</label><input id="status-error" type="email" class="input-error" aria-invalid="true" value="not-an-email"></div>
+  <div><label for="status-info">Optional</label><input id="status-info" type="text" class="input-info" placeholder="Company name"></div>
 </div>
 </section>
 
@@ -776,18 +778,18 @@ Zero-JavaScript collapsible disclosure containers leveraging the HTML5 `<details
 
 ```html
 <details class="accordion">
-  <summary>What makes Skeletonic Stylus unique?</summary>
+  <summary>What makes Skeletonic unique?</summary>
   <div class="content">
-    <p>Skeletonic Stylus is a zero-dependency, cascade-layered CSS library engineered for the post-bundler web. It delivers WCAG AAA compliance, OKLCH colours, and 100% native browser baselines in under 7.7 KB gzip.</p>
+    <p>Skeletonic is a zero-dependency, cascade-layered CSS library engineered for the post-bundler web. It delivers WCAG AAA compliance, OKLCH colours, and 100% native browser baselines in under 7.7 KB gzip.</p>
   </div>
 </details>
 ```
 
 <section aria-labelledby="accordions">
 <details class="accordion">
-  <summary>What makes Skeletonic Stylus unique?</summary>
+  <summary>What makes Skeletonic unique?</summary>
   <div class="content">
-    <p>Skeletonic Stylus is a zero-dependency, cascade-layered CSS library engineered for the post-bundler web. It delivers WCAG AAA compliance, OKLCH colours, and 100% native browser baselines in under 7.7 KB gzip.</p>
+    <p>Skeletonic is a zero-dependency, cascade-layered CSS library engineered for the post-bundler web. It delivers WCAG AAA compliance, OKLCH colours, and 100% native browser baselines in under 7.7 KB gzip.</p>
   </div>
 </details>
 </section>
@@ -803,7 +805,7 @@ Accessible overlay windows utilizing the native HTML `<dialog>` element, discret
   <div class="modal-header">
     <h3 id="demoModalTitle">System Update</h3>
   </div>
-  <p>Skeletonic Stylus 2.0 has successfully initialized native cascade layers and OKLCH color spaces.</p>
+  <p>Skeletonic 2.0 has successfully initialized native cascade layers and OKLCH color spaces.</p>
   <div class="modal-footer">
     <button type="button" class="button secondary" commandfor="demoModal" command="close">Cancel</button>
     <button type="button" class="button primary" commandfor="demoModal" command="close">Confirm</button>
@@ -818,7 +820,7 @@ Accessible overlay windows utilizing the native HTML `<dialog>` element, discret
   <div class="modal-header">
     <h3 id="demoModalTitle">System Update</h3>
   </div>
-  <p>Skeletonic Stylus 2.0 has successfully initialized native cascade layers and OKLCH color spaces.</p>
+  <p>Skeletonic 2.0 has successfully initialized native cascade layers and OKLCH color spaces.</p>
   <div class="modal-footer">
     <button type="button" class="button secondary" commandfor="demoModal" command="close">Cancel</button>
     <button type="button" class="button primary" commandfor="demoModal" command="close">Confirm</button>
@@ -918,8 +920,8 @@ Responsive image containers, thumbnails, and circular avatar profiles.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic Stylus components",
-  "description": "Every component, element and effect shipped in Skeletonic Stylus v2.0.0.",
+  "name": "Skeletonic components",
+  "description": "Every component, element and effect shipped in Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 21,
   "itemListElement": [

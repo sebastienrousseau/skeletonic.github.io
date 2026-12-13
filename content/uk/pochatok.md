@@ -1,6 +1,6 @@
 ---
-title: "Початок роботи зі Skeletonic Stylus"
-description: "Встановіть Skeletonic Stylus через npm або CDN, імпортуйте його у ваш Stylus-проєкт та перевизначте змінні за лічені секунди."
+title: "Початок роботи зі Skeletonic"
+description: "Встановіть Skeletonic через npm або CDN, імпортуйте його у ваш Stylus-проєкт та перевизначте змінні за лічені секунди."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/pochatok/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "встановити skeletonic, налаштування stylus, css cdn, початок роботи"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Вступ
 
-Вперше знайомитесь зі Skeletonic Stylus? У **v2.0.0** як ніколи просто
+Вперше знайомитесь зі Skeletonic? У **v2.0.0** як ніколи просто
 обрати лише потрібні вам функції. Завдяки мініатюрному розміру
 (8,3&nbsp;КБ gzip для основної таблиці стилів) бібліотека швидко
 інтегрується в будь-який веб-додаток — без JavaScript-фреймворку, без
@@ -70,7 +70,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. Завантажте та встановіть
 
-Ви можете встановити Skeletonic Stylus через **pnpm**, **npm** або
+Ви можете встановити Skeletonic через **pnpm**, **npm** або
 **yarn**, або завантажити його безпосередньо з CDN. Також можна
 самостійно розмістити файли дистрибутиву локально.
 
@@ -254,7 +254,7 @@ Skeletonic надає свої дизайн-токени як **CSS-змінні
 
 ## Часті запитання
 
-**Як встановити Skeletonic Stylus?**
+**Як встановити Skeletonic?**
 Виконайте `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Або
 завантажте скомпільований CSS безпосередньо з CDN — крок збірки
 не потрібен.
@@ -284,7 +284,7 @@ skip-link хелперами, підтримкою зменшення руху �
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Як встановити Skeletonic Stylus?",
+      "name": "Як встановити Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Виконайте pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Або завантажте скомпільований CSS безпосередньо з CDN — крок збірки не потрібен."
@@ -292,7 +292,7 @@ skip-link хелперами, підтримкою зменшення руху �
     },
     {
       "@type": "Question",
-      "name": "Чи потрібен Skeletonic Stylus JavaScript?",
+      "name": "Чи потрібен Skeletonic JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ні. Основна таблиця стилів — це чистий CSS із нульовою вартістю в рантаймі. Компоненти працюють без жодного рядка JavaScript."
@@ -300,7 +300,7 @@ skip-link хелперами, підтримкою зменшення руху �
     },
     {
       "@type": "Question",
-      "name": "Чи відповідає Skeletonic Stylus вимогам WCAG 2.2?",
+      "name": "Чи відповідає Skeletonic вимогам WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Так. v2.0.0 постачається з контрастом рівня AA, кільцями focus-visible, skip-link хелперами, підтримкою зменшення руху та темним режимом за замовчуванням."
@@ -308,7 +308,7 @@ skip-link хелперами, підтримкою зменшення руху �
     },
     {
       "@type": "Question",
-      "name": "Який розмір Skeletonic Stylus у gzip?",
+      "name": "Який розмір Skeletonic у gzip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 КБ мініфіковано, 8,3 КБ gzip, 6,9 КБ brotli для повної основної таблиці стилів. Обмеження 8 КБ контролюється в CI при кожному коміті."
@@ -316,7 +316,7 @@ skip-link хелперами, підтримкою зменшення руху �
     },
     {
       "@type": "Question",
-      "name": "Яку ліцензію використовує Skeletonic Stylus?",
+      "name": "Яку ліцензію використовує Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Подвійна ліцензія — MIT та Apache 2.0. Обирайте ту, що потрібна вашому проєкту. Безкоштовно для комерційного та особистого використання."

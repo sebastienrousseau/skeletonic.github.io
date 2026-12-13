@@ -1,6 +1,6 @@
 ---
-title: "关于 Skeletonic Stylus"
-description: "Skeletonic Stylus 是一个开源 Stylus CSS 库，用于无障碍、高性能、模块化的 UI 样式开发。"
+title: "关于 Skeletonic"
+description: "Skeletonic 是一个开源 Stylus CSS 库，用于无障碍、高性能、模块化的 UI 样式开发。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/guan-yu/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, 关于, stylus, css 框架, 设计理念"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 简短介绍
 
-**Skeletonic Stylus** 是一个开源 [Stylus](https://stylus-lang.com)
+**Skeletonic** 是一个开源 [Stylus](https://stylus-lang.com)
 CSS 库，用于无障碍、高性能、模块化的 UI 样式开发。
 
 它诞生于 2018 年，最初是一个**精简 CSS 体积**的个人实验，同时保留了完整组件库的开发体验。八年过去，目标始终未变。
@@ -117,7 +117,7 @@ CSS 库，用于无障碍、高性能、模块化的 UI 样式开发。
 
 一个自托管样式表即可涵盖排版、按钮、表单、卡片、表格、色板、动画和工具类。无 JavaScript。无需构建步骤。无 Bootstrap、Tailwind 或 Bulma 的对等依赖。
 
-| 特性 | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| 特性 | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Gzip 体积 | **约 7.7&nbsp;KB** | 约 30&nbsp;KB | 约 10&nbsp;KB (varies) | 约 30&nbsp;KB |
 | WCAG 2.2 合规 | **内置** | 部分 | 手动 | 部分 |
@@ -140,7 +140,7 @@ CSS 库，用于无障碍、高性能、模块化的 UI 样式开发。
 
 ## 版本管理与语义化版本
 
-Skeletonic Stylus 遵循 [语义化版本 2.0](https://semver.org)。
+Skeletonic 遵循 [语义化版本 2.0](https://semver.org)。
 
 | 升级类型 | 时机 | 示例 |
 |---|---|---|
@@ -152,6 +152,6 @@ Skeletonic Stylus 遵循 [语义化版本 2.0](https://semver.org)。
 
 ## 项目管理
 
-Skeletonic Stylus 由 [Sebastien Rousseau](https://sebastienrousseau.com) 设计、构建和维护。双重许可：[MIT](https://opensource.org/licenses/MIT) 和 [Apache 2.0](https://opensource.org/licenses/Apache-2.0)。
+Skeletonic 由 [Sebastien Rousseau](https://sebastienrousseau.com) 设计、构建和维护。双重许可：[MIT](https://opensource.org/licenses/MIT) 和 [Apache 2.0](https://opensource.org/licenses/Apache-2.0)。
 
 欢迎提交问题、想法和贡献——[查看贡献指南](/zh-hans/gong-xian/)。

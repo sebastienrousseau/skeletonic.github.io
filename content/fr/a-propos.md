@@ -1,6 +1,6 @@
 ---
-title: "À propos de Skeletonic Stylus"
-description: "Skeletonic Stylus est une bibliothèque CSS Stylus open source conçue pour un stylage d'interfaces accessible, rapide et modulaire."
+title: "À propos de Skeletonic"
+description: "Skeletonic est une bibliothèque CSS Stylus open source conçue pour un stylage d'interfaces accessible, rapide et modulaire."
 layout: page
 permalink: https://skeletonic.com/fr/a-propos/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: fr
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, à propos, stylus, framework css, philosophie"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## En bref
 
-**Skeletonic Stylus** est une bibliothèque CSS
+**Skeletonic** est une bibliothèque CSS
 [Stylus](https://stylus-lang.com) open source conçue pour rendre le
 stylage d'interfaces accessible, rapide et modulaire.
 
@@ -123,7 +123,7 @@ boutons, les formulaires, les cartes, les tableaux, les palettes, les
 animations et les classes utilitaires. Zéro JavaScript. Aucune étape de
 build requise. Aucune dépendance pair sur Bootstrap, Tailwind ou Bulma.
 
-| Fonctionnalité | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Fonctionnalité | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Taille gzippée | **8,3 Ko** | ~30 Ko | ~10 Ko JIT | ~30 Ko |
 | Conformité WCAG 2.2 | **Intégrée** | Partielle | Manuelle | Partielle |
@@ -159,7 +159,7 @@ build requise. Aucune dépendance pair sur Bootstrap, Tailwind ou Bulma.
 
 ## Versionnement et semver
 
-Skeletonic Stylus suit le [Versionnement Sémantique 2.0](https://semver.org).
+Skeletonic suit le [Versionnement Sémantique 2.0](https://semver.org).
 
 | Incrément | Quand | Exemple |
 |---|---|---|
@@ -174,7 +174,7 @@ migration.
 
 ## Gouvernance
 
-Skeletonic Stylus est conçu, développé et maintenu par
+Skeletonic est conçu, développé et maintenu par
 [Sebastien Rousseau](https://sebastienrousseau.com). Double licence
 [MIT](https://opensource.org/licenses/MIT) et
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).

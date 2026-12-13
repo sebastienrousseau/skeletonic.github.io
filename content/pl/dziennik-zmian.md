@@ -1,13 +1,13 @@
 ---
 title: "Dziennik zmian"
-description: "Notatki z wydan Skeletonic Stylus, z pelnym opisem v2.0.0."
+description: "Notatki z wydan Skeletonic, z pelnym opisem v2.0.0."
 layout: page
 permalink: https://skeletonic.com/pl/dziennik-zmian/
 author: Sebastien Rousseau
 language: pl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "dziennik zmian skeletonic, notatki z wydan, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"

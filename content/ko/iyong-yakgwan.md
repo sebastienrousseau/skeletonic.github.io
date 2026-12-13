@@ -1,6 +1,6 @@
 ---
 title: "이용약관"
-description: "skeletonic.com 및 Skeletonic Stylus 라이브러리의 사용을 규율하는 약관입니다."
+description: "skeletonic.com 및 Skeletonic 라이브러리의 사용을 규율하는 약관입니다."
 layout: page
 permalink: https://skeletonic.com/ko/iyong-yakgwan/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ko
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "이용약관, 라이선스, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. 라이브러리
 
-**Skeletonic Stylus**는 [MIT License](https://opensource.org/licenses/MIT) 및 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0) 이중 라이선스로 제공됩니다. 어느 라이선스의 조건에 따라든 소프트웨어를 사용, 복사, 수정, 병합, 게시, 배포, 재라이선스 및/또는 판매할 수 있습니다.
+**Skeletonic**는 [MIT License](https://opensource.org/licenses/MIT) 및 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0) 이중 라이선스로 제공됩니다. 어느 라이선스의 조건에 따라든 소프트웨어를 사용, 복사, 수정, 병합, 게시, 배포, 재라이선스 및/또는 판매할 수 있습니다.
 
 라이브러리는 상품성, 특정 목적에의 적합성 및 비침해에 대한 보증을 포함하되 이에 국한되지 않는 명시적 또는 묵시적 **어떠한 종류의 보증 없이 "있는 그대로"** 제공됩니다.
 

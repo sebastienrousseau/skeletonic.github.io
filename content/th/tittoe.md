@@ -1,6 +1,6 @@
 ---
 title: "ติดต่อ"
-description: "ติดต่อเกี่ยวกับ Skeletonic Stylus — รายงานบั๊ก แนวคิดฟีเจอร์ ความร่วมมือ หรือข้อเสนอแนะทั่วไป"
+description: "ติดต่อเกี่ยวกับ Skeletonic — รายงานบั๊ก แนวคิดฟีเจอร์ ความร่วมมือ หรือข้อเสนอแนะทั่วไป"
 layout: contact
 permalink: https://skeletonic.com/th/tittoe/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: th
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "ติดต่อ, สนับสนุน, ข้อเสนอแนะ, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"

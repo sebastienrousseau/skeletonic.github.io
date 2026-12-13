@@ -1,6 +1,6 @@
 ---
 title: "Komponenty"
-description: "Przyklady HTML na zywo kazdego komponentu Skeletonic Stylus, pogrupowane, zakotwiczone i renderowane z tym samym arkuszem stylow."
+description: "Przyklady HTML na zywo kazdego komponentu Skeletonic, pogrupowane, zakotwiczone i renderowane z tym samym arkuszem stylow."
 layout: page
 permalink: https://skeletonic.com/pl/komponenty/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: pl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "komponenty skeletonic, przyciski, karty, formularze, alerty, odznaki, naglowek, nawigacja, hamburger css"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -408,8 +408,8 @@ Kompletny naglowek oparty wylacznie na CSS z responsywnym przyciskiem hamburger.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Komponenty Skeletonic Stylus",
-  "description": "Kazdy komponent dostarczany w Skeletonic Stylus v2.0.0.",
+  "name": "Komponenty Skeletonic",
+  "description": "Kazdy komponent dostarczany w Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

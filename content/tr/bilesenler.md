@@ -1,6 +1,6 @@
 ---
-title: "Bilesenler — Skeletonic Stylus"
-description: "Skeletonic Stylus'un tum bilesenlerinin canli HTML ornekleri — gruplanmis, baglantili ve gosterilen stil sayfasiyla render edilmis."
+title: "Bilesenler — Skeletonic"
+description: "Skeletonic'un tum bilesenlerinin canli HTML ornekleri — gruplanmis, baglantili ve gosterilen stil sayfasiyla render edilmis."
 layout: page
 permalink: https://skeletonic.com/tr/bilesenler/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: tr
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic bilesenler, butonlar, kartlar, formlar, uyarilar, rozetler, baslik, navbar, css hamburger menu"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -431,8 +431,8 @@ dogru sekilde acilir, kapanir ve odagi yakalar.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic Stylus bilesenleri",
-  "description": "Skeletonic Stylus v2.0.0 ile gelen tum bilesenler.",
+  "name": "Skeletonic bilesenleri",
+  "description": "Skeletonic v2.0.0 ile gelen tum bilesenler.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

@@ -1,6 +1,6 @@
 ---
 title: "ส่วนประกอบ"
-description: "ตัวอย่าง HTML แบบสดของทุกส่วนประกอบ Skeletonic Stylus จัดกลุ่ม เชื่อมลิงก์แท็ก และเรนเดอร์ด้วยสไตล์ชีตเดียวกันที่กำลังสาธิต"
+description: "ตัวอย่าง HTML แบบสดของทุกส่วนประกอบ Skeletonic จัดกลุ่ม เชื่อมลิงก์แท็ก และเรนเดอร์ด้วยสไตล์ชีตเดียวกันที่กำลังสาธิต"
 layout: page
 permalink: https://skeletonic.com/th/suan-prakop/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: th
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "ส่วนประกอบ skeletonic, ปุ่ม, การ์ด, ฟอร์ม, แจ้งเตือน, ป้ายกำกับ, ส่วนหัว, แฮมเบอร์เกอร์เมนู css"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -419,8 +419,8 @@ parent `.row` จัดช่องว่างและ wrap อัตโนม
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "ส่วนประกอบ Skeletonic Stylus",
-  "description": "ทุกส่วนประกอบที่มาพร้อมกับ Skeletonic Stylus v2.0.0",
+  "name": "ส่วนประกอบ Skeletonic",
+  "description": "ทุกส่วนประกอบที่มาพร้อมกับ Skeletonic v2.0.0",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

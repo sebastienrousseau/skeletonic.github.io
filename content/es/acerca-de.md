@@ -1,6 +1,6 @@
 ---
-title: "Acerca de Skeletonic Stylus"
-description: "Skeletonic Stylus es una biblioteca CSS Stylus de codigo abierto para un estilizado de interfaces accesible, rapido y modular."
+title: "Acerca de Skeletonic"
+description: "Skeletonic es una biblioteca CSS Stylus de codigo abierto para un estilizado de interfaces accesible, rapido y modular."
 layout: page
 permalink: https://skeletonic.com/es/acerca-de/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: es
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, acerca de, stylus, framework css, filosofia"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## La version corta
 
-**Skeletonic Stylus** es una biblioteca CSS [Stylus](https://stylus-lang.com)
+**Skeletonic** es una biblioteca CSS [Stylus](https://stylus-lang.com)
 de codigo abierto creada para hacer que el estilizado de interfaces
 accesible, rapido y modular.
 
@@ -123,7 +123,7 @@ tarjetas, tablas, paletas, animaciones y clases de utilidad. Sin JavaScript.
 Sin paso de compilacion requerido. Sin dependencias de Bootstrap, Tailwind
 o Bulma.
 
-| Caracteristica | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Caracteristica | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Tamano gzipped | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | Conformidad WCAG 2.2 | **Integrada** | Parcial | Manual | Parcial |
@@ -154,7 +154,7 @@ o Bulma.
 
 ## Versionado y semver
 
-Skeletonic Stylus sigue [Semantic Versioning 2.0](https://semver.org).
+Skeletonic sigue [Semantic Versioning 2.0](https://semver.org).
 
 | Incremento | Cuando | Ejemplo |
 |---|---|---|
@@ -168,7 +168,7 @@ cambio disruptivo genera un incremento major y una guia de migracion.
 
 ## Responsabilidad
 
-Skeletonic Stylus esta disenado, construido y mantenido por
+Skeletonic esta disenado, construido y mantenido por
 [Sebastien Rousseau](https://sebastienrousseau.com). Con doble licencia
 [MIT](https://opensource.org/licenses/MIT) y
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).

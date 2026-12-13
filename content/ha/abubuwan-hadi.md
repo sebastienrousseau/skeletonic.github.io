@@ -1,6 +1,6 @@
 ---
 title: "Abubuwan Hadi"
-description: "Misalan HTML masu rai na kowane abun hadi na Skeletonic Stylus, an haɗa su, an sanya masu maƙala, kuma an nuna su da stylesheet ɗin da ake nunawa."
+description: "Misalan HTML masu rai na kowane abun hadi na Skeletonic, an haɗa su, an sanya masu maƙala, kuma an nuna su da stylesheet ɗin da ake nunawa."
 layout: page
 permalink: https://skeletonic.com/ha/abubuwan-hadi/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ha
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "abubuwan hadi na skeletonic, maballin, katunan, sifofi, faɗakarwa, alamomi, kanun shafi, navbar, css only hamburger"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -387,8 +387,8 @@ Cikakken kanun shafi na CSS kawai tare da hamburger toggle mai amsa. **Babu Java
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Abubuwan hadi na Skeletonic Stylus",
-  "description": "Kowane abun hadi da Skeletonic Stylus v2.0.0 ke aikawa.",
+  "name": "Abubuwan hadi na Skeletonic",
+  "description": "Kowane abun hadi da Skeletonic v2.0.0 ke aikawa.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

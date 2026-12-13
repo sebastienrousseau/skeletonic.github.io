@@ -1,6 +1,6 @@
 ---
 title: "Dieu khoan su dung"
-description: "Dieu khoan dieu chinh viec su dung skeletonic.com va thu vien Skeletonic Stylus."
+description: "Dieu khoan dieu chinh viec su dung skeletonic.com va thu vien Skeletonic."
 layout: page
 language: vi
 permalink: https://skeletonic.com/vi/dieu-khoan/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "dieu khoan su dung, giay phep, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. Thu vien
 
-**Skeletonic Stylus** duoc cap phep kep theo
+**Skeletonic** duoc cap phep kep theo
 [Giay phep MIT](https://opensource.org/licenses/MIT) va
 [Giay phep Apache 2.0](https://opensource.org/licenses/Apache-2.0). Ban
 co the su dung, sao chep, sua doi, hop nhat, xuat ban, phan phoi, cap

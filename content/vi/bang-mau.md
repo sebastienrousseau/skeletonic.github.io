@@ -1,6 +1,6 @@
 ---
 title: "Bang mau"
-description: "Bang mau Material, Tachyons va web-safe duoc tich hop trong Skeletonic Stylus v2.0.0."
+description: "Bang mau Material, Tachyons va web-safe duoc tich hop trong Skeletonic v2.0.0."
 layout: page
 language: vi
 permalink: https://skeletonic.com/vi/bang-mau/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "bang mau css, material, tachyons, websafe, design token"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 cung cap **ba bang mau tuy chon**, moi bang
+Skeletonic v2.0.0 cung cap **ba bang mau tuy chon**, moi bang
 duoc phan phoi nhu stylesheet nen rieng de ban chi tra cho nhung gi
 ban su dung.
 

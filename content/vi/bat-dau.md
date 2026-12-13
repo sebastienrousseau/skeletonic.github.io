@@ -1,6 +1,6 @@
 ---
-title: "Bat dau voi Skeletonic Stylus"
-description: "Cai dat Skeletonic Stylus tu npm hoac CDN, nhap vao pipeline Stylus cua ban va ghi de cac bien trong vai giay."
+title: "Bat dau voi Skeletonic"
+description: "Cai dat Skeletonic tu npm hoac CDN, nhap vao pipeline Stylus cua ban va ghi de cac bien trong vai giay."
 layout: page
 language: vi
 permalink: https://skeletonic.com/vi/bat-dau/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "cai dat skeletonic, thiet lap stylus, css cdn, bat dau"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Gioi thieu
 
-Moi lam quen voi Skeletonic Stylus? Trong **v2.0.0** viec chon dung
+Moi lam quen voi Skeletonic? Trong **v2.0.0** viec chon dung
 nhung tinh nang ban can de dang hon bao gio het. Nho dung luong nho
 (8,3&nbsp;KB gzip cho stylesheet chinh), no tich hop nhanh chong vao
 bat ky ung dung web nao — khong can JavaScript framework, khong can
@@ -70,7 +70,7 @@ San sang cai dat? Moi cach deu duoc trinh bay ben duoi — chon cach phu hop voi
 
 ## 1. Tai va cai dat
 
-Ban co the cai dat Skeletonic Stylus qua **pnpm**, **npm** hoac **yarn**,
+Ban co the cai dat Skeletonic qua **pnpm**, **npm** hoac **yarn**,
 hoac tai truc tiep tu CDN. Ban cung co the tu luu tru cac tap phan phoi
 neu muon.
 
@@ -251,7 +251,7 @@ nho nhat co the.
 
 ## Cau hoi thuong gap
 
-**Lam the nao de cai dat Skeletonic Stylus?**
+**Lam the nao de cai dat Skeletonic?**
 Chay `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Hoac tai
 CSS da bien dich truc tiep tu CDN — khong can buoc build.
 
@@ -278,7 +278,7 @@ cua ban. Mien phi cho ca muc dich thuong mai va ca nhan.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Lam the nao de cai dat Skeletonic Stylus?",
+      "name": "Lam the nao de cai dat Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chay pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Hoac tai CSS da bien dich truc tiep tu CDN — khong can buoc build."
@@ -286,7 +286,7 @@ cua ban. Mien phi cho ca muc dich thuong mai va ca nhan.
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus co yeu cau JavaScript khong?",
+      "name": "Skeletonic co yeu cau JavaScript khong?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Khong. Stylesheet chinh la CSS thuan, khong ton chi phi thoi gian chay. Cac thanh phan hoat dong ma khong can mot dong JavaScript nao."
@@ -294,7 +294,7 @@ cua ban. Mien phi cho ca muc dich thuong mai va ca nhan.
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus da san sang cho WCAG 2.2 chua?",
+      "name": "Skeletonic da san sang cho WCAG 2.2 chua?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Co. v2.0.0 cung cap do tuong phan tuan thu AA, vong focus-visible, tro giup skip-link, ho tro giam chuyen dong va che do toi mac dinh."
@@ -302,7 +302,7 @@ cua ban. Mien phi cho ca muc dich thuong mai va ca nhan.
     },
     {
       "@type": "Question",
-      "name": "Kich thuoc gzip cua Skeletonic Stylus la bao nhieu?",
+      "name": "Kich thuoc gzip cua Skeletonic la bao nhieu?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB nen, 8,3 KB gzip, 6,9 KB brotli cho stylesheet chinh day du. Gioi han 8 KB duoc thuc thi trong CI moi commit."
@@ -310,7 +310,7 @@ cua ban. Mien phi cho ca muc dich thuong mai va ca nhan.
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus su dung giay phep nao?",
+      "name": "Skeletonic su dung giay phep nao?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Cap phep kep theo MIT va Apache 2.0 — chon giay phep phu hop voi du an cua ban. Mien phi cho ca muc dich thuong mai va ca nhan."

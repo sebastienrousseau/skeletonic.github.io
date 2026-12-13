@@ -1,6 +1,6 @@
 ---
 title: "Componente"
-description: "Exemple HTML live pentru fiecare componentă Skeletonic Stylus, grupate, ancorate și randate cu stylesheet-ul demonstrat."
+description: "Exemple HTML live pentru fiecare componentă Skeletonic, grupate, ancorate și randate cu stylesheet-ul demonstrat."
 layout: page
 permalink: https://skeletonic.com/ro/componente/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ro
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "componente skeletonic, butoane, carduri, formulare, alerte, badge-uri, header, navbar, hamburger css"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -419,8 +419,8 @@ JavaScript.** Copiază fragmentul de mai jos într-o pagină HTML nouă care
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Componente Skeletonic Stylus",
-  "description": "Fiecare componentă livrată în Skeletonic Stylus v2.0.0.",
+  "name": "Componente Skeletonic",
+  "description": "Fiecare componentă livrată în Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

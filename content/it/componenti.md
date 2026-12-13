@@ -1,6 +1,6 @@
 ---
 title: "Componenti"
-description: "Esempi HTML dal vivo di ogni componente Skeletonic Stylus, raggruppati, ancorati e renderizzati con lo stesso foglio di stile in dimostrazione."
+description: "Esempi HTML dal vivo di ogni componente Skeletonic, raggruppati, ancorati e renderizzati con lo stesso foglio di stile in dimostrazione."
 layout: page
 permalink: https://skeletonic.com/it/componenti/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: it
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "componenti skeletonic, pulsanti, card, form, alert, badge, header, navbar, hamburger solo css"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -410,8 +410,8 @@ Un header completo solo CSS con toggle hamburger responsive. **Zero JavaScript.*
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Componenti Skeletonic Stylus",
-  "description": "Ogni componente incluso in Skeletonic Stylus v2.0.0.",
+  "name": "Componenti Skeletonic",
+  "description": "Ogni componente incluso in Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

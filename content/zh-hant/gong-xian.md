@@ -1,6 +1,6 @@
 ---
 title: "貢獻"
-description: "如何提交問題、提議變更以及向 Skeletonic Stylus 提交拉取請求。"
+description: "如何提交問題、提議變更以及向 Skeletonic 提交拉取請求。"
 language: zh-hant
 layout: page
 permalink: https://skeletonic.com/zh-hant/gong-xian/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "貢獻, 開源, 拉取請求, issue, 慣例"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus 是一個開源專案；歡迎各種規模的貢獻——從錯字修正到新組件。
+Skeletonic 是一個開源專案；歡迎各種規模的貢獻——從錯字修正到新組件。
 
 <hr class="hr-text" data-content="快速開始">
 

@@ -1,14 +1,14 @@
 ---
 language: "ha"
-title: "Benchmarks — Skeletonic Stylus"
-description: "Real CDN sizes for Skeletonic Stylus, Pico, Bulma, Bootstrap, Tailwind, Open Props, Beer CSS and Shoelace — gzip -9 and brotli -q 11, with reproduction commands."
+title: "Benchmarks — Skeletonic"
+description: "Real CDN sizes for Skeletonic, Pico, Bulma, Bootstrap, Tailwind, Open Props, Beer CSS and Shoelace — gzip -9 and brotli -q 11, with reproduction commands."
 layout: page
 permalink: https://skeletonic.com/ha/benchmarks/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css framework size, brotli benchmark, tailwind v4 size, pico css size, bulma size, bootstrap size, skeletonic stylus size"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -70,7 +70,7 @@ seconds — please verify them yourself before quoting any number here.
 
 | Framework | Version | Raw | gzip −9 | brotli −q 11 |
 |---|---|---:|---:|---:|
-| **Skeletonic Stylus** | 2.0.0 | **40,567** | **7,981** | **6,916** |
+| **Skeletonic** | 2.0.0 | **40,567** | **7,981** | **6,916** |
 | Pico CSS | 2.1.1 | 83,319 | 11,651 | 10,098 |
 | Bootstrap | 5.3.8 | 232,111 | 30,887 | 22,970 |
 | Bulma | 1.0.4 | 677,931 | 64,854 | 36,338 |

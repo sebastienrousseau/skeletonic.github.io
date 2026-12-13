@@ -1,6 +1,6 @@
 ---
-title: "Podminky pouziti — Skeletonic Stylus"
-description: "Podminky upravujici pouzivani skeletonic.com a knihovny Skeletonic Stylus."
+title: "Podminky pouziti — Skeletonic"
+description: "Podminky upravujici pouzivani skeletonic.com a knihovny Skeletonic."
 layout: page
 permalink: https://skeletonic.com/cs/podminky/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: cs
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "podminky pouziti, licence, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. Knihovna
 
-**Skeletonic Stylus** je licencovana pod dualni licenci
+**Skeletonic** je licencovana pod dualni licenci
 [MIT](https://opensource.org/licenses/MIT) a
 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0). Software
 muzete pouzivat, kopirovat, upravovat, slucovat, publikovat, distribuovat,

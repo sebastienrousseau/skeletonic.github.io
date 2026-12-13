@@ -1,6 +1,6 @@
 ---
-title: "เริ่มต้นใช้งาน Skeletonic Stylus"
-description: "ติดตั้ง Skeletonic Stylus จาก npm หรือ CDN นำเข้าสู่ Stylus build และแก้ไขตัวแปรได้ในไม่กี่วินาที"
+title: "เริ่มต้นใช้งาน Skeletonic"
+description: "ติดตั้ง Skeletonic จาก npm หรือ CDN นำเข้าสู่ Stylus build และแก้ไขตัวแปรได้ในไม่กี่วินาที"
 layout: page
 permalink: https://skeletonic.com/th/roem-ton/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: th
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "ติดตั้ง skeletonic, ตั้งค่า stylus, css cdn, เริ่มต้นใช้งาน"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## บทนำ
 
-ใหม่กับ Skeletonic Stylus? ใน **v2.0.0** การเลือกเฉพาะฟีเจอร์ที่ต้องการนั้น
+ใหม่กับ Skeletonic? ใน **v2.0.0** การเลือกเฉพาะฟีเจอร์ที่ต้องการนั้น
 ง่ายกว่าที่เคย ด้วยขนาดที่เล็กมาก (7.7&nbsp;KB gzipped สำหรับ
 สไตล์ชีตหลัก) จึงรวมเข้ากับเว็บแอปใดก็ได้อย่างรวดเร็ว — ไม่ต้องใช้
 JavaScript framework ไม่ต้อง build step หากใช้ CDN
@@ -69,7 +69,7 @@ JavaScript framework ไม่ต้อง build step หากใช้ CDN
 
 ## 1. ดาวน์โหลดและติดตั้ง
 
-คุณสามารถติดตั้ง Skeletonic Stylus ผ่าน **pnpm**, **npm** หรือ **yarn**
+คุณสามารถติดตั้ง Skeletonic ผ่าน **pnpm**, **npm** หรือ **yarn**
 หรือโหลดตรงจาก CDN ก็ได้ นอกจากนี้ยังสามารถโฮสต์ไฟล์ distribution เอง
 ในเครื่องได้
 
@@ -250,7 +250,7 @@ minify แล้ว source maps และโครงสร้าง Stylus ท�
 
 ## คำถามที่พบบ่อย
 
-**จะติดตั้ง Skeletonic Stylus ได้อย่างไร?**
+**จะติดตั้ง Skeletonic ได้อย่างไร?**
 รัน `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` หรือโหลด
 CSS ที่คอมไพล์แล้วจาก CDN ได้เลย — ไม่ต้อง build step
 
@@ -277,7 +277,7 @@ CSS ที่คอมไพล์แล้วจาก CDN ได้เลย �
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "จะติดตั้ง Skeletonic Stylus ได้อย่างไร?",
+      "name": "จะติดตั้ง Skeletonic ได้อย่างไร?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "รัน pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 หรือโหลด CSS ที่คอมไพล์แล้วจาก CDN ได้เลย — ไม่ต้อง build step"
@@ -285,7 +285,7 @@ CSS ที่คอมไพล์แล้วจาก CDN ได้เลย �
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus ต้องใช้ JavaScript หรือไม่?",
+      "name": "Skeletonic ต้องใช้ JavaScript หรือไม่?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "ไม่ สไตล์ชีตหลักเป็น CSS บริสุทธิ์ ไม่มีต้นทุน runtime ส่วนประกอบทำงานได้โดยไม่ต้องเขียน JavaScript แม้แต่บรรทัดเดียว"
@@ -293,7 +293,7 @@ CSS ที่คอมไพล์แล้วจาก CDN ได้เลย �
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus รองรับ WCAG 2.2 หรือไม่?",
+      "name": "Skeletonic รองรับ WCAG 2.2 หรือไม่?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "ใช่ v2.0.0 มาพร้อมคอนทราสต์ระดับ AA วงแหวน focus-visible ตัวช่วยลิงก์ข้าม รองรับการลดการเคลื่อนไหว และโหมดมืดเป็นค่าเริ่มต้น"
@@ -301,7 +301,7 @@ CSS ที่คอมไพล์แล้วจาก CDN ได้เลย �
     },
     {
       "@type": "Question",
-      "name": "ขนาด gzipped ของ Skeletonic Stylus เท่าไร?",
+      "name": "ขนาด gzipped ของ Skeletonic เท่าไร?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "38.8 KB minified, 7.7 KB gzipped, 6.7 KB brotli สำหรับสไตล์ชีตหลักทั้งหมด เพดาน 8 KB ถูกบังคับใน CI ทุกคอมมิต"
@@ -309,7 +309,7 @@ CSS ที่คอมไพล์แล้วจาก CDN ได้เลย �
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus ใช้สัญญาอนุญาตอะไร?",
+      "name": "Skeletonic ใช้สัญญาอนุญาตอะไร?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "สัญญาอนุญาตคู่ภายใต้ MIT และ Apache 2.0 — เลือกตัวที่เหมาะกับโปรเจกต์ของคุณ ใช้ฟรีสำหรับทั้งเชิงพาณิชย์และส่วนบุคคล"

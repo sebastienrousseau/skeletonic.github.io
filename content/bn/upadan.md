@@ -1,6 +1,6 @@
 ---
 title: "উপাদান"
-description: "Skeletonic Stylus-এর প্রতিটি উপাদানের লাইভ HTML উদাহরণ, গোষ্ঠীবদ্ধ, অ্যাংকরড এবং যে স্টাইলশিট ডেমো করা হচ্ছে সেটি দিয়েই রেন্ডারড।"
+description: "Skeletonic-এর প্রতিটি উপাদানের লাইভ HTML উদাহরণ, গোষ্ঠীবদ্ধ, অ্যাংকরড এবং যে স্টাইলশিট ডেমো করা হচ্ছে সেটি দিয়েই রেন্ডারড।"
 layout: page
 permalink: https://skeletonic.com/bn/upadan/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: bn
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic উপাদান, বাটন, কার্ড, ফর্ম, অ্যালার্ট, ব্যাজ, হেডার, navbar, css only hamburger"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -424,8 +424,8 @@ collapse, expand এবং ফোকাস ট্র্যাপ করবে।
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic Stylus উপাদান",
-  "description": "Skeletonic Stylus v2.0.0-এ শিপ করা প্রতিটি উপাদান।",
+  "name": "Skeletonic উপাদান",
+  "description": "Skeletonic v2.0.0-এ শিপ করা প্রতিটি উপাদান।",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

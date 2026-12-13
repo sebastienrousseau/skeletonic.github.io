@@ -1,6 +1,6 @@
 ---
 title: "Termini di utilizzo"
-description: "Termini che regolano l'utilizzo di skeletonic.com e della libreria Skeletonic Stylus."
+description: "Termini che regolano l'utilizzo di skeletonic.com e della libreria Skeletonic."
 layout: page
 permalink: https://skeletonic.com/it/termini/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: it
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "termini di utilizzo, licenza, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. La libreria
 
-**Skeletonic Stylus** e rilasciata con doppia licenza
+**Skeletonic** e rilasciata con doppia licenza
 [MIT License](https://opensource.org/licenses/MIT) e
 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0). Puoi
 usare, copiare, modificare, unire, pubblicare, distribuire, concedere

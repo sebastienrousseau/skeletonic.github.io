@@ -1,6 +1,6 @@
 ---
-title: "Aan de slag met Skeletonic Stylus"
-description: "Installeer Skeletonic Stylus via npm of een CDN, importeer het in je Stylus-build en overschrijf variabelen in seconden."
+title: "Aan de slag met Skeletonic"
+description: "Installeer Skeletonic via npm of een CDN, importeer het in je Stylus-build en overschrijf variabelen in seconden."
 layout: page
 permalink: https://skeletonic.com/nl/aan-de-slag/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: nl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic installeren, stylus setup, css cdn, aan de slag"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Introductie
 
-Nieuw bij Skeletonic Stylus? In **v2.0.0** is het eenvoudiger dan ooit om
+Nieuw bij Skeletonic? In **v2.0.0** is het eenvoudiger dan ooit om
 precies de functies te kiezen die je nodig hebt. Dankzij de kleine
 footprint (8,3&nbsp;KB gzipped voor het kernstylesheet) integreert het
 snel in elke webapp — geen JavaScript-framework vereist, geen buildstap
@@ -70,7 +70,7 @@ Elk pad wordt hieronder behandeld — kies wat bij je past.
 
 ## 1. Downloaden en installeren
 
-Je kunt Skeletonic Stylus installeren via **pnpm**, **npm** of **yarn**, of
+Je kunt Skeletonic installeren via **pnpm**, **npm** of **yarn**, of
 het rechtstreeks laden vanaf een CDN. Je kunt de distributiebestanden ook
 lokaal hosten als je dat liever hebt.
 
@@ -253,7 +253,7 @@ hebt om je CSS-payload zo klein mogelijk te houden.
 
 ## Veelgestelde vragen
 
-**Hoe installeer ik Skeletonic Stylus?**
+**Hoe installeer ik Skeletonic?**
 Voer `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` uit. Of laad
 de gecompileerde CSS rechtstreeks vanaf een CDN — geen buildstap vereist.
 
@@ -280,7 +280,7 @@ project past. Gratis voor commercieel en persoonlijk gebruik.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Hoe installeer ik Skeletonic Stylus?",
+      "name": "Hoe installeer ik Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Voer pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 uit. Of laad de gecompileerde CSS rechtstreeks vanaf een CDN — geen buildstap vereist."
@@ -288,7 +288,7 @@ project past. Gratis voor commercieel en persoonlijk gebruik.
     },
     {
       "@type": "Question",
-      "name": "Vereist Skeletonic Stylus JavaScript?",
+      "name": "Vereist Skeletonic JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nee. Het kernstylesheet is pure CSS, zonder runtime-kosten. Componenten werken zonder een enkele regel JavaScript."
@@ -296,7 +296,7 @@ project past. Gratis voor commercieel en persoonlijk gebruik.
     },
     {
       "@type": "Question",
-      "name": "Is Skeletonic Stylus WCAG 2.2 klaar?",
+      "name": "Is Skeletonic WCAG 2.2 klaar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ja. v2.0.0 levert AA-conform contrast, focus-visible-ringen, skip-link-helpers, ondersteuning voor beperkte beweging en donkere modus standaard."
@@ -304,7 +304,7 @@ project past. Gratis voor commercieel en persoonlijk gebruik.
     },
     {
       "@type": "Question",
-      "name": "Wat is de gzipped-grootte van Skeletonic Stylus?",
+      "name": "Wat is de gzipped-grootte van Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB geminificeerd, 8,3 KB gzipped, 6,9 KB brotli voor het volledige kernstylesheet. Het 8 KB-plafond wordt afgedwongen in CI bij elke commit."
@@ -312,7 +312,7 @@ project past. Gratis voor commercieel en persoonlijk gebruik.
     },
     {
       "@type": "Question",
-      "name": "Welke licentie gebruikt Skeletonic Stylus?",
+      "name": "Welke licentie gebruikt Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Dubbel gelicentieerd onder MIT en Apache 2.0 — kies wat het beste bij je project past. Gratis voor commercieel en persoonlijk gebruik."

@@ -1,6 +1,6 @@
 ---
-title: "Начало работы с Skeletonic Stylus"
-description: "Установите Skeletonic Stylus из npm или CDN, подключите к вашей Stylus-сборке и переопределите переменные за секунды."
+title: "Начало работы с Skeletonic"
+description: "Установите Skeletonic из npm или CDN, подключите к вашей Stylus-сборке и переопределите переменные за секунды."
 layout: page
 permalink: https://skeletonic.com/ru/nachalo/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ru
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "установка skeletonic, настройка stylus, css cdn, начало работы"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,13 +60,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Введение
 
-Впервые используете Skeletonic Stylus? В **v2.0.0** стало проще, чем когда-либо, выбрать только те возможности, которые вам нужны. Благодаря минимальному размеру (8,3&nbsp;КБ gzip для основного файла стилей) библиотека быстро интегрируется в любое веб-приложение — без JavaScript-фреймворка, без этапа сборки при использовании CDN.
+Впервые используете Skeletonic? В **v2.0.0** стало проще, чем когда-либо, выбрать только те возможности, которые вам нужны. Благодаря минимальному размеру (8,3&nbsp;КБ gzip для основного файла стилей) библиотека быстро интегрируется в любое веб-приложение — без JavaScript-фреймворка, без этапа сборки при использовании CDN.
 
 Готовы к установке? Все варианты описаны ниже — выбирайте подходящий.
 
 ## 1. Загрузка и установка
 
-Вы можете установить Skeletonic Stylus через **pnpm**, **npm** или **yarn**, либо загрузить напрямую с CDN. Также возможно самостоятельное размещение дистрибутивных файлов локально.
+Вы можете установить Skeletonic через **pnpm**, **npm** или **yarn**, либо загрузить напрямую с CDN. Также возможно самостоятельное размещение дистрибутивных файлов локально.
 
 ### Через менеджер пакетов (рекомендуется)
 
@@ -238,7 +238,7 @@ Skeletonic предоставляет свои дизайн-токены как 
 
 ## Часто задаваемые вопросы
 
-**Как установить Skeletonic Stylus?**
+**Как установить Skeletonic?**
 Выполните `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Или загрузите скомпилированный CSS прямо с CDN — этап сборки не требуется.
 
 **Требуется ли JavaScript?**
@@ -260,7 +260,7 @@ Skeletonic предоставляет свои дизайн-токены как 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Как установить Skeletonic Stylus?",
+      "name": "Как установить Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Выполните pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Или загрузите скомпилированный CSS прямо с CDN — этап сборки не требуется."
@@ -268,7 +268,7 @@ Skeletonic предоставляет свои дизайн-токены как 
     },
     {
       "@type": "Question",
-      "name": "Требуется ли Skeletonic Stylus JavaScript?",
+      "name": "Требуется ли Skeletonic JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Нет. Основной файл стилей — чистый CSS, без затрат времени выполнения. Компоненты работают без единой строки JavaScript."
@@ -276,7 +276,7 @@ Skeletonic предоставляет свои дизайн-токены как 
     },
     {
       "@type": "Question",
-      "name": "Соответствует ли Skeletonic Stylus WCAG 2.2?",
+      "name": "Соответствует ли Skeletonic WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Да. В v2.0.0 обеспечен контраст уровня AA, кольца focus-visible, skip-link хелперы, поддержка уменьшенного движения и тёмная тема по умолчанию."
@@ -284,7 +284,7 @@ Skeletonic предоставляет свои дизайн-токены как 
     },
     {
       "@type": "Question",
-      "name": "Какой размер Skeletonic Stylus в gzip?",
+      "name": "Какой размер Skeletonic в gzip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 КБ минифицированный, 8,3 КБ gzip, 6,9 КБ brotli для полного основного файла стилей. Лимит в 8 КБ контролируется в CI при каждом коммите."
@@ -292,7 +292,7 @@ Skeletonic предоставляет свои дизайн-токены как 
     },
     {
       "@type": "Question",
-      "name": "Какую лицензию использует Skeletonic Stylus?",
+      "name": "Какую лицензию использует Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Двойная лицензия: MIT и Apache 2.0 — выбирайте ту, которая подходит вашему проекту. Бесплатно для коммерческого и личного использования."

@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus について"
-description: "Skeletonic Stylus は、アクセシブルで高速、モジュール式の UI スタイリングのためのオープンソース Stylus CSS ライブラリです。"
+title: "Skeletonic について"
+description: "Skeletonic は、アクセシブルで高速、モジュール式の UI スタイリングのためのオープンソース Stylus CSS ライブラリです。"
 layout: page
 permalink: https://skeletonic.com/ja/gaiyo/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ja
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, 概要, stylus, css フレームワーク, 理念"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 概要
 
-**Skeletonic Stylus** は、アクセシブルで高速、モジュール式の UI スタイリングのためのオープンソース [Stylus](https://stylus-lang.com) CSS ライブラリです。
+**Skeletonic** は、アクセシブルで高速、モジュール式の UI スタイリングのためのオープンソース [Stylus](https://stylus-lang.com) CSS ライブラリです。
 
 2018年に **少ない CSS を配信する** という個人的な実験として誕生しました。本格的なコンポーネントライブラリの利便性を損なうことなく。8年経った今も、目標は変わっていません。
 
@@ -116,7 +116,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 セルフホスト型のスタイルシート1つで、タイポグラフィ、ボタン、フォーム、カード、テーブル、パレット、アニメーション、ユーティリティクラスをカバーします。JavaScript 不要。ビルドステップ不要。Bootstrap、Tailwind、Bulma へのピア依存関係もありません。
 
-| 機能 | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| 機能 | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | gzip圧縮サイズ | **約7.7&nbsp;KB** | 約30&nbsp;KB | 約10&nbsp;KB (varies) | 約30&nbsp;KB |
 | WCAG 2.2 準拠 | **組み込み済み** | 部分的 | 手動 | 部分的 |
@@ -139,7 +139,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## バージョニングとセマンティックバージョニング
 
-Skeletonic Stylus は [Semantic Versioning 2.0](https://semver.org) に従います。
+Skeletonic は [Semantic Versioning 2.0](https://semver.org) に従います。
 
 | レベル | 変更時期 | 例 |
 |---|---|---|
@@ -151,6 +151,6 @@ Skeletonic Stylus は [Semantic Versioning 2.0](https://semver.org) に従いま
 
 ## 運営
 
-Skeletonic Stylus は [Sebastien Rousseau](https://sebastienrousseau.com) が設計、開発、保守しています。[MIT](https://opensource.org/licenses/MIT) と [Apache 2.0](https://opensource.org/licenses/Apache-2.0) のデュアルライセンスです。
+Skeletonic は [Sebastien Rousseau](https://sebastienrousseau.com) が設計、開発、保守しています。[MIT](https://opensource.org/licenses/MIT) と [Apache 2.0](https://opensource.org/licenses/Apache-2.0) のデュアルライセンスです。
 
 Issue、アイデア、コントリビューションを歓迎します — [コントリビューションガイドをご覧ください](/ja/kouken/)。

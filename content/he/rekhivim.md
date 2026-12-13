@@ -1,6 +1,6 @@
 ---
 title: "רכיבים"
-description: "דוגמאות HTML חיות לכל רכיב ב-Skeletonic Stylus, מקובצות, מעוגנות ומוצגות עם גיליון הסגנונות עצמו."
+description: "דוגמאות HTML חיות לכל רכיב ב-Skeletonic, מקובצות, מעוגנות ומוצגות עם גיליון הסגנונות עצמו."
 layout: page
 permalink: https://skeletonic.com/he/rekhivim/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: he
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "רכיבי skeletonic, כפתורים, כרטיסים, טפסים, התראות, תגיות, כותרת, ניווט hamburger, css only"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -422,8 +422,8 @@ JavaScript.** העתיקו את הקטע למטה לדף HTML ריק שכבר ט
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "רכיבי Skeletonic Stylus",
-  "description": "כל רכיב שנשלח ב-Skeletonic Stylus v2.0.0.",
+  "name": "רכיבי Skeletonic",
+  "description": "כל רכיב שנשלח ב-Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

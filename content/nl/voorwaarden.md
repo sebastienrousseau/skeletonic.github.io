@@ -1,6 +1,6 @@
 ---
 title: "Gebruiksvoorwaarden"
-description: "Voorwaarden voor het gebruik van skeletonic.com en de Skeletonic Stylus-bibliotheek."
+description: "Voorwaarden voor het gebruik van skeletonic.com en de Skeletonic-bibliotheek."
 layout: page
 permalink: https://skeletonic.com/nl/voorwaarden/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: nl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "gebruiksvoorwaarden, licentie, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. De bibliotheek
 
-**Skeletonic Stylus** is dubbel gelicentieerd onder de
+**Skeletonic** is dubbel gelicentieerd onder de
 [MIT-licentie](https://opensource.org/licenses/MIT) en de
 [Apache-licentie 2.0](https://opensource.org/licenses/Apache-2.0). Je
 mag de software gebruiken, kopiëren, wijzigen, samenvoegen, publiceren,

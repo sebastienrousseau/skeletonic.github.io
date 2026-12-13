@@ -1,6 +1,6 @@
 ---
-title: "Komponenty — Skeletonic Stylus"
-description: "Zive HTML priklady vsech komponent Skeletonic Stylus — seskupene, ukotvene a vykreslovane presne tim stylesheetem, ktery je zde prezentovan."
+title: "Komponenty — Skeletonic"
+description: "Zive HTML priklady vsech komponent Skeletonic — seskupene, ukotvene a vykreslovane presne tim stylesheetem, ktery je zde prezentovan."
 layout: page
 permalink: https://skeletonic.com/cs/komponenty/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: cs
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic komponenty, tlacitka, karty, formulare, upozorneni, stitky, zahlavi, navigace, css hamburger menu"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -426,8 +426,8 @@ a spravuje fokus samo.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Komponenty Skeletonic Stylus",
-  "description": "Vsechny komponenty dodavane ve Skeletonic Stylus v2.0.0.",
+  "name": "Komponenty Skeletonic",
+  "description": "Vsechny komponenty dodavane ve Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

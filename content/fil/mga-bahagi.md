@@ -1,6 +1,6 @@
 ---
 title: "Mga Bahagi"
-description: "Mga live HTML na halimbawa ng bawat Skeletonic Stylus component, nakagrupong, naka-anchor, at nire-render gamit ang mismong stylesheet na dine-demo."
+description: "Mga live HTML na halimbawa ng bawat Skeletonic component, nakagrupong, naka-anchor, at nire-render gamit ang mismong stylesheet na dine-demo."
 layout: page
 permalink: https://skeletonic.com/fil/mga-bahagi/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: fil
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic component, button, card, form, alert, badge, header, navbar, css only hamburger"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -418,8 +418,8 @@ at mag-ta-trap ng focus nang tama nang mag-isa.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Mga component ng Skeletonic Stylus",
-  "description": "Bawat component na kasama sa Skeletonic Stylus v2.0.0.",
+  "name": "Mga component ng Skeletonic",
+  "description": "Bawat component na kasama sa Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

@@ -1,6 +1,6 @@
 ---
 title: "Launuka"
-description: "Tsarin launuka na Material, Tachyons da web-safe da Skeletonic Stylus v2.0.0 ke aikawa."
+description: "Tsarin launuka na Material, Tachyons da web-safe da Skeletonic v2.0.0 ke aikawa."
 layout: page
 permalink: https://skeletonic.com/ha/launuka/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ha
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "tsarin launuka na css, material, tachyons, websafe, alamomin ƙira"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 yana aika **tsarin launuka guda uku na zaɓi**, kowanne an rarraba shi azaman stylesheet ɗin sa da aka ƙaranta don haka kuna biyan abin da kuke amfani da shi kawai.
+Skeletonic v2.0.0 yana aika **tsarin launuka guda uku na zaɓi**, kowanne an rarraba shi azaman stylesheet ɗin sa da aka ƙaranta don haka kuna biyan abin da kuke amfani da shi kawai.
 
 | Launuka | Fayil | Girma (min) |
 |---|---|---|

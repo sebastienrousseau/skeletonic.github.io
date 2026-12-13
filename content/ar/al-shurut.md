@@ -1,6 +1,6 @@
 ---
 title: "شروط الاستخدام"
-description: "الشروط التي تحكم استخدامك لـ skeletonic.com ومكتبة Skeletonic Stylus."
+description: "الشروط التي تحكم استخدامك لـ skeletonic.com ومكتبة Skeletonic."
 layout: page
 permalink: https://skeletonic.com/ar/al-shurut/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ar
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "شروط الاستخدام, ترخيص, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,7 +56,7 @@ text_dir: "rtl"
 
 ## 1. المكتبة
 
-**Skeletonic Stylus** مرخّصة بشكل مزدوج تحت
+**Skeletonic** مرخّصة بشكل مزدوج تحت
 [ترخيص MIT](https://opensource.org/licenses/MIT) و
 [ترخيص Apache 2.0](https://opensource.org/licenses/Apache-2.0). يمكنك
 الاستخدام والنسخ والتعديل والدمج والنشر والتوزيع والترخيص الفرعي و/أو

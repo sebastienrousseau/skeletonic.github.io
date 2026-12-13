@@ -1,6 +1,6 @@
 ---
 title: "Компоненты"
-description: "Живые HTML-примеры каждого компонента Skeletonic Stylus — сгруппированные, с якорями, отрисованные тем же файлом стилей, который демонстрируется."
+description: "Живые HTML-примеры каждого компонента Skeletonic — сгруппированные, с якорями, отрисованные тем же файлом стилей, который демонстрируется."
 layout: page
 permalink: https://skeletonic.com/ru/komponenty/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ru
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "компоненты skeletonic, кнопки, карточки, формы, уведомления, бейджи, заголовок, навигация, css-only гамбургер"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -411,8 +411,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Компоненты Skeletonic Stylus",
-  "description": "Все компоненты, входящие в Skeletonic Stylus v2.0.0.",
+  "name": "Компоненты Skeletonic",
+  "description": "Все компоненты, входящие в Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

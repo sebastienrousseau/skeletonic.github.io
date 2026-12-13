@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus ile Baslarken"
-description: "Skeletonic Stylus'u npm veya CDN'den kurun, Stylus derlemenize aktarin ve saniyeler icinde degiskenleri gecersiz kilin."
+title: "Skeletonic ile Baslarken"
+description: "Skeletonic'u npm veya CDN'den kurun, Stylus derlemenize aktarin ve saniyeler icinde degiskenleri gecersiz kilin."
 layout: page
 permalink: https://skeletonic.com/tr/baslarken/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: tr
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic kurulum, stylus ayarlama, css cdn, baslarken"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Giris
 
-Skeletonic Stylus'ta yeni misiniz? **v2.0.0** ile ihtiyaciniz olan
+Skeletonic'ta yeni misiniz? **v2.0.0** ile ihtiyaciniz olan
 ozellikleri secmek her zamankinden daha kolay. Kucuk ayak izi sayesinde
 (cekirdek stil sayfasi icin 8,3&nbsp;KB gzipped), herhangi bir web
 uygulamasina hizla entegre olur — JavaScript framework gerektirmez,
@@ -70,7 +70,7 @@ Kurmaya hazir misiniz? Tum yollar asagida aciklaniyor — size uygun olani secin
 
 ## 1. Indirme ve kurulum
 
-Skeletonic Stylus'u **pnpm**, **npm** veya **yarn** ile kurabilir ya da
+Skeletonic'u **pnpm**, **npm** veya **yarn** ile kurabilir ya da
 dogrudan bir CDN'den yukleyebilirsiniz. Tercih ederseniz dagitim
 dosyalarini yerel olarak da barindirebilirsiniz.
 
@@ -254,7 +254,7 @@ icin yalnizca ihtiyaciniz olan paketleri dahil edin.
 
 ## Sikca sorulan sorular
 
-**Skeletonic Stylus'u nasil kurabilirim?**
+**Skeletonic'u nasil kurabilirim?**
 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` komutunu calistirin.
 Veya derlenmis CSS'i dogrudan CDN'den yukleyin — derleme adimi gerekmez.
 
@@ -282,7 +282,7 @@ ve kisisel kullanim icin ucretsiz.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus nasil kurulur?",
+      "name": "Skeletonic nasil kurulur?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 komutunu calistirin. Veya derlenmis CSS'i dogrudan bir CDN'den yukleyin — derleme adimi gerekmez."
@@ -290,7 +290,7 @@ ve kisisel kullanim icin ucretsiz.
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus JavaScript gerektirir mi?",
+      "name": "Skeletonic JavaScript gerektirir mi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hayir. Cekirdek stil sayfasi saf CSS'tir, sifir calisma zamani maliyeti. Bilesenler tek bir satir JavaScript olmadan calisir."
@@ -298,7 +298,7 @@ ve kisisel kullanim icin ucretsiz.
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus WCAG 2.2'ye uyumlu mu?",
+      "name": "Skeletonic WCAG 2.2'ye uyumlu mu?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Evet. v2.0.0, AA uyumlu kontrast, focus-visible halkalari, atlama baglantisi yardimcilari, azaltilmis hareket destegi ve varsayilan karanlik mod ile gelir."
@@ -306,7 +306,7 @@ ve kisisel kullanim icin ucretsiz.
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus'un gzipped boyutu nedir?",
+      "name": "Skeletonic'un gzipped boyutu nedir?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB kucultulmus, 8,3 KB gzipped, 6,9 KB brotli tam cekirdek stil sayfasi icin. 8 KB tavani her commit'te CI'da zorunlu kilinir."
@@ -314,7 +314,7 @@ ve kisisel kullanim icin ucretsiz.
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus hangi lisansi kullaniyor?",
+      "name": "Skeletonic hangi lisansi kullaniyor?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "MIT ve Apache 2.0 cift lisansli — projenize uygun olani secin. Ticari ve kisisel kullanim icin ucretsiz."

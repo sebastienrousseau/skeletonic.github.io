@@ -1,6 +1,6 @@
 ---
 title: "Komponen"
-description: "Contoh HTML langsung dari setiap komponen Skeletonic Stylus, dikelompokkan, diberi jangkar, dan dirender dengan stylesheet yang sama yang sedang didemonstrasikan."
+description: "Contoh HTML langsung dari setiap komponen Skeletonic, dikelompokkan, diberi jangkar, dan dirender dengan stylesheet yang sama yang sedang didemonstrasikan."
 layout: page
 permalink: https://skeletonic.com/id/komponen/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: id
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "komponen skeletonic, tombol, kartu, formulir, peringatan, badge, header, navbar, hamburger css"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -387,8 +387,8 @@ Header lengkap khusus CSS dengan toggle hamburger responsif. **Tanpa JavaScript.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Komponen Skeletonic Stylus",
-  "description": "Setiap komponen yang disertakan dalam Skeletonic Stylus v2.0.0.",
+  "name": "Komponen Skeletonic",
+  "description": "Setiap komponen yang disertakan dalam Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

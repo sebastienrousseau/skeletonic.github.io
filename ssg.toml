@@ -6,7 +6,7 @@
 # All paths are relative to the directory containing this file.
 
 site_name        = "skeletonic-stylus"
-site_title       = "Skeletonic Stylus"
+site_title       = "Skeletonic"
 site_description = "A lightweight CSS framework for responsive grids, fluid type and optional UI components."
 
 content_dir      = "content"

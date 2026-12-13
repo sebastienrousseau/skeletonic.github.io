@@ -1,6 +1,6 @@
 ---
 title: "תנאי שימוש"
-description: "תנאים המסדירים את השימוש שלכם ב-skeletonic.com ובספריית Skeletonic Stylus."
+description: "תנאים המסדירים את השימוש שלכם ב-skeletonic.com ובספריית Skeletonic."
 layout: page
 permalink: https://skeletonic.com/he/tnaim/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: he
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "תנאי שימוש, רישיון, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,7 +56,7 @@ text_dir: "rtl"
 
 ## 1. הספרייה
 
-**Skeletonic Stylus** מורשית ברישיון כפול תחת
+**Skeletonic** מורשית ברישיון כפול תחת
 [רישיון MIT](https://opensource.org/licenses/MIT) ו-
 [רישיון Apache 2.0](https://opensource.org/licenses/Apache-2.0). רשאים
 להשתמש, להעתיק, לשנות, למזג, לפרסם, להפיץ, לתת רישיון משנה ו/או

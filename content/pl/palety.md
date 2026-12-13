@@ -1,6 +1,6 @@
 ---
 title: "Palety"
-description: "Palety kolorow Material, Tachyons i web-safe dostarczane w Skeletonic Stylus v2.0.0."
+description: "Palety kolorow Material, Tachyons i web-safe dostarczane w Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/pl/palety/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: pl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "paleta css, material, tachyons, websafe, tokeny projektowe"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 dostarcza **trzy opcjonalne palety kolorow**, kazda dystrybuowana jako oddzielny zminifikowany arkusz stylow, wiec placisz tylko za to, czego uzywasz.
+Skeletonic v2.0.0 dostarcza **trzy opcjonalne palety kolorow**, kazda dystrybuowana jako oddzielny zminifikowany arkusz stylow, wiec placisz tylko za to, czego uzywasz.
 
 | Paleta | Plik | Rozmiar (min) |
 |---|---|---|

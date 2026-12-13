@@ -1,6 +1,6 @@
 ---
 title: "组件"
-description: "Skeletonic Stylus 所有组件的实时 HTML 示例，按类别分组、锚点定位，使用被演示的样式表本身渲染。"
+description: "Skeletonic 所有组件的实时 HTML 示例，按类别分组、锚点定位，使用被演示的样式表本身渲染。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/zu-jian/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic 组件, 按钮, 卡片, 表单, 提示框, 徽章, 页头, 导航栏, 纯 css 汉堡菜单"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -387,8 +387,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic Stylus 组件",
-  "description": "Skeletonic Stylus v2.0.0 中的所有组件。",
+  "name": "Skeletonic 组件",
+  "description": "Skeletonic v2.0.0 中的所有组件。",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

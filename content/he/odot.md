@@ -1,6 +1,6 @@
 ---
-title: "אודות Skeletonic Stylus"
-description: "Skeletonic Stylus היא ספריית CSS קוד פתוח מבוססת Stylus לעיצוב ממשקים נגיש, מהיר ומודולרי."
+title: "אודות Skeletonic"
+description: "Skeletonic היא ספריית CSS קוד פתוח מבוססת Stylus לעיצוב ממשקים נגיש, מהיר ומודולרי."
 layout: page
 permalink: https://skeletonic.com/he/odot/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: he
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, אודות, stylus, css framework, פילוסופיה"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -69,7 +69,7 @@ text_dir: "rtl"
 
 ## בקצרה
 
-**Skeletonic Stylus** היא ספריית CSS קוד פתוח מבוססת
+**Skeletonic** היא ספריית CSS קוד פתוח מבוססת
 [Stylus](https://stylus-lang.com) שנבנתה כדי להפוך עיצוב ממשקים
 נגיש, מהיר ומודולרי.
 
@@ -123,7 +123,7 @@ text_dir: "rtl"
 כרטיסים, טבלאות, פלטות, אנימציות ומחלקות שירות. אפס JavaScript.
 ללא שלב בנייה. ללא תלויות עמיתים ב-Bootstrap, Tailwind או Bulma.
 
-| תכונה | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| תכונה | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | גודל gzip | **כ-7.7&nbsp;KB** | כ-30&nbsp;KB | כ-10&nbsp;KB (varies) | כ-30&nbsp;KB |
 | תאימות WCAG 2.2 | **מובנית** | חלקית | ידנית | חלקית |
@@ -153,7 +153,7 @@ text_dir: "rtl"
 
 ## ניהול גרסאות ו-semver
 
-Skeletonic Stylus פועלת לפי [ניהול גרסאות סמנטי 2.0](https://semver.org).
+Skeletonic פועלת לפי [ניהול גרסאות סמנטי 2.0](https://semver.org).
 
 | קפיצה | מתי | דוגמה |
 |---|---|---|
@@ -167,7 +167,7 @@ Skeletonic Stylus פועלת לפי [ניהול גרסאות סמנטי 2.0](htt
 
 ## ניהול הפרויקט
 
-Skeletonic Stylus מעוצב, נבנה ומתוחזק על ידי
+Skeletonic מעוצב, נבנה ומתוחזק על ידי
 [Sebastien Rousseau](https://sebastienrousseau.com). רישיון כפול
 תחת [MIT](https://opensource.org/licenses/MIT)
 ו-[Apache 2.0](https://opensource.org/licenses/Apache-2.0).

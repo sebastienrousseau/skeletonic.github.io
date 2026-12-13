@@ -1,6 +1,6 @@
 ---
 title: "Безопасность и цепочка поставок"
-description: "Как Skeletonic Stylus v2.0.0 защищает конвейер сборки, подписывает релизы и поставляет SBOM."
+description: "Как Skeletonic v2.0.0 защищает конвейер сборки, подписывает релизы и поставляет SBOM."
 layout: page
 permalink: https://skeletonic.com/ru/bezopasnost/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ru
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css безопасность, sbom, cyclonedx, npm провенанс, openssf scorecard, цепочка поставок"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"

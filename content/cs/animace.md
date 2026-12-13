@@ -1,6 +1,6 @@
 ---
-title: "Animace — Skeletonic Stylus"
-description: "Volitelny modul animaci dodavany se Skeletonic Stylus v2.0.0 — bounce, pulse, fade, zoom, shake a dalsi, vse za prefers-reduced-motion."
+title: "Animace — Skeletonic"
+description: "Volitelny modul animaci dodavany se Skeletonic v2.0.0 — bounce, pulse, fade, zoom, shake a dalsi, vse za prefers-reduced-motion."
 layout: page
 permalink: https://skeletonic.com/cs/animace/
 date: 2026-04-08
@@ -9,7 +9,7 @@ language: cs
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css animace, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -22,7 +22,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"

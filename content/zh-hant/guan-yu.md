@@ -1,6 +1,6 @@
 ---
-title: "關於 Skeletonic Stylus"
-description: "Skeletonic Stylus 是一個開源的 Stylus CSS 函式庫，用於無障礙、快速、模組化的 UI 樣式設計。"
+title: "關於 Skeletonic"
+description: "Skeletonic 是一個開源的 Stylus CSS 函式庫，用於無障礙、快速、模組化的 UI 樣式設計。"
 language: zh-hant
 layout: page
 permalink: https://skeletonic.com/zh-hant/guan-yu/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, 關於, stylus, css 框架, 設計理念"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 簡要介紹
 
-**Skeletonic Stylus** 是一個開源的 [Stylus](https://stylus-lang.com) CSS 函式庫，用於無障礙、快速、模組化的 UI 樣式設計。
+**Skeletonic** 是一個開源的 [Stylus](https://stylus-lang.com) CSS 函式庫，用於無障礙、快速、模組化的 UI 樣式設計。
 
 誕生於 2018 年，最初是一項**精簡 CSS 體積**的個人實驗，同時不犧牲元件庫的開發體驗。八年後，目標始終如一。
 
@@ -116,7 +116,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 一個自託管的樣式表即可涵蓋排版、按鈕、表單、卡片、表格、色板、動畫與工具類別。無需 JavaScript、無需建置步驟、無需依賴 Bootstrap、Tailwind 或 Bulma。
 
-| 功能 | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| 功能 | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | gzip 大小 | **約 7.7&nbsp;KB** | 約 30&nbsp;KB | 約 10&nbsp;KB (varies) | 約 30&nbsp;KB |
 | WCAG 2.2 合規 | **內建** | 部分 | 手動 | 部分 |
@@ -139,7 +139,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 版本管理與語意化版本
 
-Skeletonic Stylus 遵循[語意化版本 2.0](https://semver.org)。
+Skeletonic 遵循[語意化版本 2.0](https://semver.org)。
 
 | 版本變更 | 條件 | 範例 |
 |---|---|---|
@@ -151,6 +151,6 @@ Skeletonic Stylus 遵循[語意化版本 2.0](https://semver.org)。
 
 ## 專案管理
 
-Skeletonic Stylus 由 [Sebastien Rousseau](https://sebastienrousseau.com) 設計、建置與維護。採用 [MIT](https://opensource.org/licenses/MIT) 和 [Apache 2.0](https://opensource.org/licenses/Apache-2.0) 雙授權。
+Skeletonic 由 [Sebastien Rousseau](https://sebastienrousseau.com) 設計、建置與維護。採用 [MIT](https://opensource.org/licenses/MIT) 和 [Apache 2.0](https://opensource.org/licenses/Apache-2.0) 雙授權。
 
 歡迎提交問題、想法和貢獻——[請參閱貢獻指南](/zh-hant/gong-xian/)。

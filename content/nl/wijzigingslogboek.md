@@ -1,13 +1,13 @@
 ---
 title: "Wijzigingslogboek"
-description: "Releasenotities voor Skeletonic Stylus, met v2.0.0 volledig uitgewerkt."
+description: "Releasenotities voor Skeletonic, met v2.0.0 volledig uitgewerkt."
 layout: page
 permalink: https://skeletonic.com/nl/wijzigingslogboek/
 author: Sebastien Rousseau
 language: nl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic wijzigingslogboek, releasenotities, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"

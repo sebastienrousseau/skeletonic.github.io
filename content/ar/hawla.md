@@ -1,6 +1,6 @@
 ---
-title: "حول Skeletonic Stylus"
-description: "Skeletonic Stylus هي مكتبة CSS مفتوحة المصدر مبنية بـ Stylus لتنسيق واجهات مستخدم يسهل الوصول إليها، سريعة ومعيارية."
+title: "حول Skeletonic"
+description: "Skeletonic هي مكتبة CSS مفتوحة المصدر مبنية بـ Stylus لتنسيق واجهات مستخدم يسهل الوصول إليها، سريعة ومعيارية."
 layout: page
 permalink: https://skeletonic.com/ar/hawla/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ar
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, حول, stylus, إطار عمل css, فلسفة"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -69,7 +69,7 @@ text_dir: "rtl"
 
 ## باختصار
 
-**Skeletonic Stylus** هي مكتبة CSS مفتوحة المصدر مبنية بـ [Stylus](https://stylus-lang.com)
+**Skeletonic** هي مكتبة CSS مفتوحة المصدر مبنية بـ [Stylus](https://stylus-lang.com)
 صُمّمت لتنسيق واجهات مستخدم يسهل الوصول إليها، سريعة ومعيارية.
 
 وُلدت عام 2018 كتجربة شخصية في **تقليل حجم CSS المُرسل** دون التخلي
@@ -121,7 +121,7 @@ text_dir: "rtl"
 والجداول ولوحات الألوان والحركات وفئات الأدوات المساعدة. بدون JavaScript. بدون
 خطوة بناء مطلوبة. بدون تبعيات نظيرة على Bootstrap أو Tailwind أو Bulma.
 
-| الميزة | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| الميزة | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | الحجم المضغوط | **~7.5&nbsp;كيلوبايت** | ~30&nbsp;كيلوبايت | ~10&nbsp;كيلوبايت JIT | ~30&nbsp;كيلوبايت |
 | توافق WCAG 2.2 | **مدمج** | جزئي | يدوي | جزئي |
@@ -151,7 +151,7 @@ text_dir: "rtl"
 
 ## الإصدارات وsemver
 
-يتبع Skeletonic Stylus [الإصدار الدلالي 2.0](https://semver.org).
+يتبع Skeletonic [الإصدار الدلالي 2.0](https://semver.org).
 
 | نوع الترقية | متى | مثال |
 |---|---|---|
@@ -165,7 +165,7 @@ Stylus المُصدّرة هي جزء من واجهة البرمجة العام�
 
 ## الإشراف
 
-Skeletonic Stylus مصمّمة ومبنية وتتم صيانتها بواسطة
+Skeletonic مصمّمة ومبنية وتتم صيانتها بواسطة
 [Sebastien Rousseau](https://sebastienrousseau.com). مرخّصة بشكل مزدوج
 تحت [MIT](https://opensource.org/licenses/MIT) و
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).

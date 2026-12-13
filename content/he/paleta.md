@@ -1,6 +1,6 @@
 ---
 title: "פלטות"
-description: "פלטות צבעים של Material, Tachyons ו-web-safe הנשלחות עם Skeletonic Stylus v2.0.0."
+description: "פלטות צבעים של Material, Tachyons ו-web-safe הנשלחות עם Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/he/paleta/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: he
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "פלטת css, material, tachyons, websafe, טוקני עיצוב"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
 ---
 
-Skeletonic Stylus v2.0.0 מגיעה עם **שלוש פלטות צבעים אופציונליות**,
+Skeletonic v2.0.0 מגיעה עם **שלוש פלטות צבעים אופציונליות**,
 כל אחת מופצת כגיליון סגנונות ממוזער נפרד כך שאתם משלמים רק על מה
 שאתם משתמשים.
 

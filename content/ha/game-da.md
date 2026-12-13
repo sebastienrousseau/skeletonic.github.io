@@ -1,6 +1,6 @@
 ---
-title: "Game da Skeletonic Stylus"
-description: "Skeletonic Stylus dakin karatu ne na CSS na Stylus mai buɗewa don tsarin bayyanar yanar gizo mai saukin amfani, sauri, da tsari."
+title: "Game da Skeletonic"
+description: "Skeletonic dakin karatu ne na CSS na Stylus mai buɗewa don tsarin bayyanar yanar gizo mai saukin amfani, sauri, da tsari."
 layout: page
 permalink: https://skeletonic.com/ha/game-da/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ha
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, game da, stylus, css framework, falsafa"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Taƙaitaccen bayani
 
-**Skeletonic Stylus** dakin karatu ne na CSS na [Stylus](https://stylus-lang.com) mai buɗewa don tsarin bayyanar yanar gizo mai saukin amfani, sauri, da tsari.
+**Skeletonic** dakin karatu ne na CSS na [Stylus](https://stylus-lang.com) mai buɗewa don tsarin bayyanar yanar gizo mai saukin amfani, sauri, da tsari.
 
 An haife shi a shekarar 2018 a matsayin gwaji na sirri kan **aika ƙaramin CSS** ba tare da rasa sauƙin amfani da dakin karatu na gaske ba. Bayan shekaru takwas, burin bai canza ba.
 
@@ -116,7 +116,7 @@ An haife shi a shekarar 2018 a matsayin gwaji na sirri kan **aika ƙaramin CSS**
 
 Takarda ɗaya ta stylesheet da aka saukar ta rufe typography, maballin, sifofi, katunan, teburi, launuka, motsin rai da azuzuwan amfani. Babu JavaScript. Babu buƙatar matakin gini. Babu abubuwan dogaro na takwarorin Bootstrap, Tailwind ko Bulma.
 
-| Fasali | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Fasali | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Girman gzipped | **7.7&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | Daidaiton WCAG 2.2 | **An gina shi a ciki** | Wani ɓangare | Da hannu | Wani ɓangare |
@@ -139,7 +139,7 @@ Takarda ɗaya ta stylesheet da aka saukar ta rufe typography, maballin, sifofi, 
 
 ## Tsarin sigar &amp; semver
 
-Skeletonic Stylus yana bin [Semantic Versioning 2.0](https://semver.org).
+Skeletonic yana bin [Semantic Versioning 2.0](https://semver.org).
 
 | Ƙaruwa | Lokacin | Misali |
 |---|---|---|
@@ -151,6 +151,6 @@ Duk sunayen azuzuwan jama'a, duk CSS custom properties, da duk Stylus mixins da 
 
 ## Kulawa
 
-Sebastien Rousseau ne ya tsara, gina, kuma yana kula da Skeletonic Stylus [Sebastien Rousseau](https://sebastienrousseau.com). An ba da lasisin biyu a ƙarƙashin [MIT](https://opensource.org/licenses/MIT) da [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
+Sebastien Rousseau ne ya tsara, gina, kuma yana kula da Skeletonic [Sebastien Rousseau](https://sebastienrousseau.com). An ba da lasisin biyu a ƙarƙashin [MIT](https://opensource.org/licenses/MIT) da [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
 Matsaloli, ra'ayoyi, da gudummawar da ake maraba da su — [duba jagorar gudummawa](/ha/ba-da-gudummawa/).

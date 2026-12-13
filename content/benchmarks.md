@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css framework size, brotli benchmark, tailwind v4 size, pico css size, bulma size, bootstrap size, skeletonic stylus size"
 language: en-GB
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ plan to ship. For the current Skeletonic core and UI sizes, see the
 
 ## Live Bandwidth &amp; Savings Calculator
 
-Select a competitor framework and estimate the bandwidth savings Skeletonic Stylus delivers to your users across your site.
+Select a competitor framework and estimate the bandwidth savings Skeletonic delivers to your users across your site.
 
 <div class="calc-card" id="frameworkCalc">
   <div style="display:flex; gap:1.5rem; flex-wrap:wrap; align-items:center;">
@@ -104,7 +104,7 @@ Select a competitor framework and estimate the bandwidth savings Skeletonic Styl
 
 | Framework | Version | Raw | gzip −9 | brotli −q 11 |
 |---|---|---:|---:|---:|
-| **Skeletonic Stylus** | 2.0.0 | **40,567** | **7,981** | **6,916** |
+| **Skeletonic** | 2.0.0 | **40,567** | **7,981** | **6,916** |
 | Pico CSS | 2.1.1 | 83,319 | 11,651 | 10,098 |
 | Bootstrap | 5.3.8 | 232,111 | 30,887 | 22,970 |
 | Bulma | 1.0.4 | 677,931 | 64,854 | 36,338 |

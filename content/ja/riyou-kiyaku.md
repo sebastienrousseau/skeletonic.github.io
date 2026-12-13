@@ -1,6 +1,6 @@
 ---
 title: "利用規約"
-description: "skeletonic.com および Skeletonic Stylus ライブラリの利用に関する規約。"
+description: "skeletonic.com および Skeletonic ライブラリの利用に関する規約。"
 layout: page
 permalink: https://skeletonic.com/ja/riyou-kiyaku/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ja
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "利用規約, ライセンス, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. ライブラリ
 
-**Skeletonic Stylus** は [MIT ライセンス](https://opensource.org/licenses/MIT) と [Apache License 2.0](https://opensource.org/licenses/Apache-2.0) のデュアルライセンスで提供されます。いずれかのライセンスの条項に従い、ソフトウェアのコピーを使用、複製、変更、統合、公開、配布、サブライセンス、および/または販売することができます。
+**Skeletonic** は [MIT ライセンス](https://opensource.org/licenses/MIT) と [Apache License 2.0](https://opensource.org/licenses/Apache-2.0) のデュアルライセンスで提供されます。いずれかのライセンスの条項に従い、ソフトウェアのコピーを使用、複製、変更、統合、公開、配布、サブライセンス、および/または販売することができます。
 
 ライブラリは、商品性、特定目的への適合性、および非侵害の保証を含むがこれに限定されない、明示的または黙示的を問わず、いかなる種類の保証もなく **「現状のまま」** 提供されます。
 

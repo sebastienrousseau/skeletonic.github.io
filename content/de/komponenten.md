@@ -1,5 +1,5 @@
 ---
-title: "Komponenten — Skeletonic Stylus"
+title: "Komponenten — Skeletonic"
 description: "Live-HTML-Beispiele aller Skeletonic-Stylus-Komponenten — gruppiert, verankert und mit genau dem Stylesheet gerendert, das hier vorgestellt wird."
 layout: page
 permalink: https://skeletonic.com/de/komponenten/
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 language: de
 keywords: "skeletonic komponenten, schaltflaechen, karten, formulare, hinweise, badges, kopfzeile, navigation, css hamburger menue"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -431,7 +431,7 @@ Menue klappt sich korrekt ein, aus und haelt den Fokus selbststaendig.
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Skeletonic-Stylus-Komponenten",
-  "description": "Alle Komponenten aus Skeletonic Stylus v2.0.0.",
+  "description": "Alle Komponenten aus Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

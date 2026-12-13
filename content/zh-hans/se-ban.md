@@ -1,6 +1,6 @@
 ---
 title: "色板"
-description: "Skeletonic Stylus v2.0.0 内置的 Material、Tachyons 和 Web 安全配色方案。"
+description: "Skeletonic v2.0.0 内置的 Material、Tachyons 和 Web 安全配色方案。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/se-ban/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css 色板, material, tachyons, websafe, 设计令牌"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 附带**三个可选配色方案**，每个方案都作为独立的压缩样式表分发，你只需为所用的部分付出体积代价。
+Skeletonic v2.0.0 附带**三个可选配色方案**，每个方案都作为独立的压缩样式表分发，你只需为所用的部分付出体积代价。
 
 | 色板 | 文件 | 体积 (min) |
 |---|---|---|

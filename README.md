@@ -98,7 +98,7 @@ kept in step with `make theme-sync`. The per-site checklist is
 | Component | Technology | Description |
 |---|---|---|
 | **Static Engine** | [Static Site Generator (SSG)](https://static-site-generator.com/) | High-speed Rust static site generator |
-| **Design Framework** | [Skeletonic Stylus](https://github.com/sebastienrousseau/skeletonic-stylus) | Minimalist, zero-dependency layout engine |
+| **Design Framework** | [Skeletonic](https://github.com/sebastienrousseau/skeletonic-stylus) | Minimalist, zero-dependency layout engine |
 | **Icons & Assets** | [CloudCDN](https://cloudcdn.pro) | Distributed edge CDN for SVG vector assets |
 | **Runtime** | Vanilla ECMAScript | Zero runtime framework overhead |
 

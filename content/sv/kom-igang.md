@@ -1,6 +1,6 @@
 ---
-title: "Kom igang med Skeletonic Stylus"
-description: "Installera Skeletonic Stylus fran npm eller ett CDN, importera det i din Stylus-build och overskriv variabler pa sekunder."
+title: "Kom igang med Skeletonic"
+description: "Installera Skeletonic fran npm eller ett CDN, importera det i din Stylus-build och overskriv variabler pa sekunder."
 layout: page
 permalink: https://skeletonic.com/sv/kom-igang/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: sv
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "installera skeletonic, stylus installation, css cdn, kom igang"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Introduktion
 
-Ny med Skeletonic Stylus? I **v2.0.0** ar det enklare an nagonsin att valja
+Ny med Skeletonic? I **v2.0.0** ar det enklare an nagonsin att valja
 just de funktioner du behover. Tack vare det lilla fotavtrycket (8,3&nbsp;KB
 gzippat for karn-stylesheetet) integreras det snabbt i vilken webbapp som
 helst — inget JavaScript-ramverk kravs, inget byggsteg behov om du
@@ -70,7 +70,7 @@ Redo att installera? Alla vagar beskrivs nedan — valj den som passar.
 
 ## 1. Ladda ner och installera
 
-Du kan installera Skeletonic Stylus via **pnpm**, **npm** eller **yarn**, eller
+Du kan installera Skeletonic via **pnpm**, **npm** eller **yarn**, eller
 ladda det direkt fran ett CDN. Du kan ocksa sjalvhosta distributionsfilerna
 lokalt om du foredrar det.
 
@@ -252,7 +252,7 @@ halla din CSS-payload sa liten som mojligt.
 
 ## Vanliga fragor
 
-**Hur installerar jag Skeletonic Stylus?**
+**Hur installerar jag Skeletonic?**
 Kor `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Eller ladda den
 kompilerade CSS:en direkt fran ett CDN — inget byggsteg kravs.
 
@@ -279,7 +279,7 @@ projekt. Gratis for kommersiellt och personligt bruk.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Hur installerar jag Skeletonic Stylus?",
+      "name": "Hur installerar jag Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Kor pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Eller ladda den kompilerade CSS:en direkt fran ett CDN — inget byggsteg kravs."
@@ -287,7 +287,7 @@ projekt. Gratis for kommersiellt och personligt bruk.
     },
     {
       "@type": "Question",
-      "name": "Kraver Skeletonic Stylus JavaScript?",
+      "name": "Kraver Skeletonic JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nej. Karn-stylesheetet ar ren CSS, utan nagra runtimekostnader. Komponenter fungerar utan en enda rad JavaScript."
@@ -295,7 +295,7 @@ projekt. Gratis for kommersiellt och personligt bruk.
     },
     {
       "@type": "Question",
-      "name": "Ar Skeletonic Stylus WCAG 2.2-klart?",
+      "name": "Ar Skeletonic WCAG 2.2-klart?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ja. v2.0.0 levererar AA-uppfyllande kontrast, focus-visible-ringar, skip-link-hjalp, stod for reducerad rorelse och morkt lage som standard."
@@ -303,7 +303,7 @@ projekt. Gratis for kommersiellt och personligt bruk.
     },
     {
       "@type": "Question",
-      "name": "Vad ar den gzippade storleken pa Skeletonic Stylus?",
+      "name": "Vad ar den gzippade storleken pa Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB minifierad, 8,3 KB gzippad, 6,9 KB brotli for det fullstandiga karn-stylesheetet. Taket pa 8 KB tillapas i CI vid varje commit."
@@ -311,7 +311,7 @@ projekt. Gratis for kommersiellt och personligt bruk.
     },
     {
       "@type": "Question",
-      "name": "Vilken licens anvander Skeletonic Stylus?",
+      "name": "Vilken licens anvander Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Dubbellicensierad under MIT och Apache 2.0 — valj den som passar ditt projekt. Gratis for kommersiellt och personligt bruk."

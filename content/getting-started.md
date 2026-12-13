@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 theme_color: "oklch(0.55 0.2 250)"
 keywords: "install skeletonic, stylus setup, css cdn, getting started"
 language: en-GB
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -87,7 +87,7 @@ npx @sebastienrousseau/skeletonic-stylus@3.0.1 list
 
 ## 1. Download and install
 
-You can install Skeletonic Stylus via **pnpm**, **npm** or **yarn**, or
+You can install Skeletonic via **pnpm**, **npm** or **yarn**, or
 load it straight from a CDN. You can also self-host the distribution
 files locally if you prefer.
 
@@ -250,7 +250,7 @@ CycloneDX SBOM.
 
 ## Frequently asked questions
 
-**How do I install Skeletonic Stylus?**
+**How do I install Skeletonic?**
 Run `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.1`. Or load the
 compiled CSS straight from a CDN — no build step required.
 
@@ -277,7 +277,7 @@ needs. Free for commercial and personal use.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I install Skeletonic Stylus?",
+      "name": "How do I install Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Run pnpm add @sebastienrousseau/skeletonic-stylus@3.0.1. Or load the compiled CSS straight from a CDN — no build step required."
@@ -285,7 +285,7 @@ needs. Free for commercial and personal use.
     },
     {
       "@type": "Question",
-      "name": "Does Skeletonic Stylus require JavaScript?",
+      "name": "Does Skeletonic require JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. The core stylesheet is pure CSS, with zero runtime cost. Components work without a single line of JavaScript."
@@ -293,7 +293,7 @@ needs. Free for commercial and personal use.
     },
     {
       "@type": "Question",
-      "name": "Is Skeletonic Stylus WCAG 2.2 ready?",
+      "name": "Is Skeletonic WCAG 2.2 ready?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Skeletonic includes visible focus styles, reduced-motion support and light and dark palettes."
@@ -301,7 +301,7 @@ needs. Free for commercial and personal use.
     },
     {
       "@type": "Question",
-      "name": "What's the gzipped size of Skeletonic Stylus?",
+      "name": "What's the gzipped size of Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The 3.0.1 core is 2.29 KiB gzipped. The UI stylesheet adds 16.19 KiB when loaded alongside it."
@@ -309,7 +309,7 @@ needs. Free for commercial and personal use.
     },
     {
       "@type": "Question",
-      "name": "What licence does Skeletonic Stylus use?",
+      "name": "What licence does Skeletonic use?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Dual-licensed under MIT and Apache 2.0 — pick whichever your project needs. Free for commercial and personal use."

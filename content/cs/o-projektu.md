@@ -1,6 +1,6 @@
 ---
-title: "O projektu Skeletonic Stylus"
-description: "Skeletonic Stylus je open-source knihovna CSS v preprocesoru Stylus pro pristupne, rychle a modularni stylovani rozhrani."
+title: "O projektu Skeletonic"
+description: "Skeletonic je open-source knihovna CSS v preprocesoru Stylus pro pristupne, rychle a modularni stylovani rozhrani."
 layout: page
 permalink: https://skeletonic.com/cs/o-projektu/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: cs
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, o projektu, stylus, css framework, filosofie"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Ve zkratce
 
-**Skeletonic Stylus** je open-source knihovna
+**Skeletonic** je open-source knihovna
 [Stylus](https://stylus-lang.com) CSS vytvorena pro pristupne, rychle
 a modularni stylovani rozhrani.
 
@@ -122,7 +122,7 @@ Jeden self-hosted stylesheet pokryva typografii, tlacitka, formulare,
 karty, tabulky, palety, animace a utilitni tridy. Zadny JavaScript.
 Zadny build krok. Zadne zavislosti na Bootstrap, Tailwind nebo Bulma.
 
-| Vlastnost | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Vlastnost | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Velikost gzipped | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | WCAG 2.2 soulad | **Integrovano** | Castecne | Manualne | Castecne |
@@ -152,7 +152,7 @@ Zadny build krok. Zadne zavislosti na Bootstrap, Tailwind nebo Bulma.
 
 ## Verzovani &amp; semver
 
-Skeletonic Stylus se ridi [Semantickym verzovanim 2.0](https://semver.org).
+Skeletonic se ridi [Semantickym verzovanim 2.0](https://semver.org).
 
 | Zmena | Kdy | Priklad |
 |---|---|---|
@@ -166,7 +166,7 @@ zmena si zaslizi major bump a pruvodce migraci.
 
 ## Sprava projektu
 
-Skeletonic Stylus je navrzen, vytvoren a spravovan
+Skeletonic je navrzen, vytvoren a spravovan
 [Sebastienem Rousseauem](https://sebastienrousseau.com). Dualni licence
 pod [MIT](https://opensource.org/licenses/MIT) a
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).

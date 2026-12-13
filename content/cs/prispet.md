@@ -1,6 +1,6 @@
 ---
-title: "Prispejte — Skeletonic Stylus"
-description: "Jak nahlasite problemy, navrhnout zmeny a odeslat pull requesty do Skeletonic Stylus."
+title: "Prispejte — Skeletonic"
+description: "Jak nahlasite problemy, navrhnout zmeny a odeslat pull requesty do Skeletonic."
 layout: page
 permalink: https://skeletonic.com/cs/prispet/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: cs
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "prispet, open source, pull request, issue, konvence"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus je open-source projekt; prispevky vsech velikosti
+Skeletonic je open-source projekt; prispevky vsech velikosti
 jsou vitany — od oprav preklepu po nove komponenty.
 
 <hr class="hr-text" data-content="Rychly start">

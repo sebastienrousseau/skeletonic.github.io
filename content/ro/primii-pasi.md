@@ -1,6 +1,6 @@
 ---
-title: "Primii pași cu Skeletonic Stylus"
-description: "Instalează Skeletonic Stylus din npm sau CDN, importă-l în pipeline-ul tău Stylus și suprascrie variabilele în câteva secunde."
+title: "Primii pași cu Skeletonic"
+description: "Instalează Skeletonic din npm sau CDN, importă-l în pipeline-ul tău Stylus și suprascrie variabilele în câteva secunde."
 layout: page
 permalink: https://skeletonic.com/ro/primii-pasi/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ro
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "instalare skeletonic, configurare stylus, css cdn, primii pași"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Introducere
 
-Nou cu Skeletonic Stylus? În **v2.0.0** este mai ușor ca niciodată să
+Nou cu Skeletonic? În **v2.0.0** este mai ușor ca niciodată să
 alegi doar funcționalitățile de care ai nevoie. Datorită amprentei
 minuscule (8,3&nbsp;KB gzipped pentru stylesheet-ul principal), se
 integrează rapid în orice aplicație web — fără framework JavaScript,
@@ -70,7 +70,7 @@ Fiecare cale este descrisă mai jos — alege-o pe cea potrivită.
 
 ## 1. Descarcă și instalează
 
-Poți instala Skeletonic Stylus prin **pnpm**, **npm** sau **yarn**, ori
+Poți instala Skeletonic prin **pnpm**, **npm** sau **yarn**, ori
 îl poți încărca direct de pe un CDN. De asemenea, poți găzdui local
 fișierele de distribuție.
 
@@ -245,7 +245,7 @@ Fiecare modul este independent — include doar bundle-urile de care ai nevoie p
 
 ## Întrebări frecvente
 
-**Cum instalez Skeletonic Stylus?**
+**Cum instalez Skeletonic?**
 Rulează `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Sau încarcă CSS-ul compilat direct de pe un CDN — fără pas de build necesar.
 
 **Necesită JavaScript?**
@@ -267,7 +267,7 @@ Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Cum instalez Skeletonic Stylus?",
+      "name": "Cum instalez Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rulează pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Sau încarcă CSS-ul compilat direct de pe un CDN — fără pas de build necesar."
@@ -275,7 +275,7 @@ Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului 
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus necesită JavaScript?",
+      "name": "Skeletonic necesită JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nu. Stylesheet-ul principal este CSS pur, cu zero costuri la runtime. Componentele funcționează fără o singură linie de JavaScript."
@@ -283,7 +283,7 @@ Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului 
     },
     {
       "@type": "Question",
-      "name": "Este Skeletonic Stylus compatibil WCAG 2.2?",
+      "name": "Este Skeletonic compatibil WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Da. v2.0.0 include contrast AA conform, inele focus-visible, helpere skip-link, suport pentru mișcare redusă și mod întunecat implicit."
@@ -291,7 +291,7 @@ Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului 
     },
     {
       "@type": "Question",
-      "name": "Care este dimensiunea gzipped a Skeletonic Stylus?",
+      "name": "Care este dimensiunea gzipped a Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB minificat, 8,3 KB gzipped, 6,9 KB brotli pentru stylesheet-ul principal complet. Limita de 8 KB este impusă în CI la fiecare commit."
@@ -299,7 +299,7 @@ Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului 
     },
     {
       "@type": "Question",
-      "name": "Ce licență folosește Skeletonic Stylus?",
+      "name": "Ce licență folosește Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Licență duală sub MIT și Apache 2.0 — alege pe cea potrivită proiectului tău. Gratuit pentru uz comercial și personal."

@@ -1,6 +1,6 @@
 ---
-title: "О проекте Skeletonic Stylus"
-description: "Skeletonic Stylus — это CSS-библиотека с открытым исходным кодом на Stylus, созданная для простой, быстрой и модульной стилизации интерфейсов с поддержкой доступности."
+title: "О проекте Skeletonic"
+description: "Skeletonic — это CSS-библиотека с открытым исходным кодом на Stylus, созданная для простой, быстрой и модульной стилизации интерфейсов с поддержкой доступности."
 layout: page
 permalink: https://skeletonic.com/ru/o-proekte/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ru
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, о проекте, stylus, css фреймворк, философия"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Коротко о главном
 
-**Skeletonic Stylus** — это CSS-библиотека с открытым исходным кодом на [Stylus](https://stylus-lang.com), для доступной, быстрой и модульной стилизации интерфейсов.
+**Skeletonic** — это CSS-библиотека с открытым исходным кодом на [Stylus](https://stylus-lang.com), для доступной, быстрой и модульной стилизации интерфейсов.
 
 Проект появился в 2018 году как личный эксперимент по **уменьшению объёма CSS** без потери удобства полноценной компонентной библиотеки. Восемь лет спустя цель не изменилась.
 
@@ -116,7 +116,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 Один самостоятельно размещаемый файл стилей покрывает типографику, кнопки, формы, карточки, таблицы, палитры, анимации и утилитарные классы. Без JavaScript. Без обязательного этапа сборки. Без зависимостей от Bootstrap, Tailwind или Bulma.
 
-| Характеристика | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Характеристика | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Размер в gzip | **8,3&nbsp;КБ** | ~30&nbsp;КБ | ~10&nbsp;КБ JIT | ~30&nbsp;КБ |
 | Соответствие WCAG 2.2 | **Встроено** | Частично | Вручную | Частично |
@@ -139,7 +139,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Версионирование и semver
 
-Skeletonic Stylus следует [Semantic Versioning 2.0](https://semver.org).
+Skeletonic следует [Semantic Versioning 2.0](https://semver.org).
 
 | Уровень | Когда | Пример |
 |---|---|---|
@@ -151,7 +151,7 @@ Skeletonic Stylus следует [Semantic Versioning 2.0](https://semver.org).
 
 ## Сопровождение
 
-Skeletonic Stylus спроектирован, разработан и поддерживается
+Skeletonic спроектирован, разработан и поддерживается
 [Себастьеном Руссо](https://sebastienrousseau.com). Двойная лицензия:
 [MIT](https://opensource.org/licenses/MIT) и
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).

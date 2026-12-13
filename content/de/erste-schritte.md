@@ -1,6 +1,6 @@
 ---
-title: "Erste Schritte mit Skeletonic Stylus"
-description: "Skeletonic Stylus per npm oder CDN installieren, in den Stylus-Build einbinden und Variablen in Sekunden überschreiben."
+title: "Erste Schritte mit Skeletonic"
+description: "Skeletonic per npm oder CDN installieren, in den Stylus-Build einbinden und Variablen in Sekunden überschreiben."
 layout: page
 permalink: https://skeletonic.com/de/erste-schritte/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 language: de
 keywords: "skeletonic installieren, stylus einrichten, css cdn, erste schritte"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Einführung
 
-Neu bei Skeletonic Stylus? Mit **v2.0.0** lassen sich genau die
+Neu bei Skeletonic? Mit **v2.0.0** lassen sich genau die
 Funktionen auswählen, die ein Projekt benötigt. Dank des minimalen
 Footprints (8,3&nbsp;KB gzipped für das Kern-Stylesheet) fügt sich die
 Bibliothek nahtlos in jede Webanwendung ein — kein JavaScript-Framework
@@ -70,7 +70,7 @@ Jeder Weg ist unten beschrieben — den passenden auswählen.
 
 ## 1. Herunterladen und installieren
 
-Skeletonic Stylus kann über **pnpm**, **npm** oder **yarn** installiert
+Skeletonic kann über **pnpm**, **npm** oder **yarn** installiert
 oder direkt von einem CDN geladen werden. Alternativ lassen sich die
 Distributionsdateien auch lokal hosten.
 
@@ -256,7 +256,7 @@ die CSS-Nutzlast so gering wie möglich zu halten.
 
 ## Häufig gestellte Fragen
 
-**Wie wird Skeletonic Stylus installiert?**
+**Wie wird Skeletonic installiert?**
 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` ausführen. Oder
 das kompilierte CSS direkt von einem CDN laden — kein Build-Schritt
 erforderlich.
@@ -287,7 +287,7 @@ Nutzung.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Wie wird Skeletonic Stylus installiert?",
+      "name": "Wie wird Skeletonic installiert?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 ausführen. Oder das kompilierte CSS direkt von einem CDN laden — kein Build-Schritt erforderlich."
@@ -295,7 +295,7 @@ Nutzung.
     },
     {
       "@type": "Question",
-      "name": "Benötigt Skeletonic Stylus JavaScript?",
+      "name": "Benötigt Skeletonic JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nein. Das Kern-Stylesheet ist reines CSS ohne Laufzeitkosten. Alle Komponenten funktionieren ohne eine einzige Zeile JavaScript."
@@ -303,7 +303,7 @@ Nutzung.
     },
     {
       "@type": "Question",
-      "name": "Ist Skeletonic Stylus WCAG-2.2-konform?",
+      "name": "Ist Skeletonic WCAG-2.2-konform?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ja. v2.0.0 liefert AA-konforme Kontraste, focus-visible-Ringe, Skip-Link-Hilfen, Unterstützung für reduzierte Bewegung und einen Dark Mode standardmäßig."
@@ -311,7 +311,7 @@ Nutzung.
     },
     {
       "@type": "Question",
-      "name": "Wie groß ist das gzipped-Paket von Skeletonic Stylus?",
+      "name": "Wie groß ist das gzipped-Paket von Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB minifiziert, 8,3 KB gzipped, 6,9 KB Brotli für das vollständige Kern-Stylesheet. Die 8-KB-Obergrenze wird in der CI bei jedem Commit überprüft."
@@ -319,7 +319,7 @@ Nutzung.
     },
     {
       "@type": "Question",
-      "name": "Welche Lizenz verwendet Skeletonic Stylus?",
+      "name": "Welche Lizenz verwendet Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Doppelt lizenziert unter MIT und Apache 2.0 — die jeweils passende Lizenz für das Projekt auswählen. Frei für kommerzielle und persönliche Nutzung."

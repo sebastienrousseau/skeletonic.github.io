@@ -1,6 +1,6 @@
 ---
 title: "Componentes"
-description: "Ejemplos HTML en vivo de cada componente de Skeletonic Stylus, agrupados, anclados y renderizados con la misma hoja de estilos que se demuestra."
+description: "Ejemplos HTML en vivo de cada componente de Skeletonic, agrupados, anclados y renderizados con la misma hoja de estilos que se demuestra."
 layout: page
 permalink: https://skeletonic.com/es/componentes/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: es
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "componentes skeletonic, botones, tarjetas, formularios, alertas, insignias, encabezado, navbar, hamburguesa css"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -426,8 +426,8 @@ y gestiona el foco correctamente por si solo.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Componentes de Skeletonic Stylus",
-  "description": "Cada componente incluido en Skeletonic Stylus v2.0.0.",
+  "name": "Componentes de Skeletonic",
+  "description": "Cada componente incluido en Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

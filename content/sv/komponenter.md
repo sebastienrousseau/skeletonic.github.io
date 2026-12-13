@@ -1,6 +1,6 @@
 ---
 title: "Komponenter"
-description: "Levande HTML-exempel pa varje komponent i Skeletonic Stylus, grupperade, ankrade och renderade med samma stylesheet som demonstreras."
+description: "Levande HTML-exempel pa varje komponent i Skeletonic, grupperade, ankrade och renderade med samma stylesheet som demonstreras."
 layout: page
 permalink: https://skeletonic.com/sv/komponenter/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: sv
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic komponenter, knappar, kort, formular, notiser, marken, header, navbar, css-only hamburgare"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -424,8 +424,8 @@ och fangar fokus korrekt pa egen hand.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Komponenter i Skeletonic Stylus",
-  "description": "Varje komponent som levereras i Skeletonic Stylus v2.0.0.",
+  "name": "Komponenter i Skeletonic",
+  "description": "Varje komponent som levereras i Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

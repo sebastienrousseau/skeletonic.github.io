@@ -1,6 +1,6 @@
 ---
-title: "Jak zacit se Skeletonic Stylus"
-description: "Nainstalujte Skeletonic Stylus z npm nebo CDN, importujte do sve Stylus pipeline a prepiste promenne behem par sekund."
+title: "Jak zacit se Skeletonic"
+description: "Nainstalujte Skeletonic z npm nebo CDN, importujte do sve Stylus pipeline a prepiste promenne behem par sekund."
 layout: page
 permalink: https://skeletonic.com/cs/zacatek/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: cs
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "instalace skeletonic, nastaveni stylus, css cdn, jak zacit"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Uvod
 
-Jste noví ve Skeletonic Stylus? Ve **v2.0.0** je snazsi nez kdy predtim
+Jste noví ve Skeletonic? Ve **v2.0.0** je snazsi nez kdy predtim
 vybrat si jen funkce, ktere potrebujete. Diky malemu otisku (8,3&nbsp;KB
 gzipped pro zakladni stylesheet) se rychle integruje do libovolne webove
 aplikace — zadny JavaScript framework neni potreba, zadny build krok
@@ -70,7 +70,7 @@ Kazda cesta je popsana nize — vyberte si tu svou.
 
 ## 1. Stahnete a nainstalujte
 
-Skeletonic Stylus muzete nainstalovat pres **pnpm**, **npm** nebo **yarn**,
+Skeletonic muzete nainstalovat pres **pnpm**, **npm** nebo **yarn**,
 nebo jej nacist primo z CDN. Distribucni soubory muzete take hostovat
 lokalne.
 
@@ -253,7 +253,7 @@ aby vase CSS zustavalo co nejmensí.
 
 ## Casto kladene dotazy
 
-**Jak nainstaluji Skeletonic Stylus?**
+**Jak nainstaluji Skeletonic?**
 Spustte `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Nebo nactete
 zkompilovane CSS primo z CDN — zadny build krok neni potreba.
 
@@ -280,7 +280,7 @@ potrebuje. Zdarma pro komercni i osobni pouziti.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Jak nainstaluji Skeletonic Stylus?",
+      "name": "Jak nainstaluji Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Spustte pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Nebo nactete zkompilovane CSS primo z CDN — zadny build krok neni potreba."
@@ -288,7 +288,7 @@ potrebuje. Zdarma pro komercni i osobni pouziti.
     },
     {
       "@type": "Question",
-      "name": "Vyzaduje Skeletonic Stylus JavaScript?",
+      "name": "Vyzaduje Skeletonic JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ne. Zakladni stylesheet je ciste CSS, s nulovymi naklady za behu. Komponenty funguji bez jedineho radku JavaScriptu."
@@ -296,7 +296,7 @@ potrebuje. Zdarma pro komercni i osobni pouziti.
     },
     {
       "@type": "Question",
-      "name": "Je Skeletonic Stylus pripraven na WCAG 2.2?",
+      "name": "Je Skeletonic pripraven na WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ano. v2.0.0 dodava AA kontrast, focus-visible ohraniceni, skip-link pomocniky, podporu omezeneho pohybu a tmavy rezim ve vychozim nastaveni."
@@ -304,7 +304,7 @@ potrebuje. Zdarma pro komercni i osobni pouziti.
     },
     {
       "@type": "Question",
-      "name": "Jaka je velikost gzipped u Skeletonic Stylus?",
+      "name": "Jaka je velikost gzipped u Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB minifikovano, 8,3 KB gzipped, 6,9 KB brotli pro kompletni zakladni stylesheet. Strop 8 KB je vynucovan v CI pri kazdem commitu."
@@ -312,7 +312,7 @@ potrebuje. Zdarma pro komercni i osobni pouziti.
     },
     {
       "@type": "Question",
-      "name": "Jakou licenci Skeletonic Stylus pouziva?",
+      "name": "Jakou licenci Skeletonic pouziva?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Dualni licence pod MIT a Apache 2.0 — vyberte si tu, kterou vas projekt potrebuje. Zdarma pro komercni i osobni pouziti."

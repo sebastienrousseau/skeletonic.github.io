@@ -1,6 +1,6 @@
 ---
-title: "Despre Skeletonic Stylus"
-description: "Skeletonic Stylus este o bibliotecă CSS Stylus open-source pentru stilizare UI accesibilă, rapidă și modulară."
+title: "Despre Skeletonic"
+description: "Skeletonic este o bibliotecă CSS Stylus open-source pentru stilizare UI accesibilă, rapidă și modulară."
 layout: page
 permalink: https://skeletonic.com/ro/despre/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ro
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, despre, stylus, framework css, filosofie"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Pe scurt
 
-**Skeletonic Stylus** este o bibliotecă CSS [Stylus](https://stylus-lang.com) open-source pentru stilizare UI accesibilă, rapidă și modulară.
+**Skeletonic** este o bibliotecă CSS [Stylus](https://stylus-lang.com) open-source pentru stilizare UI accesibilă, rapidă și modulară.
 
 Născută în 2018 ca experiment personal în **livrarea unui volum minim de CSS** — fără a renunța la ergonomia unei biblioteci reale de componente. Opt ani mai târziu, obiectivul rămâne neschimbat.
 
@@ -116,7 +116,7 @@ Născută în 2018 ca experiment personal în **livrarea unui volum minim de CSS
 
 Un singur stylesheet auto-găzduit acoperă tipografia, butoanele, formularele, cardurile, tabelele, paletele, animațiile și clasele utilitare. Fără JavaScript. Fără pas de build obligatoriu. Fără dependențe peer de Bootstrap, Tailwind sau Bulma.
 
-| Funcționalitate | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Funcționalitate | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Dimensiune gzipped | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | Conformitate WCAG 2.2 | **Integrată** | Parțial | Manual | Parțial |
@@ -139,7 +139,7 @@ Un singur stylesheet auto-găzduit acoperă tipografia, butoanele, formularele, 
 
 ## Versionare &amp; semver
 
-Skeletonic Stylus urmează [Semantic Versioning 2.0](https://semver.org).
+Skeletonic urmează [Semantic Versioning 2.0](https://semver.org).
 
 | Nivel | Când | Exemplu |
 |---|---|---|
@@ -151,7 +151,7 @@ Toate numele de clase publice, toate proprietățile CSS personalizate și toate
 
 ## Administrare
 
-Skeletonic Stylus este proiectată, dezvoltată și întreținută de
+Skeletonic este proiectată, dezvoltată și întreținută de
 [Sebastien Rousseau](https://sebastienrousseau.com). Licență duală
 sub [MIT](https://opensource.org/licenses/MIT) și
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).

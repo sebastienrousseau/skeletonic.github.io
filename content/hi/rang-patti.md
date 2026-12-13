@@ -1,6 +1,6 @@
 ---
 title: "रंग पट्टी"
-description: "Skeletonic Stylus v2.0.0 में शिप Material, Tachyons और web-safe रंग पैलेट।"
+description: "Skeletonic v2.0.0 में शिप Material, Tachyons और web-safe रंग पैलेट।"
 layout: page
 permalink: https://skeletonic.com/hi/rang-patti/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: hi
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css पैलेट, material, tachyons, websafe, डिज़ाइन टोकन"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 **तीन वैकल्पिक रंग पैलेट** शिप करती है,
+Skeletonic v2.0.0 **तीन वैकल्पिक रंग पैलेट** शिप करती है,
 प्रत्येक अपनी minified स्टाइलशीट के रूप में ताकि आप केवल उतना ही
 भुगतान करें जितना इस्तेमाल करें।
 

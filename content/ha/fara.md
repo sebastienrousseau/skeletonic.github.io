@@ -1,6 +1,6 @@
 ---
-title: "Fara da Skeletonic Stylus"
-description: "Shigar da Skeletonic Stylus daga npm ko CDN, shigo da shi cikin gindin Stylus ɗin ku, kuma soke masu canji a cikin daƙiƙu."
+title: "Fara da Skeletonic"
+description: "Shigar da Skeletonic daga npm ko CDN, shigo da shi cikin gindin Stylus ɗin ku, kuma soke masu canji a cikin daƙiƙu."
 layout: page
 permalink: https://skeletonic.com/ha/fara/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: ha
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "shigar da skeletonic, saita stylus, css cdn, fara"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,13 +60,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Gabatarwa
 
-Sabon zuwa Skeletonic Stylus? A cikin **v2.0.0** ya fi sauƙi fiye da kowane lokaci don zaɓar abubuwan da kuke buƙata kawai. Godiya ga ƙaramin sawun sa (7.7&nbsp;KB gzipped don stylesheet na tushe), yana haɗuwa da sauri cikin kowace manhajan yanar gizo — babu buƙatar tsarin JavaScript, babu buƙatar matakin gini idan kuna amfani da CDN.
+Sabon zuwa Skeletonic? A cikin **v2.0.0** ya fi sauƙi fiye da kowane lokaci don zaɓar abubuwan da kuke buƙata kawai. Godiya ga ƙaramin sawun sa (7.7&nbsp;KB gzipped don stylesheet na tushe), yana haɗuwa da sauri cikin kowace manhajan yanar gizo — babu buƙatar tsarin JavaScript, babu buƙatar matakin gini idan kuna amfani da CDN.
 
 Kowace hanya an bayyana ta a ƙasa — zaɓi wadda ta dace da ku.
 
 ## 1. Zazzagewa da shigarwa
 
-Kuna iya shigar da Skeletonic Stylus ta hanyar **pnpm**, **npm** ko **yarn**, ko loda shi kai tsaye daga CDN. Kuna kuma iya saukar da fayilolin rarraba a cikin gida idan kun fi so.
+Kuna iya shigar da Skeletonic ta hanyar **pnpm**, **npm** ko **yarn**, ko loda shi kai tsaye daga CDN. Kuna kuma iya saukar da fayilolin rarraba a cikin gida idan kun fi so.
 
 ### Daga mai sarrafa fakiti (abin da ake ba da shawarar)
 
@@ -237,7 +237,7 @@ Kowanne module yana da kansa — jawo fakitin da kuke buƙata kawai don rage nau
 
 ## Tambayoyin da ake yawan yi
 
-**Ta yaya zan shigar da Skeletonic Stylus?**
+**Ta yaya zan shigar da Skeletonic?**
 Gudanar da `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Ko loda CSS da aka tattara kai tsaye daga CDN — babu buƙatar matakin gini.
 
 **Shin yana buƙatar JavaScript?**
@@ -259,7 +259,7 @@ An ba da lasisin biyu a ƙarƙashin MIT da Apache 2.0 — zaɓi wanda aikin ku k
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Ta yaya zan shigar da Skeletonic Stylus?",
+      "name": "Ta yaya zan shigar da Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Gudanar da pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Ko loda CSS da aka tattara kai tsaye daga CDN — babu buƙatar matakin gini."
@@ -267,7 +267,7 @@ An ba da lasisin biyu a ƙarƙashin MIT da Apache 2.0 — zaɓi wanda aikin ku k
     },
     {
       "@type": "Question",
-      "name": "Shin Skeletonic Stylus yana buƙatar JavaScript?",
+      "name": "Shin Skeletonic yana buƙatar JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A'a. Stylesheet na tushe CSS ce tsantsa, babu kuɗin lokacin aiki. Abubuwan hadi suna aiki ba tare da layi guda na JavaScript ba."
@@ -275,7 +275,7 @@ An ba da lasisin biyu a ƙarƙashin MIT da Apache 2.0 — zaɓi wanda aikin ku k
     },
     {
       "@type": "Question",
-      "name": "Shin Skeletonic Stylus yana shirye don WCAG 2.2?",
+      "name": "Shin Skeletonic yana shirye don WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Eh. v2.0.0 yana aika bambancin AA, zoben focus-visible, taimakon skip-link, tallafin rage motsi da yanayin dare ta tsoho."
@@ -283,7 +283,7 @@ An ba da lasisin biyu a ƙarƙashin MIT da Apache 2.0 — zaɓi wanda aikin ku k
     },
     {
       "@type": "Question",
-      "name": "Mene ne girman gzipped na Skeletonic Stylus?",
+      "name": "Mene ne girman gzipped na Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "38.8 KB da aka ƙaranta, 7.7 KB gzipped, 6.7 KB brotli don dukan stylesheet na tushe. An tilasta iyakar 8 KB a CI a kan kowanne commit."
@@ -291,7 +291,7 @@ An ba da lasisin biyu a ƙarƙashin MIT da Apache 2.0 — zaɓi wanda aikin ku k
     },
     {
       "@type": "Question",
-      "name": "Wane lasisi Skeletonic Stylus ke amfani da shi?",
+      "name": "Wane lasisi Skeletonic ke amfani da shi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An ba da lasisin biyu a ƙarƙashin MIT da Apache 2.0 — zaɓi wanda aikin ku ke buƙata. Kyauta don amfanin kasuwanci da na sirri."

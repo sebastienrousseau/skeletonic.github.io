@@ -1,6 +1,6 @@
 ---
 title: "Mga Paleta"
-description: "Mga colour palette na Material, Tachyons at web-safe na kasama sa Skeletonic Stylus v2.0.0."
+description: "Mga colour palette na Material, Tachyons at web-safe na kasama sa Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/fil/mga-paleta/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: fil
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css palette, material, tachyons, websafe, design token"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Ang Skeletonic Stylus v2.0.0 ay nagpapadala ng **tatlong opsyonal na colour palette**, bawat isa ay ipinamamahagi bilang sariling minified na stylesheet kaya nagbabayad ka lamang para sa ginagamit mo.
+Ang Skeletonic v2.0.0 ay nagpapadala ng **tatlong opsyonal na colour palette**, bawat isa ay ipinamamahagi bilang sariling minified na stylesheet kaya nagbabayad ka lamang para sa ginagamit mo.
 
 | Palette | File | Laki (min) |
 |---|---|---|

@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "terms of use, license, mit, apache 2"
 language: en-GB
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,7 +60,7 @@ headline: "Terms of use"
 
 ## 1. The library
 
-**Skeletonic Stylus** is dual-licensed under the
+**Skeletonic** is dual-licensed under the
 [MIT License](https://opensource.org/licenses/MIT) and the
 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0). You
 may use, copy, modify, merge, publish, distribute, sublicense, and/or

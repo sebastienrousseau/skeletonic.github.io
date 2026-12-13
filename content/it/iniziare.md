@@ -1,6 +1,6 @@
 ---
-title: "Iniziare con Skeletonic Stylus"
-description: "Installa Skeletonic Stylus da npm o da un CDN, importalo nella tua build Stylus e sovrascrivi le variabili in pochi secondi."
+title: "Iniziare con Skeletonic"
+description: "Installa Skeletonic da npm o da un CDN, importalo nella tua build Stylus e sovrascrivi le variabili in pochi secondi."
 layout: page
 permalink: https://skeletonic.com/it/iniziare/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: it
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "installare skeletonic, configurazione stylus, css cdn, iniziare"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,13 +60,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Introduzione
 
-Nuovo a Skeletonic Stylus? Con la **v2.0.0** e piu facile che mai scegliere solo le funzionalita di cui hai bisogno. Grazie alla sua impronta minima (8,3&nbsp;KB gzipped per il foglio di stile principale), si integra rapidamente in qualsiasi web app — nessun framework JavaScript richiesto, nessun build step se usi il CDN.
+Nuovo a Skeletonic? Con la **v2.0.0** e piu facile che mai scegliere solo le funzionalita di cui hai bisogno. Grazie alla sua impronta minima (8,3&nbsp;KB gzipped per il foglio di stile principale), si integra rapidamente in qualsiasi web app — nessun framework JavaScript richiesto, nessun build step se usi il CDN.
 
 Ogni percorso e descritto qui sotto — scegli quello che preferisci.
 
 ## 1. Download e installazione
 
-Puoi installare Skeletonic Stylus tramite **pnpm**, **npm** o **yarn**, oppure caricarlo direttamente da un CDN. Puoi anche ospitare i file di distribuzione in locale.
+Puoi installare Skeletonic tramite **pnpm**, **npm** o **yarn**, oppure caricarlo direttamente da un CDN. Puoi anche ospitare i file di distribuzione in locale.
 
 ### Da un gestore di pacchetti (consigliato)
 
@@ -239,7 +239,7 @@ Ogni modulo e indipendente — includi solo i bundle di cui hai bisogno per mant
 
 ## Domande frequenti
 
-**Come si installa Skeletonic Stylus?**
+**Come si installa Skeletonic?**
 Esegui `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Oppure carica il CSS compilato direttamente da un CDN — nessun build step richiesto.
 
 **Richiede JavaScript?**
@@ -261,7 +261,7 @@ Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gra
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Come si installa Skeletonic Stylus?",
+      "name": "Come si installa Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Esegui pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Oppure carica il CSS compilato direttamente da un CDN — nessun build step richiesto."
@@ -269,7 +269,7 @@ Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gra
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus richiede JavaScript?",
+      "name": "Skeletonic richiede JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Il foglio di stile principale e puro CSS, con costo a runtime pari a zero. I componenti funzionano senza una singola riga di JavaScript."
@@ -277,7 +277,7 @@ Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gra
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus e conforme a WCAG 2.2?",
+      "name": "Skeletonic e conforme a WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Si. La v2.0.0 include contrasto conforme AA, anelli focus-visible, helper skip-link, supporto per il movimento ridotto e modalita scura di default."
@@ -285,7 +285,7 @@ Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gra
     },
     {
       "@type": "Question",
-      "name": "Qual e la dimensione gzipped di Skeletonic Stylus?",
+      "name": "Qual e la dimensione gzipped di Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB minificati, 8,3 KB gzipped, 6,9 KB brotli per il foglio di stile principale completo. Il limite di 8 KB e imposto nella CI ad ogni commit."
@@ -293,7 +293,7 @@ Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gra
     },
     {
       "@type": "Question",
-      "name": "Quale licenza utilizza Skeletonic Stylus?",
+      "name": "Quale licenza utilizza Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Doppia licenza MIT e Apache 2.0 — scegli quella che serve al tuo progetto. Gratuito per uso commerciale e personale."

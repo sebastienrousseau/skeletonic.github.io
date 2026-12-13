@@ -1,6 +1,6 @@
 ---
 title: "使用条款"
-description: "关于使用 skeletonic.com 和 Skeletonic Stylus 库的条款。"
+description: "关于使用 skeletonic.com 和 Skeletonic 库的条款。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/tiao-kuan/
@@ -8,7 +8,7 @@ date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "使用条款, 许可证, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. 库
 
-**Skeletonic Stylus** 采用 [MIT 许可证](https://opensource.org/licenses/MIT) 和 [Apache 许可证 2.0](https://opensource.org/licenses/Apache-2.0) 双重许可。你可以使用、复制、修改、合并、发布、分发、再许可和/或销售该软件的副本，但须遵守任一许可证的条款。
+**Skeletonic** 采用 [MIT 许可证](https://opensource.org/licenses/MIT) 和 [Apache 许可证 2.0](https://opensource.org/licenses/Apache-2.0) 双重许可。你可以使用、复制、修改、合并、发布、分发、再许可和/或销售该软件的副本，但须遵守任一许可证的条款。
 
 该库按**"原样"提供，不附带任何形式的保证**，无论是明示还是暗示的，包括但不限于对适销性、特定用途适用性和非侵权性的保证。
 

@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus Hakkinda"
-description: "Skeletonic Stylus, erisilebilir, hizli ve moduler arayuz stillemesi icin olusturulmus acik kaynakli bir Stylus CSS kutuphanesidir."
+title: "Skeletonic Hakkinda"
+description: "Skeletonic, erisilebilir, hizli ve moduler arayuz stillemesi icin olusturulmus acik kaynakli bir Stylus CSS kutuphanesidir."
 layout: page
 permalink: https://skeletonic.com/tr/hakkinda/
 date: 2026-04-08
@@ -8,7 +8,7 @@ author: Sebastien Rousseau
 language: tr
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "skeletonic, hakkinda, stylus, css framework, felsefe"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Kisa ozet
 
-**Skeletonic Stylus**, erisilebilir, hizli ve moduler arayuz stillemesi
+**Skeletonic**, erisilebilir, hizli ve moduler arayuz stillemesi
 icin olusturulmus acik kaynakli bir
 [Stylus](https://stylus-lang.com) CSS kutuphanesidir.
 
@@ -123,7 +123,7 @@ tablolar, paletler, animasyonlar ve yardimci siniflari kapsar. JavaScript
 yok. Derleme adimi gerekmez. Bootstrap, Tailwind veya Bulma'ya bagimlilik
 yok.
 
-| Ozellik | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Ozellik | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Gzipped boyut | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | WCAG 2.2 uyumlulugu | **Yerlesik** | Kismi | Manuel | Kismi |
@@ -154,7 +154,7 @@ yok.
 
 ## Surumleme ve semver
 
-Skeletonic Stylus, [Semantik Surumleme 2.0](https://semver.org) standartlarini takip eder.
+Skeletonic, [Semantik Surumleme 2.0](https://semver.org) standartlarini takip eder.
 
 | Artis | Ne zaman | Ornek |
 |---|---|---|
@@ -168,7 +168,7 @@ artis ve bir gecis rehberi gerektirir.
 
 ## Yonetim
 
-Skeletonic Stylus, [Sebastien Rousseau](https://sebastienrousseau.com)
+Skeletonic, [Sebastien Rousseau](https://sebastienrousseau.com)
 tarafindan tasarlanmis, gelistirilmis ve bakimi yapilmaktadir.
 [MIT](https://opensource.org/licenses/MIT) ve
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0) cift lisanslidir.
