@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — CSS سهل الوصول، بحجم ~7.5 كيلوبايت مضغوط"
-description: "Skeletonic Stylus هي مكتبة CSS خفيفة ومعيارية مبنية بـ Stylus — متوافقة مع WCAG 2.2، تعتمد على طبقات التسلسل، بحجم ~7.5 كيلوبايت مضغوط — مصممة لتبسيط تطوير واجهات الويب الحديثة."
+title: "Skeletonic CSS | إطار CSS خفيف للمواقع المتجاوبة"
+description: "ابدأ بورقة أنماط أساسية يقل حجمها عن 2.4 كيلوبايت بعد ضغط gzip. أضف الأزرار والنماذج والمكوّنات عند الحاجة."
 layout: index
 permalink: https://skeletonic.com/ar/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: ar
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, إطار عمل css, css سهل الوصول, wcag 2.2, css خفيف, طبقات التسلسل, نظام تصميم"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "إطار CSS خفيف للمواقع المتجاوبة"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "ابدأ الآن"
+nav_1_url: "/ar/al-bidaya/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -52,52 +51,26 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
+headline: "CSS متجاوب وخفيف"
+lead: "ابدأ بورقة أنماط أساسية يقل حجمها عن 2.4 كيلوبايت بعد ضغط gzip. أضف الأزرار والنماذج والمكوّنات عند الحاجة."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-CSS سهل الوصول بحجم **أقل من 8&nbsp;كيلوبايت مضغوط**. متوافق مع WCAG&nbsp;2.2.
-يعتمد على طبقات التسلسل. بدون JavaScript. أضفه إلى أي صفحة مباشرة.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## تشريح Skeletonic
-
-ستة مسارات نحو المكتبة. اختر ما تحتاجه.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/ar/al-bidaya/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="ابدأ الآن" width="48" height="48" loading="lazy" decoding="async">
-    <h3>ابدأ الآن</h3>
-    <p>ثبّت مرة واحدة. خصّص المظهر في ثوانٍ. من CDN إلى خط أنابيب Stylus.</p>
-  </a>
-  <a class="anatomy-card" href="/ar/al-mukawwinat/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="المكوّنات" width="48" height="48" loading="lazy" decoding="async">
-    <h3>المكوّنات</h3>
-    <p>أزرار، تنبيهات، شارات، بطاقات، نماذج، ترويسات — كل مقتطف جاهز للنسخ واللصق.</p>
-  </a>
-  <a class="anatomy-card" href="/ar/al-alwan/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="لوحات الألوان" width="48" height="48" loading="lazy" decoding="async">
-    <h3>لوحات الألوان</h3>
-    <p>أنظمة ألوان Material وTachyons والألوان الآمنة للويب. متوافقة مباشرة.</p>
-  </a>
-  <a class="anatomy-card" href="/ar/al-harakaat/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="الحركات" width="48" height="48" loading="lazy" decoding="async">
-    <h3>الحركات</h3>
-    <p>ارتداد، تلاشٍ، نبض، اهتزاز، اختفاء وتكبير — محمية خلف <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/ar/imkaniyyat-al-wusul/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="إمكانية الوصول" width="48" height="48" loading="lazy" decoding="async">
-    <h3>إمكانية الوصول</h3>
-    <p>حلقات التركيز. تباين AA. روابط التخطي. تقليل الحركة. الوضع الداكن. مدمج.</p>
-  </a>
-  <a class="anatomy-card" href="/ar/al-aman/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="الأمان" width="48" height="48" loading="lazy" decoding="async">
-    <h3>الأمان</h3>
-    <p>قائمة مواد البرمجيات CycloneDX. مصدر npm موثّق. التبعيات مثبّتة. ثغرات CVE مرقّعة.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/ar/al-bidaya/">ابدأ الآن</a>
+    <a class="roots-secondary" href="/ar/al-mukawwinat/">المكوّنات</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/ar/al-alwan/">لوحات الألوان</a>
+    <a href="/ar/al-harakaat/">الحركات</a>
+    <a href="/ar/imkaniyyat-al-wusul/">إمكانية الوصول</a>
+    <a href="/ar/al-aman/">الأمان</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">ابدأ الآن</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## جاهز عندما تكون أنت جاهزًا
-
-[تصفّح المكوّنات ❯](/ar/al-mukawwinat/) &nbsp;·&nbsp; [اقرأ التوثيق ❯](/ar/al-bidaya/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

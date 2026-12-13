@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus | A modular CSS framework"
-description: "Build responsive sites with Skeletonic Stylus. Try the CSS grid, form controls and components, then install the styles you need."
+title: "Skeletonic CSS | Lightweight Responsive CSS Framework"
+description: "Build responsive sites with Skeletonic CSS. Start with a core under 2.4 kB gzipped, then add styled forms, buttons and components as needed."
 layout: index
 permalink: https://skeletonic.com/
 date: 2026-05-01
@@ -14,11 +14,12 @@ keywords: "css, stylus, css framework, oklch, css grid, container queries, view 
 language: en-GB
 name: "Skeletonic Stylus"
 logo: "/images/logo.svg"
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css_2: "/css/site.css"
-tagline: "A modular Stylus CSS framework with a small core and opt-in UI components."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -30,8 +31,8 @@ software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
 software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-headline: "Skeletonic"
-lead: "A lightweight CSS starting point for responsive websites."
+headline: "Responsive CSS. Built to stay light."
+lead: "Build with plain HTML and one stylesheet. Get a responsive grid and fluid type, then add components when your project calls for them."
 nav_1_label: "Docs"
 nav_1_url: "/getting-started/"
 nav_cta_label: "GitHub"
@@ -60,10 +61,25 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
 ---
 
 <div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
   <div class="roots-start">
-    <a class="roots-button" href="#start">Get started</a>
-    <p>2.35 kB gzipped core · No JavaScript required</p>
+    <a class="roots-button" href="#start">Add Skeletonic</a>
+    <a class="roots-secondary" href="/components/">Explore components</a>
   </div>
+  <section class="roots-benefits" aria-label="What you get">
+    <div>
+      <h2>Under 2.4 kB gzipped</h2>
+      <p>The core gives you a reset, layout helpers and fluid type. Link it in your HTML to start.</p>
+    </div>
+    <div>
+      <h2>Optional UI components</h2>
+      <p>Add buttons, forms and dialogs with the UI stylesheet. The library runs on CSS.</p>
+    </div>
+    <div>
+      <h2>Theme it with CSS</h2>
+      <p>Change colours and spacing with <a href="/tokens/">CSS custom properties</a>. Use the Stylus source when you want more control.</p>
+    </div>
+  </section>
   <nav class="roots-nav" aria-label="On this page">
     <a href="#start">Install</a>
     <a href="#grid">Grid</a>
@@ -72,15 +88,15 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
     <a href="/examples/">Examples</a>
   </nav>
   <section id="start" aria-labelledby="install-heading">
-    <h2 id="install-heading">Get started</h2>
-    <p>Add the core stylesheet to your HTML. It gives you a reset, type and layout defaults.</p>
+    <h2 id="install-heading">Install Skeletonic CSS</h2>
+    <p>Paste this link into your HTML head. The page is ready to style without a build step.</p>
     <pre tabindex="0" aria-label="Stylesheet link"><code>&lt;link rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
-    <p>For npm, Stylus and the optional UI stylesheet, see the <a href="/getting-started/">installation guide</a>.</p>
+    <p>For the UI bundle, npm or Stylus, see the <a href="/getting-started/">installation guide</a>.</p>
   </section>
   <section id="grid" aria-labelledby="grid-heading">
-    <h2 id="grid-heading">The grid</h2>
-    <p>Use <code>.auto-grid</code> to lay out content in equal columns. The columns stack when space runs out.</p>
+    <h2 id="grid-heading">Responsive grid</h2>
+    <p>Add <code>.auto-grid</code> to a container. Its columns share the available space and stack on smaller screens.</p>
     <div class="auto-grid roots-grid">
       <div>First column</div>
       <div>Second column</div>
@@ -88,13 +104,13 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
     <p><a href="/examples/#responsive-grid">See the responsive grid example</a></p>
   </section>
   <section id="type" aria-labelledby="type-heading">
-    <h2 id="type-heading">Typography</h2>
-    <h3 class="roots-type">A little room to read.</h3>
-    <p>Headings scale with the viewport. Body copy follows the system font, with styles for <strong>strong text</strong>, <em>emphasis</em> and <code>inline code</code>.</p>
+    <h2 id="type-heading">Fluid typography</h2>
+    <h3 class="roots-type">Room to read on every screen.</h3>
+    <p>Headings scale with the viewport and body text uses your device’s system font. HTML elements like <strong>strong text</strong>, <em>emphasis</em> and <code>inline code</code> come styled.</p>
   </section>
   <section id="forms" aria-labelledby="forms-heading">
     <h2 id="forms-heading">Forms</h2>
-    <p>Try a text input and select. The <a href="/components/">component reference</a> covers more form controls.</p>
+    <p>Try the fields below, then explore <a href="/components/#form-fields">form controls and validation states</a> in the UI reference.</p>
     <div class="roots-fields">
       <div>
         <label for="project">Project name</label>

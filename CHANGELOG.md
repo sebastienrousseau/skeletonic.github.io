@@ -5,6 +5,13 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- The homepage now uses the official Skeletonic logo and explains the core,
+  the optional UI bundle and CSS theming. English pages have page-specific
+  search titles and descriptions, and the main guides use current examples. The 27 translated homepages
+  share the new masthead and link directly to their local guides.
+
 ### Added
 
 - The home page puts installation, grid, typography and native form examples

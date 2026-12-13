@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — CSS Ti A Le Wọle Si, 7.7 KB gzipped"
-description: "Skeletonic Stylus jẹ ile-ikawe CSS Stylus ti o fẹẹrẹfẹ, ti o ni awọn modulu — ti o setan fun WCAG 2.2, ti a fi cascade-layer ṣe, 7.7 KB gzipped — ti a ṣe lati mu idagbasoke UI wẹẹbu ode-oni rọrun."
+title: "Skeletonic CSS | CSS tó fẹ́ẹ́rẹ́ fún gbogbo ìwọ̀n iboju"
+description: "Bẹ̀rẹ̀ pẹ̀lú fáìlì CSS tó kéré ju 2.4 kB lẹ́yìn fífún pọ̀ pẹ̀lú gzip. Fi bọ́tìnì, fọ́ọ̀mù àti àwọn àkópọ̀ míì kún un nígbà tó bá yẹ."
 language: yo
 layout: index
 permalink: https://skeletonic.com/yo/
@@ -9,13 +9,12 @@ author: Sebastien Rousseau
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, ilana css, css ti a le wọle si, wcag 2.2, css ti o fẹẹrẹfẹ, cascade layers, eto apẹrẹ"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "CSS tó fẹ́ẹ́rẹ́ fún ojúlé tó bá ìwọ̀n iboju mu"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Bẹrẹ nibi"
+nav_1_url: "/yo/bere-nibi/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS tó fẹ́ẹ́rẹ́ fún gbogbo ìwọ̀n iboju"
+lead: "Bẹ̀rẹ̀ pẹ̀lú fáìlì CSS tó kéré ju 2.4 kB lẹ́yìn fífún pọ̀ pẹ̀lú gzip. Fi bọ́tìnì, fọ́ọ̀mù àti àwọn àkópọ̀ míì kún un nígbà tó bá yẹ."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-CSS ti a le wọle si ni **labẹ 8&nbsp;KB gzipped**. Ti setan fun WCAG&nbsp;2.2.
-Ti a fi cascade-layer ṣe. JavaScript kankan ko si. Fi si ojulowo eyikeyi.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Ẹya ara Skeletonic
-
-Ọna mẹfa sinu ile-ikawe naa. Yan ohun ti o nilo.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/yo/bere-nibi/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Bẹrẹ nibi" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Bẹrẹ nibi</h3>
-    <p>Fi sori ẹrọ lẹẹkan. Ṣe aṣa ni iṣẹju-aaya. Lati CDN si opo Stylus.</p>
-  </a>
-  <a class="anatomy-card" href="/yo/awon-paati/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Awọn paati" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Awọn paati</h3>
-    <p>Awọn bọtini, awọn itaniji, awọn aami, awọn kaadi, awọn fọọmu, awọn akọle — gbogbo apakan ti setan lati daakọ.</p>
-  </a>
-  <a class="anatomy-card" href="/yo/awon-paleti/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Awọn palẹti" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Awọn palẹti</h3>
-    <p>Awọn eto awọ Material, Tachyons ati awọn awọ ti o ni aabo lori wẹẹbu. Ti o baramu lẹsẹkẹsẹ.</p>
-  </a>
-  <a class="anatomy-card" href="/yo/ere-idasonu/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Ere idasọnu" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Ere idasọnu</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — ti a fi <code>prefers-reduced-motion</code> ṣakoso.</p>
-  </a>
-  <a class="anatomy-card" href="/yo/iraye-si/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Irayẹ-si" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Irayẹ-si</h3>
-    <p>Awọn oruka idojukọ. Iyatọ AA. Awọn ọna asọye. Idinku iṣipopada. Ipo dudu. Ti a ṣe sinu rẹ.</p>
-  </a>
-  <a class="anatomy-card" href="/yo/aabo/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Aabo" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Aabo</h3>
-    <p>CycloneDX SBOM. Ẹri npm. Awọn igbarale ti a fi idi mulẹ. Ti a ṣe atunṣe CVE.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/yo/bere-nibi/">Bẹrẹ nibi</a>
+    <a class="roots-secondary" href="/yo/awon-paati/">Awọn paati</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/yo/awon-paleti/">Awọn palẹti</a>
+    <a href="/yo/ere-idasonu/">Ere idasọnu</a>
+    <a href="/yo/iraye-si/">Irayẹ-si</a>
+    <a href="/yo/aabo/">Aabo</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Bẹrẹ nibi</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Ti setan nigba ti o ba setan
-
-[Ṣawari awọn paati ❯](/yo/awon-paati/) &nbsp;·&nbsp; [Ka awọn iwe-ẹkọ ❯](/yo/bere-nibi/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

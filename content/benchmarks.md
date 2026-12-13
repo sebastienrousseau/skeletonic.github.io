@@ -1,6 +1,6 @@
 ---
-title: "Framework size benchmarks — measured, not marketed"
-description: "Real CDN sizes for Skeletonic Stylus, Pico, Bulma, Bootstrap, Tailwind, Open Props, Beer CSS and Shoelace — gzip -9 and brotli -q 11, with reproduction commands."
+title: "CSS Bundle Size Benchmarks | Skeletonic"
+description: "Compare minified, gzip and Brotli bundle sizes in the dated CSS framework benchmarks and reproduce the measurements from the CDN files."
 layout: page
 permalink: https://skeletonic.com/benchmarks/
 date: 2026-04-30
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -55,16 +55,14 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS Bundle Size Benchmarks"
 ---
 
-CSS framework "size" claims are usually marketing. This page reports
-the actual bytes returned by `wc -c`, `gzip -9`, and `brotli -q 11` for
-the canonical CDN bundle each project documents on its homepage.
-
-Numbers were gathered on **2026-04-30** with `curl 8.7.1` against
-jsDelivr. No purging, no tree-shaking, no per-page optimisation. The
-reproduction commands at the bottom of this page run in about 30
-seconds — please verify them yourself before quoting any number here.
+Bundle size depends on what you load. This benchmark records the minified,
+gzip and Brotli sizes of the selected CDN bundles on April 30, 2026.
+The commands below let you repeat the measurements for the versions you
+plan to ship. For the current Skeletonic core and UI sizes, see the
+[installation guide](/getting-started/).
 
 <hr class="hr-text" data-content="Calculator">
 

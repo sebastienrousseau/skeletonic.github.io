@@ -1,6 +1,6 @@
 ---
-title: "CSS Animations and Reduced Motion | Skeletonic"
-description: "Explore Skeletonic’s optional CSS animation styles and how to use them with reduced-motion preferences on responsive websites."
+title: "CSS Animations | Skeletonic"
+description: "Explore optional Skeletonic CSS animations with reduced-motion support. Preview each effect and find the class to use in your own markup."
 layout: page
 permalink: https://skeletonic.com/animations/
 date: 2026-04-08
@@ -16,7 +16,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,7 +26,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -56,22 +56,18 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "CSS animations and reduced motion"
+headline: "CSS Animations"
 ---
 
 <p class="anim-lede">
-  <strong>45 keyframes</strong> across <strong>9 families</strong>, every
-  one gated behind <code>@media (prefers-reduced-motion: no-preference)</code>.
-  Hover any card to replay. Click a card to copy the class.
+  Add motion with the optional animation stylesheet. Preview a movement
+  below and copy its class when you find the one you want.
 </p>
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
-  <strong>JavaScript is disabled.</strong> The animation gallery needs JS
-  for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
-  <code>skeletonic-animations.min.css</code> into your page and applying
-  any class on this page works without any script.
+  The preview controls use JavaScript. The animation classes work with
+  CSS once you load <code>skeletonic-animations.min.css</code>.
 </p>
 </noscript>
 

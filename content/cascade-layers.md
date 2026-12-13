@@ -1,6 +1,6 @@
 ---
-title: "Cascade layers — overrides without specificity wars"
-description: "Skeletonic ships inside @layer skeletonic so any CSS you write outside that layer wins, regardless of selector specificity. No more !important, no more order tricks."
+title: "CSS Cascade Layers | Skeletonic"
+description: "Load Skeletonic in a named CSS cascade layer and customise it with your own styles. See the loading order and practical override examples."
 layout: page
 permalink: https://skeletonic.com/cascade-layers/
 date: 2026-04-30
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -55,6 +55,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS Cascade Layers"
 ---
 
 Every rule shipped by Skeletonic is wrapped in a single CSS

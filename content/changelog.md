@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic CSS Changelog and Release Notes"
-description: "Read the Skeletonic CSS release notes for new features, fixes and changes to the stylesheets. Check what has changed before upgrading."
+title: "Skeletonic CSS Changelog"
+description: "Browse historical Skeletonic CSS release notes and documentation updates, with links to the current release archive and its original source commits."
 layout: page
 permalink: https://skeletonic.com/changelog/
 author: Sebastien Rousseau
@@ -14,7 +14,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -24,7 +24,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -54,7 +54,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "Skeletonic CSS release notes"
+headline: "Skeletonic CSS Changelog"
 ---
 
 ## skeletonic.com — 2026-05 site refresh

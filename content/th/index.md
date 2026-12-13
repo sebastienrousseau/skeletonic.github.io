@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — CSS ที่เข้าถึงได้ ขนาด 7.7 KB gzipped"
-description: "Skeletonic Stylus เป็นไลบรารี Stylus CSS ที่เบาและเป็นโมดูล — รองรับ WCAG 2.2, ใช้ Cascade Layers, ขนาด 7.7 KB gzipped — ออกแบบมาเพื่อการพัฒนา UI เว็บสมัยใหม่"
+title: "Skeletonic CSS | CSS ขนาดเล็กสำหรับเว็บที่ปรับตามหน้าจอ"
+description: "เริ่มด้วยสไตล์ชีตหลักขนาดไม่ถึง 2.4 kB เมื่อบีบอัดด้วย gzip แล้วเพิ่มปุ่ม แบบฟอร์ม และคอมโพเนนต์อื่น ๆ ตามที่ต้องการ"
 layout: index
 permalink: https://skeletonic.com/th/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: th
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, css framework, css ที่เข้าถึงได้, wcag 2.2, css เบา, cascade layers, ระบบออกแบบ"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "เฟรมเวิร์ก CSS ขนาดเล็กสำหรับเว็บที่ปรับตามหน้าจอ"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "เริ่มต้นใช้งาน"
+nav_1_url: "/th/roem-ton/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS ขนาดเล็กสำหรับทุกขนาดหน้าจอ"
+lead: "เริ่มด้วยสไตล์ชีตหลักขนาดไม่ถึง 2.4 kB เมื่อบีบอัดด้วย gzip แล้วเพิ่มปุ่ม แบบฟอร์ม และคอมโพเนนต์อื่น ๆ ตามที่ต้องการ"
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-CSS ที่เข้าถึงได้ใน **ขนาดไม่ถึง 8&nbsp;KB gzipped** รองรับ WCAG&nbsp;2.2
-Cascade-layered ไม่มี JavaScript ใส่ในหน้าเว็บใดก็ได้
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## โครงสร้างของ Skeletonic
-
-หกเส้นทางเข้าสู่ไลบรารี เลือกเฉพาะที่ต้องการ
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/th/roem-ton/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="เริ่มต้นใช้งาน" width="48" height="48" loading="lazy" decoding="async">
-    <h3>เริ่มต้นใช้งาน</h3>
-    <p>ติดตั้งครั้งเดียว ปรับธีมได้ในไม่กี่วินาที ตั้งแต่ CDN ไปจนถึง Stylus pipeline</p>
-  </a>
-  <a class="anatomy-card" href="/th/suan-prakop/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="ส่วนประกอบ" width="48" height="48" loading="lazy" decoding="async">
-    <h3>ส่วนประกอบ</h3>
-    <p>ปุ่ม แจ้งเตือน ป้ายกำกับ การ์ด ฟอร์ม ส่วนหัว — ทุกสนิปเป็ตพร้อมคัดลอกไปใช้</p>
-  </a>
-  <a class="anatomy-card" href="/th/chan-si/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="ชุดสี" width="48" height="48" loading="lazy" decoding="async">
-    <h3>ชุดสี</h3>
-    <p>ระบบสีแบบ Material, Tachyons และ Web-safe ใช้งานได้ตามมาตรฐานทันที</p>
-  </a>
-  <a class="anatomy-card" href="/th/aeni-mechan/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="แอนิเมชัน" width="48" height="48" loading="lazy" decoding="async">
-    <h3>แอนิเมชัน</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — ควบคุมด้วย <code>prefers-reduced-motion</code></p>
-  </a>
-  <a class="anatomy-card" href="/th/kan-khao-thueng/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="การเข้าถึง" width="48" height="48" loading="lazy" decoding="async">
-    <h3>การเข้าถึง</h3>
-    <p>วงแหวนโฟกัส คอนทราสต์ AA ลิงก์ข้าม ลดการเคลื่อนไหว โหมดมืด รวมอยู่แล้ว</p>
-  </a>
-  <a class="anatomy-card" href="/th/khwam-plodphai/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="ความปลอดภัย" width="48" height="48" loading="lazy" decoding="async">
-    <h3>ความปลอดภัย</h3>
-    <p>CycloneDX SBOM npm provenance ล็อกเวอร์ชัน dependencies แก้ไข CVE แล้ว</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/th/roem-ton/">เริ่มต้นใช้งาน</a>
+    <a class="roots-secondary" href="/th/suan-prakop/">ส่วนประกอบ</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/th/chan-si/">ชุดสี</a>
+    <a href="/th/aeni-mechan/">แอนิเมชัน</a>
+    <a href="/th/kan-khao-thueng/">การเข้าถึง</a>
+    <a href="/th/khwam-plodphai/">ความปลอดภัย</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">เริ่มต้นใช้งาน</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## พร้อมเมื่อคุณพร้อม
-
-[ดูส่วนประกอบ ❯](/th/suan-prakop/) &nbsp;·&nbsp; [อ่านเอกสาร ❯](/th/roem-ton/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

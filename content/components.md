@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic CSS Components | Live HTML Reference"
-description: "Explore live HTML examples for Skeletonic CSS components, from buttons and forms to navigation, alerts and dialogs. See each example rendered with the framework."
+title: "CSS Components and Forms | Skeletonic"
+description: "Try Skeletonic CSS buttons, forms, cards, alerts, dialogs and responsive grids. Browse live previews and HTML snippets for the optional UI bundle."
 layout: page
 permalink: https://skeletonic.com/components/
 date: 2026-04-08
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -55,12 +55,13 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "CSS components and live HTML examples"
+headline: "CSS Components and Forms"
 ---
 
-Every example below is **rendered with the very stylesheet being
-demoed**. No preprocessor. No JavaScript. No extra dependencies. Copy
-any snippet into a fresh HTML file and it works.
+Add styled controls and components with the
+[core and UI stylesheets](/getting-started/). Try the examples below, then
+copy the HTML into your page. Native elements handle interactions such
+as expanding a section or opening a dialog.
 
 <nav aria-label="On this page">
 <p><strong>On this page</strong></p>

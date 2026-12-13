@@ -1,6 +1,6 @@
 ---
-title: "Contributing to Skeletonic CSS | Developer Guide"
-description: "Learn how to report a bug, propose a change, build the package locally, and run the checks before submitting a Skeletonic CSS pull request."
+title: "Contribute to Skeletonic CSS"
+description: "Help improve the open-source Skeletonic CSS library. Learn how to report bugs, build the Stylus source, test changes and submit a pull request."
 layout: page
 permalink: https://skeletonic.com/contribute/
 date: 2026-04-08
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -58,8 +58,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Contribute to Skeletonic CSS"
 ---
 
-Skeletonic Stylus is an open-source project; contributions of all sizes
-are welcome — from typo fixes to new components.
+A clearer example, a small fix or a new component can make Skeletonic
+better for everyone. Start with a reproducible issue or use the steps
+below to build and test a change locally.
 
 <hr class="hr-text" data-content="Quick start">
 

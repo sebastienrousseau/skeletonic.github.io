@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — 접근성 높은 CSS, 약 7.7 KB gzipped"
-description: "Skeletonic Stylus는 가볍고 모듈화된 Stylus CSS 라이브러리입니다. WCAG 2.2 준수, 캐스케이드 레이어 지원, 약 7.7 KB gzipped — 현대적인 웹 UI 개발을 간소화하도록 설계되었습니다."
+title: "Skeletonic CSS | 가벼운 반응형 CSS 프레임워크"
+description: "gzip 압축 시 2.4 kB 미만인 코어 스타일시트로 시작하세요. 버튼, 폼과 기타 컴포넌트는 필요할 때 추가할 수 있습니다."
 layout: index
 permalink: https://skeletonic.com/ko/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: ko
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, css 프레임워크, 접근성 css, wcag 2.2, 경량 css, 캐스케이드 레이어, 디자인 시스템"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "가벼운 반응형 CSS 프레임워크"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "시작하기"
+nav_1_url: "/ko/sijak/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "반응형 웹을 위한 가벼운 CSS"
+lead: "gzip 압축 시 2.4 kB 미만인 코어 스타일시트로 시작하세요. 버튼, 폼과 기타 컴포넌트는 필요할 때 추가할 수 있습니다."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-접근성 높은 CSS, **약 8&nbsp;KB gzipped**. WCAG&nbsp;2.2 준수.
-캐스케이드 레이어 지원. JavaScript 없음. 어떤 페이지에든 바로 적용 가능합니다.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Skeletonic의 구조
-
-라이브러리로 향하는 6가지 경로. 필요한 것을 선택하십시오.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/ko/sijak/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="시작하기" width="48" height="48" loading="lazy" decoding="async">
-    <h3>시작하기</h3>
-    <p>한 번 설치. 몇 초 만에 테마 적용. CDN부터 Stylus 파이프라인까지.</p>
-  </a>
-  <a class="anatomy-card" href="/ko/kuseong-yoso/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="구성 요소" width="48" height="48" loading="lazy" decoding="async">
-    <h3>구성 요소</h3>
-    <p>버튼, 알림, 뱃지, 카드, 폼, 헤더 — 모든 코드 조각을 바로 복사하여 사용할 수 있습니다.</p>
-  </a>
-  <a class="anatomy-card" href="/ko/palleteu/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="팔레트" width="48" height="48" loading="lazy" decoding="async">
-    <h3>팔레트</h3>
-    <p>Material, Tachyons 및 웹 안전 색상 시스템. 기본적으로 규격을 준수합니다.</p>
-  </a>
-  <a class="anatomy-card" href="/ko/aenimeisyeon/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="애니메이션" width="48" height="48" loading="lazy" decoding="async">
-    <h3>애니메이션</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — <code>prefers-reduced-motion</code> 기반으로 제어됩니다.</p>
-  </a>
-  <a class="anatomy-card" href="/ko/jeobgeun-seong/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="접근성" width="48" height="48" loading="lazy" decoding="async">
-    <h3>접근성</h3>
-    <p>포커스 링. AA 대비. 스킵 링크. 모션 감소. 다크 모드. 기본 내장.</p>
-  </a>
-  <a class="anatomy-card" href="/ko/boaan/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="보안" width="48" height="48" loading="lazy" decoding="async">
-    <h3>보안</h3>
-    <p>CycloneDX SBOM. npm 출처 증명. 고정된 종속성. CVE 패치 완료.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/ko/sijak/">시작하기</a>
+    <a class="roots-secondary" href="/ko/kuseong-yoso/">구성 요소</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/ko/palleteu/">팔레트</a>
+    <a href="/ko/aenimeisyeon/">애니메이션</a>
+    <a href="/ko/jeobgeun-seong/">접근성</a>
+    <a href="/ko/boaan/">보안</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">시작하기</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## 준비되셨습니까?
-
-[구성 요소 둘러보기 ❯](/ko/kuseong-yoso/) &nbsp;·&nbsp; [문서 읽기 ❯](/ko/sijak/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

@@ -1,6 +1,6 @@
 ---
-title: "Utilities — class names and HTML attributes"
-description: "Every utility class in Skeletonic Stylus, with the equivalent HTML attribute form. Layout, flex, text, sizing, visibility, spacing — class or attribute, your choice."
+title: "CSS Utility Classes | Skeletonic"
+description: "Find Skeletonic CSS utility classes and attribute selectors for layout, flex, spacing, alignment and visibility, with practical HTML examples."
 layout: page
 permalink: https://skeletonic.com/utilities/
 date: 2026-04-30
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -55,10 +55,12 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS Utility Classes"
 ---
 
-Skeletonic ships a small, opinionated set of utility classes — and
-**every one of them has an equivalent HTML attribute form**.
+Reach for a utility when an element needs a small layout adjustment.
+Skeletonic offers both class and attribute syntax for many common utilities.
+The reference below shows which form each utility supports.
 
 ```html
 <div class="center flex justify-center">…</div>

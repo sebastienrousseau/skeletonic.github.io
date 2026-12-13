@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — CSS Aksesibel, 8,3 KB gzipped"
-description: "Skeletonic Stylus adalah pustaka CSS Stylus yang ringan dan modular — siap WCAG 2.2, cascade-layered, 8,3 KB gzipped — dirancang untuk mempercepat pengembangan UI web modern."
+title: "Skeletonic CSS | Framework CSS ringan dan responsif"
+description: "Mulai dengan stylesheet inti di bawah 2,4 kB setelah kompresi gzip. Tambahkan tombol, formulir, dan komponen lain sesuai kebutuhan."
 layout: index
 permalink: https://skeletonic.com/id/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: id
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, css framework, css aksesibel, wcag 2.2, css ringan, cascade layers, sistem desain"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "Framework CSS ringan dan responsif"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Memulai"
+nav_1_url: "/id/memulai/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS responsif dengan inti yang ringan"
+lead: "Mulai dengan stylesheet inti di bawah 2,4 kB setelah kompresi gzip. Tambahkan tombol, formulir, dan komponen lain sesuai kebutuhan."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-CSS aksesibel dalam **kurang dari 8&nbsp;KB gzipped**. Siap WCAG&nbsp;2.2.
-Cascade-layered. Tanpa JavaScript. Langsung pakai di halaman mana pun.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Anatomi Skeletonic
-
-Enam jalur masuk ke pustaka. Pilih yang Anda butuhkan.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/id/memulai/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Memulai" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Memulai</h3>
-    <p>Instal sekali. Sesuaikan tema dalam hitungan detik. Dari CDN hingga pipeline Stylus.</p>
-  </a>
-  <a class="anatomy-card" href="/id/komponen/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Komponen" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Komponen</h3>
-    <p>Tombol, peringatan, badge, kartu, formulir, header — setiap cuplikan siap salin-tempel.</p>
-  </a>
-  <a class="anatomy-card" href="/id/palet/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Palet" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Palet</h3>
-    <p>Sistem warna Material, Tachyons, dan web-safe. Sesuai standar sejak awal.</p>
-  </a>
-  <a class="anatomy-card" href="/id/animasi/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Animasi" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Animasi</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — dikendalikan oleh <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/id/aksesibilitas/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Aksesibilitas" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Aksesibilitas</h3>
-    <p>Cincin fokus. Kontras AA. Skip link. Gerakan dikurangi. Mode gelap. Sudah bawaan.</p>
-  </a>
-  <a class="anatomy-card" href="/id/keamanan/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Keamanan" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Keamanan</h3>
-    <p>CycloneDX SBOM. Provenance npm. Dependensi dikunci. Patch CVE.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/id/memulai/">Memulai</a>
+    <a class="roots-secondary" href="/id/komponen/">Komponen</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/id/palet/">Palet</a>
+    <a href="/id/animasi/">Animasi</a>
+    <a href="/id/aksesibilitas/">Aksesibilitas</a>
+    <a href="/id/keamanan/">Keamanan</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Memulai</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Siap saat Anda siap
-
-[Jelajahi komponen ❯](/id/komponen/) &nbsp;·&nbsp; [Baca dokumentasi ❯](/id/memulai/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

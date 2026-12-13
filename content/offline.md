@@ -1,6 +1,7 @@
 ---
-title: "You're offline"
-description: "skeletonic.com could not reach the network. The page you requested has not been cached yet."
+title: "Offline | Skeletonic CSS"
+description: "You are offline. Learn how to return to the Skeletonic CSS documentation when your connection is available again."
+headline: "You’re offline"
 layout: page
 permalink: https://skeletonic.com/offline/
 date: 2026-04-08
@@ -15,7 +16,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +26,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"

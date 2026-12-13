@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — Accessible na CSS, 7.7 KB gzipped"
-description: "Ang Skeletonic Stylus ay isang magaan at modular na Stylus CSS library — handa sa WCAG 2.2, cascade-layered, 7.7 KB gzipped — na idinisenyo upang gawing mas madali ang modernong web UI development."
+title: "Skeletonic CSS | Magaan na CSS para sa responsive na site"
+description: "Magsimula sa core stylesheet na wala pang 2.4 kB sa gzip. Magdagdag ng mga button, form at iba pang component kapag kailangan."
 layout: index
 permalink: https://skeletonic.com/fil/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: fil
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, css framework, accessible na css, wcag 2.2, magaan na css, cascade layers, design system"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "Magaan na CSS framework para sa responsive na site"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Magsimula"
+nav_1_url: "/fil/pagsisimula/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Magaan na CSS para sa responsive na site"
+lead: "Magsimula sa core stylesheet na wala pang 2.4 kB sa gzip. Magdagdag ng mga button, form at iba pang component kapag kailangan."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-Accessible na CSS sa **wala pang 8&nbsp;KB gzipped**. Handa sa WCAG&nbsp;2.2.
-Cascade-layered. Walang JavaScript. I-drop sa kahit anong pahina.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Ang Anatomya ng Skeletonic
-
-Anim na daan papunta sa library. Piliin ang kailangan mo.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/fil/pagsisimula/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Magsimula" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Magsimula</h3>
-    <p>I-install isang beses. I-theme sa ilang segundo. Mula CDN hanggang Stylus pipeline.</p>
-  </a>
-  <a class="anatomy-card" href="/fil/mga-bahagi/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Mga Bahagi" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Mga Bahagi</h3>
-    <p>Mga button, alert, badge, card, form, header — bawat snippet ay handang i-copy-paste.</p>
-  </a>
-  <a class="anatomy-card" href="/fil/mga-paleta/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Mga Paleta" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Mga Paleta</h3>
-    <p>Mga colour system na Material, Tachyons at web-safe. Conformant agad mula sa kahon.</p>
-  </a>
-  <a class="anatomy-card" href="/fil/mga-animasyon/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Mga Animasyon" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Mga Animasyon</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — nakasalang sa likod ng <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/fil/aksesibilidad/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Aksesibilidad" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Aksesibilidad</h3>
-    <p>Mga focus ring. AA contrast. Skip link. Reduced motion. Dark mode. Kasama na.</p>
-  </a>
-  <a class="anatomy-card" href="/fil/seguridad/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Seguridad" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Seguridad</h3>
-    <p>CycloneDX SBOM. npm provenance. Naka-pin na dependency. CVE-patched.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/fil/pagsisimula/">Magsimula</a>
+    <a class="roots-secondary" href="/fil/mga-bahagi/">Mga Bahagi</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/fil/mga-paleta/">Mga Paleta</a>
+    <a href="/fil/mga-animasyon/">Mga Animasyon</a>
+    <a href="/fil/aksesibilidad/">Aksesibilidad</a>
+    <a href="/fil/seguridad/">Seguridad</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Magsimula</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Handa ka na ba
-
-[Tingnan ang mga bahagi ❯](/fil/mga-bahagi/) &nbsp;·&nbsp; [Basahin ang docs ❯](/fil/pagsisimula/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

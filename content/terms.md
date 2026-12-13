@@ -1,6 +1,6 @@
 ---
-title: "Terms of Use for the Skeletonic CSS Website and Library"
-description: "Read the terms that apply to the Skeletonic website and CSS library, including use of the software and its open-source licences."
+title: "Terms of use | Skeletonic CSS"
+description: "Read the terms for using skeletonic.com and find the MIT and Apache 2.0 licence terms that apply to the open-source Skeletonic CSS library."
 layout: page
 permalink: https://skeletonic.com/terms/
 date: 2026-04-08
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -55,7 +55,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "Skeletonic website and library terms"
+headline: "Terms of use"
 ---
 
 ## 1. The library

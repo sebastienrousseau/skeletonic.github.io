@@ -1,6 +1,6 @@
 ---
-title: "Privacy Policy for the Skeletonic CSS Website"
-description: "Read how the Skeletonic website handles visitor data and contact-form submissions, and where to find information about privacy choices."
+title: "Privacy policy | Skeletonic CSS"
+description: "Read the skeletonic.com privacy policy for details about information collected on the website, how it is used and your choices."
 layout: page
 permalink: https://skeletonic.com/privacy/
 date: 2026-04-08
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -55,7 +55,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "Skeletonic website privacy policy"
+headline: "Privacy policy"
 ---
 
 ## TL;DR

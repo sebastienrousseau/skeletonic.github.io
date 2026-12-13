@@ -1,6 +1,7 @@
 ---
-title: "Thanks!"
-description: "Your message was sent successfully."
+title: "Message received | Skeletonic CSS"
+description: "The Skeletonic CSS project received your message. Return to the documentation to browse the installation guide, examples or the component reference."
+headline: "Message received"
 layout: thanks
 permalink: https://skeletonic.com/thanks/
 date: 2026-04-08
@@ -15,7 +16,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +26,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"

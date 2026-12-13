@@ -1,6 +1,6 @@
 ---
-title: "Getting started with Skeletonic Stylus"
-description: "Install Skeletonic Stylus from npm or a CDN, import it into your Stylus build, and override variables in seconds."
+title: "Install Skeletonic CSS | CDN, npm and Stylus"
+description: "Install Skeletonic CSS from a CDN or npm. Start with the lightweight core, add UI components and learn how to import or customise the Stylus source."
 layout: page
 permalink: https://skeletonic.com/getting-started/
 date: 2026-04-08
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "A modular Stylus CSS framework with a small core and opt-in UI components."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -55,17 +55,19 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Install Skeletonic CSS"
 ---
 
 ## Choose a bundle
 
-The core stylesheet provides the reset, tokens and layout primitives.
-Load the UI stylesheet after it for styled controls and components.
-You can use both with plain HTML or import their Stylus sources.
+Start with the core for a reset, fluid type and responsive layout.
+Add the UI stylesheet after it for styled controls and components.
+Use a CDN link with plain HTML, or install from npm when you want local
+stylesheets and access to the Stylus source.
 
-## 0. Zero-to-running in 30 seconds (`npx`)
+## 0. Create a starter project with the CLI
 
-The fastest path. No package install, no build step:
+Generate a working HTML page and a Stylus entry with one command:
 
 ```bash
 npx @sebastienrousseau/skeletonic-stylus@3.0.1 init

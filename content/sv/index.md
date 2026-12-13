@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — Tillganglig CSS, 8,3 KB gzippad"
-description: "Skeletonic Stylus ar ett lattiktat, modulart Stylus CSS-bibliotek — WCAG 2.2-klart, med cascade layers, 8,3 KB gzippat — utformat for att effektivisera modern webbgranssnittsutveckling."
+title: "Skeletonic CSS | Lätt CSS-ramverk för responsiva webbplatser"
+description: "Börja med en kärna på under 2,4 kB efter gzip-komprimering. Lägg till knappar, formulär och andra komponenter när du behöver dem."
 layout: index
 permalink: https://skeletonic.com/sv/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: sv
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, css ramverk, tillganglig css, wcag 2.2, lattiktat css, cascade layers, designsystem"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "Lätt CSS-ramverk för responsiva webbplatser"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Kom igang"
+nav_1_url: "/sv/kom-igang/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Responsiv CSS med en lätt kärna"
+lead: "Börja med en kärna på under 2,4 kB efter gzip-komprimering. Lägg till knappar, formulär och andra komponenter när du behöver dem."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-Tillganglig CSS pa **under 8&nbsp;KB gzippat**. WCAG&nbsp;2.2-klart.
-Cascade-layered. Noll JavaScript. Lagg till pa vilken sida som helst.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Skeletonics uppbyggnad
-
-Sex vagar in i biblioteket. Valj det du behover.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/sv/kom-igang/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Kom igang" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Kom igang</h3>
-    <p>Installera en gang. Anpassa pa sekunder. Fran CDN till Stylus-pipeline.</p>
-  </a>
-  <a class="anatomy-card" href="/sv/komponenter/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Komponenter" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Komponenter</h3>
-    <p>Knappar, notiser, marken, kort, formular, headers — varje kodsnutt redo att kopiera.</p>
-  </a>
-  <a class="anatomy-card" href="/sv/paletter/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Paletter" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Paletter</h3>
-    <p>Material-, Tachyons- och webbsakra fargsystem. Uppfyller kraven direkt.</p>
-  </a>
-  <a class="anatomy-card" href="/sv/animationer/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Animationer" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Animationer</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — skyddade bakom <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/sv/tillganglighet/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Tillganglighet" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Tillganglighet</h3>
-    <p>Fokusringar. AA-kontrast. Skip-lankar. Reducerad rorelse. Morkt lage. Inbyggt.</p>
-  </a>
-  <a class="anatomy-card" href="/sv/sakerhet/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Sakerhet" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Sakerhet</h3>
-    <p>CycloneDX SBOM. npm-proveniens. Lasta beroenden. CVE-patchade.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/sv/kom-igang/">Kom igang</a>
+    <a class="roots-secondary" href="/sv/komponenter/">Komponenter</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/sv/paletter/">Paletter</a>
+    <a href="/sv/animationer/">Animationer</a>
+    <a href="/sv/tillganglighet/">Tillganglighet</a>
+    <a href="/sv/sakerhet/">Sakerhet</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Kom igang</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Redo nar du ar
-
-[Utforska komponenter ❯](/sv/komponenter/) &nbsp;·&nbsp; [Las dokumentationen ❯](/sv/kom-igang/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

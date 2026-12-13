@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — सुलभ CSS, 7.7 KB gzipped"
-description: "Skeletonic Stylus एक हल्की, मॉड्यूलर Stylus CSS लाइब्रेरी है — WCAG 2.2 तैयार, cascade-layered, 7.7 KB gzipped — जो आधुनिक वेब UI विकास को सरल बनाती है।"
+title: "Skeletonic CSS | रिस्पॉन्सिव साइटों के लिए हल्का CSS"
+description: "gzip में 2.4 kB से छोटे मूल स्टाइलशीट से शुरू करें। बटन, फ़ॉर्म और अन्य कॉम्पोनेंट ज़रूरत के मुताबिक जोड़ें।"
 layout: index
 permalink: https://skeletonic.com/hi/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: hi
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, css framework, सुलभ css, wcag 2.2, हल्की css, cascade layers, design system"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "रिस्पॉन्सिव वेबसाइटों के लिए हल्का CSS फ़्रेमवर्क"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "शुरू करें"
+nav_1_url: "/hi/shuruat/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "रिस्पॉन्सिव लेआउट के लिए हल्का CSS"
+lead: "gzip में 2.4 kB से छोटे मूल स्टाइलशीट से शुरू करें। बटन, फ़ॉर्म और अन्य कॉम्पोनेंट ज़रूरत के मुताबिक जोड़ें।"
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-**8&nbsp;KB gzipped से भी कम** में सुलभ CSS। WCAG&nbsp;2.2 तैयार।
-Cascade-layered। शून्य JavaScript। किसी भी पेज में जोड़ें।
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Skeletonic की संरचना
-
-लाइब्रेरी में प्रवेश के छह रास्ते। अपनी ज़रूरत का चुनें।
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/hi/shuruat/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="शुरू करें" width="48" height="48" loading="lazy" decoding="async">
-    <h3>शुरू करें</h3>
-    <p>एक बार इंस्टॉल करें। सेकंडों में थीम बदलें। CDN से Stylus पाइपलाइन तक।</p>
-  </a>
-  <a class="anatomy-card" href="/hi/ghatak/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="घटक" width="48" height="48" loading="lazy" decoding="async">
-    <h3>घटक</h3>
-    <p>बटन, अलर्ट, बैज, कार्ड, फ़ॉर्म, हेडर — हर स्निपेट कॉपी-पेस्ट के लिए तैयार।</p>
-  </a>
-  <a class="anatomy-card" href="/hi/rang-patti/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="रंग पट्टी" width="48" height="48" loading="lazy" decoding="async">
-    <h3>रंग पट्टी</h3>
-    <p>Material, Tachyons और web-safe रंग प्रणालियाँ। बॉक्स से निकलते ही अनुरूप।</p>
-  </a>
-  <a class="anatomy-card" href="/hi/animations/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="एनिमेशन" width="48" height="48" loading="lazy" decoding="async">
-    <h3>एनिमेशन</h3>
-    <p>Bounce, fade, pulse, shake, vanish और zoom — <code>prefers-reduced-motion</code> के पीछे सुरक्षित।</p>
-  </a>
-  <a class="anatomy-card" href="/hi/sulabhata/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="सुलभता" width="48" height="48" loading="lazy" decoding="async">
-    <h3>सुलभता</h3>
-    <p>फ़ोकस रिंग। AA कंट्रास्ट। स्किप लिंक। कम गति। डार्क मोड। अंतर्निहित।</p>
-  </a>
-  <a class="anatomy-card" href="/hi/suraksha/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="सुरक्षा" width="48" height="48" loading="lazy" decoding="async">
-    <h3>सुरक्षा</h3>
-    <p>CycloneDX SBOM। npm provenance। पिन की गई निर्भरताएँ। CVE-पैच।</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/hi/shuruat/">शुरू करें</a>
+    <a class="roots-secondary" href="/hi/ghatak/">घटक</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/hi/rang-patti/">रंग पट्टी</a>
+    <a href="/hi/animations/">एनिमेशन</a>
+    <a href="/hi/sulabhata/">सुलभता</a>
+    <a href="/hi/suraksha/">सुरक्षा</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">शुरू करें</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## जब आप तैयार हों
-
-[घटक देखें ❯](/hi/ghatak/) &nbsp;·&nbsp; [दस्तावेज़ पढ़ें ❯](/hi/shuruat/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

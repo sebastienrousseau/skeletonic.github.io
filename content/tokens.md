@@ -1,6 +1,6 @@
 ---
-title: "Design tokens — runtime CSS custom properties"
-description: "Every CSS custom property exposed by Skeletonic Stylus v2.0.0 — colours, headings, line heights, golden-ratio constants, focus ring, link colours."
+title: "CSS Design Tokens and Custom Properties | Skeletonic"
+description: "Customise Skeletonic CSS colours, typography, spacing and focus styles with CSS custom properties, and see how to scope changes to one section."
 layout: page
 permalink: https://skeletonic.com/tokens/
 date: 2026-04-30
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -55,11 +55,12 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS Design Tokens and Custom Properties"
 ---
 
-Skeletonic exposes its design system as CSS custom properties on
-`:root`. Override any of them on any ancestor element to retheme that
-subtree at runtime — **no Stylus recompile, no rebuild step**.
+Change your theme with CSS. Skeletonic exposes its design tokens as custom
+properties. Set them on `:root` for the whole page or on a single section
+to style that part of your site.
 
 ```css
 .my-section {

@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — アクセシブルなCSS、gzip圧縮で約7.7 KB"
-description: "Skeletonic Stylus は軽量でモジュール式の Stylus CSS ライブラリです。WCAG 2.2 対応、カスケードレイヤー採用、gzip圧縮で約7.7 KB — モダンな Web UI 開発を効率化するために設計されています。"
+title: "Skeletonic CSS | 軽量なレスポンシブCSSフレームワーク"
+description: "gzip圧縮で2.4 kB未満のコアから始められます。ボタンやフォームなどのコンポーネントは、必要に応じて追加できます。"
 layout: index
 permalink: https://skeletonic.com/ja/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: ja
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, css フレームワーク, アクセシブル css, wcag 2.2, 軽量 css, カスケードレイヤー, デザインシステム"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "軽量なレスポンシブCSSフレームワーク"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "はじめに"
+nav_1_url: "/ja/hajimeni/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "レスポンシブなサイトを、軽量なCSSで。"
+lead: "gzip圧縮で2.4 kB未満のコアから始められます。ボタンやフォームなどのコンポーネントは、必要に応じて追加できます。"
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-アクセシブルな CSS を **gzip圧縮で8&nbsp;KB未満** で実現。WCAG&nbsp;2.2 対応。
-カスケードレイヤー採用。JavaScript 不要。どのページにもすぐに導入できます。
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Skeletonic の構成
-
-ライブラリへの6つの入口。必要なものを選んでください。
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/ja/hajimeni/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="はじめに" width="48" height="48" loading="lazy" decoding="async">
-    <h3>はじめに</h3>
-    <p>一度インストールするだけ。数秒でテーマ設定。CDN から Stylus パイプラインまで対応。</p>
-  </a>
-  <a class="anatomy-card" href="/ja/konponentsu/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="コンポーネント" width="48" height="48" loading="lazy" decoding="async">
-    <h3>コンポーネント</h3>
-    <p>ボタン、アラート、バッジ、カード、フォーム、ヘッダー — すべてのスニペットがコピー＆ペーストで使えます。</p>
-  </a>
-  <a class="anatomy-card" href="/ja/paretto/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="パレット" width="48" height="48" loading="lazy" decoding="async">
-    <h3>パレット</h3>
-    <p>Material、Tachyons、ウェブセーフの各カラーシステム。そのまま準拠しています。</p>
-  </a>
-  <a class="anatomy-card" href="/ja/animeshon/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="アニメーション" width="48" height="48" loading="lazy" decoding="async">
-    <h3>アニメーション</h3>
-    <p>バウンス、フェード、パルス、シェイク、バニッシュ、ズーム — すべて <code>prefers-reduced-motion</code> で制御されます。</p>
-  </a>
-  <a class="anatomy-card" href="/ja/akseshibirithi/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="アクセシビリティ" width="48" height="48" loading="lazy" decoding="async">
-    <h3>アクセシビリティ</h3>
-    <p>フォーカスリング。AAコントラスト。スキップリンク。モーション軽減。ダークモード。すべて組み込み済み。</p>
-  </a>
-  <a class="anatomy-card" href="/ja/sekiyurithi/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="セキュリティ" width="48" height="48" loading="lazy" decoding="async">
-    <h3>セキュリティ</h3>
-    <p>CycloneDX SBOM。npm プロベナンス。固定された依存関係。CVE パッチ適用済み。</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/ja/hajimeni/">はじめに</a>
+    <a class="roots-secondary" href="/ja/konponentsu/">コンポーネント</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/ja/paretto/">パレット</a>
+    <a href="/ja/animeshon/">アニメーション</a>
+    <a href="/ja/akseshibirithi/">アクセシビリティ</a>
+    <a href="/ja/sekiyurithi/">セキュリティ</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">はじめに</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## 準備ができたら
-
-[コンポーネントを見る ❯](/ja/konponentsu/) &nbsp;·&nbsp; [ドキュメントを読む ❯](/ja/hajimeni/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

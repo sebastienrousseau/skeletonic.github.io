@@ -102,38 +102,42 @@
 }
 
 /* Homepage and documentation */
-html[lang="en-GB"] .site-header {
+.site-header {
   position: relative;
   background: var(--surface);
   backdrop-filter: none;
 }
 
-html[lang="en-GB"] :is(.site-nav a, .nav-toggle, #mode-toggle.theme-toggle, #ssg-search-btn) {
+:is(.site-nav a, .nav-toggle, #mode-toggle.theme-toggle, #ssg-search-btn) {
   border-radius: .25rem;
 }
 
-html[lang="en-GB"] .site-nav .nav-cta {
+.brand img {
+  object-fit: contain;
+}
+
+.site-nav .nav-cta {
   border: 1px solid var(--line-soft);
   background: transparent;
   color: var(--ink);
 }
 
-html[lang="en-GB"] .site-nav .nav-cta:hover {
+.site-nav .nav-cta:hover {
   background: var(--surface-soft);
 }
 
-html[lang="en-GB"] :is(.content-wrapper, .header-inner) {
+:is(.content-wrapper, .header-inner) {
   max-inline-size: 60rem;
 }
 
-html[lang="en-GB"] .card-surface {
+.card-surface {
   border: 0;
   padding: 0;
   background: transparent;
   box-shadow: none;
 }
 
-html[lang="en-GB"] .page:not(.page-home) .page-header {
+.page:not(.page-home) .page-header {
   max-inline-size: none;
   text-align: start;
 }
@@ -142,26 +146,62 @@ body:has(.roots-guide) {
   background: var(--surface);
 }
 
+.page-home:has(.roots-guide) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  --roots-accent: light-dark(#075a63, #89dbdc);
+  --roots-accent-ink: light-dark(white, #0b2429);
+}
+
+.page-home:has(.roots-guide) .card-surface,
+.roots-guide {
+  display: contents;
+}
+
+.roots-logo {
+  order: -2;
+  justify-self: center;
+  inline-size: clamp(7.5rem, 13vw, 11rem);
+  block-size: auto;
+  margin-block: clamp(.25rem, 2vw, 1.25rem) 1.4rem;
+}
+
 .page-home:has(.roots-guide) .page-header {
-  margin-block: clamp(1.5rem, 6vw, 4rem) 1.75rem;
+  order: -1;
+  justify-self: center;
+  margin: 0 0 1.75rem;
 }
 
 .page-home:has(.roots-guide) .page-header h1 {
-  font-size: clamp(3rem, 2rem + 5vw, 5.75rem);
-  font-weight: 350;
-  letter-spacing: -.065em;
-  line-height: 1;
-}
-
-.page-home:has(.roots-guide) .lead {
-  max-inline-size: 32ch;
-  font-size: clamp(1.1rem, .95rem + .6vw, 1.42rem);
+  max-inline-size: 17ch;
+  margin: 0 auto;
+  font-size: clamp(2.35rem, 1.6rem + 3.1vw, 4.45rem);
+  font-weight: 450;
+  letter-spacing: -.06em;
+  line-height: 1.05;
   text-wrap: balance;
 }
 
+.page-home:has(.roots-guide) .lead {
+  max-inline-size: 49ch;
+  font-size: clamp(1.025rem, .95rem + .45vw, 1.25rem);
+  text-wrap: pretty;
+}
+
 .roots-start {
-  padding-block-end: clamp(2rem, 7vw, 4rem);
-  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .35rem 1.25rem;
+  padding-block-end: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.roots-secondary {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  font-size: .95rem;
 }
 
 .roots-guide .roots-button {
@@ -171,8 +211,8 @@ body:has(.roots-guide) {
   min-block-size: 2.75rem;
   padding-inline: 1.55rem;
   border-radius: .25rem;
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--roots-accent);
+  color: var(--roots-accent-ink);
   font-size: .8rem;
   font-weight: 650;
   letter-spacing: .08em;
@@ -181,13 +221,7 @@ body:has(.roots-guide) {
 }
 
 .roots-guide .roots-button:hover {
-  background: var(--accent-hover);
-}
-
-.roots-guide .roots-start p {
-  margin: .85rem auto 0;
-  color: var(--ink-muted);
-  font-size: .9rem;
+  background: light-dark(#094952, #a6eeec);
 }
 
 .roots-nav {
@@ -242,6 +276,26 @@ body:has(.roots-guide) .back-to-top a {
 .roots-guide section {
   padding-block: clamp(2rem, 6vw, 3.75rem);
   border-block-end: 1px solid var(--line-soft);
+}
+
+.roots-guide .roots-benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: clamp(1.25rem, 3vw, 3rem);
+  padding-block: 0 clamp(1.75rem, 4vw, 3rem);
+  border-block-end: 0;
+}
+
+.roots-guide .roots-benefits h2 {
+  margin-block-end: .5rem;
+  font-size: 1.15rem;
+  font-weight: 650;
+  letter-spacing: -.02em;
+  text-transform: none;
+}
+
+.roots-guide .roots-benefits p {
+  color: var(--ink-muted);
 }
 
 .roots-guide section h2 {

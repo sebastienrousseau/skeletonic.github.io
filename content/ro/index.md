@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — CSS accesibil, 8,3 KB gzipped"
-description: "Skeletonic Stylus este o bibliotecă CSS Stylus ușoară și modulară — compatibilă WCAG 2.2, cu cascade layers, 8,3 KB gzipped — concepută pentru dezvoltarea modernă a interfețelor web."
+title: "Skeletonic CSS | Framework CSS ușor și adaptabil"
+description: "Începe cu un fișier CSS de sub 2,4 kB după comprimarea gzip. Adaugă butoane, formulare și alte componente când ai nevoie de ele."
 layout: index
 permalink: https://skeletonic.com/ro/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: ro
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, framework css, css accesibil, wcag 2.2, css ușor, cascade layers, sistem de design"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "Framework CSS ușor și adaptabil"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Primii pași"
+nav_1_url: "/ro/primii-pasi/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS adaptabil cu un nucleu ușor"
+lead: "Începe cu un fișier CSS de sub 2,4 kB după comprimarea gzip. Adaugă butoane, formulare și alte componente când ai nevoie de ele."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-CSS accesibil in **sub 8&nbsp;KB gzipped**. Compatibil WCAG&nbsp;2.2.
-Cascade-layered. Zero JavaScript. Adaugă-l în orice pagină.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Anatomia Skeletonic
-
-Șase căi de acces în bibliotecă. Alege ce ai nevoie.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/ro/primii-pasi/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Primii pași" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Primii pași</h3>
-    <p>Instalează o dată. Personalizează în secunde. De la CDN la pipeline Stylus.</p>
-  </a>
-  <a class="anatomy-card" href="/ro/componente/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Componente" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Componente</h3>
-    <p>Butoane, alerte, badge-uri, carduri, formulare, headere — fiecare fragment gata de copiat.</p>
-  </a>
-  <a class="anatomy-card" href="/ro/palete/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Palete" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Palete</h3>
-    <p>Sisteme de culori Material, Tachyons și web-safe. Conforme din start.</p>
-  </a>
-  <a class="anatomy-card" href="/ro/animatii/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Animații" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Animații</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — condiționate de <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/ro/accesibilitate/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Accesibilitate" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Accesibilitate</h3>
-    <p>Inele de focus. Contrast AA. Skip links. Mișcare redusă. Mod întunecat. Integrate nativ.</p>
-  </a>
-  <a class="anatomy-card" href="/ro/securitate/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Securitate" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Securitate</h3>
-    <p>CycloneDX SBOM. Proveniență npm. Dependențe fixate. CVE-uri rezolvate.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/ro/primii-pasi/">Primii pași</a>
+    <a class="roots-secondary" href="/ro/componente/">Componente</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/ro/palete/">Palete</a>
+    <a href="/ro/animatii/">Animații</a>
+    <a href="/ro/accesibilitate/">Accesibilitate</a>
+    <a href="/ro/securitate/">Securitate</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Primii pași</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Pregătit când ești tu
-
-[Explorează componentele ❯](/ro/componente/) &nbsp;·&nbsp; [Citește documentația ❯](/ro/primii-pasi/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

@@ -1,6 +1,6 @@
 ---
-title: "Breakpoints — 38-step responsive ladder"
-description: "Skeletonic doesn't ship the usual xs/sm/md/lg ladder. The container width adapts continuously through 38 min-width media queries from 220 px to 7680 px."
+title: "Responsive CSS Breakpoints | Skeletonic"
+description: "See how the Skeletonic CSS container adapts across viewport sizes, and learn which breakpoints to use when your content needs a different layout."
 layout: page
 permalink: https://skeletonic.com/breakpoints/
 date: 2026-04-30
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -55,16 +55,12 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Responsive CSS Breakpoints"
 ---
 
-Most CSS frameworks expose a 4–5 step breakpoint ladder
-(`xs`, `sm`, `md`, `lg`, `xl`). Skeletonic does not.
-
-Instead, the `.container` width adapts through **38 `min-width` media
-queries** from `13.75em` (220 px) to `480em` (7680 px). The container
-gradually settles into a comfortable measure at every viewport size,
-so layouts work on phones, tablets, laptops, ultrawide monitors, and
-projection walls without you defining a single breakpoint yourself.
+Start with a `.container` for a readable page width. Skeletonic adjusts
+the container as the viewport grows, from phones to large screens.
+Use the reference below when a layout needs a breakpoint of its own.
 
 <hr class="hr-text" data-content="Why">
 

@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus examples"
-description: "Try responsive grids, native form controls and status messages. Use the accompanying HTML snippets as starting points for your site."
+title: "Responsive CSS Examples | Skeletonic"
+description: "Try working Skeletonic CSS examples for responsive grids, native form fields and status messages, with HTML you can copy into your project."
 layout: page
 permalink: https://skeletonic.com/examples/
 date: 2026-12-13
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "A modular Stylus CSS framework with a small core and opt-in UI components."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -55,10 +55,12 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Responsive CSS Examples"
 ---
 
-Use these examples with the [core and UI stylesheets](/getting-started/). The
-[component reference](/components/) shows the full set of controls and states.
+See how a few lines of HTML turn into a responsive grid, a form field or a
+status message. Start with the [core and UI stylesheets](/getting-started/),
+then copy the example you need.
 
 <h2 id="responsive-grid">Responsive grid</h2>
 

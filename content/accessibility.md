@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic CSS Accessibility and WCAG 2.2 Features"
-description: "Learn how Skeletonic handles keyboard focus, contrast, skip links, reduced motion and light and dark themes. Review what your site still needs to test."
+title: "Accessibility in Skeletonic CSS"
+description: "See how Skeletonic CSS supports visible keyboard focus, reduced motion, readable contrast and right-to-left layouts in responsive interfaces."
 layout: page
 permalink: https://skeletonic.com/accessibility/
 date: 2026-04-08
@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,7 +25,7 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Get started"
 nav_1_url: "/getting-started/"
@@ -58,15 +58,16 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Accessibility in Skeletonic CSS"
 ---
 
-> **Skeletonic Stylus v2.0.0 ships WCAG 2.2 conformance as the default
-> behaviour, not as an optional theme.** This page documents what's
-> baked in and what mixins you can opt into for finer control.
+Start with semantic HTML. Skeletonic supplies visible focus styles,
+reduced-motion support and CSS logical properties for right-to-left layouts.
+Use the checks below to verify the colours, labels and keyboard behaviour
+of the pages you build.
 
 <hr class="hr-text" data-content="Out of the box">
 
-## What you get for free
+## Accessibility features
 
-| WCAG 2.2 SC | What v2.0.0 does | How to verify |
+| WCAG 2.2 SC | What the library provides | How to verify |
 |---|---|---|
 | **1.4.3 Contrast (Minimum) — AA** | `--cl-primary` and `--cl-secondary` darkened to ≥ 4.5:1 against white | DevTools → contrast checker |
 | **1.4.11 Non-text Contrast — AA** | Form borders, buttons, badges all ≥ 3:1 | Same |

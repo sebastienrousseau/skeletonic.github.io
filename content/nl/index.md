@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus — Toegankelijke CSS, 8,3 KB gzipped"
-description: "Skeletonic Stylus is een lichtgewicht, modulaire Stylus CSS-bibliotheek — WCAG 2.2 klaar, met cascade-lagen, 8,3 KB gzipped — ontworpen om moderne web-UI-ontwikkeling te stroomlijnen."
+title: "Skeletonic CSS | Lichtgewicht en responsief CSS-framework"
+description: "Begin met een kern van minder dan 2,4 kB na gzip-compressie. Voeg knoppen, formulieren en andere componenten toe wanneer je ze nodig hebt."
 layout: index
 permalink: https://skeletonic.com/nl/
 date: 2026-04-08
@@ -9,13 +9,12 @@ language: nl
 theme_color: "hsl(210, 100%, 42%)"
 keywords: "css, stylus, css framework, toegankelijke css, wcag 2.2, lichtgewicht css, cascade layers, ontwerpsysteem"
 name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "Lichtgewicht en responsief CSS-framework"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,12 +24,12 @@ software_name: "Skeletonic Stylus"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Aan de slag"
+nav_1_url: "/nl/aan-de-slag/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,26 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Responsieve CSS met een lichte kern"
+lead: "Begin met een kern van minder dan 2,4 kB na gzip-compressie. Voeg knoppen, formulieren en andere componenten toe wanneer je ze nodig hebt."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-Toegankelijke CSS in **minder dan 8&nbsp;KB gzipped**. WCAG&nbsp;2.2 klaar.
-Cascade-layered. Geen JavaScript. Direct in elke pagina te gebruiken.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## De anatomie van Skeletonic
-
-Zes paden naar de bibliotheek. Kies wat je nodig hebt.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/nl/aan-de-slag/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Aan de slag" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Aan de slag</h3>
-    <p>Eenmaal installeren. Binnen seconden aanpassen. Van CDN tot Stylus-pipeline.</p>
-  </a>
-  <a class="anatomy-card" href="/nl/componenten/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Componenten" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Componenten</h3>
-    <p>Knoppen, meldingen, badges, kaarten, formulieren, headers — elk fragment direct klaar voor gebruik.</p>
-  </a>
-  <a class="anatomy-card" href="/nl/paletten/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Paletten" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Paletten</h3>
-    <p>Material-, Tachyons- en webveilige kleursystemen. Direct conform.</p>
-  </a>
-  <a class="anatomy-card" href="/nl/animaties/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Animaties" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Animaties</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — afgeschermd achter <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/nl/toegankelijkheid/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Toegankelijkheid" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Toegankelijkheid</h3>
-    <p>Focusringen. AA-contrast. Skip-links. Beperkte beweging. Donkere modus. Ingebouwd.</p>
-  </a>
-  <a class="anatomy-card" href="/nl/beveiliging/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Beveiliging" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Beveiliging</h3>
-    <p>CycloneDX SBOM. npm-herkomst. Vastgepinde afhankelijkheden. CVE-gepatcht.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/nl/aan-de-slag/">Aan de slag</a>
+    <a class="roots-secondary" href="/nl/componenten/">Componenten</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/nl/paletten/">Paletten</a>
+    <a href="/nl/animaties/">Animaties</a>
+    <a href="/nl/toegankelijkheid/">Toegankelijkheid</a>
+    <a href="/nl/beveiliging/">Beveiliging</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Aan de slag</h2>
+    <pre tabindex="0" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Klaar wanneer jij dat bent
-
-[Componenten bekijken ❯](/nl/componenten/) &nbsp;·&nbsp; [Documentatie lezen ❯](/nl/aan-de-slag/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)
