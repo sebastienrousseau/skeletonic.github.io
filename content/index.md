@@ -126,7 +126,7 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
           </select>
         </div>
       </div>
-      <div class="project-preview" aria-label="Layout preview">
+      <div class="project-preview" role="group" aria-label="Layout preview">
         <p id="project-preview-name">Weekend project</p>
         <div id="project-preview-grid" class="project-preview-grid" data-columns="1" aria-hidden="true">
           <span></span><span></span><span></span>
