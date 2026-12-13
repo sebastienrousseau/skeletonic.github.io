@@ -237,3 +237,53 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Component demonstrations */
+.prose .demo-spaced {
+  margin-block-start: 1rem;
+}
+
+.prose .demo-tags {
+  line-height: 2.6;
+}
+
+.demo-grid {
+  margin-block-end: .5rem;
+}
+
+.demo-cell {
+  padding: .75rem;
+  border-radius: .25rem;
+  background: var(--surface-soft);
+  color: var(--ink);
+  text-align: center;
+}
+
+.demo-cell-alt {
+  background: var(--accent-soft);
+}
+
+#demo-dropdown-trigger {
+  anchor-name: --dropdown-anchor;
+}
+
+#demo-tooltip-trigger {
+  anchor-name: --tooltip-anchor;
+}
+
+.demo-controls-row,
+.demo-toggle-label {
+  align-items: center;
+}
+
+.demo-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.prose .demo-toggle-label {
+  display: inline-flex;
+  gap: .75rem;
+  cursor: pointer;
+}

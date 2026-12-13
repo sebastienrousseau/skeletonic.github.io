@@ -167,7 +167,7 @@ for forms on narrow viewports.
   <a href="#" class="button secondary">Save as draft</a>
   <a href="#" class="button warning">Discard</a>
 </div>
-<p style="margin-top:1rem;">
+<p class="demo-spaced">
   <a href="#" class="button primary block">Full-width call to action</a>
 </p>
 </section>
@@ -612,7 +612,7 @@ of colour — pair with any text colour.
 ```
 
 <section aria-labelledby="link-effects">
-<p style="line-height:2.6;">
+<p class="demo-tags">
   <a href="#link-effects" class="link-1">link-1</a> ·
   <a href="#link-effects" class="link-2">link-2</a> ·
   <a href="#link-effects" class="link-3">link-3</a> ·
@@ -665,22 +665,22 @@ gap; `.grid-cols-N` (1–12) generates the column tracks; `.col-span-N`
 ```
 
 <section aria-labelledby="grid">
-<div class="grid grid-cols-2" style="margin-bottom:.5rem;">
-  <div style="padding:.75rem;background:var(--cl-grey-100);color:var(--foreground-color);border-radius:.25rem;text-align:center;">Half</div>
-  <div style="padding:.75rem;background:var(--cl-grey-200);color:var(--foreground-color);border-radius:.25rem;text-align:center;">Half</div>
+<div class="grid grid-cols-2 demo-grid">
+  <div class="demo-cell">Half</div>
+  <div class="demo-cell demo-cell-alt">Half</div>
 </div>
 
-<div class="grid grid-cols-3" style="margin-bottom:.5rem;">
-  <div style="padding:.75rem;background:var(--cl-grey-100);color:var(--foreground-color);border-radius:.25rem;text-align:center;">Third</div>
-  <div style="padding:.75rem;background:var(--cl-grey-200);color:var(--foreground-color);border-radius:.25rem;text-align:center;">Third</div>
-  <div style="padding:.75rem;background:var(--cl-grey-100);color:var(--foreground-color);border-radius:.25rem;text-align:center;">Third</div>
+<div class="grid grid-cols-3 demo-grid">
+  <div class="demo-cell">Third</div>
+  <div class="demo-cell demo-cell-alt">Third</div>
+  <div class="demo-cell">Third</div>
 </div>
 
 <div class="grid grid-cols-3">
-  <div class="col-span-2" style="padding:.75rem;background:var(--cl-grey-100);color:var(--foreground-color);border-radius:.25rem;text-align:center;">
+  <div class="col-span-2 demo-cell">
   Two thirds (col-span-2)
   </div>
-  <div style="padding:.75rem;background:var(--cl-grey-200);color:var(--foreground-color);border-radius:.25rem;text-align:center;">Third</div>
+  <div class="demo-cell demo-cell-alt">Third</div>
 </div>
 </section>
 
@@ -819,7 +819,7 @@ Accessible overlay windows utilizing the native HTML `<dialog>` element, discret
 Pure CSS context menus built on top of the HTML Popover API and CSS Anchor Positioning.
 
 ```html
-<button type="button" class="button primary" popovertarget="demoDropdown" style="anchor-name: --dropdown-anchor;">
+<button type="button" class="button primary" popovertarget="demoDropdown" id="demo-dropdown-trigger">
   Options Menu
 </button>
 
@@ -837,7 +837,7 @@ Pure CSS context menus built on top of the HTML Popover API and CSS Anchor Posit
 Zero-JavaScript informational tooltips leveraging the HTML Popover API with automated positioning.
 
 ```html
-<button type="button" class="button secondary" popovertarget="demoTooltip" style="anchor-name: --tooltip-anchor;">
+<button type="button" class="button secondary" popovertarget="demoTooltip" id="demo-tooltip-trigger">
   Hover or Focus Me
 </button>
 
@@ -857,7 +857,7 @@ Hardware-accelerated CSS spinners for visual status feedback during async proces
 ```
 
 <section aria-labelledby="loaders">
-<p style="display:flex; align-items:center; gap:1.5rem;">
+<p class="demo-controls-row">
   <span class="loader loader-sm" role="status" aria-label="Loading small"></span>
   <span class="loader" role="status" aria-label="Loading default"></span>
   <span class="loader loader-lg" role="status" aria-label="Loading large"></span>
@@ -869,7 +869,7 @@ Hardware-accelerated CSS spinners for visual status feedback during async proces
 Native, accessible switch toggles using HTML checkboxes with `role="switch"`.
 
 ```html
-<label style="display:inline-flex; align-items:center; gap:0.75rem; cursor:pointer;">
+<label class="demo-toggle-label">
   <input type="checkbox" role="switch" class="toggle" checked>
   <span>Enable Automatic Updates</span>
 </label>
@@ -877,7 +877,7 @@ Native, accessible switch toggles using HTML checkboxes with `role="switch"`.
 
 <section aria-labelledby="toggles">
 <p>
-  <label style="display:inline-flex; align-items:center; gap:0.75rem; cursor:pointer;">
+  <label class="demo-toggle-label">
     <input type="checkbox" role="switch" class="toggle" checked>
     <span>Enable Automatic Updates</span>
   </label>

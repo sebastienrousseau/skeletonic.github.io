@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-.PHONY: all build serve audit contrast validate compress prune theme-sync clean help
+.PHONY: all build serve test audit contrast validate compress prune theme-sync clean help
 
 all: build
 
@@ -38,6 +38,9 @@ theme-sync:
 	rm -rf _layouts
 	cp -R "$(THEME_DIR)/_layouts" _layouts
 	@git --no-pager diff --stat -- _layouts
+
+test:
+	node --experimental-test-coverage --test --test-coverage-include=worker/notFound.js --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 scripts/test-worker.mjs
 
 audit: contrast validate
 	@if command -v pa11y-ci >/dev/null 2>&1; then \
