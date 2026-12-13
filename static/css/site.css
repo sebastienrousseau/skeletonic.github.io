@@ -587,13 +587,12 @@ body:has(.roots-guide) .back-to-top a {
 
 /* Component reference */
 :is(.content-wrapper, .header-inner):where(body:has(.component-guide) *) {
-  max-inline-size: calc(var(--site-unit) * 63 + var(--site-section));
+  max-inline-size: calc(var(--site-unit) * 54);
 }
 
 .component-guide {
-  --guide-main: calc(var(--site-unit) * 50);
   display: grid;
-  grid-template-columns: minmax(0, var(--guide-main));
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--site-section);
 }
 
@@ -606,16 +605,21 @@ body:has(.roots-guide) .back-to-top a {
 }
 
 .component-index {
-  padding: var(--site-unit);
   border: 1px solid var(--line-soft);
   border-radius: .8rem;
   background: var(--surface);
 }
 
-.component-index p {
-  margin: 0 0 .4rem;
+.component-index summary {
+  min-block-size: var(--tap-size);
+  padding: var(--site-small) var(--site-unit);
   color: var(--ink);
   font-weight: 650;
+  cursor: pointer;
+}
+
+.component-index nav {
+  padding: 0 var(--site-small) var(--site-small);
 }
 
 .prose .component-index ul {
@@ -777,35 +781,6 @@ body:has(.roots-guide) .back-to-top a {
 @container (min-width: 48rem) {
   .form-example {
     grid-template-columns: minmax(0, calc((100% - var(--panel-seam)) / var(--phi))) minmax(0, 1fr);
-  }
-}
-
-/* The reading track reaches its cap before the index moves beside it. */
-@media (min-width: 76rem) {
-  .component-guide {
-    grid-template-columns: var(--guide-main) minmax(0, 1fr);
-  }
-
-  .component-content {
-    grid-area: 1 / 1;
-  }
-
-  .component-index {
-    grid-area: 1 / 2;
-    position: sticky;
-    overflow-anchor: none;
-    top: 5rem;
-    align-self: start;
-    max-block-size: calc(100dvh - 6rem);
-    overflow: auto;
-  }
-
-  .prose .component-index ul {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .component-index-detail {
-    margin-inline-start: .75rem;
   }
 }
 

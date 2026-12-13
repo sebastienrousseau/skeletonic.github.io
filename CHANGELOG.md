@@ -7,8 +7,8 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
-- Reserve scrollbar space and keep the reading column stable as the Components
-  index moves beside it. Buttons animate colour changes without animating size.
+- Reserve scrollbar space and keep the Components index in one place at every
+  width. Buttons animate colour changes without animating size.
 
 
 - Typography, gutters, gaps and control sizes scale together with the viewport.

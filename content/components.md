@@ -65,21 +65,23 @@ as expanding a section or opening a dialog.
 
 <div class="component-guide">
 
-<nav class="component-index" aria-label="On this page">
-  <p>On this page</p>
-  <ul>
-    <li><a href="#inputs">Inputs</a></li>
-    <li><a href="#feedback">Feedback</a></li>
-    <li><a href="#surface">Surfaces</a></li>
-    <li><a href="#forms">Forms</a></li>
-    <li class="component-index-detail"><a href="#form-fields">Form fields</a></li>
-    <li class="component-index-detail"><a href="#status-inputs">Validation states</a></li>
-    <li class="component-index-detail"><a href="#fieldsets">Fieldsets</a></li>
-    <li><a href="#typography">Typography</a></li>
-    <li><a href="#layout">Layout</a></li>
-    <li><a href="#accordions">Disclosure and dialogs</a></li>
-  </ul>
-</nav>
+<details class="component-index">
+  <summary>On this page</summary>
+  <nav aria-label="On this page">
+    <ul>
+      <li><a href="#inputs">Inputs</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+      <li><a href="#surface">Surfaces</a></li>
+      <li><a href="#forms">Forms</a></li>
+      <li class="component-index-detail"><a href="#form-fields">Form fields</a></li>
+      <li class="component-index-detail"><a href="#status-inputs">Validation states</a></li>
+      <li class="component-index-detail"><a href="#fieldsets">Fieldsets</a></li>
+      <li><a href="#typography">Typography</a></li>
+      <li><a href="#layout">Layout</a></li>
+      <li><a href="#accordions">Disclosure and dialogs</a></li>
+    </ul>
+  </nav>
+</details>
 
 <div class="component-content">
 
