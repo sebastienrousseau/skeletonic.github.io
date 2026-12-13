@@ -438,15 +438,16 @@ Inputs, labels, and groupings for collecting user data.
       <pre tabindex="0" role="region" aria-label="Contact form HTML"><code>&lt;form&gt;
   &lt;p&gt;* Required&lt;/p&gt;
   &lt;label&gt;Name *
-    &lt;input name="name" required&gt;
+    &lt;input name="name"
+      required&gt;
   &lt;/label&gt;
   &lt;label&gt;Email *
-    &lt;input name="email" required
-           type="email"&gt;
+    &lt;input type="email"
+      name="email" required&gt;
   &lt;/label&gt;
   &lt;label&gt;Message
     &lt;textarea name="message"
-              rows="3"&gt;&lt;/textarea&gt;
+      rows="3"&gt;&lt;/textarea&gt;
   &lt;/label&gt;
   &lt;button&gt;Send&lt;/button&gt;
 &lt;/form&gt;</code></pre>
