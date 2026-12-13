@@ -43,6 +43,13 @@
             "maxNumericValue": 61440,
             "aggregationMethod": "median"
           }
+        ],
+        "errors-in-console": [
+          "error",
+          {
+            "minScore": 1,
+            "aggregationMethod": "median"
+          }
         ]
       }
     }

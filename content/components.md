@@ -784,35 +784,35 @@ Zero-JavaScript collapsible disclosure containers leveraging the HTML5 `<details
 Accessible overlay windows utilizing the native HTML `<dialog>` element, discrete view transitions, and custom backdrop blurs.
 
 ```html
-<dialog class="modal" id="demoModal">
+<dialog class="modal" id="demoModal" aria-labelledby="demoModalTitle">
   <div class="modal-header">
-    <h3>System Update</h3>
+    <h3 id="demoModalTitle">System Update</h3>
   </div>
   <p>Skeletonic Stylus 2.0 has successfully initialized native cascade layers and OKLCH color spaces.</p>
   <div class="modal-footer">
-    <button type="button" class="button secondary" onclick="document.getElementById('demoModal').close()">Cancel</button>
-    <button type="button" class="button primary" onclick="document.getElementById('demoModal').close()">Confirm</button>
+    <button type="button" class="button secondary" commandfor="demoModal" command="close">Cancel</button>
+    <button type="button" class="button primary" commandfor="demoModal" command="close">Confirm</button>
   </div>
 </dialog>
 
-<button type="button" class="button primary" onclick="document.getElementById('demoModal').showModal()">Open Dialog</button>
+<button type="button" class="button primary" commandfor="demoModal" command="show-modal">Open Dialog</button>
 ```
 
 <section aria-labelledby="modals">
-<dialog class="modal" id="demoModal">
+<dialog class="modal" id="demoModal" aria-labelledby="demoModalTitle">
   <div class="modal-header">
-    <h3>System Update</h3>
+    <h3 id="demoModalTitle">System Update</h3>
   </div>
   <p>Skeletonic Stylus 2.0 has successfully initialized native cascade layers and OKLCH color spaces.</p>
   <div class="modal-footer">
-    <button type="button" class="button secondary" onclick="document.getElementById('demoModal').close()">Cancel</button>
-    <button type="button" class="button primary" onclick="document.getElementById('demoModal').close()">Confirm</button>
+    <button type="button" class="button secondary" commandfor="demoModal" command="close">Cancel</button>
+    <button type="button" class="button primary" commandfor="demoModal" command="close">Confirm</button>
   </div>
 </dialog>
-<button type="button" class="button primary" onclick="document.getElementById('demoModal').showModal()">Open Dialog</button>
+<button type="button" class="button primary" commandfor="demoModal" command="show-modal">Open Dialog</button>
 </section>
 
-> **Accessibility note.** Using `showModal()` automatically trap-focuses keyboard navigation inside the dialog, manages `aria-modal="true"`, and supports closing via the `Escape` key natively.
+> **Accessibility note.** The native modal keeps keyboard focus within the dialog and closes with Escape.
 
 <h3 id="dropdowns">Dropdowns</h3>
 
