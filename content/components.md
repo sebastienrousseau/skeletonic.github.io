@@ -434,25 +434,24 @@ Inputs, labels, and groupings for collecting user data.
     <div class="form-source">
       <h4>HTML</h4>
       <pre tabindex="0" aria-label="Contact form HTML"><code>&lt;form&gt;
-  &lt;label&gt;
-    Name (required)
-    &lt;input name="name" required&gt;
-  &lt;/label&gt;
-  &lt;label&gt;
-    Email (required)
-    &lt;input name="email"
-           type="email" required&gt;
-  &lt;/label&gt;
-  &lt;label&gt;
-    Message
-    &lt;textarea name="message"
-              rows="3"&gt;&lt;/textarea&gt;
-  &lt;/label&gt;
-  &lt;button type="submit"&gt;Send&lt;/button&gt;
+  &lt;p&gt;* Required&lt;/p&gt;
+  &lt;label for="name"&gt;Name *&lt;/label&gt;
+  &lt;input id="name" name="name"
+         required&gt;
+
+  &lt;label for="email"&gt;Email *&lt;/label&gt;
+  &lt;input id="email" name="email"
+         type="email" required&gt;
+
+  &lt;label for="msg"&gt;Message&lt;/label&gt;
+  &lt;textarea id="msg" name="message"
+            rows="3"&gt;&lt;/textarea&gt;
+
+  &lt;button&gt;Send&lt;/button&gt;
 &lt;/form&gt;</code></pre>
     </div>
   </div>
-  <p class="form-guidance">Mark required fields in the visible label. Use text to explain validation errors.</p>
+  <p class="form-guidance">Explain that an asterisk marks a required field. Use text to explain validation errors.</p>
 </section>
 
 <h3 id="status-inputs">Status inputs</h3>

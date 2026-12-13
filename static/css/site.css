@@ -571,11 +571,13 @@ body:has(.roots-guide) .back-to-top a {
   padding: 0;
   color: var(--code-ink);
   background: transparent;
+  font-size: .825rem;
+  line-height: 1.4;
+  white-space: pre;
 }
 
 .prose .form-source pre code {
-  font-size: .825rem;
-  line-height: 1.45;
+  font-size: inherit;
 }
 
 .prose .form-guidance {
