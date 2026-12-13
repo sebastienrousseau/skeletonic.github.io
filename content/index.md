@@ -109,20 +109,30 @@ headline: "Skeletonic Stylus, a responsive CSS framework"
   </section>
   <section id="forms" aria-labelledby="forms-heading">
     <h2 id="forms-heading">Forms</h2>
-    <p>Try the fields below, then explore <a href="/components/#form-fields">form controls and validation states</a> in the UI reference.</p>
-    <div class="roots-fields">
-      <div>
-        <label for="project">Project name</label>
-        <input id="project" type="text" placeholder="Weekend project">
+    <p>See how Skeletonic styles <a href="/components/#form-fields">form controls and validation states</a>.</p>
+    <div id="project-demo" hidden>
+      <p>Give your project a name and choose how many columns to show.</p>
+      <div class="roots-fields">
+        <div>
+          <label for="project">Project name</label>
+          <input id="project" type="text" maxlength="60" placeholder="Weekend project">
+        </div>
+        <div>
+          <label for="layout">Layout</label>
+          <select id="layout">
+            <option value="1">Single column</option>
+            <option value="2">Two columns</option>
+            <option value="3">Three columns</option>
+          </select>
+        </div>
       </div>
-      <div>
-        <label for="layout">Layout</label>
-        <select id="layout">
-          <option>Single column</option>
-          <option>Two columns</option>
-          <option>Three columns</option>
-        </select>
+      <div class="project-preview" aria-label="Layout preview">
+        <p id="project-preview-name">Weekend project</p>
+        <div id="project-preview-grid" class="project-preview-grid" data-columns="1" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
       </div>
     </div>
+    <script src="/js/project-demo.js" defer></script>
   </section>
 </div>

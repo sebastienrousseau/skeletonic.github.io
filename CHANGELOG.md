@@ -7,6 +7,9 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- The theme control uses drawn icons, and navigation hover states use visible
+  underlines. The homepage’s project name and layout fields update the preview.
+
 - The site uses Skeletonic as the brand name, with the logo’s blue-grey
   palette. The form preview uses a single aligned column of fields and
   larger touch controls. Shared type, spacing and colour tints derive from
