@@ -89,9 +89,10 @@ for (const demo of document.querySelectorAll("[data-photo-carousel]")) {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       const slide = document.getElementById(link.hash.slice(1));
-      slide.scrollIntoView({
-        block: "nearest",
-        inline: "start",
+      const edge = getComputedStyle(track).direction === "rtl" ? "right" : "left";
+      const offset = slide.getBoundingClientRect()[edge] - track.getBoundingClientRect()[edge];
+      track.scrollBy({
+        left: offset,
         behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
       });
       showCurrent(slide.id);
