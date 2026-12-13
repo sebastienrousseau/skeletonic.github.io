@@ -798,11 +798,14 @@ body:has(.roots-guide) .back-to-top a {
 
 .divider-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
   gap: var(--site-unit);
 }
 
 .divider-gallery figure {
+  display: grid;
+  grid-template-rows: 1fr calc(var(--site-unit) * 3);
+  row-gap: var(--site-small);
   min-inline-size: 0;
   margin: 0;
   padding: var(--site-unit);
@@ -819,15 +822,16 @@ body:has(.roots-guide) .back-to-top a {
 
 .prose .divider-gallery hr {
   border: revert-layer;
-  margin-block: var(--site-unit) 0;
+  align-self: center;
+  margin-block: 0;
 }
 
 .divider-inline {
   display: flex;
+  align-self: center;
   flex-wrap: wrap;
   align-items: center;
   gap: var(--site-small);
-  margin-block-start: var(--site-unit);
 }
 
 .prose .divider-gallery .divider-inline hr { margin: 0; }
