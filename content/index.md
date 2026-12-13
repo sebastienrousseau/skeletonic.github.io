@@ -30,14 +30,10 @@ software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
 software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-headline: "CSS for the web you already write"
-lead: "Skeletonic Stylus gives you a responsive grid, accessible controls and modular components. Add a stylesheet or customise the Stylus source."
-nav_1_label: "Get started"
+headline: "Skeletonic"
+lead: "A lightweight CSS starting point for responsive websites."
+nav_1_label: "Docs"
 nav_1_url: "/getting-started/"
-nav_2_label: "Components"
-nav_2_url: "/components/"
-nav_3_label: "Examples"
-nav_3_url: "/examples/"
 nav_cta_label: "GitHub"
 nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
@@ -63,48 +59,55 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Skeletonic Stylus, a responsive CSS framework"
 ---
 
-<div class="home-actions">
-  <a class="btn btn-primary" href="/getting-started/">Get started</a>
-  <a class="btn btn-outline-dark" href="/examples/">Explore examples</a>
+<div class="roots-guide">
+  <div class="roots-start">
+    <a class="roots-button" href="#start">Get started</a>
+    <p>2.35 kB gzipped core · No JavaScript required</p>
+  </div>
+  <nav class="roots-nav" aria-label="On this page">
+    <a href="#start">Install</a>
+    <a href="#grid">Grid</a>
+    <a href="#type">Typography</a>
+    <a href="#forms">Forms</a>
+    <a href="/examples/">Examples</a>
+  </nav>
+  <section id="start" aria-labelledby="install-heading">
+    <h2 id="install-heading">Get started</h2>
+    <p>Add the core stylesheet to your HTML. It gives you a reset, type and layout defaults.</p>
+    <pre tabindex="0" aria-label="Stylesheet link"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
+    <p>For npm, Stylus and the optional UI stylesheet, see the <a href="/getting-started/">installation guide</a>.</p>
+  </section>
+  <section id="grid" aria-labelledby="grid-heading">
+    <h2 id="grid-heading">The grid</h2>
+    <p>Use <code>.auto-grid</code> to lay out content in equal columns. The columns stack when space runs out.</p>
+    <div class="auto-grid roots-grid">
+      <div>First column</div>
+      <div>Second column</div>
+    </div>
+    <p><a href="/examples/#responsive-grid">See the responsive grid example</a></p>
+  </section>
+  <section id="type" aria-labelledby="type-heading">
+    <h2 id="type-heading">Typography</h2>
+    <h3 class="roots-type">A little room to read.</h3>
+    <p>Headings scale with the viewport. Body copy follows the system font, with styles for <strong>strong text</strong>, <em>emphasis</em> and <code>inline code</code>.</p>
+  </section>
+  <section id="forms" aria-labelledby="forms-heading">
+    <h2 id="forms-heading">Forms</h2>
+    <p>Try a text input and select. The <a href="/components/">component reference</a> covers more form controls.</p>
+    <div class="roots-fields">
+      <div>
+        <label for="project">Project name</label>
+        <input id="project" type="text" placeholder="Weekend project">
+      </div>
+      <div>
+        <label for="layout">Layout</label>
+        <select id="layout">
+          <option>Single column</option>
+          <option>Two columns</option>
+          <option>Three columns</option>
+        </select>
+      </div>
+    </div>
+  </section>
 </div>
-
-<section class="home-install" aria-labelledby="quick-start">
-  <div>
-    <h2 id="quick-start">Start with one stylesheet</h2>
-    <p>Add the core styles to plain HTML. Bring in the UI bundle when you need more components.</p>
-  </div>
-  <pre tabindex="0"><code>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.1/css/core/skeletonic.min.css"&gt;</code></pre>
-</section>
-
-<section class="home-demo" aria-labelledby="demo-heading">
-  <div class="demo-copy">
-    <h2 id="demo-heading">Try the form controls</h2>
-    <p>Tab between controls and open the selector. The fields are styled with Skeletonic.</p>
-    <pre tabindex="0"><code>&lt;label for="project"&gt;Project name&lt;/label&gt;
-&lt;input id="project" type="text"&gt;
-&lt;label for="layout"&gt;Layout&lt;/label&gt;
-&lt;select id="layout"&gt;…&lt;/select&gt;</code></pre>
-  </div>
-  <div class="demo-controls">
-    <label for="project">Project name</label>
-    <input id="project" type="text" placeholder="Weekend project">
-    <label for="layout">Layout</label>
-    <select id="layout">
-      <option>Single column</option>
-      <option>Two columns</option>
-      <option>Three columns</option>
-    </select>
-  </div>
-</section>
-
-<section aria-labelledby="library">
-  <h2 id="library">Explore the library</h2>
-  <ul class="home-topics">
-    <li><a href="/components/">Components</a><p>Buttons, cards, alerts and form controls.</p></li>
-    <li><a href="/utilities/">Layout and utilities</a><p>Grid, responsive spacing and alignment.</p></li>
-    <li><a href="/tokens/">Design tokens</a><p>Colour, typography and spacing values.</p></li>
-    <li><a href="/palettes/">Palettes</a><p>Optional Material, Tachyons and web-safe colours.</p></li>
-    <li><a href="/animations/">Animations</a><p>Motion utilities with reduced-motion support.</p></li>
-    <li><a href="/accessibility/">Accessibility</a><p>Focus, contrast and right-to-left layouts.</p></li>
-  </ul>
-</section>

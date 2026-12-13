@@ -7,9 +7,9 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Added
 
-- The home page introduces installation with a one-line CSS link, a form
-  preview and direct links to the component documentation. The examples page
-  shows working grid, form and alert patterns alongside their HTML.
+- The home page puts installation, grid, typography and native form examples
+  in one guide with direct links to the component documentation. The
+  examples page shows working grid, form and alert patterns alongside their HTML.
 
 ### Fixed
 

@@ -60,7 +60,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Use these examples with the [core and UI stylesheets](/getting-started/). The
 [component reference](/components/) shows the full set of controls and states.
 
-## Responsive grid
+<h2 id="responsive-grid">Responsive grid</h2>
 
 The outer grid sets the query container. The three columns stack when that container is 48 em wide or less.
 

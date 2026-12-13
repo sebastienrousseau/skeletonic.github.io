@@ -101,110 +101,198 @@
 .sk-header .sk-toggle:checked ~ .sk-menu{display:flex;}
 }
 
-/* Documentation landing page */
-.page-home:has(.home-actions) .page-header {
-  max-inline-size: 49rem;
-  margin-inline: 0;
-  text-align: start;
+/* Homepage and documentation */
+html[lang="en-GB"] .site-header {
+  position: relative;
+  background: var(--surface);
+  backdrop-filter: none;
 }
 
-.page-home:has(.home-actions) .page-header h1 {
-  font-size: clamp(2.6rem, 1.6rem + 4.5vw, 5rem);
-  letter-spacing: -.045em;
-  line-height: 1.05;
-  text-wrap: balance;
+html[lang="en-GB"] :is(.site-nav a, .nav-toggle, #mode-toggle.theme-toggle, #ssg-search-btn) {
+  border-radius: .25rem;
 }
 
-.page-home:has(.home-actions) .card-surface {
-  max-inline-size: none;
+html[lang="en-GB"] .site-nav .nav-cta {
+  border: 1px solid var(--line-soft);
+  background: transparent;
+  color: var(--ink);
+}
+
+html[lang="en-GB"] .site-nav .nav-cta:hover {
+  background: var(--surface-soft);
+}
+
+html[lang="en-GB"] :is(.content-wrapper, .header-inner) {
+  max-inline-size: 60rem;
+}
+
+html[lang="en-GB"] .card-surface {
   border: 0;
   padding: 0;
   background: transparent;
   box-shadow: none;
 }
 
-.home-actions {
+html[lang="en-GB"] .page:not(.page-home) .page-header {
+  max-inline-size: none;
+  text-align: start;
+}
+
+body:has(.roots-guide) {
+  background: var(--surface);
+}
+
+.page-home:has(.roots-guide) .page-header {
+  margin-block: clamp(1.5rem, 6vw, 4rem) 1.75rem;
+}
+
+.page-home:has(.roots-guide) .page-header h1 {
+  font-size: clamp(3rem, 2rem + 5vw, 5.75rem);
+  font-weight: 350;
+  letter-spacing: -.065em;
+  line-height: 1;
+}
+
+.page-home:has(.roots-guide) .lead {
+  max-inline-size: 32ch;
+  font-size: clamp(1.1rem, .95rem + .6vw, 1.42rem);
+  text-wrap: balance;
+}
+
+.roots-start {
+  padding-block-end: clamp(2rem, 7vw, 4rem);
+  text-align: center;
+}
+
+.roots-guide .roots-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.75rem;
+  padding-inline: 1.55rem;
+  border-radius: .25rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: .8rem;
+  font-weight: 650;
+  letter-spacing: .08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.roots-guide .roots-button:hover {
+  background: var(--accent-hover);
+}
+
+.roots-guide .roots-start p {
+  margin: .85rem auto 0;
+  color: var(--ink-muted);
+  font-size: .9rem;
+}
+
+.roots-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: .75rem;
-  margin-block-end: clamp(2.5rem, 7vw, 5rem);
+  gap: 0 clamp(.75rem, 3vw, 2.5rem);
+  border-block: 1px solid var(--line-soft);
 }
 
-.home-install,
-.home-demo {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(1rem, 4vw, 3rem);
-  padding: clamp(1rem, 4vw, 2.5rem);
-  margin-block-end: clamp(2rem, 6vw, 4rem);
-  border: 1px solid var(--line);
-  border-radius: 1rem;
-  background: var(--surface-soft);
-}
-
-.home-install h2,
-.home-demo h2,
-.home-install p,
-.home-install pre,
-.home-demo pre {
-  margin: 0;
-}
-
-.home-install h2,
-.home-demo h2 {
-  margin-block-end: .75rem;
-}
-
-.home-install code {
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-}
-
-.demo-controls {
-  padding: clamp(1rem, 4vw, 2rem);
-  border: 1px solid var(--line);
-  border-radius: .75rem;
-  background: var(--surface);
-}
-
-.demo-controls :is(input, select) {
-  display: block;
-  inline-size: 100%;
-  min-block-size: 2.75rem;
-}
-
-.demo-controls input {
-  margin-block-end: 1rem;
-}
-
-.prose .home-topics {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1px;
-  padding: 1px;
-  border-radius: 1rem;
-  background: var(--line);
-  overflow: clip;
-  list-style: none;
-}
-
-.prose .home-topics li {
-  margin: 0;
-  padding: 1.25rem;
-  background: var(--surface);
-}
-
-.home-topics a {
+.roots-nav a {
   display: inline-flex;
   align-items: center;
   min-block-size: 2.75rem;
+  color: var(--ink);
+  font-size: .78rem;
   font-weight: 650;
+  letter-spacing: .06em;
+  text-decoration: none;
+  text-transform: uppercase;
 }
 
-.prose .home-topics p {
-  margin: 0;
-  color: var(--ink-muted);
+.roots-nav a:hover {
+  text-decoration: underline;
+}
+
+body:has(.roots-guide) :is(.footer-grid, .footer-grid ul) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1rem;
+}
+
+body:has(.roots-guide) .footer-grid {
+  padding-block: .25rem 1rem;
+}
+
+body:has(.roots-guide) :is(.footer-about, .footer-grid h2) {
+  display: none;
+}
+
+body:has(.roots-guide) .back-to-top {
+  padding-block: .5rem 0;
+}
+
+body:has(.roots-guide) .back-to-top a {
+  border: 0;
+  font-size: .9rem;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.roots-guide section {
+  padding-block: clamp(2rem, 6vw, 3.75rem);
+  border-block-end: 1px solid var(--line-soft);
+}
+
+.roots-guide section h2 {
+  margin: 0 0 1rem;
+  font-size: .95rem;
+  font-weight: 700;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+}
+
+.roots-guide section p:last-child {
+  margin-block-end: 0;
+}
+
+.roots-guide pre {
+  border: 1px solid var(--line-soft);
+  border-radius: .3rem;
+  background: var(--surface-soft);
+  color: var(--ink);
+}
+
+.roots-guide .roots-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .75rem;
+  margin-block-end: 1rem;
+}
+
+.roots-grid > div {
+  padding: .55rem;
+  border-radius: .25rem;
+  background: var(--surface-soft);
+  text-align: center;
+  font-size: .9rem;
+}
+
+.roots-guide .roots-type {
+  margin-block: 0 .65rem;
+  font-size: clamp(1.6rem, 1.3rem + 1.5vw, 2.35rem);
+  font-weight: 400;
+  letter-spacing: -.035em;
+}
+
+.roots-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.roots-guide .roots-fields :is(input, select) {
+  min-block-size: 2.75rem;
+  border-radius: .25rem;
 }
 
 .example-grid {
@@ -216,26 +304,7 @@
   margin: 0;
   padding: 1rem;
   border: 1px solid var(--line);
-  border-radius: .5rem;
-}
-
-@media (max-width: 48rem) {
-  .home-install,
-  .home-demo {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-@media (max-width: 60rem) {
-  .prose .home-topics {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 36rem) {
-  .prose .home-topics {
-    grid-template-columns: minmax(0, 1fr);
-  }
+  border-radius: .25rem;
 }
 
 /* Component demonstrations */
