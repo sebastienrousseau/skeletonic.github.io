@@ -9,7 +9,8 @@
   border-radius: var(--radius-pill) !important;
   font-weight: 500;
   padding: 0.45rem 1.15rem !important;
-  white-space: nowrap !important;
+  white-space: normal !important;
+  max-inline-size: 100%;
   line-height: 1.25 !important;
   height: auto !important;
   min-height: 44px;
@@ -56,7 +57,7 @@
   /* Replaces `col-lg-3 col-md-6`. auto-fit reflows on content width
      rather than at two fixed breakpoints, so there is no viewport
      between the breakpoints where a column is needlessly cramped. */
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
   gap: var(--gr-fsb, 1rem);
 }
 .col-12, .col-lg-3, .col-md-6 { min-width: 0; }
@@ -109,9 +110,10 @@ html {
 
 body {
   --phi: 1.61803398875;
-  --site-unit: 1rem;
+  --site-unit: clamp(1rem, .96rem + .2vi, 1.2rem);
   --site-small: calc(var(--site-unit) / var(--phi));
   --site-inset: calc(var(--site-small) / var(--phi));
+  --site-gutter: calc(var(--site-unit) + var(--site-inset) / 2);
   --site-gap: calc(var(--site-unit) * var(--phi));
   --site-section: calc(var(--site-gap) * var(--phi));
   --site-room: calc(var(--site-section) * var(--phi));
@@ -147,7 +149,7 @@ body {
 }
 
 .prose {
-  font-size: clamp(var(--site-unit), .97rem + .2vw, calc(var(--site-unit) + var(--site-inset) / 3));
+  font-size: var(--site-unit);
   line-height: var(--phi);
 }
 
@@ -253,7 +255,12 @@ html .site-header :is(.nav-toggle, #mode-toggle.theme-toggle, #ssg-search-btn):h
 }
 
 :is(.content-wrapper, .header-inner) {
-  max-inline-size: 60rem;
+  max-inline-size: calc(var(--site-unit) * 60);
+}
+
+.content-wrapper {
+  inline-size: calc(100% - 2 * var(--site-gutter));
+  padding-block: var(--site-room) var(--site-gap);
 }
 
 .card-surface {
@@ -270,7 +277,7 @@ html .site-header :is(.nav-toggle, #mode-toggle.theme-toggle, #ssg-search-btn):h
 }
 
 .page:not(.page-home) .page-header h1 {
-  font-size: clamp(var(--site-section), var(--site-gap) + 3vw, var(--site-room));
+  font-size: clamp(var(--site-section), var(--site-gap) + 3vi, var(--site-room));
   font-weight: 650;
   letter-spacing: -.055em;
   text-wrap: balance;
@@ -303,7 +310,7 @@ html .site-header :is(.nav-toggle, #mode-toggle.theme-toggle, #ssg-search-btn):h
 .page-home:has(.roots-guide) .page-header h1 {
   max-inline-size: 17ch;
   margin: 0 auto;
-  font-size: clamp(var(--site-section), var(--site-gap) + 3.1vw, var(--site-room));
+  font-size: clamp(var(--site-section), var(--site-gap) + 3.1vi, var(--site-room));
   font-weight: 450;
   letter-spacing: -.06em;
   line-height: 1.05;
@@ -312,7 +319,7 @@ html .site-header :is(.nav-toggle, #mode-toggle.theme-toggle, #ssg-search-btn):h
 
 .page-home:has(.roots-guide) .lead {
   max-inline-size: 49ch;
-  font-size: clamp(1.025rem, .95rem + .45vw, 1.25rem);
+  font-size: calc(var(--site-unit) + var(--site-inset) / 2);
   text-wrap: pretty;
 }
 
@@ -406,7 +413,7 @@ body:has(.roots-guide) .back-to-top a {
 
 .roots-guide .roots-benefits {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(var(--site-unit) * 15)), 1fr));
   gap: var(--site-gap);
   margin-block-end: var(--site-section);
   padding: var(--site-gap);
@@ -469,8 +476,8 @@ body:has(.roots-guide) .back-to-top a {
 
 .roots-fields {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(var(--site-unit) * 16)), 1fr));
+  gap: var(--site-unit);
 }
 
 .roots-guide .roots-fields :is(input, select) {
@@ -510,8 +517,8 @@ body:has(.roots-guide) .back-to-top a {
 }
 
 .example-grid {
-  gap: .75rem;
-  margin-block-end: 1.5rem;
+  gap: var(--site-small);
+  margin-block-end: var(--site-gap);
 }
 
 .example-grid p {
@@ -553,6 +560,9 @@ body:has(.roots-guide) .back-to-top a {
 
 .prose :is(a.button, a.button-outline, button, input[type="submit"]) {
   min-block-size: var(--tap-size);
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .prose label:has(:is(input[type="checkbox"], input[type="radio"])) {
@@ -564,14 +574,27 @@ body:has(.roots-guide) .back-to-top a {
   accent-color: var(--accent);
 }
 
+.site-footer .footer-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+}
+
+.prose .button-group {
+  max-inline-size: 100%;
+  flex-wrap: wrap;
+}
+
 /* Component reference */
 :is(.content-wrapper, .header-inner):where(body:has(.component-guide) *) {
-  max-inline-size: 77rem;
+  max-inline-size: calc(var(--site-unit) * 77);
 }
 
 .component-guide {
   display: grid;
   gap: var(--site-section);
+}
+
+.component-content {
+  container-type: inline-size;
 }
 
 .component-guide > * {
@@ -648,7 +671,7 @@ body:has(.roots-guide) .back-to-top a {
 .form-preview,
 .form-source {
   min-inline-size: 0;
-  padding: clamp(var(--site-unit), 3vw, var(--site-gap));
+  padding: clamp(var(--site-unit), 3cqi, var(--site-gap));
 }
 
 .form-preview {
@@ -747,7 +770,7 @@ body:has(.roots-guide) .back-to-top a {
   margin-block-start: 0;
 }
 
-@media (min-width: 58rem) {
+@container (min-width: 48rem) {
   .form-example {
     grid-template-columns: minmax(0, calc((100% - var(--panel-seam)) / var(--phi))) minmax(0, 1fr);
   }
@@ -755,7 +778,7 @@ body:has(.roots-guide) .back-to-top a {
 
 @media (min-width: 70rem) {
   .component-guide {
-    grid-template-columns: minmax(0, 1fr) 13rem;
+    grid-template-columns: minmax(0, 1fr) calc(var(--site-unit) * 13);
   }
 
   .component-content {

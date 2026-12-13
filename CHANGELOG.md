@@ -7,6 +7,9 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- Typography, gutters, gaps and control sizes scale together with the viewport.
+  The form and its code sample reflow based on the space inside the guide.
+
 - The theme control uses drawn icons, and navigation hover states use visible
   underlines. The homepage’s project name and layout fields update the preview.
 
