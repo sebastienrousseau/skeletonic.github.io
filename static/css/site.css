@@ -18,8 +18,10 @@
   align-items: center !important;
   justify-content: center !important;
   text-decoration: none;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease;
 }
+.btn.btn-oval { min-inline-size: min(100%, 9rem); }
+
 .btn-primary, .btn-dark, a.btn-dark {
   background-color: var(--accent) !important;
   border: 1px solid var(--accent) !important;
@@ -27,7 +29,6 @@
 }
 .btn-primary:hover, .btn-dark:hover, a.btn-dark:hover {
   background-color: var(--accent-hover) !important;
-  transform: scale(1.02);
 }
 .btn-outline-dark, a.btn-outline-dark {
   background: transparent !important;
@@ -104,6 +105,7 @@
 
 /* Shared colour and spacing for the documentation. */
 html {
+  scrollbar-gutter: stable;
   scroll-behavior: auto;
   scroll-padding-block-start: 6rem;
 }
@@ -585,11 +587,13 @@ body:has(.roots-guide) .back-to-top a {
 
 /* Component reference */
 :is(.content-wrapper, .header-inner):where(body:has(.component-guide) *) {
-  max-inline-size: calc(var(--site-unit) * 77);
+  max-inline-size: calc(var(--site-unit) * 63 + var(--site-section));
 }
 
 .component-guide {
+  --guide-main: calc(var(--site-unit) * 50);
   display: grid;
+  grid-template-columns: minmax(0, var(--guide-main));
   gap: var(--site-section);
 }
 
@@ -776,9 +780,10 @@ body:has(.roots-guide) .back-to-top a {
   }
 }
 
-@media (min-width: 70rem) {
+/* The reading track reaches its cap before the index moves beside it. */
+@media (min-width: 76rem) {
   .component-guide {
-    grid-template-columns: minmax(0, 1fr) calc(var(--site-unit) * 13);
+    grid-template-columns: var(--guide-main) minmax(0, 1fr);
   }
 
   .component-content {
@@ -788,6 +793,7 @@ body:has(.roots-guide) .back-to-top a {
   .component-index {
     grid-area: 1 / 2;
     position: sticky;
+    overflow-anchor: none;
     top: 5rem;
     align-self: start;
     max-block-size: calc(100dvh - 6rem);
