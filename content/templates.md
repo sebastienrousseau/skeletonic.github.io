@@ -1,6 +1,6 @@
 ---
 title: "SSG Website Templates with Live Demos | Skeletonic"
-description: "Preview 59 Static Site Generator themes before you download. Find templates for portfolios, publications, documentation and landing pages."
+description: "Compare Static Site Generator themes for portfolios, publications, documentation and product sites. See how each design works in a live demo."
 layout: page
 permalink: https://skeletonic.com/templates/
 date: 2026-12-13
@@ -107,7 +107,7 @@ lead: "Find a complete website to build on."
 </section>
 
 <section aria-labelledby="browse-templates">
-<h2 id="browse-templates">Browse all 59 templates</h2>
+<h2 id="browse-templates">Browse templates</h2>
 <form class="template-filters" aria-label="Filter the template catalogue" hidden>
 <label>Search by name or use <input type="search" name="query" placeholder="e.g. API reference"></label>
 <div class="template-filter-field"><label for="template-category">Category</label><select id="template-category" name="category"><option value="">All categories</option><option value="Blog">Blog</option><option value="Developer Tools">Developer Tools</option><option value="Documentation">Documentation</option><option value="Marketing">Marketing</option><option value="Portfolio">Portfolio</option><option value="Publication">Publication</option></select></div>
