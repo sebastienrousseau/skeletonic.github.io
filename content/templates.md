@@ -74,10 +74,10 @@ lead: "Find a complete website to build on."
 <div class="template-actions"><a href="https://themes.static-site-generator.com/apex/" aria-label="Preview Apex">Live demo</a><a href="https://themes.static-site-generator.com/downloads/apex.zip" aria-label="Download Apex ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
-<a class="template-image" href="https://themes.static-site-generator.com/assistant/"><img src="/images/themes/assistant.avif" width="288" height="180" alt="Assistant theme homepage preview" loading="lazy" decoding="async"></a>
-<h3>Assistant</h3>
+<a class="template-image" href="https://themes.static-site-generator.com/assistant/"><img src="/images/themes/assistant.avif" width="288" height="180" alt="Avela theme homepage preview" loading="lazy" decoding="async"></a>
+<h3>Avela</h3>
 <p>Introduce an assistant with a terminal demo, then guide readers through a collapsible sidebar, search and help pages.</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/assistant/" aria-label="Preview Assistant">Live demo</a><a href="https://themes.static-site-generator.com/downloads/assistant.zip" aria-label="Download Assistant ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/assistant/" aria-label="Preview Avela">Live demo</a><a href="https://themes.static-site-generator.com/downloads/assistant.zip" aria-label="Download Avela ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/kinetic/"><img src="/images/themes/kinetic.avif" width="288" height="180" alt="Kinetic theme homepage preview" loading="lazy" decoding="async"></a>
@@ -265,10 +265,10 @@ lead: "Find a complete website to build on."
 <h2 id="template-documentation">Documentation</h2>
 <div class="template-grid">
 <article class="theme-template" data-template data-category="Documentation">
-<a class="template-image" href="https://themes.static-site-generator.com/assistant/"><img src="/images/themes/assistant.avif" width="288" height="180" alt="Assistant theme homepage preview" loading="lazy" decoding="async"></a>
-<h3>Assistant</h3>
+<a class="template-image" href="https://themes.static-site-generator.com/assistant/"><img src="/images/themes/assistant.avif" width="288" height="180" alt="Avela theme homepage preview" loading="lazy" decoding="async"></a>
+<h3>Avela</h3>
 <p class="template-purpose">AI assistant documentation</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/assistant/" aria-label="Preview Assistant">Live demo</a><a href="https://themes.static-site-generator.com/downloads/assistant.zip" aria-label="Download Assistant ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/assistant/" aria-label="Preview Avela">Live demo</a><a href="https://themes.static-site-generator.com/downloads/assistant.zip" aria-label="Download Avela ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
 <a class="template-image" href="https://themes.static-site-generator.com/document/"><img src="/images/themes/document.avif" width="288" height="180" alt="Document theme homepage preview" loading="lazy" decoding="async"></a>
@@ -504,7 +504,7 @@ lead: "Find a complete website to build on."
 <tr><th scope="row">Almanac</th><td>10/10</td><td>11</td></tr>
 <tr><th scope="row">Apex</th><td>10/10</td><td>12</td></tr>
 <tr><th scope="row">Arena</th><td>10/10</td><td>9</td></tr>
-<tr><th scope="row">Assistant</th><td>10/10</td><td>7</td></tr>
+<tr><th scope="row">Avela</th><td>10/10</td><td>7</td></tr>
 <tr><th scope="row">Atlas</th><td>10/10</td><td>20</td></tr>
 <tr><th scope="row">Cadence</th><td>10/10</td><td>8</td></tr>
 <tr><th scope="row">Cipher</th><td>10/10</td><td>8</td></tr>
