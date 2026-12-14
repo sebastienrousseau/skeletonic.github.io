@@ -1,6 +1,6 @@
 ---
-title: "Contact"
-description: "Get in touch about Skeletonic Stylus — bug reports, feature ideas, partnerships, or general feedback."
+title: "Contact Skeletonic CSS for Feedback and Enquiries"
+description: "Contact the Skeletonic team with feedback, feature ideas, or partnership enquiries. Use the contact form to describe how we can help."
 layout: contact
 permalink: https://skeletonic.com/contact/
 date: 2026-04-08
@@ -59,6 +59,7 @@ form_email_label: "Email Address"
 form_subject_label: "Subject"
 form_message_label: "Message"
 form_submit_label: "Send Message"
+headline: "Contact the Skeletonic project"
 ---
 
 The fastest way to get in touch is the form below — it goes straight to

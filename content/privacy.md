@@ -1,6 +1,6 @@
 ---
-title: "Privacy"
-description: "What data skeletonic.com collects, why, and how to opt out."
+title: "Privacy Policy for the Skeletonic CSS Website"
+description: "Read how the Skeletonic website handles visitor data and contact-form submissions, and where to find information about privacy choices."
 layout: page
 permalink: https://skeletonic.com/privacy/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Skeletonic website privacy policy"
 ---
 
 ## TL;DR

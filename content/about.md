@@ -1,6 +1,6 @@
 ---
-title: "About Skeletonic Stylus"
-description: "Skeletonic Stylus is an open-source Stylus CSS library for accessible, fast, modular UI styling."
+title: "About Skeletonic CSS, the Open-Source Framework"
+description: "Meet Skeletonic, an open-source CSS framework built with Stylus. Learn how its modular styles support responsive layouts and accessible controls."
 layout: page
 permalink: https://skeletonic.com/about/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "About Skeletonic CSS"
 ---
 
 <dl class="stat-strip" aria-label="Project facts">
