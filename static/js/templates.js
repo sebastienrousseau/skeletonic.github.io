@@ -5,7 +5,7 @@ if (filters) {
     group,
     cards: [...group.querySelectorAll("[data-template]")].map(card => ({
       card,
-      title: card.querySelector("h3").textContent.toLowerCase(),
+      searchText: `${card.querySelector("h3").textContent} ${card.querySelector(".template-purpose").textContent}`.toLowerCase(),
       category: card.dataset.category,
     })),
   }));
@@ -17,8 +17,8 @@ if (filters) {
     let total = 0;
     for (const { group, cards } of groups) {
       let visible = 0;
-      for (const { card, title, category: cardCategory } of cards) {
-        const matches = title.includes(term) && (!category.value || category.value === cardCategory);
+      for (const { card, searchText, category: cardCategory } of cards) {
+        const matches = searchText.includes(term) && (!category.value || category.value === cardCategory);
         card.hidden = !matches;
         visible += Number(matches);
       }

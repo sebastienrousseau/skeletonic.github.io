@@ -22,7 +22,7 @@
 .theme-template {
   display: grid;
   gap: var(--site-inset);
-  align-content: space-between;
+  grid-template-rows: auto auto 1fr auto;
   padding: var(--site-unit);
   border: 1px solid var(--line-soft);
   border-radius: var(--site-small);
@@ -30,7 +30,6 @@
 }
 
 .template-featured .theme-template {
-  grid-template-rows: auto auto 1fr auto;
   background: color-mix(in oklab, var(--surface), var(--accent) 5%);
 }
 

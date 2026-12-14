@@ -7,6 +7,9 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- Describe the purpose of every SSG template, make the catalogue searchable
+  by use case and refresh the redesigned preview screens.
+
 - Align breadcrumb text and separators, contain the full media frame image
   and show the native accordion after the SSG transform. Keep the preview
   table inside its keyboard-scrollable region when text is enlarged.
