@@ -62,7 +62,7 @@ lead: "Find a complete website to build on."
 ---
 
 <div class="component-guide template-guide">
-<p>Start with a complete theme for <a href="https://static-site-generator.com/">Static Site Generator</a>. Compare screenshots, open a live demo, or download the source archive.</p>
+<p>Start with a complete theme for <a href="https://static-site-generator.com/">Static Site Generator</a>. Compare screenshots, open a live demo, or download the source archive. <a href="#theme-scorecards">See the theme scorecards.</a></p>
 
 <section class="template-group template-featured" aria-labelledby="featured-templates">
 <h2 id="featured-templates">Featured themes</h2>
@@ -497,6 +497,79 @@ lead: "Find a complete website to build on."
 </article>
 </div>
 </section>
+</section>
+
+<section class="template-group" aria-labelledby="theme-scorecards">
+<h2 id="theme-scorecards">Theme scorecards</h2>
+<p>Every theme passed all ten checks in Static Site Generator 0.0.77. The reports show the result for each category, including accessibility, metadata, content security and navigation.</p>
+<details class="template-scorecards">
+<summary>Compare all 59 theme scores</summary>
+<table>
+<thead><tr><th scope="col">Theme</th><th scope="col">Checks passed</th><th scope="col">Pages scanned</th></tr></thead>
+<tbody>
+<tr><th scope="row">Almanac</th><td>10/10</td><td>11</td></tr>
+<tr><th scope="row">Apex</th><td>10/10</td><td>12</td></tr>
+<tr><th scope="row">Arena</th><td>10/10</td><td>9</td></tr>
+<tr><th scope="row">Assistant</th><td>10/10</td><td>7</td></tr>
+<tr><th scope="row">Atlas</th><td>10/10</td><td>20</td></tr>
+<tr><th scope="row">Cadence</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Cipher</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Control Centre</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Counsel</th><td>10/10</td><td>22</td></tr>
+<tr><th scope="row">Covenant</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Curio</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Digest</th><td>10/10</td><td>17</td></tr>
+<tr><th scope="row">Document</th><td>10/10</td><td>12</td></tr>
+<tr><th scope="row">Enclave</th><td>10/10</td><td>34</td></tr>
+<tr><th scope="row">Entropy</th><td>10/10</td><td>34</td></tr>
+<tr><th scope="row">Fleet</th><td>10/10</td><td>42</td></tr>
+<tr><th scope="row">Handbook</th><td>10/10</td><td>3</td></tr>
+<tr><th scope="row">Hearth</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Intent</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Journal</th><td>10/10</td><td>34</td></tr>
+<tr><th scope="row">Kairo</th><td>10/10</td><td>6</td></tr>
+<tr><th scope="row">Kaishi</th><td>10/10</td><td>10</td></tr>
+<tr><th scope="row">Keyless</th><td>10/10</td><td>3</td></tr>
+<tr><th scope="row">Keystone</th><td>10/10</td><td>30</td></tr>
+<tr><th scope="row">Kinetic</th><td>10/10</td><td>12</td></tr>
+<tr><th scope="row">Lapis</th><td>10/10</td><td>12</td></tr>
+<tr><th scope="row">Launch</th><td>10/10</td><td>16</td></tr>
+<tr><th scope="row">Lucid</th><td>10/10</td><td>10</td></tr>
+<tr><th scope="row">Manual</th><td>10/10</td><td>12</td></tr>
+<tr><th scope="row">Metadata</th><td>10/10</td><td>12</td></tr>
+<tr><th scope="row">Noir</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Orbit</th><td>10/10</td><td>5</td></tr>
+<tr><th scope="row">Passkey</th><td>10/10</td><td>12</td></tr>
+<tr><th scope="row">Passphrase</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Pipeline</th><td>10/10</td><td>18</td></tr>
+<tr><th scope="row">Prism</th><td>10/10</td><td>14</td></tr>
+<tr><th scope="row">Profile</th><td>10/10</td><td>122</td></tr>
+<tr><th scope="row">Quill</th><td>10/10</td><td>14</td></tr>
+<tr><th scope="row">Relay</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Remit</th><td>10/10</td><td>33</td></tr>
+<tr><th scope="row">Ride</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Scaffold</th><td>10/10</td><td>14</td></tr>
+<tr><th scope="row">Settlement</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Signal</th><td>10/10</td><td>8</td></tr>
+<tr><th scope="row">Specimen</th><td>10/10</td><td>4</td></tr>
+<tr><th scope="row">Spectrum</th><td>10/10</td><td>32</td></tr>
+<tr><th scope="row">Stablo</th><td>10/10</td><td>14</td></tr>
+<tr><th scope="row">Statement</th><td>10/10</td><td>10</td></tr>
+<tr><th scope="row">Steward</th><td>10/10</td><td>6</td></tr>
+<tr><th scope="row">Studio</th><td>10/10</td><td>7</td></tr>
+<tr><th scope="row">Syntax</th><td>10/10</td><td>17</td></tr>
+<tr><th scope="row">Toolkit</th><td>10/10</td><td>20</td></tr>
+<tr><th scope="row">Vault</th><td>10/10</td><td>30</td></tr>
+<tr><th scope="row">Velocity</th><td>10/10</td><td>12</td></tr>
+<tr><th scope="row">Visage</th><td>10/10</td><td>6</td></tr>
+<tr><th scope="row">Vista</th><td>10/10</td><td>10</td></tr>
+<tr><th scope="row">Voxt</th><td>10/10</td><td>4</td></tr>
+<tr><th scope="row">Waveform</th><td>10/10</td><td>5</td></tr>
+<tr><th scope="row">Workspace</th><td>10/10</td><td>14</td></tr>
+</tbody>
+</table>
+</details>
+<p><a href="/data/theme-scorecards.json" download>Download all 59 reports (JSON)</a></p>
 </section>
 </div>
 <script src="/js/templates.js" defer></script>

@@ -88,3 +88,16 @@
   aspect-ratio: 8 / 5;
   object-fit: cover;
 }
+
+.template-scorecards {
+  margin-block: var(--site-unit);
+}
+
+.template-scorecards table {
+  inline-size: 100%;
+  margin-block-start: var(--site-unit);
+}
+
+.template-scorecards :is(th, td) {
+  overflow-wrap: anywhere;
+}

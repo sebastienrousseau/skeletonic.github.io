@@ -7,6 +7,9 @@ All notable changes to Skeletonic Stylus are documented in this file.
 
 ### Changed
 
+- Refresh all 59 theme previews and publish the generator’s measured
+  quality scorecards as a comparison table and a downloadable report.
+
 - Describe the purpose of every SSG template, make the catalogue searchable
   by use case and refresh the redesigned preview screens.
 
