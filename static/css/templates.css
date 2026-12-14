@@ -30,11 +30,11 @@
 }
 
 .template-featured .theme-template {
-  padding: var(--site-gap);
+  grid-template-rows: auto auto 1fr auto;
   background: color-mix(in oklab, var(--surface), var(--accent) 5%);
 }
 
-.theme-template h3,
+.prose .theme-template h3,
 .prose .theme-template p {
   margin: 0;
 }
@@ -76,7 +76,6 @@
 
 .template-image {
   display: block;
-  margin: 0 0 var(--site-inset);
   overflow: hidden;
   border: 1px solid var(--line-soft);
   border-radius: var(--site-inset);
