@@ -1,6 +1,6 @@
 ---
-title: "Contribute"
-description: "How to file issues, propose changes, and submit pull requests to Skeletonic Stylus."
+title: "Contributing to Skeletonic CSS | Developer Guide"
+description: "Learn how to report a bug, propose a change, build the package locally, and run the checks before submitting a Skeletonic CSS pull request."
 layout: page
 permalink: https://skeletonic.com/contribute/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Contribute to Skeletonic CSS"
 ---
 
 Skeletonic Stylus is an open-source project; contributions of all sizes

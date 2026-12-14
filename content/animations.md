@@ -1,6 +1,6 @@
 ---
-title: "Animations"
-description: "Optional animations module shipped with Skeletonic Stylus v2.0.0 — 45 keyframes across 9 families, all behind prefers-reduced-motion."
+title: "CSS Animations and Reduced Motion | Skeletonic"
+description: "Explore Skeletonic’s optional CSS animation styles and how to use them with reduced-motion preferences on responsive websites."
 layout: page
 permalink: https://skeletonic.com/animations/
 date: 2026-04-08
@@ -52,6 +52,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS animations and reduced motion"
 ---
 
 <p class="anim-lede">

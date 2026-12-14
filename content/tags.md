@@ -1,6 +1,6 @@
 ---
-title: "Tags"
-description: "Browse Skeletonic Stylus documentation by tag."
+title: "Browse Skeletonic CSS Documentation by Topic"
+description: "Find Skeletonic CSS guides by topic, including responsive layout, accessibility, styling, and the framework’s component reference."
 layout: page
 permalink: https://skeletonic.com/tags/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Documentation topics"
 ---
 
 ## Featured tags

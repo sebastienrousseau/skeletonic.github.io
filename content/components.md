@@ -1,6 +1,6 @@
 ---
-title: "Components"
-description: "Live HTML examples of every Skeletonic Stylus component, grouped, anchored, and rendered with the very stylesheet being demoed."
+title: "Skeletonic CSS Components | Live HTML Reference"
+description: "Explore live HTML examples for Skeletonic CSS components, from buttons and forms to navigation, alerts and dialogs. See each example rendered with the framework."
 layout: page
 permalink: https://skeletonic.com/components/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS components and live HTML examples"
 ---
 
 Every example below is **rendered with the very stylesheet being

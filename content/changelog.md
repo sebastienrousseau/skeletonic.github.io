@@ -1,6 +1,6 @@
 ---
-title: "Changelog"
-description: "Release notes for Skeletonic Stylus, with v2.0.0 in full."
+title: "Skeletonic CSS Changelog and Release Notes"
+description: "Read the Skeletonic CSS release notes for new features, fixes and changes to the stylesheets. Check what has changed before upgrading."
 layout: page
 permalink: https://skeletonic.com/changelog/
 author: Sebastien Rousseau
@@ -50,6 +50,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Skeletonic CSS release notes"
 ---
 
 ## skeletonic.com — 2026-05 site refresh

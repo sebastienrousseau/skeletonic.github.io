@@ -1,6 +1,6 @@
 ---
-title: "Skeletonic Stylus 2.0 — Modern CSS, 7.7 KB gzip"
-description: "Skeletonic Stylus 2.0 — OKLCH colours, native @layer, CSS Grid, container queries, view transitions. Class-based, JS-free, WCAG 2.2 AA, 7.7 KB gzip / 6.7 KB brotli."
+title: "Skeletonic Stylus | Lightweight Responsive CSS Framework"
+description: "Build responsive sites with Skeletonic Stylus. Explore modular CSS, flexible layouts, accessible controls, and live examples to start your project."
 layout: index
 permalink: https://skeletonic.com/
 date: 2026-05-01
@@ -55,6 +55,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Skeletonic Stylus, a responsive CSS framework"
 ---
 
 **Skeletonic Stylus 2.0** — modern CSS for the post-bundler web.

@@ -1,6 +1,6 @@
 ---
-title: "Palettes"
-description: "Material, Tachyons and web-safe colour palettes shipped inside Skeletonic Stylus v2.0.0."
+title: "CSS Colour Palettes and Brand Tokens | Skeletonic"
+description: "Explore the Material, Tachyons and web-safe colour palettes in Skeletonic. Find colour tokens and examples for choosing colours with readable contrast."
 layout: page
 permalink: https://skeletonic.com/palettes/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS colour palettes and brand tokens"
 ---
 
 Skeletonic Stylus v2.0.0 ships **three optional colour palettes**, each

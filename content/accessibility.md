@@ -1,6 +1,6 @@
 ---
-title: "Accessibility — WCAG 2.2 in v2.0.0"
-description: "What v2.0.0 ships out of the box for WCAG 2.2 conformance — focus rings, contrast, skip links, motion, and dark mode."
+title: "Skeletonic CSS Accessibility and WCAG 2.2 Features"
+description: "Learn how Skeletonic handles keyboard focus, contrast, skip links, reduced motion and light and dark themes. Review what your site still needs to test."
 layout: page
 permalink: https://skeletonic.com/accessibility/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Accessibility in Skeletonic CSS"
 ---
 
 > **Skeletonic Stylus v2.0.0 ships WCAG 2.2 conformance as the default

@@ -1,6 +1,6 @@
 ---
-title: "Terms of use"
-description: "Terms governing your use of skeletonic.com and the Skeletonic Stylus library."
+title: "Terms of Use for the Skeletonic CSS Website and Library"
+description: "Read the terms that apply to the Skeletonic website and CSS library, including use of the software and its open-source licences."
 layout: page
 permalink: https://skeletonic.com/terms/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Skeletonic website and library terms"
 ---
 
 ## 1. The library

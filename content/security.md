@@ -1,6 +1,6 @@
 ---
-title: "Security &amp; supply chain"
-description: "How Skeletonic Stylus v2.0.0 secures its build pipeline, signs releases, and ships an SBOM."
+title: "Skeletonic CSS Security and Software Supply Chain"
+description: "Learn how the Skeletonic project protects its build and release process, publishes software inventory information, and handles reports of security issues."
 layout: page
 permalink: https://skeletonic.com/security/
 date: 2026-04-08
@@ -51,6 +51,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Skeletonic security and release practices"
 ---
 
 ## Performance

@@ -1,14 +1,14 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 # Builds the site and deploys public/ to Cloudflare (Workers static assets).
 # - pull request: validate the config with a dry run, no credentials.
-# - push to a feat/** branch (or a manual run off main): deploy a
-#   preview to workers.dev only.
+# - push or manual run on feat/skeletonic-docs: deploy the shared preview.
+#   Release branches must not overwrite it.
 # - push to main: deploy production, serving skeletonic.com.
 name: Deploy Cloudflare
 
 on:
   push:
-    branches: [main, "feat/**"]
+    branches: [main, feat/skeletonic-docs]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -44,7 +44,10 @@ jobs:
           npx --yes "wrangler@${WRANGLER_VERSION}" deploy --dry-run --env=production
 
   deploy:
-    if: github.event_name != 'pull_request'
+    if: >-
+      github.event_name != 'pull_request' &&
+      (github.ref == 'refs/heads/main' ||
+       github.ref == 'refs/heads/feat/skeletonic-docs')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -63,14 +66,34 @@ jobs:
       - name: Build site
         run: make build
 
+      - name: Prepare preview assets
+        if: github.ref == 'refs/heads/feat/skeletonic-docs'
+        run: |
+          for page in components examples templates; do
+            test -s "public/${page}/index.html"
+          done
+          cat > public/_headers <<'EOF'
+          /*
+            X-Robots-Tag: noindex
+          EOF
+
       - name: Deploy preview (workers.dev)
-        if: github.ref != 'refs/heads/main'
+        if: github.ref == 'refs/heads/feat/skeletonic-docs'
         uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: ${{ env.WRANGLER_VERSION }}
           command: deploy --env=""
+
+      - name: Verify preview routes
+        if: github.ref == 'refs/heads/feat/skeletonic-docs'
+        run: |
+          preview=https://skeletonic-preview.team-rousseau-account.workers.dev
+          for page in components examples templates; do
+            curl --fail --silent --show-error --retry 4 --retry-all-errors \
+              --max-time 15 --output /dev/null "${preview}/${page}/"
+          done
 
       - name: Deploy production
         if: github.ref == 'refs/heads/main'
