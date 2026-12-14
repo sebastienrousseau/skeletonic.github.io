@@ -420,12 +420,6 @@ lead: "Find a complete website to build on."
 <div class="template-actions"><a href="https://themes.static-site-generator.com/studio/" aria-label="Preview Studio">Live demo</a><a href="https://themes.static-site-generator.com/downloads/studio.zip" aria-label="Download Studio ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
-<a class="template-image" href="https://themes.static-site-generator.com/velocity/"><img src="/images/themes/velocity.avif" width="288" height="180" alt="Velocity theme homepage preview" loading="lazy" decoding="async"></a>
-<h3>Velocity</h3>
-<p class="template-purpose">Compact product marketing site</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/velocity/" aria-label="Preview Velocity">Live demo</a><a href="https://themes.static-site-generator.com/downloads/velocity.zip" aria-label="Download Velocity ZIP">Download ZIP</a></div>
-</article>
-<article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/visage/"><img src="/images/themes/visage.avif" width="288" height="180" alt="Visage theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Visage</h3>
 <p class="template-purpose">Personal consultation booking site</p>
@@ -503,7 +497,7 @@ lead: "Find a complete website to build on."
 <h2 id="theme-scorecards">Theme scorecards</h2>
 <p>Every theme passed all ten checks in Static Site Generator 0.0.77. The reports show the result for each category, including accessibility, metadata, content security and navigation.</p>
 <details class="template-scorecards">
-<summary>Compare all 59 theme scores</summary>
+<summary>Compare theme scores</summary>
 <table>
 <thead><tr><th scope="col">Theme</th><th scope="col">Checks passed</th><th scope="col">Pages scanned</th></tr></thead>
 <tbody>
@@ -560,7 +554,6 @@ lead: "Find a complete website to build on."
 <tr><th scope="row">Syntax</th><td>10/10</td><td>17</td></tr>
 <tr><th scope="row">Toolkit</th><td>10/10</td><td>20</td></tr>
 <tr><th scope="row">Vault</th><td>10/10</td><td>30</td></tr>
-<tr><th scope="row">Velocity</th><td>10/10</td><td>12</td></tr>
 <tr><th scope="row">Visage</th><td>10/10</td><td>6</td></tr>
 <tr><th scope="row">Vista</th><td>10/10</td><td>10</td></tr>
 <tr><th scope="row">Voxt</th><td>10/10</td><td>4</td></tr>
@@ -569,7 +562,7 @@ lead: "Find a complete website to build on."
 </tbody>
 </table>
 </details>
-<p><a href="/data/theme-scorecards.json" download>Download all 59 reports (JSON)</a></p>
+<p><a href="/data/theme-scorecards.json" download>Download the reports (JSON)</a></p>
 </section>
 </div>
 <script src="/js/templates.js" defer></script>
