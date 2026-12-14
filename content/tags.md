@@ -1,6 +1,6 @@
 ---
-title: "Documentation topics | Skeletonic CSS"
-description: "Explore Skeletonic CSS documentation by topic, from installation and responsive layouts to components, accessibility and design tokens."
+title: "Browse Skeletonic CSS Documentation by Topic"
+description: "Find Skeletonic CSS guides by topic, including responsive layout, accessibility, styling, and the framework’s component reference."
 layout: page
 permalink: https://skeletonic.com/tags/
 date: 2026-04-08

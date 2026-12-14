@@ -1,6 +1,6 @@
 ---
-title: "CSS Animations | Skeletonic"
-description: "Explore optional Skeletonic CSS animations with reduced-motion support. Preview each effect and find the class to use in your own markup."
+title: "CSS Animations and Reduced Motion | Skeletonic"
+description: "Explore Skeletonic’s optional CSS animation styles and how to use them with reduced-motion preferences on responsive websites."
 layout: page
 permalink: https://skeletonic.com/animations/
 date: 2026-04-08
@@ -56,7 +56,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "CSS Animations"
+headline: "CSS animations and reduced motion"
 ---
 
 <p class="anim-lede">

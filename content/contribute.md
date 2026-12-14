@@ -1,6 +1,6 @@
 ---
-title: "Contribute to Skeletonic CSS"
-description: "Help improve the open-source Skeletonic CSS library. Learn how to report bugs, build the Stylus source, test changes and submit a pull request."
+title: "Contributing to Skeletonic CSS | Developer Guide"
+description: "Learn how to report a bug, propose a change, build the package locally, and run the checks before submitting a Skeletonic CSS pull request."
 layout: page
 permalink: https://skeletonic.com/contribute/
 date: 2026-04-08

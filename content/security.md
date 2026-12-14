@@ -1,6 +1,6 @@
 ---
-title: "Security and package provenance | Skeletonic CSS"
-description: "Learn how Skeletonic CSS records release checksums, ships a CycloneDX software bill of materials and accepts private security reports."
+title: "Skeletonic CSS Security and Software Supply Chain"
+description: "Learn how the Skeletonic project protects its build and release process, publishes software inventory information, and handles reports of security issues."
 layout: page
 permalink: https://skeletonic.com/security/
 date: 2026-04-08
@@ -55,7 +55,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "Security and package provenance"
+headline: "Skeletonic security and release practices"
 ---
 
 Skeletonic releases include source links, asset checksums and package

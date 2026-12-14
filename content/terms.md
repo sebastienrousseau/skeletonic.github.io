@@ -1,6 +1,6 @@
 ---
-title: "Terms of use | Skeletonic CSS"
-description: "Read the terms for using skeletonic.com and find the MIT and Apache 2.0 licence terms that apply to the open-source Skeletonic CSS library."
+title: "Terms of Use for the Skeletonic CSS Website and Library"
+description: "Read the terms that apply to the Skeletonic website and CSS library, including use of the software and its open-source licences."
 layout: page
 permalink: https://skeletonic.com/terms/
 date: 2026-04-08
@@ -55,7 +55,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "Terms of use"
+headline: "Skeletonic website and library terms"
 ---
 
 ## 1. The library

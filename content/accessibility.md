@@ -1,6 +1,6 @@
 ---
-title: "Accessibility in Skeletonic CSS"
-description: "See how Skeletonic CSS supports visible keyboard focus, reduced motion, readable contrast and right-to-left layouts in responsive interfaces."
+title: "Skeletonic CSS Accessibility and WCAG 2.2 Features"
+description: "Learn how Skeletonic handles keyboard focus, contrast, skip links, reduced motion and light and dark themes. Review what your site still needs to test."
 layout: page
 permalink: https://skeletonic.com/accessibility/
 date: 2026-04-08

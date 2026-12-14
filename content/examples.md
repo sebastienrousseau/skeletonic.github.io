@@ -1,5 +1,5 @@
 ---
-title: "Responsive CSS Examples | Skeletonic"
+title: "Responsive CSS Layout Examples and Downloads | Skeletonic"
 description: "Try and download responsive CSS layouts for AI assistants, photo carousels, bento grids, dashboards, project forms and pricing pages."
 layout: page
 permalink: https://skeletonic.com/examples/
@@ -57,7 +57,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "Examples"
+headline: "CSS Examples"
 lead: "Try responsive layouts and make them your own."
 ---
 

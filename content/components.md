@@ -1,6 +1,6 @@
 ---
-title: "CSS Components and Forms | Skeletonic"
-description: "Try Skeletonic CSS buttons, forms, cards, alerts, dialogs and responsive grids. Browse live previews and HTML snippets for the optional UI bundle."
+title: "CSS Components with Live HTML Examples | Skeletonic"
+description: "Try Skeletonic CSS buttons, forms, cards, alerts, dialogs and responsive grids. Browse live previews and copy HTML for the optional UI bundle."
 layout: page
 permalink: https://skeletonic.com/components/
 date: 2026-04-08
@@ -57,7 +57,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "Components"
+headline: "CSS Components"
 lead: "Try each component, then copy its HTML."
 ---
 

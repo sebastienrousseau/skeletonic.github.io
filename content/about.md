@@ -1,6 +1,6 @@
 ---
-title: "About Skeletonic CSS | The framework"
-description: "Learn what Skeletonic CSS includes, how the lightweight core and UI bundle fit together, and how to customise the open-source Stylus framework."
+title: "About Skeletonic CSS, the Open-Source Framework"
+description: "Meet Skeletonic, an open-source CSS framework built with Stylus. Learn how its modular styles support responsive layouts and accessible controls."
 layout: page
 permalink: https://skeletonic.com/about/
 date: 2026-04-08

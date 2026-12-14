@@ -73,3 +73,20 @@
 .template-guide [hidden] {
   display: none;
 }
+
+.template-image {
+  display: block;
+  margin: 0 0 var(--site-inset);
+  overflow: hidden;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--site-inset);
+  background: var(--surface-soft);
+}
+
+.template-image img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+}
