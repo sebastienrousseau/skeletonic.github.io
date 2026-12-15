@@ -87,6 +87,7 @@ jobs:
             --exclude '^https://skeletonic\.io'
             --exclude '^https://(www\.)?skeletonic\.com'
             --exclude '^https?://(www\.)?npmjs\.com'
+            --exclude '^https?://(www\.)?unsplash\.com'
             public/**/*.html
 
   # The layouts come from the scaffold theme in ssg-themes.github.io.
