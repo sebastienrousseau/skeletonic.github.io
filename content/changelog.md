@@ -4,32 +4,36 @@ description: "Read the Skeletonic CSS release notes for new features, fixes and 
 layout: page
 permalink: https://skeletonic.com/changelog/
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic changelog, release notes, v2.0.0, oklch, css grid, container queries, view transitions, semver"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -53,10 +57,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Skeletonic CSS release notes"
 ---
 
-## skeletonic.com — 2026-05 site refresh
+## skeletonic.com – 2026-05 site refresh
 
 Documentation site updates that ship alongside library v2.0.0. These
-are not part of the library bundle — they describe what changed on
+are not part of the library bundle – they describe what changed on
 this site itself.
 
 - **28 locales.** English plus 27 translations (ar, bn, cs, de, es,
@@ -80,12 +84,12 @@ this site itself.
   registration, console-error free, mobile Lighthouse 100×4 across
   every key page.
 - **Dark-mode contrast pass.** Every component swept under
-  `light-dark()` and validated against axe-core in both schemes —
+  `light-dark()` and validated against axe-core in both schemes –
   zero WCAG 2.2 violations across 10 pages × 2 schemes.
 
 ---
 
-## v2.0.0 — 2026-05 (current)
+## v2.0.0 – 2026-05 (current)
 
 The "2026 baseline" major release. Every modern CSS feature that
 shipped in the 2024–2026 Baseline window is now part of the library's
@@ -93,7 +97,7 @@ foundation. Class names that consumers were already using are
 preserved; the underlying tokens, layout primitives, and motion
 utilities are fundamentally new.
 
-### Modern colour system — OKLCH
+### Modern colour system – OKLCH
 
 - Every brand, status, grey, and keyword colour token migrates from
   `hsl()` to `oklch()`. Perceptually uniform steps from `$grey-100`
@@ -113,10 +117,10 @@ utilities are fundamentally new.
   ```
 
   Each subtree imports inside its corresponding `@layer`. Drop an
-  unlayered override anywhere in your project and it always wins —
+  unlayered override anywhere in your project and it always wins –
   no specificity wars, no `!important`.
 
-### Native CSS Grid — `.grid`, `.grid-cols-N`, `.col-span-N`
+### Native CSS Grid – `.grid`, `.grid-cols-N`, `.col-span-N`
 
 - The legacy `.flex-1`…`.flex-12` flexbox grid is replaced with a
   modern CSS Grid system:
@@ -138,7 +142,7 @@ utilities are fundamentally new.
 
 - `components/card.styl` sets `container-type: inline-size`. A
   card's internal layout responds to the **card's own width**, not
-  the viewport's — so a card that's narrow because it's in a sidebar
+  the viewport's – so a card that's narrow because it's in a sidebar
   rearranges itself even on a wide page.
 - Combined with `:has()` for parent-aware styling (e.g. an `.alert`
   that contains a link), this lifts the library to 2026 baseline.
@@ -146,11 +150,11 @@ utilities are fundamentally new.
 ### Modern motion utilities
 
 - `src/stylus/utilities/animations.styl` introduces:
-  - **View Transitions API** utilities — `.view-transition-name-root`,
+  - **View Transitions API** utilities – `.view-transition-name-root`,
     `-header`, `-main`, `-footer`, `-article`, `-section`. Drop one
     on each side of an SPA-style page transition and the browser
     cross-fades or morphs the named element natively.
-  - **Scroll-driven animation** primitives — `.scroll-timeline` and
+  - **Scroll-driven animation** primitives – `.scroll-timeline` and
     `.animate-on-scroll` plug into the native
     `scroll-timeline-name` / `animation-timeline: view()` API.
 - All native, GPU-accelerated, no JavaScript runtime.
@@ -158,7 +162,7 @@ utilities are fundamentally new.
 ### Bundle &amp; quality gates
 
 - Compiled bundle: **38.8&nbsp;KB raw / 7.7&nbsp;KB gzip /
-  6.7&nbsp;KB brotli** — under the 48 / 10 / 8&nbsp;KB CI ceilings.
+  6.7&nbsp;KB brotli** – under the 48 / 10 / 8&nbsp;KB CI ceilings.
 - axe-core gate green: zero WCAG&nbsp;2.2 violations on the demo page.
 - CycloneDX SBOM updated; npm publish workflow signs and provenances
   the v2.0.0 tarball.
@@ -187,12 +191,12 @@ utilities are fundamentally new.
 
 <hr class="hr-text" data-content="History">
 
-## v1.1.7 — 2026-04
+## v1.1.7 – 2026-04
 
 The "release-readiness" pass: a11y, supply chain, repo hygiene.
 
 ### Accessibility (WCAG 2.2) &amp; internationalisation
-- **RTL via logical properties** — every directional declaration in
+- **RTL via logical properties** – every directional declaration in
   `margin-`, `padding-`, `border-`, `float`, `text-align`, and
   absolute positioning is now logical (`margin-inline-*`,
   `inset-inline-*`, `text-align: start/end`, `float: inline-start/end`).
@@ -214,11 +218,11 @@ The "release-readiness" pass: a11y, supply chain, repo hygiene.
 
 ## Older releases
 
-- **v1.1.6** — internal cleanup, dependency bumps.
-- **v1.1.5** — added Material palette.
-- **v1.1.0** — Tachyons palette + grid refactor.
-- **v1.0.5** — last "legacy" release before the WCAG 2.2 sweep.
-- **v1.0.0** — initial public release (2018).
+- **v1.1.6** – internal cleanup, dependency bumps.
+- **v1.1.5** – added Material palette.
+- **v1.1.0** – Tachyons palette + grid refactor.
+- **v1.0.5** – last "legacy" release before the WCAG 2.2 sweep.
+- **v1.0.0** – initial public release (2018).
 
 For a commit-by-commit history see the
 [GitHub Releases page ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

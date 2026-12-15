@@ -1,14 +1,14 @@
 ---
-title: "Over Skeletonic Stylus"
-description: "Skeletonic Stylus is een open-source Stylus CSS-bibliotheek voor toegankelijke, snelle en modulaire UI-styling."
+title: "Over Skeletonic"
+description: "Skeletonic is een open-source Stylus CSS-bibliotheek voor toegankelijke, snelle en modulaire UI-styling."
 layout: page
 permalink: https://skeletonic.com/nl/over-ons/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, over ons, stylus, css framework, filosofie"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## De korte versie
 
-**Skeletonic Stylus** is een open-source [Stylus](https://stylus-lang.com) CSS-bibliotheek voor toegankelijke, snelle en modulaire UI-styling.
+**Skeletonic** is een open-source [Stylus](https://stylus-lang.com) CSS-bibliotheek voor toegankelijke, snelle en modulaire UI-styling.
 
 Ontstaan in 2018 als een persoonlijk experiment in **minder CSS leveren** zonder de ergonomie van een echte componentenbibliotheek op te geven. Acht jaar later is het doel onveranderd.
 
@@ -96,13 +96,13 @@ Ontstaan in 2018 als een persoonlijk experiment in **minder CSS leveren** zonder
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Toegankelijkheid" width="64" height="64" loading="lazy" decoding="async">
     <h3>Toegankelijkheid</h3>
-    <p>WCAG&nbsp;2.2 ingebouwd: focus-visible-ringen, AA-contrast, skip-link-helpers, toetsenbordvriendelijke componenten, ondersteuning voor beperkte beweging — geen extra stylesheet, geen <code>aria-*</code>-boilerplate.</p>
+    <p>WCAG&nbsp;2.2 ingebouwd: focus-visible-ringen, AA-contrast, skip-link-helpers, toetsenbordvriendelijke componenten, ondersteuning voor beperkte beweging – geen extra stylesheet, geen <code>aria-*</code>-boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Componentblokken" width="64" height="64" loading="lazy" decoding="async">
     <h3>Componentenbibliotheek</h3>
-    <p>Modulaire CSS-componenten en Stylus-mixins. Knoppen, formulieren, kaarten, meldingen, badges, paletten en animaties — schoon, modulair, direct inzetbaar.</p>
+    <p>Modulaire CSS-componenten en Stylus-mixins. Knoppen, formulieren, kaarten, meldingen, badges, paletten en animaties – schoon, modulair, direct inzetbaar.</p>
   </article>
 
   <article class="feature-card">
@@ -116,7 +116,7 @@ Ontstaan in 2018 als een persoonlijk experiment in **minder CSS leveren** zonder
 
 Eén zelfgehost stylesheet dekt typografie, knoppen, formulieren, kaarten, tabellen, paletten, animaties en utility-klassen. Geen JavaScript. Geen buildstap vereist. Geen peer-afhankelijkheden van Bootstrap, Tailwind of Bulma.
 
-| Kenmerk | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Kenmerk | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Gzipped-grootte | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | WCAG-2.2-conformiteit | **Ingebouwd** | Gedeeltelijk | Handmatig | Gedeeltelijk |
@@ -131,7 +131,7 @@ Eén zelfgehost stylesheet dekt typografie, knoppen, formulieren, kaarten, tabel
 
 1. **Toegankelijkheid is de basis, niet de luxe.** WCAG-2.2-conformiteit is in elke component ingebouwd, nooit als een "thema" achteraf toegevoegd.
 2. **Elke byte telt.** Een enkel geleverd stylesheet mag het paginagewicht-budget niet overschrijden. Het 8&nbsp;KB-gzipped-plafond wordt afgedwongen in CI.
-3. **Cascade Layers verslaan specificiteitsoorlogen.** Overschrijf alles met vertrouwen — geen `!important`, geen DOM-volgorde-trucs.
+3. **Cascade Layers verslaan specificiteitsoorlogen.** Overschrijf alles met vertrouwen – geen `!important`, geen DOM-volgorde-trucs.
 4. **Stylus is nog steeds een goede keuze.** Beknopt, expressief en houdt de bibliotheek op ~3.000 leesbare regels.
 5. **Saai is een feature.** Geen JS-afhankelijkheden. Geen build-time-magie. Geen brekende hernoemingen. CSS-klassen die precies doen wat ze zeggen.
 6. **Binnen seconden aanpasbaar.** Native CSS custom properties voor kleuren, afstanden, typografie en radii.
@@ -139,7 +139,7 @@ Eén zelfgehost stylesheet dekt typografie, knoppen, formulieren, kaarten, tabel
 
 ## Versiebeheer &amp; semver
 
-Skeletonic Stylus volgt [Semantic Versioning 2.0](https://semver.org).
+Skeletonic volgt [Semantic Versioning 2.0](https://semver.org).
 
 | Stap | Wanneer | Voorbeeld |
 |---|---|---|
@@ -151,10 +151,10 @@ Alle publieke klassenamen, alle CSS custom properties en alle geëxporteerde Sty
 
 ## Beheer
 
-Skeletonic Stylus wordt ontworpen, gebouwd en onderhouden door
+Skeletonic wordt ontworpen, gebouwd en onderhouden door
 [Sebastien Rousseau](https://sebastienrousseau.com). Dubbel gelicentieerd
 onder [MIT](https://opensource.org/licenses/MIT) en
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Issues, ideeën en bijdragen zijn welkom —
+Issues, ideeën en bijdragen zijn welkom –
 [bekijk de bijdragegids](/nl/bijdragen/).

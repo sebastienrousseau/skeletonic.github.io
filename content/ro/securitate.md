@@ -1,14 +1,14 @@
 ---
 title: "Securitate &amp; lanț de aprovizionare"
-description: "Cum Skeletonic Stylus v2.0.0 securizează pipeline-ul de build, semnează lansările și livrează un SBOM."
+description: "Cum Skeletonic v2.0.0 securizează pipeline-ul de build, semnează lansările și livrează un SBOM."
 layout: page
 permalink: https://skeletonic.com/ro/securitate/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "securitate css, sbom, cyclonedx, proveniență npm, openssf scorecard, lanț de aprovizionare"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Performanță
 
 - **45,7&nbsp;KB minificat · 8,3&nbsp;KB gzipped · 6,9&nbsp;KB brotli** pentru stylesheet-ul principal complet.
-- **Zero JavaScript** — pur Stylus → pur CSS, fără cost la runtime.
-- **Cascade-layered** — suprascrierea câștigă fără `!important`.
+- **Zero JavaScript** – pur Stylus → pur CSS, fără cost la runtime.
+- **Cascade-layered** – suprascrierea câștigă fără `!important`.
 - **Buget `size-limit` impus** în CI la fiecare commit.
 
 Performanța este un control de securitate. Fiecare octet nelivrat este un octet mai puțin de auditat, semnat și verificat.

@@ -1,14 +1,14 @@
 ---
 title: "Paletas"
-description: "Paletas de colores Material, Tachyons y web-safe incluidas en Skeletonic Stylus v2.0.0."
+description: "Paletas de colores Material, Tachyons y web-safe incluidas en Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/es/paletas/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: es
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "paleta css, material, tachyons, websafe, design tokens"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 incluye **tres paletas de colores opcionales**,
+Skeletonic v2.0.0 incluye **tres paletas de colores opcionales**,
 cada una distribuida como su propia hoja de estilos minificada para que
 solo pagues por lo que usas.
 
@@ -105,7 +105,7 @@ La hoja de estilos principal incluye una escala de grises accesible de
 
 <hr class="hr-text" data-content="Marca">
 
-## Colores de marca (v2.0.0 — contraste AA)
+## Colores de marca (v2.0.0 – contraste AA)
 
 En v2.0.0 los tokens primario y secundario se oscurecieron para cumplir
 con un **contraste WCAG 4,5:1** contra texto blanco desde el primer momento.
@@ -123,7 +123,7 @@ con un **contraste WCAG 4,5:1** contra texto blanco desde el primer momento.
 </div>
 
 > **Nota.** `--cl-tertiary` (#757c8a) alcanza una relacion de contraste
-> de 4.71:1 sobre blanco — conforme con AA para **texto grande**
+> de 4.71:1 sobre blanco – conforme con AA para **texto grande**
 > (≥ 18 px negrita / ≥ 24 px normal) pero no para texto de cuerpo.
 > Combinalo con fondos mas oscuros o usalo solo para elementos
 > decorativos no esenciales.
@@ -133,7 +133,7 @@ con un **contraste WCAG 4,5:1** contra texto blanco desde el primer momento.
 ## Clases de utilidad de la paleta Tachyons
 
 Al cargar `skeletonic-tachyons.min.css` obtienes un conjunto completo de
-clases de color de proposito unico — mismo artefacto publicado, modulo
+clases de color de proposito unico – mismo artefacto publicado, modulo
 de activacion opcional.
 
 ```html

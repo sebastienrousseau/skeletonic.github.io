@@ -5,32 +5,36 @@ layout: contact
 permalink: https://skeletonic.com/contact/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contact, support, feedback, skeletonic"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -62,11 +66,7 @@ form_submit_label: "Send Message"
 headline: "Contact the Skeletonic project"
 ---
 
-The fastest way to get in touch is the form below — it goes straight to
-my inbox via [Formspree](https://formspree.io). For anything code-related
-please open an issue on
-[GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues)
-instead, so the conversation is public and searchable.
-
-For **security reports**, see the [security page](/security/) — please
-do not file public issues for vulnerabilities.
+Use the form below to contact the project. For a bug or feature request,
+[open a GitHub issue](https://github.com/sebastienrousseau/skeletonic-stylus/issues)
+so others can follow the discussion. The [security page](/security/)
+explains how to send a private vulnerability report.

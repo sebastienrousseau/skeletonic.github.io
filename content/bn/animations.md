@@ -1,15 +1,15 @@
 ---
-title: "অ্যানিমেশন — v2.0.0-এ prefers-reduced-motion"
-description: "Skeletonic Stylus v2.0.0-এর সাথে শিপ করা ঐচ্ছিক অ্যানিমেশন মডিউল — bounce, pulse, fade, zoom, shake এবং আরও অনেক, সবই prefers-reduced-motion দ্বারা নিয়ন্ত্রিত।"
+title: "অ্যানিমেশন – v2.0.0-এ prefers-reduced-motion"
+description: "Skeletonic v2.0.0-এর সাথে শিপ করা ঐচ্ছিক অ্যানিমেশন মডিউল – bounce, pulse, fade, zoom, shake এবং আরও অনেক, সবই prefers-reduced-motion দ্বারা নিয়ন্ত্রিত।"
 layout: page
 permalink: https://skeletonic.com/bn/animations/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css animations, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -22,7 +22,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -66,13 +66,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 v2.0.0-এ প্রতিটি অ্যানিমেশন ক্লাস একটি
 **`@media (prefers-reduced-motion: no-preference)`** ব্লকে মোড়ানো,
 অর্থাৎ যে ব্যবহারকারী OS স্তরে "reduce motion" সেট করেছেন তিনি
-কোনো অ্যানিমেশনই দেখবেন না — লেআউট এখনও কাজ করে, শুধু মোশন দমন করা হয়।
+কোনো অ্যানিমেশনই দেখবেন না – লেআউট এখনও কাজ করে, শুধু মোশন দমন করা হয়।
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -80,7 +80,7 @@ v2.0.0-এ প্রতিটি অ্যানিমেশন ক্লাস 
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

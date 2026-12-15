@@ -1,14 +1,14 @@
 ---
-title: "Dostepnosc — WCAG 2.2 w v2.0.0"
-description: "Co v2.0.0 dostarcza od razu dla zgodnosci z WCAG 2.2 — pierscienie fokusu, kontrast, skip links, ruch i tryb ciemny."
+title: "Dostepnosc – WCAG 2.2 w v2.0.0"
+description: "Co v2.0.0 dostarcza od razu dla zgodnosci z WCAG 2.2 – pierscienie fokusu, kontrast, skip links, ruch i tryb ciemny."
 layout: page
 permalink: https://skeletonic.com/pl/dostepnosc/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, dostepnosc, focus visible, skip link, prefers reduced motion, kontrast"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 dostarcza zgodnosc z WCAG 2.2 jako domyslne
+> **Skeletonic v2.0.0 dostarcza zgodnosc z WCAG 2.2 jako domyslne
 > zachowanie, a nie jako opcjonalny motyw.** Ta strona dokumentuje, co jest
 > wbudowane i jakie mixiny mozna dodatkowo wlaczyc dla precyzyjniejszej kontroli.
 
@@ -68,14 +68,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Co robi v2.0.0 | Jak zweryfikowac |
 |---|---|---|
-| **1.4.3 Kontrast (Minimum) — AA** | `--cl-primary` i `--cl-secondary` przyciemnione do >= 4,5:1 na bialym tle | DevTools → sprawdzanie kontrastu |
-| **1.4.11 Kontrast nietekstowy — AA** | Obramowania formularzy, przyciski, odznaki — wszystko >= 3:1 | Tak samo |
-| **2.4.7 Widocznosc fokusu — AA** | Kazdy element fokusowalny ma pierscien `:focus-visible` (zolty na ciemnych tlach, niebieski na jasnych) | Przejdz `Tab` przez dowolna strone |
-| **2.4.11 Fokus nie zasloniety — AA (nowe w 2.2)** | Staly naglowek ma zmniejszona wysokosc + scroll-margin dla fokusu | Przejdz `Tab` za staly naglowek |
-| **2.5.8 Rozmiar celu — AA (nowe w 2.2)** | Przyciski / linki: >= 24×24 px CSS obszaru dotyku | DevTools — model pudelkowy |
-| **1.4.12 Odstepy tekstu — AA** | Wszystkie elementy respektuja nadpisane uzytkowniku line-height / letter-spacing | Nadpisz w DevTools |
-| **2.3.3 Animacja z interakcji — AAA** | Wszystkie klasy animacji sa opakowane w `@media (prefers-reduced-motion: no-preference)` | Ograniczenie ruchu na poziomie systemu |
-| **1.4.10 Przeformatowanie — AA** | Uklad dziala przy 320 px bez poziomego przewijania | DevTools — waski viewport |
+| **1.4.3 Kontrast (Minimum) – AA** | `--cl-primary` i `--cl-secondary` przyciemnione do >= 4,5:1 na bialym tle | DevTools → sprawdzanie kontrastu |
+| **1.4.11 Kontrast nietekstowy – AA** | Obramowania formularzy, przyciski, odznaki – wszystko >= 3:1 | Tak samo |
+| **2.4.7 Widocznosc fokusu – AA** | Kazdy element fokusowalny ma pierscien `:focus-visible` (zolty na ciemnych tlach, niebieski na jasnych) | Przejdz `Tab` przez dowolna strone |
+| **2.4.11 Fokus nie zasloniety – AA (nowe w 2.2)** | Staly naglowek ma zmniejszona wysokosc + scroll-margin dla fokusu | Przejdz `Tab` za staly naglowek |
+| **2.5.8 Rozmiar celu – AA (nowe w 2.2)** | Przyciski / linki: >= 24×24 px CSS obszaru dotyku | DevTools – model pudelkowy |
+| **1.4.12 Odstepy tekstu – AA** | Wszystkie elementy respektuja nadpisane uzytkowniku line-height / letter-spacing | Nadpisz w DevTools |
+| **2.3.3 Animacja z interakcji – AAA** | Wszystkie klasy animacji sa opakowane w `@media (prefers-reduced-motion: no-preference)` | Ograniczenie ruchu na poziomie systemu |
+| **1.4.10 Przeformatowanie – AA** | Uklad dziala przy 320 px bez poziomego przewijania | DevTools – waski viewport |
 | **Tryb ciemny** | `prefers-color-scheme: dark` automatycznie zmienia tokeny | Przelacz tryb ciemny w systemie |
 
 <hr class="hr-text" data-content="Mixiny">
@@ -113,7 +113,7 @@ Umiesc to **jako pierwszy element wewnatrz `<body>`**:
 <a href="#main-content" class="skip-link">Przejdz do glownej tresci</a>
 ```
 
-Klasa **nie** znajduje sie w glownym arkuszu stylow (wiec rozmiar strony sie nie zmienia); to 4-liniowy fragment, ktory tworzysz samodzielnie lub uzywasz dolaczonego mixinu `skip-link()`. Ta strona go uzywa — sfokusuj strone i nacisnij Tab, aby zobaczyc go w lewym gornym rogu.
+Klasa **nie** znajduje sie w glownym arkuszu stylow (wiec rozmiar strony sie nie zmienia); to 4-liniowy fragment, ktory tworzysz samodzielnie lub uzywasz dolaczonego mixinu `skip-link()`. Ta strona go uzywa – sfokusuj strone i nacisnij Tab, aby zobaczyc go w lewym gornym rogu.
 
 <hr class="hr-text" data-content="Weryfikacja">
 

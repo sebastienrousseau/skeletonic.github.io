@@ -1,14 +1,14 @@
 ---
-title: "О проекте Skeletonic Stylus"
-description: "Skeletonic Stylus — это CSS-библиотека с открытым исходным кодом на Stylus, созданная для простой, быстрой и модульной стилизации интерфейсов с поддержкой доступности."
+title: "О проекте Skeletonic"
+description: "Skeletonic – это CSS-библиотека с открытым исходным кодом на Stylus, созданная для простой, быстрой и модульной стилизации интерфейсов с поддержкой доступности."
 layout: page
 permalink: https://skeletonic.com/ru/o-proekte/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, о проекте, stylus, css фреймворк, философия"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Коротко о главном
 
-**Skeletonic Stylus** — это CSS-библиотека с открытым исходным кодом на [Stylus](https://stylus-lang.com), для доступной, быстрой и модульной стилизации интерфейсов.
+**Skeletonic** – это CSS-библиотека с открытым исходным кодом на [Stylus](https://stylus-lang.com), для доступной, быстрой и модульной стилизации интерфейсов.
 
 Проект появился в 2018 году как личный эксперимент по **уменьшению объёма CSS** без потери удобства полноценной компонентной библиотеки. Восемь лет спустя цель не изменилась.
 
@@ -96,13 +96,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Доступность" width="64" height="64" loading="lazy" decoding="async">
     <h3>Доступность</h3>
-    <p>WCAG&nbsp;2.2 встроен: кольца focus-visible, контраст AA, skip-link хелперы, компоненты, удобные для клавиатуры, поддержка уменьшенного движения — без дополнительных стилей, без шаблонного <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 встроен: кольца focus-visible, контраст AA, skip-link хелперы, компоненты, удобные для клавиатуры, поддержка уменьшенного движения – без дополнительных стилей, без шаблонного <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Блоки компонентов" width="64" height="64" loading="lazy" decoding="async">
     <h3>Библиотека компонентов</h3>
-    <p>Модульные CSS-компоненты и Stylus-миксины. Кнопки, формы, карточки, уведомления, бейджи, палитры и анимации — чисто, модульно, готово к использованию.</p>
+    <p>Модульные CSS-компоненты и Stylus-миксины. Кнопки, формы, карточки, уведомления, бейджи, палитры и анимации – чисто, модульно, готово к использованию.</p>
   </article>
 
   <article class="feature-card">
@@ -116,7 +116,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 Один самостоятельно размещаемый файл стилей покрывает типографику, кнопки, формы, карточки, таблицы, палитры, анимации и утилитарные классы. Без JavaScript. Без обязательного этапа сборки. Без зависимостей от Bootstrap, Tailwind или Bulma.
 
-| Характеристика | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Характеристика | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Размер в gzip | **8,3&nbsp;КБ** | ~30&nbsp;КБ | ~10&nbsp;КБ JIT | ~30&nbsp;КБ |
 | Соответствие WCAG 2.2 | **Встроено** | Частично | Вручную | Частично |
@@ -129,17 +129,17 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Принципы
 
-1. **Доступность — это основа, а не надстройка.** Соответствие WCAG 2.2 встроено в каждый компонент, а не добавлено как отдельная «тема».
+1. **Доступность – это основа, а не надстройка.** Соответствие WCAG 2.2 встроено в каждый компонент, а не добавлено как отдельная «тема».
 2. **Каждый байт на счету.** Один файл стилей не должен раздувать бюджет страницы. Лимит в 8&nbsp;КБ gzip контролируется в CI.
-3. **Каскадные слои побеждают войны специфичности.** Переопределяйте что угодно с уверенностью — без `!important`, без трюков с порядком DOM.
+3. **Каскадные слои побеждают войны специфичности.** Переопределяйте что угодно с уверенностью – без `!important`, без трюков с порядком DOM.
 4. **Stylus по-прежнему хорош.** Лаконичный, выразительный, позволяет уместить библиотеку в ~3 000 читаемых строк.
-5. **Скучное — это преимущество.** Без JS-зависимостей. Без магии на этапе сборки. Без ломающих переименований. CSS-классы делают именно то, что говорит их название.
+5. **Скучное – это преимущество.** Без JS-зависимостей. Без магии на этапе сборки. Без ломающих переименований. CSS-классы делают именно то, что говорит их название.
 6. **Настройка за секунды.** Нативные CSS Custom Properties для цветов, отступов, типографики и радиусов.
 7. **Защищённая цепочка поставок.** Подписанный npm-провенанс. Закреплённые обновления Dependabot. CVE-2023-44270 исправлена через overrides.
 
 ## Версионирование и semver
 
-Skeletonic Stylus следует [Semantic Versioning 2.0](https://semver.org).
+Skeletonic следует [Semantic Versioning 2.0](https://semver.org).
 
 | Уровень | Когда | Пример |
 |---|---|---|
@@ -151,10 +151,10 @@ Skeletonic Stylus следует [Semantic Versioning 2.0](https://semver.org).
 
 ## Сопровождение
 
-Skeletonic Stylus спроектирован, разработан и поддерживается
+Skeletonic спроектирован, разработан и поддерживается
 [Себастьеном Руссо](https://sebastienrousseau.com). Двойная лицензия:
 [MIT](https://opensource.org/licenses/MIT) и
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Вопросы, идеи и вклад приветствуются —
+Вопросы, идеи и вклад приветствуются –
 [руководство по участию](/ru/vklad/).

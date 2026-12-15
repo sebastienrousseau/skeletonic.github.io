@@ -1,14 +1,14 @@
 ---
 title: "Sicherheit & Lieferkette"
-description: "So sichert Skeletonic Stylus v2.0.0 seine Build-Pipeline, signiert Releases und liefert ein SBOM."
+description: "So sichert Skeletonic v2.0.0 seine Build-Pipeline, signiert Releases und liefert ein SBOM."
 layout: page
 language: de
 permalink: https://skeletonic.com/de/sicherheit/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css sicherheit, sbom, cyclonedx, npm provenance, openssf scorecard, supply chain"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Leistung
 
 - **45,7&nbsp;KB minifiziert, 8,3&nbsp;KB gzipped, 6,9&nbsp;KB brotli** fuer das gesamte Core-Stylesheet.
-- **Kein JavaScript** — pures Stylus zu purem CSS, keine Laufzeitkosten.
-- **Cascade-Layered** — Ueberschreibungen greifen ohne `!important`.
+- **Kein JavaScript** – pures Stylus zu purem CSS, keine Laufzeitkosten.
+- **Cascade-Layered** – Ueberschreibungen greifen ohne `!important`.
 - **`size-limit`-Budget in CI erzwungen** bei jedem Commit.
 
 Leistung ist eine Sicherheitskontrolle. Jedes nicht ausgelieferte Byte ist ein Byte weniger, das auditiert, signiert und verifiziert werden muss.

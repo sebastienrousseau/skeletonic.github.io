@@ -1,14 +1,14 @@
 ---
 title: "Seguridad y cadena de suministro"
-description: "Como Skeletonic Stylus v2.0.0 asegura su pipeline de compilacion, firma las releases y distribuye un SBOM."
+description: "Como Skeletonic v2.0.0 asegura su pipeline de compilacion, firma las releases y distribuye un SBOM."
 layout: page
 permalink: https://skeletonic.com/es/seguridad/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: es
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "seguridad css, sbom, cyclonedx, procedencia npm, openssf scorecard, cadena de suministro"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Rendimiento
 
 - **45,7&nbsp;KB minificado · 8,3&nbsp;KB gzipped · 6,9&nbsp;KB brotli** para la hoja de estilos principal completa.
-- **Cero JavaScript** — Stylus puro → CSS puro, sin coste en tiempo de ejecucion.
-- **Organizado en capas de cascada** — las sobrescrituras prevalecen sin `!important`.
+- **Cero JavaScript** – Stylus puro → CSS puro, sin coste en tiempo de ejecucion.
+- **Organizado en capas de cascada** – las sobrescrituras prevalecen sin `!important`.
 - **Presupuesto `size-limit` aplicado** en CI en cada commit.
 
 El rendimiento es un control de seguridad. Cada byte que no se envia es

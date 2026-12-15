@@ -1,14 +1,15 @@
 ---
 language: "ru"
-title: "Spacing — Skeletonic Stylus"
+title: "Spacing – Skeletonic"
 description: "Skeletonic's spacing scale uses five t-shirt-sized steps (xs / sm / md / lg / xl) derived from the golden ratio. Padding and margin utilities map to one ladder."
 layout: page
 permalink: https://skeletonic.com/ru/spacing/
+canonical_guide: https://skeletonic.com/spacing/
 date: 2026-05-02
 author: Sebastien Rousseau
-theme_color: "oklch(0.55 0.2 250)"
+theme_color: "#315777"
 keywords: "css spacing scale, golden ratio, padding utility, margin utility, layout system"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +22,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -74,7 +75,7 @@ inline buttons all the way to hero sections.
 | `xl` | ~4.24&nbsp;rem | `calc(var(--gr-fsb) × Φ²)` | Hero / landmark separation |
 
 Values are emitted as **`rem` units** so they scale with the user's
-root font-size — perfect for accessibility and for matching the type
+root font-size – perfect for accessibility and for matching the type
 scale exactly.
 
 <hr class="hr-text" data-content="Visual">

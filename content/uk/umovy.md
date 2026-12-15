@@ -1,14 +1,14 @@
 ---
 title: "Умови використання"
-description: "Умови, що регулюють використання skeletonic.com та бібліотеки Skeletonic Stylus."
+description: "Умови, що регулюють використання skeletonic.com та бібліотеки Skeletonic."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/umovy/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "умови використання, ліцензія, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. Бібліотека
 
-**Skeletonic Stylus** має подвійну ліцензію —
+**Skeletonic** має подвійну ліцензію –
 [MIT License](https://opensource.org/licenses/MIT) та
 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0). Ви
 можете використовувати, копіювати, модифікувати, об'єднувати,
@@ -71,7 +71,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Зміст `skeletonic.com` (текст, приклади, знімки екрану, макети) є
 Copyright © 2021 - 2026 Skeletonic CSS, всі права захищені, та
 ліцензований за
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — ви можете
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – ви можете
 цитувати, перекладати або ремікшувати його, якщо вкажете джерело.
 
 ## 3. Торгові марки

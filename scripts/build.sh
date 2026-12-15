@@ -36,10 +36,10 @@ if true; then
   ssg build -f ssg.toml -q
   # Copy static assets — shokunin v0.0.34 doesn't auto-copy static/
   # to public/, only main.js and sw.js. Everything else (vendored CSS,
-  # site JS, images, manifest) lives in static/ and we mirror it
-  # explicitly so the rendered HTML's /css/, /js/, /images/ links
+  # site JS, images, downloadable data, manifest) lives in static/ and we mirror it
+  # explicitly so the rendered HTML's asset links
   # actually resolve.
-  for d in css js images; do
+  for d in css js images data; do
     if [ -d "static/$d" ]; then
       mkdir -p "public/$d"
       cp -R "static/$d/." "public/$d/"

@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/tr/gizlilik/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "gizlilik, gdpr, cerezler, izleme yok"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **GitHub Pages erisim gunlukleri.** Herhangi bir sayfayi
    yuklediginizde, GitHub IP adresinizi, istek URL'sini ve zamani
-   kaydeder. GitHub'in gizlilik politikasi gecerlidir — bakin:
+   kaydeder. GitHub'in gizlilik politikasi gecerlidir – bakin:
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Iletisim formu.** `/tr/iletisim/` sayfasindaki formu
    gonderirseniz, veriler [Formspree](https://formspree.io) uzerinden

@@ -1,36 +1,40 @@
 ---
-title: "Built with Static Site Generator (SSG)"
-description: "Delivering sub-millisecond performance, zero client-side tracking, and WCAG 2.2 accessibility out of the box with Rust Static Site Generator."
+title: "How the Skeletonic documentation site is built"
+description: "See how Skeletonic’s documentation is generated from Markdown with the Rust static site generator and checked for links, accessibility and asset integrity."
 layout: page
 permalink: https://skeletonic.com/made-with-ssg/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, static site generator, ssg, rust, accessibility"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,16 +55,20 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "How the Skeletonic documentation site is built"
 ---
 
-## 1. Sub-Millisecond TTFB Performance
+This site is built with the [Rust Static Site Generator](https://static-site-generator.com/).
+It turns Markdown and layouts into HTML before a page is served. You can
+read the guide or copy an example as soon as the page loads.
 
-Every page is pre-rendered into static HTML at build time, eliminating database latency and runtime server overhead. Assets are delivered through global Edge CDN nodes with HTTP/3, Brotli, and Zstandard compression.
+## Built from Markdown
 
-## 2. Privacy by Design
+The generator renders the documentation, its translations and the
+sitemap from source files in the [website repository](https://github.com/sebastienrousseau/skeletonic.github.io).
 
-Static Site Generator does not inject tracking scripts, analytics cookies, or behavioral telemetry. Browsing activity on Skeletonic Stylus documentation remains 100% private.
+## Checked before deployment
 
-## 3. Cryptographic Subresource Integrity (SRI)
-
-Stylesheets, scripts, and assets are verified with SHA-384 cryptographic integrity hashes and strict Content Security Policy headers.
+The build audits page metadata, links and accessibility. It also checks
+the integrity hashes for generated stylesheets and scripts. The website
+pull requests show the Lighthouse and browser checks for the preview.

@@ -1,36 +1,40 @@
 ---
-title: "Spacing scale — five t-shirt steps, golden-ratio rhythm"
-description: "Skeletonic's spacing scale uses five t-shirt-sized steps (xs / sm / md / lg / xl) derived from the golden ratio. Padding and margin utilities map to one ladder."
+title: "CSS Spacing Scale | Skeletonic"
+description: "Use the Skeletonic CSS spacing scale to set consistent margins, padding and gaps, with examples for layouts, forms, components and utility classes."
 layout: page
 permalink: https://skeletonic.com/spacing/
 date: 2026-05-02
 author: Sebastien Rousseau
-theme_color: "oklch(0.55 0.2 250)"
+theme_color: "#315777"
 keywords: "css spacing scale, golden ratio, padding utility, margin utility, layout system"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,13 +55,12 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS Spacing Scale"
 ---
 
-The padding and margin utility classes in Skeletonic share a single
-**five-step golden-ratio scale**. Each step is rooted at
-`--gr-fsb` (1.62 rem, the body font size) and scales up or down by
-factors of Φ. The result is layout that breathes consistently from
-inline buttons all the way to hero sections.
+Give layouts a consistent rhythm with one spacing scale. Skeletonic uses
+the same steps for margins, padding and gaps, so small controls and large
+sections can share the same set of values.
 
 <hr class="hr-text" data-content="Scale">
 
@@ -72,7 +75,7 @@ inline buttons all the way to hero sections.
 | `xl` | ~4.24&nbsp;rem | `calc(var(--gr-fsb) × Φ²)` | Hero / landmark separation |
 
 Values are emitted as **`rem` units** so they scale with the user's
-root font-size — perfect for accessibility and for matching the type
+root font-size – perfect for accessibility and for matching the type
 scale exactly.
 
 <hr class="hr-text" data-content="Visual">

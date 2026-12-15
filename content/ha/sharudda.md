@@ -1,14 +1,14 @@
 ---
 title: "Sharuɗɗan amfani"
-description: "Sharuɗɗan da ke sarrafa amfanin ku da skeletonic.com da dakin karatu na Skeletonic Stylus."
+description: "Sharuɗɗan da ke sarrafa amfanin ku da skeletonic.com da dakin karatu na Skeletonic."
 layout: page
 permalink: https://skeletonic.com/ha/sharudda/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "sharuɗɗan amfani, lasisi, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,13 +55,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. Dakin karatu
 
-**Skeletonic Stylus** an ba shi lasisin biyu a ƙarƙashin [Lasisin MIT](https://opensource.org/licenses/MIT) da [Lasisin Apache 2.0](https://opensource.org/licenses/Apache-2.0). Kuna iya amfani, kwafa, gyara, haɗa, buga, rarraba, ba da lasisi na ƙasa, da/ko sayar da kwafin software ɗin, bisa ga sharuɗɗan ko ɗaya daga cikin lasisin.
+**Skeletonic** an ba shi lasisin biyu a ƙarƙashin [Lasisin MIT](https://opensource.org/licenses/MIT) da [Lasisin Apache 2.0](https://opensource.org/licenses/Apache-2.0). Kuna iya amfani, kwafa, gyara, haɗa, buga, rarraba, ba da lasisi na ƙasa, da/ko sayar da kwafin software ɗin, bisa ga sharuɗɗan ko ɗaya daga cikin lasisin.
 
 An ba da dakin karatu **"KAMAR YADDA YAKE", ba tare da garanti na kowane iri ba**, bayyananne ko mai nuni, ciki har da amma ba iyaka ga garantin kasuwanci, dacewa da wani takamaiman dalili, da rashin keta haƙƙi.
 
 ## 2. Wannan gidan yanar gizon
 
-Abubuwan da ke cikin `skeletonic.com` (rubutu, misalai, hotunan allo, tsarin shafi) Haƙƙin mallaka ne © 2021 - 2026 Skeletonic CSS, an tanada duk haƙƙoƙi, kuma an ba da lasisin a ƙarƙashin [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — kuna iya kawo magana, fassara, ko sake haɗa shi muddin kun yaba wa tushen.
+Abubuwan da ke cikin `skeletonic.com` (rubutu, misalai, hotunan allo, tsarin shafi) Haƙƙin mallaka ne © 2021 - 2026 Skeletonic CSS, an tanada duk haƙƙoƙi, kuma an ba da lasisin a ƙarƙashin [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – kuna iya kawo magana, fassara, ko sake haɗa shi muddin kun yaba wa tushen.
 
 ## 3. Alamomin kasuwanci
 

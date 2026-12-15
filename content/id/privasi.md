@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/id/privasi/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "privasi, gdpr, cookie, tanpa pelacakan"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,7 +61,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Data apa yang dikumpulkan
 
-1. **Log akses GitHub Pages.** Saat Anda memuat halaman mana pun, GitHub mencatat alamat IP Anda, URL permintaan, dan waktunya. Kebijakan privasi GitHub berlaku — lihat
+1. **Log akses GitHub Pages.** Saat Anda memuat halaman mana pun, GitHub mencatat alamat IP Anda, URL permintaan, dan waktunya. Kebijakan privasi GitHub berlaku – lihat
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Formulir kontak.** Jika Anda mengirimkan formulir di `/id/kontak/`, data dikirim melalui [Formspree](https://formspree.io), yang meneruskannya ke email pengelola. Kebijakan privasi Formspree berlaku.
 3. **Service worker.** Skrip `sw.js` menyimpan cache respons HTML, CSS, JS, dan gambar **secara lokal di browser Anda** sehingga situs berfungsi offline. Tidak ada data yang dikirim ke mana pun.

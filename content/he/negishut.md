@@ -1,14 +1,14 @@
 ---
-title: "נגישות — WCAG 2.2 ב-v2.0.0"
-description: "מה v2.0.0 מספקת ישירות מהקופסה לתאימות WCAG 2.2 — טבעות פוקוס, ניגודיות, קישורי דילוג, תנועה ומצב כהה."
+title: "נגישות – WCAG 2.2 ב-v2.0.0"
+description: "מה v2.0.0 מספקת ישירות מהקופסה לתאימות WCAG 2.2 – טבעות פוקוס, ניגודיות, קישורי דילוג, תנועה ומצב כהה."
 layout: page
 permalink: https://skeletonic.com/he/negishut/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, נגישות, focus visible, קישור דילוג, prefers reduced motion, ניגודיות"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -59,7 +59,7 @@ text_dir: "rtl"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 מספקת תאימות WCAG 2.2 כהתנהגות ברירת
+> **Skeletonic v2.0.0 מספקת תאימות WCAG 2.2 כהתנהגות ברירת
 > מחדל, לא כערכת נושא אופציונלית.** דף זה מתעד את מה שמובנה ואילו
 > מיקסינים תוכלו להצטרף אליהם לשליטה עדינה יותר.
 
@@ -69,14 +69,14 @@ text_dir: "rtl"
 
 | WCAG 2.2 SC | מה v2.0.0 עושה | כיצד לאמת |
 |---|---|---|
-| **1.4.3 ניגודיות (מינימום) — AA** | `--cl-primary` ו-`--cl-secondary` הוכהו ל-4.5:1 לפחות מול לבן | DevTools &larr; בודק ניגודיות |
-| **1.4.11 ניגודיות לא-טקסטואלית — AA** | גבולות טפסים, כפתורים, תגיות 3:1 לפחות | כנ"ל |
-| **2.4.7 פוקוס נראה — AA** | לכל אלמנט ממוקד טבעת `:focus-visible` (צהובה על רקע כהה, כחולה על בהיר) | `Tab` בכל דף |
-| **2.4.11 פוקוס לא מוסתר — AA (חדש ב-2.2)** | כותרת דביקה בגובה מופחת + scroll-margin של פוקוס | `Tab` מעבר לכותרת הדביקה |
-| **2.5.8 גודל יעד — AA (חדש ב-2.2)** | כפתורים / קישורים: שטח לחיצה של 24x24 CSS px לפחות | DevTools מודל קופסה |
-| **1.4.12 ריווח טקסט — AA** | כל האלמנטים מכבדים דריסות line-height / letter-spacing של המשתמש | דריסה ב-DevTools |
-| **2.3.3 אנימציה מאינטראקציות — AAA** | כל מחלקות האנימציה עטופות ב-`@media (prefers-reduced-motion: no-preference)` | הפחתת תנועה ברמת מערכת ההפעלה |
-| **1.4.10 זרימה מחדש — AA** | הפריסה עובדת ב-320 px ללא גלילה אופקית | DevTools תצוגה צרה |
+| **1.4.3 ניגודיות (מינימום) – AA** | `--cl-primary` ו-`--cl-secondary` הוכהו ל-4.5:1 לפחות מול לבן | DevTools &larr; בודק ניגודיות |
+| **1.4.11 ניגודיות לא-טקסטואלית – AA** | גבולות טפסים, כפתורים, תגיות 3:1 לפחות | כנ"ל |
+| **2.4.7 פוקוס נראה – AA** | לכל אלמנט ממוקד טבעת `:focus-visible` (צהובה על רקע כהה, כחולה על בהיר) | `Tab` בכל דף |
+| **2.4.11 פוקוס לא מוסתר – AA (חדש ב-2.2)** | כותרת דביקה בגובה מופחת + scroll-margin של פוקוס | `Tab` מעבר לכותרת הדביקה |
+| **2.5.8 גודל יעד – AA (חדש ב-2.2)** | כפתורים / קישורים: שטח לחיצה של 24x24 CSS px לפחות | DevTools מודל קופסה |
+| **1.4.12 ריווח טקסט – AA** | כל האלמנטים מכבדים דריסות line-height / letter-spacing של המשתמש | דריסה ב-DevTools |
+| **2.3.3 אנימציה מאינטראקציות – AAA** | כל מחלקות האנימציה עטופות ב-`@media (prefers-reduced-motion: no-preference)` | הפחתת תנועה ברמת מערכת ההפעלה |
+| **1.4.10 זרימה מחדש – AA** | הפריסה עובדת ב-320 px ללא גלילה אופקית | DevTools תצוגה צרה |
 | **מצב כהה** | `prefers-color-scheme: dark` מחליף טוקנים אוטומטית | מתג מצב כהה במערכת ההפעלה |
 
 <hr class="hr-text" data-content="מיקסינים">
@@ -116,7 +116,7 @@ text_dir: "rtl"
 
 המחלקה **אינה** בגיליון הסגנונות הליבתי (כך שמשקל הדף לא זז);
 זהו קטע קוד בן 4 שורות שתרכיבו בעצמכם או שתשתמשו במיקסין
-`skip-link()` המצורף. אתר זה משתמש בו — מקדו את הדף ולחצו Tab
+`skip-link()` המצורף. אתר זה משתמש בו – מקדו את הדף ולחצו Tab
 כדי לראות אותו מופיע למעלה.
 
 <hr class="hr-text" data-content="אימות">

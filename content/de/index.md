@@ -1,36 +1,35 @@
 ---
-title: "Skeletonic Stylus — Barrierefreies CSS, 8,3 KB gzipped"
-description: "Skeletonic Stylus ist eine leichtgewichtige, modulare Stylus-CSS-Bibliothek — WCAG 2.2 konform, mit Cascade Layers, 8,3 KB gzipped — entwickelt für moderne Web-UI-Entwicklung."
+title: "Skeletonic CSS | Leichtes responsives CSS-Framework"
+description: "Beginne mit Skeletonic Starter. Das Stylesheet ist gzip-komprimiert kleiner als 1 kB. Buttons, Formulare und weitere Komponenten kannst du bei Bedarf ergänzen."
 layout: index
 permalink: https://skeletonic.com/de/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: de
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, barrierefreies css, wcag 2.2, leichtgewichtiges css, cascade layers, designsystem"
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "Leichtes responsives CSS-Framework"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Erste Schritte"
+nav_1_url: "/de/erste-schritte/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,27 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Responsives CSS mit kleinem Kern"
+lead: "Beginne mit Skeletonic Starter. Das Stylesheet ist gzip-komprimiert kleiner als 1 kB. Buttons, Formulare und weitere Komponenten kannst du bei Bedarf ergänzen."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-Barrierefreies CSS in **unter 8&nbsp;KB gzipped**. WCAG&nbsp;2.2 konform.
-Cascade-layered. Kein JavaScript. Einfach in jede Seite einbinden.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Die Anatomie von Skeletonic
-
-Sechs Wege in die Bibliothek. Das Passende auswählen.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/de/erste-schritte/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Erste Schritte" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Erste Schritte</h3>
-    <p>Einmal installieren. In Sekunden anpassen. Von CDN bis Stylus-Pipeline.</p>
-  </a>
-  <a class="anatomy-card" href="/de/komponenten/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Komponenten" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Komponenten</h3>
-    <p>Buttons, Alerts, Badges, Cards, Formulare, Header — jedes Snippet sofort einsatzbereit.</p>
-  </a>
-  <a class="anatomy-card" href="/de/paletten/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Paletten" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Paletten</h3>
-    <p>Material-, Tachyons- und websichere Farbsysteme. Konform ab Werk.</p>
-  </a>
-  <a class="anatomy-card" href="/de/animationen/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Animationen" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Animationen</h3>
-    <p>Bounce, Fade, Pulse, Shake, Vanish &amp; Zoom — gesteuert über <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/de/barrierefreiheit/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Barrierefreiheit" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Barrierefreiheit</h3>
-    <p>Focus-Ringe. AA-Kontrast. Skip-Links. Reduzierte Bewegung. Dark Mode. Integriert.</p>
-  </a>
-  <a class="anatomy-card" href="/de/sicherheit/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Sicherheit" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Sicherheit</h3>
-    <p>CycloneDX SBOM. npm-Provenienz. Gepinnte Abhängigkeiten. CVE-gepatcht.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/de/erste-schritte/">Erste Schritte</a>
+    <a class="roots-secondary" href="/de/komponenten/">Komponenten</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/de/paletten/">Paletten</a>
+    <a href="/de/animationen/">Animationen</a>
+    <a href="/de/barrierefreiheit/">Barrierefreiheit</a>
+    <a href="/de/sicherheit/">Sicherheit</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Erste Schritte</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
+    <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="skeletonic-starter.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Bereit, wenn es losgehen soll
-
-[Komponenten durchsuchen ❯](/de/komponenten/) &nbsp;·&nbsp; [Dokumentation lesen ❯](/de/erste-schritte/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

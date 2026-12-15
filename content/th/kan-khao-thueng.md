@@ -1,14 +1,14 @@
 ---
-title: "การเข้าถึง — WCAG 2.2 ใน v2.0.0"
-description: "สิ่งที่ v2.0.0 มาพร้อมสำหรับการรองรับ WCAG 2.2 — วงแหวนโฟกัส คอนทราสต์ ลิงก์ข้าม การเคลื่อนไหว และโหมดมืด"
+title: "การเข้าถึง – WCAG 2.2 ใน v2.0.0"
+description: "สิ่งที่ v2.0.0 มาพร้อมสำหรับการรองรับ WCAG 2.2 – วงแหวนโฟกัส คอนทราสต์ ลิงก์ข้าม การเคลื่อนไหว และโหมดมืด"
 layout: page
 permalink: https://skeletonic.com/th/kan-khao-thueng/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, การเข้าถึง, focus visible, ลิงก์ข้าม, prefers reduced motion, คอนทราสต์"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 มาพร้อมการรองรับ WCAG 2.2 เป็นพฤติกรรม
+> **Skeletonic v2.0.0 มาพร้อมการรองรับ WCAG 2.2 เป็นพฤติกรรม
 > เริ่มต้น ไม่ใช่ธีมเสริม** หน้านี้อธิบายสิ่งที่รวมอยู่แล้วและ
 > mixins ที่สามารถเลือกเปิดใช้เพื่อการควบคุมที่ละเอียดขึ้น
 
@@ -68,14 +68,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | สิ่งที่ v2.0.0 ทำ | วิธีตรวจสอบ |
 |---|---|---|
-| **1.4.3 คอนทราสต์ (ขั้นต่ำ) — AA** | `--cl-primary` และ `--cl-secondary` ถูกทำให้เข้มขึ้นเป็น ≥ 4.5:1 กับสีขาว | DevTools → ตรวจสอบคอนทราสต์ |
-| **1.4.11 คอนทราสต์ที่ไม่ใช่ข้อความ — AA** | ขอบฟอร์ม ปุ่ม ป้ายกำกับ ทั้งหมด ≥ 3:1 | เช่นเดียวกัน |
-| **2.4.7 โฟกัสที่มองเห็นได้ — AA** | ทุกอิลิเมนต์ที่โฟกัสได้มีวงแหวน `:focus-visible` (เหลืองบนพื้นมืด น้ำเงินบนพื้นสว่าง) | กด `Tab` ผ่านหน้าใดก็ได้ |
-| **2.4.11 โฟกัสไม่ถูกบัง — AA (ใหม่ใน 2.2)** | ส่วนหัวแบบ sticky มีความสูงลดลง + scroll-margin ของโฟกัส | กด `Tab` ผ่านส่วนหัว sticky |
-| **2.5.8 ขนาดเป้าหมาย — AA (ใหม่ใน 2.2)** | ปุ่ม / ลิงก์: ≥ 24×24 CSS px พื้นที่สัมผัส | DevTools box model |
-| **1.4.12 ระยะห่างข้อความ — AA** | ทุกอิลิเมนต์รองรับการแก้ไข line-height / letter-spacing ของผู้ใช้ | แก้ไขใน DevTools |
-| **2.3.3 แอนิเมชันจากการโต้ตอบ — AAA** | ทุกคลาสแอนิเมชันครอบด้วย `@media (prefers-reduced-motion: no-preference)` | ลดการเคลื่อนไหวในระดับ OS |
-| **1.4.10 การไหลใหม่ — AA** | เลย์เอาต์ทำงานที่ 320 px โดยไม่มีสครอลแนวนอน | DevTools viewport แคบ |
+| **1.4.3 คอนทราสต์ (ขั้นต่ำ) – AA** | `--cl-primary` และ `--cl-secondary` ถูกทำให้เข้มขึ้นเป็น ≥ 4.5:1 กับสีขาว | DevTools → ตรวจสอบคอนทราสต์ |
+| **1.4.11 คอนทราสต์ที่ไม่ใช่ข้อความ – AA** | ขอบฟอร์ม ปุ่ม ป้ายกำกับ ทั้งหมด ≥ 3:1 | เช่นเดียวกัน |
+| **2.4.7 โฟกัสที่มองเห็นได้ – AA** | ทุกอิลิเมนต์ที่โฟกัสได้มีวงแหวน `:focus-visible` (เหลืองบนพื้นมืด น้ำเงินบนพื้นสว่าง) | กด `Tab` ผ่านหน้าใดก็ได้ |
+| **2.4.11 โฟกัสไม่ถูกบัง – AA (ใหม่ใน 2.2)** | ส่วนหัวแบบ sticky มีความสูงลดลง + scroll-margin ของโฟกัส | กด `Tab` ผ่านส่วนหัว sticky |
+| **2.5.8 ขนาดเป้าหมาย – AA (ใหม่ใน 2.2)** | ปุ่ม / ลิงก์: ≥ 24×24 CSS px พื้นที่สัมผัส | DevTools box model |
+| **1.4.12 ระยะห่างข้อความ – AA** | ทุกอิลิเมนต์รองรับการแก้ไข line-height / letter-spacing ของผู้ใช้ | แก้ไขใน DevTools |
+| **2.3.3 แอนิเมชันจากการโต้ตอบ – AAA** | ทุกคลาสแอนิเมชันครอบด้วย `@media (prefers-reduced-motion: no-preference)` | ลดการเคลื่อนไหวในระดับ OS |
+| **1.4.10 การไหลใหม่ – AA** | เลย์เอาต์ทำงานที่ 320 px โดยไม่มีสครอลแนวนอน | DevTools viewport แคบ |
 | **โหมดมืด** | `prefers-color-scheme: dark` สลับโทเค็นอัตโนมัติ | สลับโหมดมืดในระดับ OS |
 
 <hr class="hr-text" data-content="Mixins">
@@ -115,7 +115,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 คลาสนี้ **ไม่ได้** อยู่ในสไตล์ชีตหลัก (เพื่อไม่ให้เพิ่มน้ำหนักหน้า);
 เป็นสนิปเป็ต 4 บรรทัดที่คุณเขียนเองหรือใช้ mixin `skip-link()`
-ที่รวมมาให้ เว็บไซต์นี้ใช้อยู่ — โฟกัสที่หน้าแล้วกด Tab เพื่อดูมัน
+ที่รวมมาให้ เว็บไซต์นี้ใช้อยู่ – โฟกัสที่หน้าแล้วกด Tab เพื่อดูมัน
 ปรากฏที่มุมบนซ้าย
 
 <hr class="hr-text" data-content="การตรวจสอบ">

@@ -1,14 +1,14 @@
 ---
 title: "योगदान करें"
-description: "Skeletonic Stylus में मुद्दे दर्ज करने, बदलाव प्रस्तावित करने और पुल रिक्वेस्ट सबमिट करने का तरीक़ा।"
+description: "Skeletonic में मुद्दे दर्ज करने, बदलाव प्रस्तावित करने और पुल रिक्वेस्ट सबमिट करने का तरीक़ा।"
 layout: page
 permalink: https://skeletonic.com/hi/yogdan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "योगदान, ओपन सोर्स, पुल रिक्वेस्ट, मुद्दा, परंपराएँ"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,8 +53,8 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus एक ओपन-सोर्स प्रोजेक्ट है; हर आकार के योगदान
-स्वागत है — टाइपो फ़िक्स से लेकर नए घटकों तक।
+Skeletonic एक ओपन-सोर्स प्रोजेक्ट है; हर आकार के योगदान
+स्वागत है – टाइपो फ़िक्स से लेकर नए घटकों तक।
 
 <hr class="hr-text" data-content="त्वरित शुरुआत">
 
@@ -97,7 +97,7 @@ node scripts/a11y-test.mjs
 
 ## पुल रिक्वेस्ट
 
-1. कुछ भी गैर-तुच्छ के लिए पहले एक मुद्दा खोलें — पुनर्कार्य बचता है।
+1. कुछ भी गैर-तुच्छ के लिए पहले एक मुद्दा खोलें – पुनर्कार्य बचता है।
 2. PR केंद्रित रखें: प्रति PR एक तार्किक बदलाव।
 3. "Unreleased" के अंतर्गत `CHANGELOG.md` अपडेट करें।
 4. समीक्षा अनुरोध से पहले सुनिश्चित करें कि CI हरा है।

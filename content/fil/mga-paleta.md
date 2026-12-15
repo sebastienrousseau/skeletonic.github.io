@@ -1,14 +1,14 @@
 ---
 title: "Mga Paleta"
-description: "Mga colour palette na Material, Tachyons at web-safe na kasama sa Skeletonic Stylus v2.0.0."
+description: "Mga colour palette na Material, Tachyons at web-safe na kasama sa Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/fil/mga-paleta/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palette, material, tachyons, websafe, design token"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Ang Skeletonic Stylus v2.0.0 ay nagpapadala ng **tatlong opsyonal na colour palette**, bawat isa ay ipinamamahagi bilang sariling minified na stylesheet kaya nagbabayad ka lamang para sa ginagamit mo.
+Ang Skeletonic v2.0.0 ay nagpapadala ng **tatlong opsyonal na colour palette**, bawat isa ay ipinamamahagi bilang sariling minified na stylesheet kaya nagbabayad ka lamang para sa ginagamit mo.
 
 | Palette | File | Laki (min) |
 |---|---|---|
@@ -102,7 +102,7 @@ Ang core stylesheet ay nagpapadala ng isang accessible na 11-step na grey scale 
 
 <hr class="hr-text" data-content="Brand">
 
-## Mga kulay ng brand (v2.0.0 — AA contrast)
+## Mga kulay ng brand (v2.0.0 – AA contrast)
 
 Sa v2.0.0 ang mga primary at secondary na token ay pinaitim upang matugunan ang
 **WCAG 4.5:1** na contrast laban sa puting text agad mula sa kahon.
@@ -120,7 +120,7 @@ Sa v2.0.0 ang mga primary at secondary na token ay pinaitim upang matugunan ang
 </div>
 
 > **Paalala.** `--cl-tertiary` (#757c8a) ay nakakamit ng 4.71:1 na
-> contrast ratio laban sa puti — AA-conformant para sa **malaking teksto**
+> contrast ratio laban sa puti – AA-conformant para sa **malaking teksto**
 > (≥ 18 px bold / ≥ 24 px regular) ngunit hindi para sa body text.
 > Ipares ito sa mas madilim na background o gamitin lamang para sa mga
 > hindi esensyal na dekorasyong elemento.
@@ -130,7 +130,7 @@ Sa v2.0.0 ang mga primary at secondary na token ay pinaitim upang matugunan ang
 ## Mga Tachyons palette utility class
 
 Kapag nilo-load mo ang `skeletonic-tachyons.min.css` nakakakuha ka ng buong set ng
-single-purpose na colour class — parehong shipped na artefact, opt-in na module.
+single-purpose na colour class – parehong shipped na artefact, opt-in na module.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

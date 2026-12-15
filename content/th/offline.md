@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/th/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ออฟไลน์, service worker, pwa"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 หน้าที่คุณพยายามเปิดยังไม่ได้ถูกแคช และเบราว์เซอร์ของคุณ
 ไม่สามารถเชื่อมต่อเครือข่ายได้ในขณะนี้
 
-คุณยังสามารถเรียกดูหน้าที่คุณเคยเยี่ยมชมแล้ว — หน้าเหล่านั้น
+คุณยังสามารถเรียกดูหน้าที่คุณเคยเยี่ยมชมแล้ว – หน้าเหล่านั้น
 ถูกเก็บไว้ใน **แคช service worker** ของเบราว์เซอร์
 
 <p class="text-center margin-top-3">

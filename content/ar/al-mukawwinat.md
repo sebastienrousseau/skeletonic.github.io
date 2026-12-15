@@ -1,14 +1,14 @@
 ---
 title: "المكوّنات"
-description: "أمثلة HTML حية لكل مكوّن في Skeletonic Stylus، مجمّعة ومثبّتة ومعروضة بورقة الأنماط نفسها التي يتم عرضها."
+description: "أمثلة HTML حية لكل مكوّن في Skeletonic، مجمّعة ومثبّتة ومعروضة بورقة الأنماط نفسها التي يتم عرضها."
 layout: page
 permalink: https://skeletonic.com/ar/al-mukawwinat/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "مكوّنات skeletonic, أزرار, بطاقات, نماذج, تنبيهات, شارات, ترويسة, قائمة تنقل, hamburger css فقط"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -66,11 +66,11 @@ text_dir: "rtl"
 <nav aria-label="في هذه الصفحة">
 <p><strong>في هذه الصفحة</strong></p>
 <ul>
-<li><strong>المدخلات</strong> — <a href="#buttons">الأزرار</a> · <a href="#badges">الشارات</a></li>
-<li><strong>التغذية الراجعة</strong> — <a href="#alerts">التنبيهات</a></li>
-<li><strong>الأسطح</strong> — <a href="#cards">البطاقات</a></li>
-<li><strong>النماذج</strong> — <a href="#form-fields">حقول النموذج</a></li>
-<li><strong>التخطيط</strong> — <a href="#grid">الشبكة</a> · <a href="#header">الترويسة وقائمة hamburger</a></li>
+<li><strong>المدخلات</strong> – <a href="#buttons">الأزرار</a> · <a href="#badges">الشارات</a></li>
+<li><strong>التغذية الراجعة</strong> – <a href="#alerts">التنبيهات</a></li>
+<li><strong>الأسطح</strong> – <a href="#cards">البطاقات</a></li>
+<li><strong>النماذج</strong> – <a href="#form-fields">حقول النموذج</a></li>
+<li><strong>التخطيط</strong> – <a href="#grid">الشبكة</a> · <a href="#header">الترويسة وقائمة hamburger</a></li>
 </ul>
 </nav>
 
@@ -149,7 +149,7 @@ text_dir: "rtl"
 
 <h2 id="feedback">التغذية الراجعة</h2>
 
-أسطح تخبر الزائر أن شيئًا حدث — أو على وشك الحدوث.
+أسطح تخبر الزائر أن شيئًا حدث – أو على وشك الحدوث.
 
 <h3 id="alerts">التنبيهات</h3>
 
@@ -262,7 +262,7 @@ text_dir: "rtl"
 
 <h3 id="form-fields">حقول النموذج</h3>
 
-التسميات، مدخلات النص، مناطق النص، مجموعات الحقول والعناوين التوضيحية —
+التسميات، مدخلات النص، مناطق النص، مجموعات الحقول والعناوين التوضيحية –
 جميعها بحجم متسق مع بقية نظام التصميم.
 
 ```html
@@ -304,7 +304,7 @@ text_dir: "rtl"
 
 <h2 id="layout">التخطيط</h2>
 
-البنى الأساسية — الشبكة، الحاوية، الترويسة — التي تؤطّر الصفحة بأكملها.
+البنى الأساسية – الشبكة، الحاوية، الترويسة – التي تؤطّر الصفحة بأكملها.
 
 <h3 id="grid">الشبكة</h3>
 
@@ -337,7 +337,7 @@ text_dir: "rtl"
 </section>
 
 > **ملاحظة إمكانية الوصول.** يجب أن يتطابق الترتيب المرئي مع ترتيب DOM.
-> تجنّب إعادة ترتيب الصفوف بـ `flex-direction: row-reverse` أو `order:` —
+> تجنّب إعادة ترتيب الصفوف بـ `flex-direction: row-reverse` أو `order:` –
 > قارئات الشاشة ومستخدمو لوحة المفاتيح يتبعون المصدر، وليس العرض.
 
 <h3 id="header">الترويسة وقائمة hamburger</h3>
@@ -421,8 +421,8 @@ text_dir: "rtl"
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "مكوّنات Skeletonic Stylus",
-  "description": "كل مكوّن يُشحن في Skeletonic Stylus الإصدار 2.0.0.",
+  "name": "مكوّنات Skeletonic",
+  "description": "كل مكوّن يُشحن في Skeletonic الإصدار 2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

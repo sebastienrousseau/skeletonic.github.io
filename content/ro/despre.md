@@ -1,14 +1,14 @@
 ---
-title: "Despre Skeletonic Stylus"
-description: "Skeletonic Stylus este o bibliotecă CSS Stylus open-source pentru stilizare UI accesibilă, rapidă și modulară."
+title: "Despre Skeletonic"
+description: "Skeletonic este o bibliotecă CSS Stylus open-source pentru stilizare UI accesibilă, rapidă și modulară."
 layout: page
 permalink: https://skeletonic.com/ro/despre/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, despre, stylus, framework css, filosofie"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,9 +68,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Pe scurt
 
-**Skeletonic Stylus** este o bibliotecă CSS [Stylus](https://stylus-lang.com) open-source pentru stilizare UI accesibilă, rapidă și modulară.
+**Skeletonic** este o bibliotecă CSS [Stylus](https://stylus-lang.com) open-source pentru stilizare UI accesibilă, rapidă și modulară.
 
-Născută în 2018 ca experiment personal în **livrarea unui volum minim de CSS** — fără a renunța la ergonomia unei biblioteci reale de componente. Opt ani mai târziu, obiectivul rămâne neschimbat.
+Născută în 2018 ca experiment personal în **livrarea unui volum minim de CSS** – fără a renunța la ergonomia unei biblioteci reale de componente. Opt ani mai târziu, obiectivul rămâne neschimbat.
 
 ## Ce oferă
 
@@ -96,13 +96,13 @@ Născută în 2018 ca experiment personal în **livrarea unui volum minim de CSS
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Accesibilitate" width="64" height="64" loading="lazy" decoding="async">
     <h3>Accesibilitate</h3>
-    <p>WCAG&nbsp;2.2 integrat: inele focus-visible, contrast AA, helpere skip-link, componente prietenoase cu tastatura, suport pentru mișcare redusă — fără stylesheet suplimentar, fără boilerplate <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 integrat: inele focus-visible, contrast AA, helpere skip-link, componente prietenoase cu tastatura, suport pentru mișcare redusă – fără stylesheet suplimentar, fără boilerplate <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Blocuri de componente" width="64" height="64" loading="lazy" decoding="async">
     <h3>Bibliotecă de componente</h3>
-    <p>Componente CSS modulare și mixin-uri Stylus. Butoane, formulare, carduri, alerte, badge-uri, palete și animații — curate, modulare, gata de utilizat.</p>
+    <p>Componente CSS modulare și mixin-uri Stylus. Butoane, formulare, carduri, alerte, badge-uri, palete și animații – curate, modulare, gata de utilizat.</p>
   </article>
 
   <article class="feature-card">
@@ -116,7 +116,7 @@ Născută în 2018 ca experiment personal în **livrarea unui volum minim de CSS
 
 Un singur stylesheet auto-găzduit acoperă tipografia, butoanele, formularele, cardurile, tabelele, paletele, animațiile și clasele utilitare. Fără JavaScript. Fără pas de build obligatoriu. Fără dependențe peer de Bootstrap, Tailwind sau Bulma.
 
-| Funcționalitate | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Funcționalitate | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Dimensiune gzipped | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | Conformitate WCAG 2.2 | **Integrată** | Parțial | Manual | Parțial |
@@ -131,7 +131,7 @@ Un singur stylesheet auto-găzduit acoperă tipografia, butoanele, formularele, 
 
 1. **Accesibilitatea este baza, nu opționalul.** Conformitatea WCAG 2.2 este integrată în fiecare componentă, nu adăugată ulterior ca „temă".
 2. **Fiecare octet contează.** Un singur stylesheet livrat nu trebuie să depășească bugetul de greutate al paginii. Limita de 8&nbsp;KB gzipped este impusă în CI.
-3. **Cascade layers bat războaiele de specificitate.** Suprascrie orice cu încredere — fără `!important`, fără trucuri cu ordinea DOM.
+3. **Cascade layers bat războaiele de specificitate.** Suprascrie orice cu încredere – fără `!important`, fără trucuri cu ordinea DOM.
 4. **Stylus este încă o alegere excelentă.** Concis, expresiv și permite bibliotecii să se mențină în ~3.000 de linii lizibile.
 5. **Previzibilul este o virtute.** Fără dependențe JS. Fără magie la build. Fără redenumiri disruptive. Clase CSS care fac exact ceea ce spune numele lor.
 6. **Personalizabil în secunde.** Proprietăți CSS native personalizate pentru culori, spațiere, tipografie și raze.
@@ -139,7 +139,7 @@ Un singur stylesheet auto-găzduit acoperă tipografia, butoanele, formularele, 
 
 ## Versionare &amp; semver
 
-Skeletonic Stylus urmează [Semantic Versioning 2.0](https://semver.org).
+Skeletonic urmează [Semantic Versioning 2.0](https://semver.org).
 
 | Nivel | Când | Exemplu |
 |---|---|---|
@@ -151,10 +151,10 @@ Toate numele de clase publice, toate proprietățile CSS personalizate și toate
 
 ## Administrare
 
-Skeletonic Stylus este proiectată, dezvoltată și întreținută de
+Skeletonic este proiectată, dezvoltată și întreținută de
 [Sebastien Rousseau](https://sebastienrousseau.com). Licență duală
 sub [MIT](https://opensource.org/licenses/MIT) și
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Problemele, ideile și contribuțiile sunt binevenite —
+Problemele, ideile și contribuțiile sunt binevenite –
 [consultă ghidul de contribuție](/ro/contribuie/).

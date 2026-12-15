@@ -1,14 +1,14 @@
 ---
-title: "Pristupnost — WCAG 2.2 ve v2.0.0"
-description: "Co v2.0.0 dodava hned po instalaci pro soulad s WCAG 2.2 — ohraniceni fokusu, kontrast, skip linky, pohyb a tmavy rezim."
+title: "Pristupnost – WCAG 2.2 ve v2.0.0"
+description: "Co v2.0.0 dodava hned po instalaci pro soulad s WCAG 2.2 – ohraniceni fokusu, kontrast, skip linky, pohyb a tmavy rezim."
 layout: page
 permalink: https://skeletonic.com/cs/pristupnost/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, pristupnost, focus visible, skip link, prefers reduced motion, kontrast"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 dodava soulad s WCAG 2.2 jako vychozi
+> **Skeletonic v2.0.0 dodava soulad s WCAG 2.2 jako vychozi
 > chovani, ne jako volitelne tema.** Tato stranka dokumentuje, co je
 > integrovano a jake mixiny muzete volitelne pouzit pro jemnejsi kontrolu.
 
@@ -68,14 +68,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Co v2.0.0 dela | Jak overit |
 |---|---|---|
-| **1.4.3 Kontrast (Minimum) — AA** | `--cl-primary` a `--cl-secondary` ztmaveny na ≥ 4,5:1 vuci bile | DevTools → kontrola kontrastu |
-| **1.4.11 Kontrast netextovych prvku — AA** | Okraje formularu, tlacitka, stitky vse ≥ 3:1 | Totez |
-| **2.4.7 Viditelny fokus — AA** | Kazdy fokusovatelny element ma `:focus-visible` ohraniceni (zlute na tmavem pozadi, modre na svetlem) | `Tab` pres libovolnou stranku |
-| **2.4.11 Fokus nezakryty — AA (novy v 2.2)** | Fixni zahlavi ma snizenou vysku + focus scroll-margin | `Tab` za fixni zahlavi |
-| **2.5.8 Velikost cile — AA (novy v 2.2)** | Tlacitka / odkazy: ≥ 24×24 CSS px dotykova plocha | DevTools box model |
-| **1.4.12 Mezerovani textu — AA** | Vsechny elementy respektuji uzivatelske prepisy line-height / letter-spacing | Prepis v DevTools |
-| **2.3.3 Animace z interakci — AAA** | Vsechny animacni tridy jsou obaleny v `@media (prefers-reduced-motion: no-preference)` | Omezeni pohybu na urovni OS |
-| **1.4.10 Reflow — AA** | Rozvrzeni funguje na 320 px bez horizontalniho posouvani | DevTools uzky viewport |
+| **1.4.3 Kontrast (Minimum) – AA** | `--cl-primary` a `--cl-secondary` ztmaveny na ≥ 4,5:1 vuci bile | DevTools → kontrola kontrastu |
+| **1.4.11 Kontrast netextovych prvku – AA** | Okraje formularu, tlacitka, stitky vse ≥ 3:1 | Totez |
+| **2.4.7 Viditelny fokus – AA** | Kazdy fokusovatelny element ma `:focus-visible` ohraniceni (zlute na tmavem pozadi, modre na svetlem) | `Tab` pres libovolnou stranku |
+| **2.4.11 Fokus nezakryty – AA (novy v 2.2)** | Fixni zahlavi ma snizenou vysku + focus scroll-margin | `Tab` za fixni zahlavi |
+| **2.5.8 Velikost cile – AA (novy v 2.2)** | Tlacitka / odkazy: ≥ 24×24 CSS px dotykova plocha | DevTools box model |
+| **1.4.12 Mezerovani textu – AA** | Vsechny elementy respektuji uzivatelske prepisy line-height / letter-spacing | Prepis v DevTools |
+| **2.3.3 Animace z interakci – AAA** | Vsechny animacni tridy jsou obaleny v `@media (prefers-reduced-motion: no-preference)` | Omezeni pohybu na urovni OS |
+| **1.4.10 Reflow – AA** | Rozvrzeni funguje na 320 px bez horizontalniho posouvani | DevTools uzky viewport |
 | **Tmavy rezim** | `prefers-color-scheme: dark` automaticky zameni tokeny | Prepnuti tmaveho rezimu v OS |
 
 <hr class="hr-text" data-content="Mixiny">
@@ -115,7 +115,7 @@ Vlozte toto **jako prvni element do `<body>`**:
 
 Trida **neni** v zakladnim stylesheetu (takze velikost stranky se nezmeni);
 je to 4radkovy ukazka, ktery sestavite sami, nebo pouzijete prilozeny
-mixin `skip-link()`. Tento web ho pouziva — fokusujte stranku a stisknete
+mixin `skip-link()`. Tento web ho pouziva – fokusujte stranku a stisknete
 Tab, abyste jej videli v levem horním rohu.
 
 <hr class="hr-text" data-content="Overeni">

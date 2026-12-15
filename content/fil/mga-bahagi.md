@@ -1,14 +1,14 @@
 ---
 title: "Mga Bahagi"
-description: "Mga live HTML na halimbawa ng bawat Skeletonic Stylus component, nakagrupong, naka-anchor, at nire-render gamit ang mismong stylesheet na dine-demo."
+description: "Mga live HTML na halimbawa ng bawat Skeletonic component, nakagrupong, naka-anchor, at nire-render gamit ang mismong stylesheet na dine-demo."
 layout: page
 permalink: https://skeletonic.com/fil/mga-bahagi/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic component, button, card, form, alert, badge, header, navbar, css only hamburger"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -63,11 +63,11 @@ Bawat halimbawa sa ibaba ay **nire-render gamit ang mismong stylesheet na dine-d
 <nav aria-label="Sa pahinang ito">
 <p><strong>Sa pahinang ito</strong></p>
 <ul>
-<li><strong>Mga Input</strong> — <a href="#buttons">Mga Button</a> · <a href="#badges">Mga Badge</a></li>
-<li><strong>Feedback</strong> — <a href="#alerts">Mga Alert</a></li>
-<li><strong>Surface</strong> — <a href="#cards">Mga Card</a></li>
-<li><strong>Mga Form</strong> — <a href="#form-fields">Mga field ng form</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Grid</a> · <a href="#header">Header &amp; hamburger nav</a></li>
+<li><strong>Mga Input</strong> – <a href="#buttons">Mga Button</a> · <a href="#badges">Mga Badge</a></li>
+<li><strong>Feedback</strong> – <a href="#alerts">Mga Alert</a></li>
+<li><strong>Surface</strong> – <a href="#cards">Mga Card</a></li>
+<li><strong>Mga Form</strong> – <a href="#form-fields">Mga field ng form</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Grid</a> · <a href="#header">Header &amp; hamburger nav</a></li>
 </ul>
 </nav>
 
@@ -143,7 +143,7 @@ Isang compact na label para sa status, bilang, o kategorya. Nakatakda ang laki n
 
 <h2 id="feedback">Feedback</h2>
 
-Mga surface na nagsasabi sa bisita na may nangyari — o malapit nang mangyari.
+Mga surface na nagsasabi sa bisita na may nangyari – o malapit nang mangyari.
 
 <h3 id="alerts">Mga Alert</h3>
 
@@ -258,7 +258,7 @@ Mga input, label, at grouping para sa pagkolekta ng data ng gumagamit.
 
 <h3 id="form-fields">Mga field ng form</h3>
 
-Mga label, text input, textarea, fieldset at legend — lahat ay naka-size nang
+Mga label, text input, textarea, fieldset at legend – lahat ay naka-size nang
 pare-pareho sa natitirang bahagi ng design system.
 
 ```html
@@ -300,7 +300,7 @@ pare-pareho sa natitirang bahagi ng design system.
 
 <h2 id="layout">Layout</h2>
 
-Mga structural na primitive — grid, container, header — na nagba-frame sa
+Mga structural na primitive – grid, container, header – na nagba-frame sa
 buong pahina.
 
 <h3 id="grid">Grid</h3>
@@ -334,7 +334,7 @@ Isang responsive na `flex-N` grid (1 → 12 column) na binuo sa flexbox. Ang
 </section>
 
 > **Tala sa aksesibilidad.** Ang visual na pagkakasunod-sunod ay dapat tumugma sa DOM order. Iwasan
-> ang pag-reorder ng mga row gamit ang `flex-direction: row-reverse` o `order:` —
+> ang pag-reorder ng mga row gamit ang `flex-direction: row-reverse` o `order:` –
 > ang mga screen reader at keyboard user ay sumusunod sa source, hindi sa paint.
 
 <h3 id="header">Header &amp; hamburger nav</h3>
@@ -418,8 +418,8 @@ at mag-ta-trap ng focus nang tama nang mag-isa.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Mga component ng Skeletonic Stylus",
-  "description": "Bawat component na kasama sa Skeletonic Stylus v2.0.0.",
+  "name": "Mga component ng Skeletonic",
+  "description": "Bawat component na kasama sa Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

@@ -1,15 +1,15 @@
 ---
 title: "Animationen"
-description: "Optionales Animationsmodul in Skeletonic Stylus v2.0.0 — bounce, pulse, fade, zoom, shake und mehr, alles hinter prefers-reduced-motion."
+description: "Optionales Animationsmodul in Skeletonic v2.0.0 – bounce, pulse, fade, zoom, shake und mehr, alles hinter prefers-reduced-motion."
 layout: page
 language: de
 permalink: https://skeletonic.com/de/animationen/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css animations, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -22,7 +22,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -66,14 +66,14 @@ damit das Kern-Stylesheet unter 8&nbsp;KB gzipped bleibt.
 Jede Animationsklasse ist in v2.0.0 in einen
 **`@media (prefers-reduced-motion: no-preference)`**-Block eingebettet.
 Das bedeutet: Hat ein Nutzer auf Betriebssystemebene „Bewegung
-reduzieren" aktiviert, wird keine Animation abgespielt — das Layout
+reduzieren" aktiviert, wird keine Animation abgespielt – das Layout
 funktioniert weiterhin, nur die Bewegung wird unterdrückt.
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -81,7 +81,7 @@ funktioniert weiterhin, nur die Bewegung wird unterdrückt.
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

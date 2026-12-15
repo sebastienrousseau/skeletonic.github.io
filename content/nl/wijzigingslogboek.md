@@ -1,13 +1,13 @@
 ---
 title: "Wijzigingslogboek"
-description: "Releasenotities voor Skeletonic Stylus, met v2.0.0 volledig uitgewerkt."
+description: "Releasenotities voor Skeletonic, met v2.0.0 volledig uitgewerkt."
 layout: page
 permalink: https://skeletonic.com/nl/wijzigingslogboek/
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic wijzigingslogboek, releasenotities, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (huidig)
+## v2.0.0 – 2026-04 (huidig)
 
 De "release-gereedheid"-controle: a11y, toeleveringsketen, repositoryhygiëne.
 
@@ -73,7 +73,7 @@ De "release-gereedheid"-controle: a11y, toeleveringsketen, repositoryhygiëne.
 - **focus-not-obscured** scroll-margin helpers toegevoegd voor vaste headers.
 
 ### Build &amp; toeleveringsketen
-- **Cascade layers** — elk blok bevindt zich nu in
+- **Cascade layers** – elk blok bevindt zich nu in
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** gegenereerd als onderdeel van het npm-tarball.
 - **`size-limit`-budgetten** afgedwongen in CI: 8 KB gzipped-plafond op het
@@ -91,11 +91,11 @@ De "release-gereedheid"-controle: a11y, toeleveringsketen, repositoryhygiëne.
 - Nieuwe `.github/workflows/npm-publish.yml` is tag-gestuurd.
 
 ### Bugfixes (P0)
-- **`row $:after` parent-selector-regressie** — verdwaalde `$` vervangen door
+- **`row $:after` parent-selector-regressie** – verdwaalde `$` vervangen door
   `&` in `src/stylus/components/_grid.styl`.
 - **`.alternate`** paste per ongeluk `animation-direction: reverse` toe
   in plaats van `alternate`.
-- **`.alert-*`-naamgeving** — `.alert.success` → `.alert.alert-success`
+- **`.alert-*`-naamgeving** – `.alert.success` → `.alert.alert-success`
   om botsingen met statusklassen te voorkomen.
 
 [Volledige v2.0.0-releasenotities op GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ De "release-gereedheid"-controle: a11y, toeleveringsketen, repositoryhygiëne.
 
 ## Oudere releases
 
-- **v1.1.6** — interne opschoning, afhankelijkheidsupdates.
-- **v1.1.5** — Material-palet toegevoegd.
-- **v1.1.0** — Tachyons-palet + grid-refactoring.
-- **v1.0.5** — laatste "legacy"-release vóór de WCAG 2.2-controle.
-- **v1.0.0** — eerste publieke release (2018).
+- **v1.1.6** – interne opschoning, afhankelijkheidsupdates.
+- **v1.1.5** – Material-palet toegevoegd.
+- **v1.1.0** – Tachyons-palet + grid-refactoring.
+- **v1.0.5** – laatste "legacy"-release vóór de WCAG 2.2-controle.
+- **v1.0.0** – eerste publieke release (2018).
 
 Voor een commit-per-commit-geschiedenis zie de
 [GitHub Releases-pagina ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

@@ -1,13 +1,13 @@
 ---
 title: "Registro de alteracoes"
-description: "Notas de release do Skeletonic Stylus, com a v2.0.0 completa."
+description: "Notas de release do Skeletonic, com a v2.0.0 completa."
 layout: page
 permalink: https://skeletonic.com/pt-br/registro-de-alteracoes/
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic changelog, notas de release, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (atual)
+## v2.0.0 – 2026-04 (atual)
 
 A revisao de "prontidao para release": a11y, cadeia de suprimentos,
 higiene do repositorio.
@@ -75,7 +75,7 @@ higiene do repositorio.
   headers fixos.
 
 ### Build &amp; cadeia de suprimentos
-- **Cascade layers** — cada bloco agora vive em
+- **Cascade layers** – cada bloco agora vive em
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** gerado como parte do tarball npm.
 - **Budgets `size-limit`** aplicados no CI: limite de 8 KB gzipped na
@@ -94,11 +94,11 @@ higiene do repositorio.
 - Novo `.github/workflows/npm-publish.yml` acionado por tags.
 
 ### Correcoes de bugs (P0)
-- **Regressao de seletor pai `row $:after`** — substituido `$` avulso por
+- **Regressao de seletor pai `row $:after`** – substituido `$` avulso por
   `&` em `src/stylus/components/_grid.styl`.
 - **`.alternate`** aplicava erroneamente `animation-direction: reverse`
   em vez de `alternate`.
-- **Namespacing `.alert-*`** — `.alert.success` → `.alert.alert-success`
+- **Namespacing `.alert-*`** – `.alert.success` → `.alert.alert-success`
   para evitar colisoes com classes de estado.
 
 [Notas completas do release v2.0.0 no GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -107,11 +107,11 @@ higiene do repositorio.
 
 ## Releases anteriores
 
-- **v1.1.6** — limpeza interna, atualizacao de dependencias.
-- **v1.1.5** — adicionada paleta Material.
-- **v1.1.0** — paleta Tachyons + refatoracao do grid.
-- **v1.0.5** — ultimo release "legado" antes da revisao WCAG 2.2.
-- **v1.0.0** — release publico inicial (2018).
+- **v1.1.6** – limpeza interna, atualizacao de dependencias.
+- **v1.1.5** – adicionada paleta Material.
+- **v1.1.0** – paleta Tachyons + refatoracao do grid.
+- **v1.0.5** – ultimo release "legado" antes da revisao WCAG 2.2.
+- **v1.0.0** – release publico inicial (2018).
 
 Para um historico commit por commit, consulte a
 [pagina de Releases no GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

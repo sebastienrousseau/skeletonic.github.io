@@ -1,14 +1,14 @@
 ---
 title: "Conditions d'utilisation"
-description: "Conditions régissant l'utilisation de skeletonic.com et de la bibliothèque Skeletonic Stylus."
+description: "Conditions régissant l'utilisation de skeletonic.com et de la bibliothèque Skeletonic."
 layout: page
 permalink: https://skeletonic.com/fr/conditions/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "conditions d'utilisation, licence, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. La bibliothèque
 
-**Skeletonic Stylus** est disponible sous double licence :
+**Skeletonic** est disponible sous double licence :
 [Licence MIT](https://opensource.org/licenses/MIT) et
 [Licence Apache 2.0](https://opensource.org/licenses/Apache-2.0). Vous
 pouvez utiliser, copier, modifier, fusionner, publier, distribuer,
@@ -72,7 +72,7 @@ de non-contrefaçon.
 Le contenu de `skeletonic.com` (textes, exemples, captures d'écran,
 mises en page) est Copyright © 2021 - 2026 – 2026 Skeletonic CSS, tous droits
 réservés, et sous licence
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — vous
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – vous
 pouvez le citer, le traduire ou le remixer à condition de citer la
 source.
 

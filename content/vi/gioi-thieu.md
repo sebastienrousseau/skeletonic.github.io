@@ -1,14 +1,14 @@
 ---
-title: "Gioi thieu Skeletonic Stylus"
-description: "Skeletonic Stylus la thu vien CSS Stylus ma nguon mo, danh cho viec tao kieu giao dien tro nang, nhanh va mo-dun."
+title: "Gioi thieu Skeletonic"
+description: "Skeletonic la thu vien CSS Stylus ma nguon mo, danh cho viec tao kieu giao dien tro nang, nhanh va mo-dun."
 layout: page
 language: vi
 permalink: https://skeletonic.com/vi/gioi-thieu/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, gioi thieu, stylus, css framework, triet ly"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Tom tat ngan gon
 
-**Skeletonic Stylus** la thu vien CSS [Stylus](https://stylus-lang.com)
+**Skeletonic** la thu vien CSS [Stylus](https://stylus-lang.com)
 ma nguon mo, danh cho viec tao kieu giao dien tro nang, nhanh va mo-dun.
 
 Ra doi nam 2018 nhu mot thi nghiem ca nhan trong viec **giao it CSS hon**
@@ -99,13 +99,13 @@ nam sau, muc tieu van khong thay doi.
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Tro nang" width="64" height="64" loading="lazy" decoding="async">
     <h3>Tro nang</h3>
-    <p>WCAG&nbsp;2.2 duoc tich hop: vong focus-visible, do tuong phan AA, tro giup skip-link, thanh phan than thien ban phim, ho tro giam chuyen dong — khong can stylesheet bo sung, khong can <code>aria-*</code> mau.</p>
+    <p>WCAG&nbsp;2.2 duoc tich hop: vong focus-visible, do tuong phan AA, tro giup skip-link, thanh phan than thien ban phim, ho tro giam chuyen dong – khong can stylesheet bo sung, khong can <code>aria-*</code> mau.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Khoi thanh phan" width="64" height="64" loading="lazy" decoding="async">
     <h3>Thu vien thanh phan</h3>
-    <p>Cac thanh phan CSS mo-dun va Stylus mixin. Nut bam, bieu mau, the, canh bao, huy hieu, bang mau va hieu ung dong — sach se, mo-dun, san sang su dung.</p>
+    <p>Cac thanh phan CSS mo-dun va Stylus mixin. Nut bam, bieu mau, the, canh bao, huy hieu, bang mau va hieu ung dong – sach se, mo-dun, san sang su dung.</p>
   </article>
 
   <article class="feature-card">
@@ -121,7 +121,7 @@ Mot stylesheet tu luu tru duy nhat bao gom typography, nut bam, bieu mau,
 the, bang, bang mau, hieu ung dong va cac lop tien ich. Khong JavaScript.
 Khong can buoc build. Khong phu thuoc Bootstrap, Tailwind hay Bulma.
 
-| Tinh nang | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Tinh nang | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Kich thuoc gzip | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | Tuan thu WCAG 2.2 | **Tich hop** | Mot phan | Thu cong | Mot phan |
@@ -139,7 +139,7 @@ Khong can buoc build. Khong phu thuoc Bootstrap, Tailwind hay Bulma.
 2. **Byte rat quan trong.** Mot stylesheet duoc giao khong nen vuot qua
    ngan sach trong luong trang. Gioi han 8&nbsp;KB gzip duoc thuc thi trong CI.
 3. **Cascade layers thang cuoc chien do uu tien.** Ghi de bat cu dieu gi
-   voi su tu tin — khong `!important`, khong thu thuat thu tu DOM.
+   voi su tu tin – khong `!important`, khong thu thuat thu tu DOM.
 4. **Stylus van tot.** Ngan gon, bieu cam va cho phep thu vien
    nam trong ~3.000 dong doc duoc.
 5. **Don gian la mot tinh nang.** Khong phu thuoc JS. Khong phep mau build-time.
@@ -151,7 +151,7 @@ Khong can buoc build. Khong phu thuoc Bootstrap, Tailwind hay Bulma.
 
 ## Phien ban &amp; semver
 
-Skeletonic Stylus tuan theo [Semantic Versioning 2.0](https://semver.org).
+Skeletonic tuan theo [Semantic Versioning 2.0](https://semver.org).
 
 | Tang | Khi nao | Vi du |
 |---|---|---|
@@ -165,10 +165,10 @@ tuong thich se nhan mot tang major va huong dan di chuyen.
 
 ## Quan ly du an
 
-Skeletonic Stylus duoc thiet ke, xay dung va bao tri boi
+Skeletonic duoc thiet ke, xay dung va bao tri boi
 [Sebastien Rousseau](https://sebastienrousseau.com). Cap phep kep
 theo [MIT](https://opensource.org/licenses/MIT) va
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Van de, y tuong va dong gop deu duoc chao don —
+Van de, y tuong va dong gop deu duoc chao don –
 [xem huong dan dong gop](/vi/dong-gop/).

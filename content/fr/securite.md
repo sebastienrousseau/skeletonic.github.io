@@ -1,14 +1,14 @@
 ---
 title: "Sécurité et chaîne d'approvisionnement"
-description: "Comment Skeletonic Stylus v2.0.0 sécurise sa pipeline de build, signe ses versions et livre un SBOM."
+description: "Comment Skeletonic v2.0.0 sécurise sa pipeline de build, signe ses versions et livre un SBOM."
 layout: page
 permalink: https://skeletonic.com/fr/securite/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "sécurité css, sbom, cyclonedx, provenance npm, openssf scorecard, chaîne d'approvisionnement"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Performance
 
 - **45,7 Ko minifié · 8,3 Ko gzippé · 6,9 Ko brotli** pour la feuille de style principale complète.
-- **Zéro JavaScript** — Stylus pur → CSS pur, aucun coût à l'exécution.
-- **Couches de cascade** — les surcharges l'emportent sans `!important`.
+- **Zéro JavaScript** – Stylus pur → CSS pur, aucun coût à l'exécution.
+- **Couches de cascade** – les surcharges l'emportent sans `!important`.
 - **Budget `size-limit` appliqué** en CI sur chaque commit.
 
 La performance est un contrôle de sécurité. Chaque octet non livré est

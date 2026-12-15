@@ -1,14 +1,14 @@
 ---
 title: "Componenten"
-description: "Live HTML-voorbeelden van elke Skeletonic Stylus-component, gegroepeerd, verankerd en weergegeven met hetzelfde stylesheet dat wordt gedemonstreerd."
+description: "Live HTML-voorbeelden van elke Skeletonic-component, gegroepeerd, verankerd en weergegeven met hetzelfde stylesheet dat wordt gedemonstreerd."
 layout: page
 permalink: https://skeletonic.com/nl/componenten/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic componenten, knoppen, kaarten, formulieren, meldingen, badges, header, navbar, css only hamburger"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -65,11 +65,11 @@ afhankelijkheden. Kopieer elk fragment in een nieuw HTML-bestand en het werkt.
 <nav aria-label="Op deze pagina">
 <p><strong>Op deze pagina</strong></p>
 <ul>
-<li><strong>Invoer</strong> — <a href="#buttons">Knoppen</a> · <a href="#badges">Badges</a></li>
-<li><strong>Feedback</strong> — <a href="#alerts">Meldingen</a></li>
-<li><strong>Oppervlak</strong> — <a href="#cards">Kaarten</a></li>
-<li><strong>Formulieren</strong> — <a href="#form-fields">Formuliervelden</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Grid</a> · <a href="#header">Header &amp; hamburgernavigatie</a></li>
+<li><strong>Invoer</strong> – <a href="#buttons">Knoppen</a> · <a href="#badges">Badges</a></li>
+<li><strong>Feedback</strong> – <a href="#alerts">Meldingen</a></li>
+<li><strong>Oppervlak</strong> – <a href="#cards">Kaarten</a></li>
+<li><strong>Formulieren</strong> – <a href="#form-fields">Formuliervelden</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Grid</a> · <a href="#header">Header &amp; hamburgernavigatie</a></li>
 </ul>
 </nav>
 
@@ -148,7 +148,7 @@ zodat badges uitlijnen met omringende tekst.
 
 <h2 id="feedback">Feedback</h2>
 
-Oppervlakken die de bezoeker vertellen dat er iets is gebeurd — of gaat
+Oppervlakken die de bezoeker vertellen dat er iets is gebeurd – of gaat
 gebeuren.
 
 <h3 id="alerts">Meldingen</h3>
@@ -264,7 +264,7 @@ Invoervelden, labels en groeperingen voor het verzamelen van gebruikersgegevens.
 
 <h3 id="form-fields">Formuliervelden</h3>
 
-Labels, tekstinvoervelden, textarea's, fieldsets en legends — allemaal consistent
+Labels, tekstinvoervelden, textarea's, fieldsets en legends – allemaal consistent
 in grootte met de rest van het ontwerpsysteem.
 
 ```html
@@ -306,7 +306,7 @@ in grootte met de rest van het ontwerpsysteem.
 
 <h2 id="layout">Layout</h2>
 
-Structurele bouwstenen — grid, container, header — die de
+Structurele bouwstenen – grid, container, header – die de
 hele pagina inkaderen.
 
 <h3 id="grid">Grid</h3>
@@ -340,7 +340,7 @@ Een responsief `flex-N`-grid (1 → 12 kolommen) gebouwd op flexbox. De
 </section>
 
 > **Toegankelijkheidsnoot.** Visuele volgorde moet overeenkomen met DOM-volgorde. Vermijd
-> het herschikken van rijen met `flex-direction: row-reverse` of `order:` —
+> het herschikken van rijen met `flex-direction: row-reverse` of `order:` –
 > schermlezers en toetsenbordgebruikers volgen de broncode, niet de weergave.
 
 <h3 id="header">Header &amp; hamburgernavigatie</h3>
@@ -424,8 +424,8 @@ en vangt focus correct op uit zichzelf.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic Stylus-componenten",
-  "description": "Elke component die wordt geleverd in Skeletonic Stylus v2.0.0.",
+  "name": "Skeletonic-componenten",
+  "description": "Elke component die wordt geleverd in Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

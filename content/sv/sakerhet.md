@@ -1,14 +1,14 @@
 ---
 title: "Sakerhet &amp; leveranskedja"
-description: "Hur Skeletonic Stylus v2.0.0 sakrar sin byggpipeline, signerar releaser och levererar en SBOM."
+description: "Hur Skeletonic v2.0.0 sakrar sin byggpipeline, signerar releaser och levererar en SBOM."
 layout: page
 permalink: https://skeletonic.com/sv/sakerhet/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css sakerhet, sbom, cyclonedx, npm proveniens, openssf scorecard, leveranskedja"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Prestanda
 
 - **45,7&nbsp;KB minifierad · 8,3&nbsp;KB gzippad · 6,9&nbsp;KB brotli** for det fullstandiga karn-stylesheetet.
-- **Noll JavaScript** — ren Stylus → ren CSS, ingen runtimekostnad.
-- **Cascade-layered** — overskrivningar vinner utan `!important`.
+- **Noll JavaScript** – ren Stylus → ren CSS, ingen runtimekostnad.
+- **Cascade-layered** – overskrivningar vinner utan `!important`.
 - **`size-limit`-budget tillampad** i CI vid varje commit.
 
 Prestanda ar en sakerhetsatgard. Varje byte som inte levereras ar en farre

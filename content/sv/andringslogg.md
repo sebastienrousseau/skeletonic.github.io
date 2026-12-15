@@ -1,13 +1,13 @@
 ---
 title: "Andringslogg"
-description: "Releaseanteckningar for Skeletonic Stylus, med v2.0.0 i sin helhet."
+description: "Releaseanteckningar for Skeletonic, med v2.0.0 i sin helhet."
 layout: page
 permalink: https://skeletonic.com/sv/andringslogg/
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic andringslogg, releaseanteckningar, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (aktuell)
+## v2.0.0 – 2026-04 (aktuell)
 
 Passet for "releaseredskap": a11y, leveranskedja, repohydien.
 
@@ -73,7 +73,7 @@ Passet for "releaseredskap": a11y, leveranskedja, repohydien.
 - Lagt till **focus-not-obscured** scroll-margin-hjalp for fasta headers.
 
 ### Bygg &amp; leveranskedja
-- **Cascade layers** — varje block lever nu i
+- **Cascade layers** – varje block lever nu i
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** genereras som del av npm-tarballen.
 - **`size-limit`-budgetar** tillapas i CI: 8 KB gzippat tak pa
@@ -91,11 +91,11 @@ Passet for "releaseredskap": a11y, leveranskedja, repohydien.
 - Ny `.github/workflows/npm-publish.yml` ar taggdriven.
 
 ### Buggfixar (P0)
-- **`row $:after` overordnad-selektor-regression** — ersatt vilset `$` med
+- **`row $:after` overordnad-selektor-regression** – ersatt vilset `$` med
   `&` i `src/stylus/components/_grid.styl`.
 - **`.alternate`** satte felaktigt `animation-direction: reverse`
   istallet for `alternate`.
-- **`.alert-*` namnrymdsandring** — `.alert.success` → `.alert.alert-success`
+- **`.alert-*` namnrymdsandring** – `.alert.success` → `.alert.alert-success`
   for att undvika kollisioner med tillstandsklasser.
 
 [Fullstandiga v2.0.0-releaseanteckningar pa GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ Passet for "releaseredskap": a11y, leveranskedja, repohydien.
 
 ## Aldre releaser
 
-- **v1.1.6** — intern uppsnyggning, beroendeuppdateringar.
-- **v1.1.5** — lade till Material-palett.
-- **v1.1.0** — Tachyons-palett + omarbetning av rutsystem.
-- **v1.0.5** — sista "arvda" releasen fore WCAG 2.2-genomgangen.
-- **v1.0.0** — forsta offentliga releasen (2018).
+- **v1.1.6** – intern uppsnyggning, beroendeuppdateringar.
+- **v1.1.5** – lade till Material-palett.
+- **v1.1.0** – Tachyons-palett + omarbetning av rutsystem.
+- **v1.0.5** – sista "arvda" releasen fore WCAG 2.2-genomgangen.
+- **v1.0.0** – forsta offentliga releasen (2018).
 
 For en commit-for-commit-historik, se
 [GitHub Releases-sidan ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

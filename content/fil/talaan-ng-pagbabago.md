@@ -1,13 +1,13 @@
 ---
 title: "Talaan ng Pagbabago"
-description: "Mga release note para sa Skeletonic Stylus, kasama ang buong v2.0.0."
+description: "Mga release note para sa Skeletonic, kasama ang buong v2.0.0."
 layout: page
 permalink: https://skeletonic.com/fil/talaan-ng-pagbabago/
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic changelog, release note, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (kasalukuyan)
+## v2.0.0 – 2026-04 (kasalukuyan)
 
 Ang "release-readiness" pass: a11y, supply chain, repo hygiene.
 
@@ -73,7 +73,7 @@ Ang "release-readiness" pass: a11y, supply chain, repo hygiene.
 - Idinagdag ang **focus-not-obscured** na scroll-margin helper para sa mga sticky header.
 
 ### Build &amp; supply chain
-- **Cascade layer** — bawat bloke ay nasa
+- **Cascade layer** – bawat bloke ay nasa
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** na ginagawa bilang bahagi ng npm tarball.
 - **`size-limit` budget** na ipinatutupad sa CI: 8 KB gzipped na limitasyon sa
@@ -91,11 +91,11 @@ Ang "release-readiness" pass: a11y, supply chain, repo hygiene.
 - Bagong `.github/workflows/npm-publish.yml` na tag-driven.
 
 ### Mga pag-aayos ng bug (P0)
-- **`row $:after` parent-selector regression** — pinalitan ang naligaw na `$` ng
+- **`row $:after` parent-selector regression** – pinalitan ang naligaw na `$` ng
   `&` sa `src/stylus/components/_grid.styl`.
 - **`.alternate`** nagkamaling nag-apply ng `animation-direction: reverse`
   sa halip na `alternate`.
-- **`.alert-*` namespacing** — `.alert.success` → `.alert.alert-success`
+- **`.alert-*` namespacing** – `.alert.success` → `.alert.alert-success`
   upang maiwasan ang mga collision sa mga state class.
 
 [Buong v2.0.0 release note sa GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ Ang "release-readiness" pass: a11y, supply chain, repo hygiene.
 
 ## Mga naunang release
 
-- **v1.1.6** — panloob na paglilinis, pag-update ng dependency.
-- **v1.1.5** — idinagdag ang Material palette.
-- **v1.1.0** — Tachyons palette + grid refactor.
-- **v1.0.5** — huling "legacy" release bago ang WCAG 2.2 sweep.
-- **v1.0.0** — unang pampublikong release (2018).
+- **v1.1.6** – panloob na paglilinis, pag-update ng dependency.
+- **v1.1.5** – idinagdag ang Material palette.
+- **v1.1.0** – Tachyons palette + grid refactor.
+- **v1.0.5** – huling "legacy" release bago ang WCAG 2.2 sweep.
+- **v1.0.0** – unang pampublikong release (2018).
 
 Para sa kasaysayan ng commit-by-commit tingnan ang
 [GitHub Releases page ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

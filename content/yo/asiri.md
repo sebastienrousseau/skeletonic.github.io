@@ -6,9 +6,9 @@ layout: page
 permalink: https://skeletonic.com/yo/asiri/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "asiri, gdpr, awọn kuki, ko si ilepa"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **Awọn akọọlẹ wiwọle GitHub Pages.** Nigba ti o ba gba oju-iwe
    eyikeyi, GitHub kọ adirẹsi IP rẹ, URL ibeere, ati akoko silẹ.
-   Eto imulo asiri GitHub kan — wo
+   Eto imulo asiri GitHub kan – wo
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Fọọmu olubasọrọ.** Ti o ba fi fọọmu ranṣẹ lori `/yo/kan-si-wa/`,
    data naa kọja nipasẹ [Formspree](https://formspree.io), ti o firanṣẹ

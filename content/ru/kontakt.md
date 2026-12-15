@@ -1,14 +1,14 @@
 ---
 title: "Контакты"
-description: "Свяжитесь с нами по вопросам Skeletonic Stylus — отчёты об ошибках, идеи функций, партнёрство или общие отзывы."
+description: "Свяжитесь с нами по вопросам Skeletonic – отчёты об ошибках, идеи функций, партнёрство или общие отзывы."
 layout: contact
 permalink: https://skeletonic.com/ru/kontakt/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "контакты, поддержка, обратная связь, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,7 +61,7 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Самый быстрый способ связаться — форма ниже. Сообщение попадёт прямо в мою почту через [Formspree](https://formspree.io). По вопросам, связанным с кодом, пожалуйста, создайте issue на
+Самый быстрый способ связаться – форма ниже. Сообщение попадёт прямо в мою почту через [Formspree](https://formspree.io). По вопросам, связанным с кодом, пожалуйста, создайте issue на
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues), чтобы обсуждение было публичным и доступным для поиска.
 
-По вопросам **безопасности** смотрите [страницу безопасности](/ru/bezopasnost/) — пожалуйста, не создавайте публичные issue для уязвимостей.
+По вопросам **безопасности** смотрите [страницу безопасности](/ru/bezopasnost/) – пожалуйста, не создавайте публичные issue для уязвимостей.

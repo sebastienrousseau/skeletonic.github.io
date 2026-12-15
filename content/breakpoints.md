@@ -1,36 +1,40 @@
 ---
-title: "Breakpoints — 38-step responsive ladder"
-description: "Skeletonic doesn't ship the usual xs/sm/md/lg ladder. The container width adapts continuously through 38 min-width media queries from 220 px to 7680 px."
+title: "Responsive CSS Breakpoints | Skeletonic"
+description: "See how the Skeletonic CSS container adapts across viewport sizes, and learn which breakpoints to use when your content needs a different layout."
 layout: page
 permalink: https://skeletonic.com/breakpoints/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css breakpoints, responsive design, mobile first, container queries, em breakpoints"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,16 +55,12 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Responsive CSS Breakpoints"
 ---
 
-Most CSS frameworks expose a 4–5 step breakpoint ladder
-(`xs`, `sm`, `md`, `lg`, `xl`). Skeletonic does not.
-
-Instead, the `.container` width adapts through **38 `min-width` media
-queries** from `13.75em` (220 px) to `480em` (7680 px). The container
-gradually settles into a comfortable measure at every viewport size,
-so layouts work on phones, tablets, laptops, ultrawide monitors, and
-projection walls without you defining a single breakpoint yourself.
+Start with a `.container` for a readable page width. Skeletonic adjusts
+the container as the viewport grows, from phones to large screens.
+Use the reference below when a layout needs a breakpoint of its own.
 
 <hr class="hr-text" data-content="Why">
 
@@ -74,7 +74,7 @@ Two reasons:
    small steps makes the wrong choice less wrong than picking 4 big
    ones.
 2. **`em`-based queries adapt to user preference.** Each query is
-   `em`-relative — a user who has set their root font-size to 24 px
+   `em`-relative – a user who has set their root font-size to 24 px
    gets larger thresholds automatically, so the layout reflows when
    *their* text needs more room, not when your designer thought it
    would.
@@ -85,7 +85,7 @@ Two reasons:
 
 The 38 steps are a default the `.container` uses internally. If you
 write your own component CSS, prefer **container queries** for
-component-level responsiveness — they're now Baseline (Chrome 105+,
+component-level responsiveness – they're now Baseline (Chrome 105+,
 Safari 16+, Firefox 110+):
 
 ```css
@@ -107,8 +107,8 @@ absorbs all of these, plus the cracks between them.
 
 ## The full range
 
-The lowest threshold is `13.75em` (220 px — feature phones, smartwatch
-detail views). The highest is `480em` (7680 px — 8K projection or
+The lowest threshold is `13.75em` (220 px – feature phones, smartwatch
+detail views). The highest is `480em` (7680 px – 8K projection or
 billboard displays). Between them, every sensible web viewport size
 has at least one matching step.
 

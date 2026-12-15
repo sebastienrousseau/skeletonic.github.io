@@ -1,36 +1,35 @@
 ---
-title: "Skeletonic Stylus — Доступний CSS, 8,3 КБ gzip"
-description: "Skeletonic Stylus — це легка, модульна бібліотека CSS на базі Stylus. Відповідає WCAG 2.2, підтримує каскадні шари, 8,3 КБ gzip — створена для прискорення розробки сучасних веб-інтерфейсів."
+title: "Skeletonic CSS | Легкий CSS-фреймворк для адаптивних сайтів"
+description: "Почніть зі стилів Skeletonic Starter розміром менш ніж 1 КБ після стиснення gzip. Додавайте кнопки, форми й інші компоненти за потреби."
 layout: index
 language: uk
 permalink: https://skeletonic.com/uk/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css фреймворк, доступний css, wcag 2.2, легкий css, каскадні шари, дизайн-система"
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "Легкий CSS-фреймворк для адаптивних сайтів"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Початок роботи"
+nav_1_url: "/uk/pochatok/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,27 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Адаптивні сторінки з легким CSS"
+lead: "Почніть зі стилів Skeletonic Starter розміром менш ніж 1 КБ після стиснення gzip. Додавайте кнопки, форми й інші компоненти за потреби."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-Доступний CSS **менше ніж 8&nbsp;КБ gzip**. Відповідає WCAG&nbsp;2.2.
-Каскадні шари. Нуль JavaScript. Підключайте до будь-якої сторінки.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Анатомія Skeletonic
-
-Шість шляхів до бібліотеки. Обирайте лише те, що потрібно.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/uk/pochatok/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Початок роботи" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Початок роботи</h3>
-    <p>Встановіть один раз. Налаштуйте тему за секунди. Від CDN до Stylus-пайплайну.</p>
-  </a>
-  <a class="anatomy-card" href="/uk/komponenty/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Компоненти" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Компоненти</h3>
-    <p>Кнопки, сповіщення, значки, картки, форми, заголовки — кожен фрагмент готовий до копіювання.</p>
-  </a>
-  <a class="anatomy-card" href="/uk/palitry/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Палітри" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Палітри</h3>
-    <p>Колірні системи Material, Tachyons та Web-safe. Відповідність стандартам із коробки.</p>
-  </a>
-  <a class="anatomy-card" href="/uk/animatsii/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Анімації" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Анімації</h3>
-    <p>Bounce, fade, pulse, shake, vanish та zoom — захищені перевіркою <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/uk/dostupnist/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Доступність" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Доступність</h3>
-    <p>Кільця фокусу. Контраст AA. Skip-посилання. Зменшення руху. Темний режим. Вбудовано.</p>
-  </a>
-  <a class="anatomy-card" href="/uk/bezpeka/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Безпека" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Безпека</h3>
-    <p>CycloneDX SBOM. npm provenance. Закріплені залежності. Виправлено CVE.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/uk/pochatok/">Початок роботи</a>
+    <a class="roots-secondary" href="/uk/komponenty/">Компоненти</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/uk/palitry/">Палітри</a>
+    <a href="/uk/animatsii/">Анімації</a>
+    <a href="/uk/dostupnist/">Доступність</a>
+    <a href="/uk/bezpeka/">Безпека</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Початок роботи</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
+    <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="skeletonic-starter.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Готові, коли ви готові
-
-[Переглянути компоненти ❯](/uk/komponenty/) &nbsp;·&nbsp; [Прочитати документацію ❯](/uk/pochatok/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

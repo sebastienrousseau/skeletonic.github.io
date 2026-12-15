@@ -1,14 +1,14 @@
 ---
 title: "Anvandningsvillkor"
-description: "Villkor som styr din anvandning av skeletonic.com och Skeletonic Stylus-biblioteket."
+description: "Villkor som styr din anvandning av skeletonic.com och Skeletonic-biblioteket."
 layout: page
 permalink: https://skeletonic.com/sv/villkor/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "anvandningsvillkor, licens, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. Biblioteket
 
-**Skeletonic Stylus** ar dubbellicensierat under
+**Skeletonic** ar dubbellicensierat under
 [MIT-licensen](https://opensource.org/licenses/MIT) och
 [Apache-licensen 2.0](https://opensource.org/licenses/Apache-2.0). Du
 far anvanda, kopiera, modifiera, sla ihop, publicera, distribuera, underlicensiera och/eller
@@ -69,7 +69,7 @@ saljbarhet, lamplighet for ett visst andamal och icke-intrang.
 
 Innehallet pa `skeletonic.com` (text, exempel, skarmdumpar, layouter)
 ar Copyright © 2021 - 2026 Skeletonic CSS, alla rattigheter forbehallna, och licensierat under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — du far
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – du far
 citera, oversatta eller bearbeta det under forutsattning att du anger kallan.
 
 ## 3. Varumarken

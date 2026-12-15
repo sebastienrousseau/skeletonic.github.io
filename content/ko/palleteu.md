@@ -1,14 +1,14 @@
 ---
 title: "팔레트"
-description: "Skeletonic Stylus v2.0.0에 포함된 Material, Tachyons 및 웹 안전 색상 팔레트입니다."
+description: "Skeletonic v2.0.0에 포함된 Material, Tachyons 및 웹 안전 색상 팔레트입니다."
 layout: page
 permalink: https://skeletonic.com/ko/palleteu/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css 팔레트, material, tachyons, 웹 안전, 디자인 토큰"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0은 **3가지 선택적 색상 팔레트**를 제공하며, 각각 독립된 최소화 스타일시트로 배포되므로 사용하는 것만 로드하면 됩니다.
+Skeletonic v2.0.0은 **3가지 선택적 색상 팔레트**를 제공하며, 각각 독립된 최소화 스타일시트로 배포되므로 사용하는 것만 로드하면 됩니다.
 
 | 팔레트 | 파일 | 크기 (min) |
 |---|---|---|
@@ -101,7 +101,7 @@ Skeletonic Stylus v2.0.0은 **3가지 선택적 색상 팔레트**를 제공하�
 
 <hr class="hr-text" data-content="브랜드">
 
-## 브랜드 색상 (v2.0.0 — AA 대비)
+## 브랜드 색상 (v2.0.0 – AA 대비)
 
 v2.0.0에서 주 색상과 보조 색상 토큰이 흰색 텍스트에 대해 **WCAG 4.5:1** 대비를 기본으로 충족하도록 어둡게 조정되었습니다.
 

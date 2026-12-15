@@ -1,14 +1,14 @@
 ---
 title: "उपयोग की शर्तें"
-description: "skeletonic.com और Skeletonic Stylus लाइब्रेरी के उपयोग को नियंत्रित करने वाली शर्तें।"
+description: "skeletonic.com और Skeletonic लाइब्रेरी के उपयोग को नियंत्रित करने वाली शर्तें।"
 layout: page
 permalink: https://skeletonic.com/hi/niyam/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "उपयोग की शर्तें, लाइसेंस, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. लाइब्रेरी
 
-**Skeletonic Stylus**
+**Skeletonic**
 [MIT लाइसेंस](https://opensource.org/licenses/MIT) और
 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0) के तहत
 दोहरा लाइसेंस प्राप्त है। आप किसी भी लाइसेंस की शर्तों के अधीन
@@ -72,7 +72,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 `skeletonic.com` की सामग्री (टेक्स्ट, उदाहरण, स्क्रीनशॉट, लेआउट)
 Copyright © 2021 - 2026 Skeletonic CSS, सर्वाधिकार सुरक्षित है, और
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) के तहत
-लाइसेंस प्राप्त है — आप स्रोत का श्रेय देते हुए इसे उद्धृत,
+लाइसेंस प्राप्त है – आप स्रोत का श्रेय देते हुए इसे उद्धृत,
 अनुवाद या रीमिक्स कर सकते हैं।
 
 ## 3. ट्रेडमार्क

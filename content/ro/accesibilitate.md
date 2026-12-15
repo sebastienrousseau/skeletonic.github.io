@@ -1,14 +1,14 @@
 ---
-title: "Accesibilitate — WCAG 2.2 în v2.0.0"
-description: "Ce livrează v2.0.0 implicit pentru conformitatea WCAG 2.2 — inele de focus, contrast, skip links, mișcare și mod întunecat."
+title: "Accesibilitate – WCAG 2.2 în v2.0.0"
+description: "Ce livrează v2.0.0 implicit pentru conformitatea WCAG 2.2 – inele de focus, contrast, skip links, mișcare și mod întunecat."
 layout: page
 permalink: https://skeletonic.com/ro/accesibilitate/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, accesibilitate, focus visible, skip link, prefers reduced motion, contrast"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 livrează conformitatea WCAG 2.2 ca
+> **Skeletonic v2.0.0 livrează conformitatea WCAG 2.2 ca
 > comportament implicit, nu ca temă opțională.** Această pagină
 > documentează ce este integrat și ce mixin-uri poți activa opțional
 > pentru un control mai fin.
@@ -69,14 +69,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Ce face v2.0.0 | Cum verifici |
 |---|---|---|
-| **1.4.3 Contrast (Minim) — AA** | `--cl-primary` și `--cl-secondary` întunecate la ≥ 4,5:1 pe text alb în butoane / badge-uri / linkuri | DevTools → verificator de contrast |
-| **1.4.11 Contrast non-text — AA** | Borduri formulare, butoane, badge-uri, toate ≥ 3:1 | La fel |
-| **2.4.7 Focus vizibil — AA** | Fiecare element focalizabil are un inel `:focus-visible` (galben pe fundal întunecat, albastru pe fundal deschis) | `Tab` prin orice pagină |
-| **2.4.11 Focus neobscurat — AA (nou în 2.2)** | Header-ul sticky are înălțime redusă + scroll-margin de focus | `Tab` dincolo de header-ul sticky |
-| **2.5.8 Dimensiune țintă — AA (nou în 2.2)** | Butoane / linkuri: zonă de atingere ≥ 24×24 px CSS | DevTools box model |
-| **1.4.12 Spațiere text — AA** | Toate elementele respectă suprascrierile utilizatorului pentru line-height / letter-spacing | Suprascrie în DevTools |
-| **2.3.3 Animație din interacțiuni — AAA** | Toate clasele de animație sunt înfășurate în `@media (prefers-reduced-motion: no-preference)` | Reducere mișcare la nivel de SO |
-| **1.4.10 Reflow — AA** | Layout-ul funcționează la 320 px fără scroll orizontal | DevTools viewport îngust |
+| **1.4.3 Contrast (Minim) – AA** | `--cl-primary` și `--cl-secondary` întunecate la ≥ 4,5:1 pe text alb în butoane / badge-uri / linkuri | DevTools → verificator de contrast |
+| **1.4.11 Contrast non-text – AA** | Borduri formulare, butoane, badge-uri, toate ≥ 3:1 | La fel |
+| **2.4.7 Focus vizibil – AA** | Fiecare element focalizabil are un inel `:focus-visible` (galben pe fundal întunecat, albastru pe fundal deschis) | `Tab` prin orice pagină |
+| **2.4.11 Focus neobscurat – AA (nou în 2.2)** | Header-ul sticky are înălțime redusă + scroll-margin de focus | `Tab` dincolo de header-ul sticky |
+| **2.5.8 Dimensiune țintă – AA (nou în 2.2)** | Butoane / linkuri: zonă de atingere ≥ 24×24 px CSS | DevTools box model |
+| **1.4.12 Spațiere text – AA** | Toate elementele respectă suprascrierile utilizatorului pentru line-height / letter-spacing | Suprascrie în DevTools |
+| **2.3.3 Animație din interacțiuni – AAA** | Toate clasele de animație sunt înfășurate în `@media (prefers-reduced-motion: no-preference)` | Reducere mișcare la nivel de SO |
+| **1.4.10 Reflow – AA** | Layout-ul funcționează la 320 px fără scroll orizontal | DevTools viewport îngust |
 | **Mod întunecat** | `prefers-color-scheme: dark` comută token-urile automat | Comutare mod întunecat SO |
 
 <hr class="hr-text" data-content="Mixin-uri">
@@ -116,7 +116,7 @@ Adaugă aceasta **primul lucru în `<body>`**:
 
 Clasa **nu** se află în stylesheet-ul principal (deci greutatea paginii nu
 crește); este un fragment de 4 linii pe care îl compui singur sau
-folosind mixin-ul inclus `skip-link()`. Acest site îl utilizează —
+folosind mixin-ul inclus `skip-link()`. Acest site îl utilizează –
 focalizează pagina și apasă Tab pentru a-l vedea apărând în colțul
 din stânga sus.
 

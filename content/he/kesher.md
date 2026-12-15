@@ -1,14 +1,14 @@
 ---
 title: "יצירת קשר"
-description: "צרו קשר לגבי Skeletonic Stylus — דיווחי באגים, רעיונות לתכונות, שיתופי פעולה או משוב כללי."
+description: "צרו קשר לגבי Skeletonic – דיווחי באגים, רעיונות לתכונות, שיתופי פעולה או משוב כללי."
 layout: contact
 permalink: https://skeletonic.com/he/kesher/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "יצירת קשר, תמיכה, משוב, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -62,11 +62,11 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-הדרך המהירה ביותר ליצור קשר היא הטופס למטה — הוא מגיע ישירות
+הדרך המהירה ביותר ליצור קשר היא הטופס למטה – הוא מגיע ישירות
 לתיבת הדואר שלי דרך [Formspree](https://formspree.io). לכל נושא
 הקשור לקוד, אנא פתחו issue ב-
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues)
 במקום זאת, כך שהשיחה תהיה ציבורית וניתנת לחיפוש.
 
-עבור **דיווחי אבטחה**, ראו את [דף האבטחה](/he/avtakha/) — אנא
+עבור **דיווחי אבטחה**, ראו את [דף האבטחה](/he/avtakha/) – אנא
 אל תפתחו issues ציבוריים עבור פגיעויות.

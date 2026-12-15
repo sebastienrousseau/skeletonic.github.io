@@ -1,14 +1,15 @@
 ---
 language: "bn"
-title: "Benchmarks — Skeletonic Stylus"
-description: "Real CDN sizes for Skeletonic Stylus, Pico, Bulma, Bootstrap, Tailwind, Open Props, Beer CSS and Shoelace — gzip -9 and brotli -q 11, with reproduction commands."
+title: "Benchmarks – Skeletonic"
+description: "Real CDN sizes for Skeletonic, Pico, Bulma, Bootstrap, Tailwind, Open Props, Beer CSS and Shoelace – gzip -9 and brotli -q 11, with reproduction commands."
 layout: page
 permalink: https://skeletonic.com/bn/benchmarks/
+canonical_guide: https://skeletonic.com/benchmarks/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css framework size, brotli benchmark, tailwind v4 size, pico css size, bulma size, bootstrap size, skeletonic stylus size"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +22,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -62,15 +63,15 @@ the canonical CDN bundle each project documents on its homepage.
 Numbers were gathered on **2026-04-30** with `curl 8.7.1` against
 jsDelivr. No purging, no tree-shaking, no per-page optimisation. The
 reproduction commands at the bottom of this page run in about 30
-seconds — please verify them yourself before quoting any number here.
+seconds – please verify them yourself before quoting any number here.
 
 <hr class="hr-text" data-content="Results">
 
-## Bundle sizes — bytes returned by `wc -c`
+## Bundle sizes – bytes returned by `wc -c`
 
 | Framework | Version | Raw | gzip −9 | brotli −q 11 |
 |---|---|---:|---:|---:|
-| **Skeletonic Stylus** | 2.0.0 | **40,567** | **7,981** | **6,916** |
+| **Skeletonic** | 2.0.0 | **40,567** | **7,981** | **6,916** |
 | Pico CSS | 2.1.1 | 83,319 | 11,651 | 10,098 |
 | Bootstrap | 5.3.8 | 232,111 | 30,887 | 22,970 |
 | Bulma | 1.0.4 | 677,931 | 64,854 | 36,338 |
@@ -80,7 +81,7 @@ seconds — please verify them yourself before quoting any number here.
 | Shoelace `themes/light.css` *(tokens only)* | 2.20.1 | 19,536 | 4,179 | 3,180 |
 
 All numbers are bytes. **Brotli** is what production CDNs serve over
-HTTPS in 2026 — that's the line that matters for real-world transfer.
+HTTPS in 2026 – that's the line that matters for real-world transfer.
 
 <hr class="hr-text" data-content="What was measured">
 
@@ -104,14 +105,14 @@ HTTPS in 2026 — that's the line that matters for real-world transfer.
 - **Open Props** and **Shoelace `themes/light.css`** are token
   libraries, not component frameworks. They give you `--cl-*`-style
   design tokens; you still write every component yourself. Listing
-  them as "smaller" is misleading without that context — they aren't
+  them as "smaller" is misleading without that context – they aren't
   solving the same problem as Skeletonic, Bootstrap, Bulma, or Pico.
 
 - **Tailwind Play CDN** (`cdn.tailwindcss.com`) is a JavaScript shim
   that compiles utility classes at runtime. The 407 KB raw / 123 KB
   gzip / 105 KB brotli is the **JS** bundle, not CSS. A production
   Tailwind v4 build is purged and typically ships well under 10 KB
-  gzip — but only if you've added the Oxide build pipeline that
+  gzip – but only if you've added the Oxide build pipeline that
   Skeletonic was designed to avoid. **If you want JS-free, no-toolchain
   CSS, the Tailwind Play CDN is the only Tailwind option, and it is
   the largest payload in this table by an order of magnitude.**
@@ -125,14 +126,14 @@ HTTPS in 2026 — that's the line that matters for real-world transfer.
   much smaller, but again costs you a Sass pipeline.
 
 - **Pico CSS** is the closest no-build-step competitor at the same
-  weight class. Pico is *classless* — semantic HTML only, no grid
+  weight class. Pico is *classless* – semantic HTML only, no grid
   system, no utility classes, limited customisation surface.
   Skeletonic is class-based; different ergonomic trade-off, similar
   weight.
 
 - **Skeletonic 2.0.0** absorbs the v2.0.0 RTL refactor (95
   logical-property declarations, 19 `[dir="rtl"]` overrides). The
-  pre-RTL bundle was ≈ 7.5 KB gzip — that's the historical number you
+  pre-RTL bundle was ≈ 7.5 KB gzip – that's the historical number you
   may see in older docs.
 
 <hr class="hr-text" data-content="Reproduce">

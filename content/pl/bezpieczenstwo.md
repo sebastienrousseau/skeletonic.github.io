@@ -1,14 +1,14 @@
 ---
 title: "Bezpieczenstwo &amp; lancuch dostaw"
-description: "Jak Skeletonic Stylus v2.0.0 zabezpiecza swoj pipeline budowania, podpisuje wydania i dostarcza SBOM."
+description: "Jak Skeletonic v2.0.0 zabezpiecza swoj pipeline budowania, podpisuje wydania i dostarcza SBOM."
 layout: page
 permalink: https://skeletonic.com/pl/bezpieczenstwo/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "bezpieczenstwo css, sbom, cyclonedx, npm provenance, openssf scorecard, lancuch dostaw"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,13 +56,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Wydajnosc
 
 - **45,7&nbsp;KB zminifikowany · 8,3&nbsp;KB gzipped · 6,9&nbsp;KB brotli** dla pelnego glownego arkusza stylow.
-- **Zero JavaScript** — czysty Stylus → czysty CSS, brak kosztow uruchomieniowych.
-- **Warstwy kaskadowe** — nadpisania wygrywaja bez `!important`.
+- **Zero JavaScript** – czysty Stylus → czysty CSS, brak kosztow uruchomieniowych.
+- **Warstwy kaskadowe** – nadpisania wygrywaja bez `!important`.
 - **Budzet `size-limit` egzekwowany** w CI przy kazdym uaktualnieniu.
 
 Wydajnosc to kontrola bezpieczenstwa. Kazdy niedostarczony bajt to o jeden bajt mniej do audytu, podpisu i weryfikacji.
 
-## Lancuch dostaw — podsumowanie
+## Lancuch dostaw – podsumowanie
 
 | Kontrola | Status v2.0.0 |
 |---|---|

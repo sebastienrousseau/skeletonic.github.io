@@ -1,14 +1,14 @@
 ---
 title: "Palet"
-description: "Palet warna Material, Tachyons, dan web-safe yang disertakan dalam Skeletonic Stylus v2.0.0."
+description: "Palet warna Material, Tachyons, dan web-safe yang disertakan dalam Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/id/palet/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "palet css, material, tachyons, websafe, token desain"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 menyertakan **tiga palet warna opsional**, masing-masing didistribusikan sebagai stylesheet diminifikasi tersendiri sehingga Anda hanya membayar untuk yang digunakan.
+Skeletonic v2.0.0 menyertakan **tiga palet warna opsional**, masing-masing didistribusikan sebagai stylesheet diminifikasi tersendiri sehingga Anda hanya membayar untuk yang digunakan.
 
 | Palet | File | Ukuran (min) |
 |---|---|---|
@@ -101,7 +101,7 @@ Stylesheet inti menyertakan skala abu-abu aksesibel 11 langkah yang diekspos seb
 
 <hr class="hr-text" data-content="Merek">
 
-## Warna merek (v2.0.0 — kontras AA)
+## Warna merek (v2.0.0 – kontras AA)
 
 Di v2.0.0, token primary dan secondary digelapkan untuk memenuhi **kontras WCAG 4,5:1** terhadap teks putih secara langsung.
 
@@ -118,7 +118,7 @@ Di v2.0.0, token primary dan secondary digelapkan untuk memenuhi **kontras WCAG 
 </div>
 
 > **Catatan.** `--cl-tertiary` (#757c8a) mencapai rasio kontras 4.71:1
-> terhadap putih — sesuai AA untuk **teks besar** (≥ 18 px tebal /
+> terhadap putih – sesuai AA untuk **teks besar** (≥ 18 px tebal /
 > ≥ 24 px reguler) tetapi tidak untuk teks isi. Padukan dengan latar
 > belakang yang lebih gelap atau gunakan hanya untuk elemen dekoratif
 > non-esensial.
@@ -127,7 +127,7 @@ Di v2.0.0, token primary dan secondary digelapkan untuk memenuhi **kontras WCAG 
 
 ## Kelas utilitas palet Tachyons
 
-Saat Anda memuat `skeletonic-tachyons.min.css`, Anda mendapatkan seperangkat lengkap kelas warna satu tujuan — artefak yang sama dikirimkan, modul opsional.
+Saat Anda memuat `skeletonic-tachyons.min.css`, Anda mendapatkan seperangkat lengkap kelas warna satu tujuan – artefak yang sama dikirimkan, modul opsional.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

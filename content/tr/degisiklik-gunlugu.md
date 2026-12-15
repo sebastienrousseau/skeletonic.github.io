@@ -1,13 +1,13 @@
 ---
 title: "Degisiklik Gunlugu"
-description: "Skeletonic Stylus surum notlari, v2.0.0 tamamiyla dahil."
+description: "Skeletonic surum notlari, v2.0.0 tamamiyla dahil."
 layout: page
 permalink: https://skeletonic.com/tr/degisiklik-gunlugu/
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic degisiklik gunlugu, surum notlari, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,14 +57,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (guncel)
+## v2.0.0 – 2026-04 (guncel)
 
 "Yayinlanma hazirligina" gecis: erisilebilirlik, tedarik zinciri, depo bakimi.
 
 ### Erisilebilirlik (WCAG 2.2)
-- **`$primary` karartildi** — butonlar / rozetler / baglantilarda beyaz
+- **`$primary` karartildi** – butonlar / rozetler / baglantilarda beyaz
   metin uzerinde AA kontrast icin `hsl(210, 100%, 42%)`.
-- **`$secondary` karartildi** — `hsl(195, 100%, 33%)`.
+- **`$secondary` karartildi** – `hsl(195, 100%, 33%)`.
 - Her etkilesimli ogeye **focus-visible** halkalari eklendi.
 - Animasyonlar modulune **`@media (prefers-reduced-motion)`** sarici eklendi.
 - **`prefers-color-scheme: dark`** token degisimi eklendi.
@@ -72,7 +72,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - Yapisan basliklar icin **focus-not-obscured** scroll-margin yardimcilari eklendi.
 
 ### Derleme ve tedarik zinciri
-- **Cascade layer'lar** — her blok artik
+- **Cascade layer'lar** – her blok artik
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}` icinde.
 - **CycloneDX SBOM** npm tarball'inin bir parcasi olarak olusturulur.
 - **`size-limit` butceleri** CI'da zorunlu: cekirdek stil sayfasinda 8 KB gzipped tavani.
@@ -89,11 +89,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - Yeni `.github/workflows/npm-publish.yml` etiket odakli.
 
 ### Hata duzeltmeleri (P0)
-- **`row $:after` ust secici gerilemesi** — `src/stylus/components/_grid.styl`
+- **`row $:after` ust secici gerilemesi** – `src/stylus/components/_grid.styl`
   icindeki yanlis `$` yerine `&` konuldu.
 - **`.alternate`** yanlislikla `alternate` yerine
   `animation-direction: reverse` uyguluyordu.
-- **`.alert-*` ad alani** — durum siniflariyla catismayi onlemek icin
+- **`.alert-*` ad alani** – durum siniflariyla catismayi onlemek icin
   `.alert.success` → `.alert.alert-success`.
 
 [GitHub'da tam v2.0.0 surum notlari ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -102,11 +102,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Eski surumler
 
-- **v1.1.6** — dahili temizlik, bagimlilik guncellemeleri.
-- **v1.1.5** — Material paleti eklendi.
-- **v1.1.0** — Tachyons paleti + izgara yeniden duzenleme.
-- **v1.0.5** — WCAG 2.2 taramasindan onceki son "eski" surum.
-- **v1.0.0** — ilk genel surum (2018).
+- **v1.1.6** – dahili temizlik, bagimlilik guncellemeleri.
+- **v1.1.5** – Material paleti eklendi.
+- **v1.1.0** – Tachyons paleti + izgara yeniden duzenleme.
+- **v1.0.5** – WCAG 2.2 taramasindan onceki son "eski" surum.
+- **v1.0.0** – ilk genel surum (2018).
 
 Commit-commit gecmis icin
 [GitHub Surumler sayfasina ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases) bakin.

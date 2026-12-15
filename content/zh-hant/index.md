@@ -1,36 +1,35 @@
 ---
-title: "Skeletonic Stylus — 無障礙 CSS，gzip 後約 7.7 KB"
-description: "Skeletonic Stylus 是一個輕量級、模組化的 Stylus CSS 函式庫——符合 WCAG 2.2 標準、採用級聯層架構、gzip 後約 7.7 KB——旨在簡化現代 Web UI 開發。"
+title: "Skeletonic CSS | 輕量響應式 CSS 框架"
+description: "Skeletonic Starter 經 gzip 壓縮後不到 1 kB。 先建立響應式版面，再依需要加入按鈕、表單和其他元件。"
 language: zh-hant
 layout: index
 permalink: https://skeletonic.com/zh-hant/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css 框架, 無障礙 css, wcag 2.2, 輕量級 css, 級聯層, 設計系統"
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "輕量響應式 CSS 框架"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "快速入門"
+nav_1_url: "/zh-hant/kuai-su-ru-men/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,27 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "輕量 CSS，讓版面適應螢幕"
+lead: "Skeletonic Starter 經 gzip 壓縮後不到 1 kB。 先建立響應式版面，再依需要加入按鈕、表單和其他元件。"
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-無障礙 CSS，**gzip 後不到 8&nbsp;KB**。符合 WCAG&nbsp;2.2 標準。
-級聯層架構。零 JavaScript。即插即用。
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Skeletonic 架構解析
-
-六條路徑通向函式庫的核心，按需選用。
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/zh-hant/kuai-su-ru-men/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="快速入門" width="48" height="48" loading="lazy" decoding="async">
-    <h3>快速入門</h3>
-    <p>一次安裝，秒級主題定製。從 CDN 到 Stylus 建置管線一應俱全。</p>
-  </a>
-  <a class="anatomy-card" href="/zh-hant/zu-jian/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="組件" width="48" height="48" loading="lazy" decoding="async">
-    <h3>組件</h3>
-    <p>按鈕、提示框、徽章、卡片、表單、頁首——每段程式碼均可直接複製貼上。</p>
-  </a>
-  <a class="anatomy-card" href="/zh-hant/se-ban/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="色板" width="48" height="48" loading="lazy" decoding="async">
-    <h3>色板</h3>
-    <p>Material、Tachyons 與 Web 安全配色方案，開箱即符合規範。</p>
-  </a>
-  <a class="anatomy-card" href="/zh-hant/dong-hua/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="動畫" width="48" height="48" loading="lazy" decoding="async">
-    <h3>動畫</h3>
-    <p>彈跳、淡入、脈衝、抖動、消失和縮放——均受 <code>prefers-reduced-motion</code> 控制。</p>
-  </a>
-  <a class="anatomy-card" href="/zh-hant/wu-zhang-ai/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="無障礙" width="48" height="48" loading="lazy" decoding="async">
-    <h3>無障礙</h3>
-    <p>焦點環、AA 對比度、跳轉連結、減弱動效、深色模式，全部內建。</p>
-  </a>
-  <a class="anatomy-card" href="/zh-hant/an-quan/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="安全" width="48" height="48" loading="lazy" decoding="async">
-    <h3>安全</h3>
-    <p>CycloneDX SBOM、npm 來源驗證、依賴鎖定、CVE 已修補。</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/zh-hant/kuai-su-ru-men/">快速入門</a>
+    <a class="roots-secondary" href="/zh-hant/zu-jian/">組件</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/zh-hant/se-ban/">色板</a>
+    <a href="/zh-hant/dong-hua/">動畫</a>
+    <a href="/zh-hant/wu-zhang-ai/">無障礙</a>
+    <a href="/zh-hant/an-quan/">安全</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">快速入門</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
+    <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="skeletonic-starter.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## 準備就緒
-
-[瀏覽組件 ❯](/zh-hant/zu-jian/) &nbsp;·&nbsp; [閱讀文件 ❯](/zh-hant/kuai-su-ru-men/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

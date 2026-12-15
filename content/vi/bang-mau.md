@@ -1,14 +1,14 @@
 ---
 title: "Bang mau"
-description: "Bang mau Material, Tachyons va web-safe duoc tich hop trong Skeletonic Stylus v2.0.0."
+description: "Bang mau Material, Tachyons va web-safe duoc tich hop trong Skeletonic v2.0.0."
 layout: page
 language: vi
 permalink: https://skeletonic.com/vi/bang-mau/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "bang mau css, material, tachyons, websafe, design token"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 cung cap **ba bang mau tuy chon**, moi bang
+Skeletonic v2.0.0 cung cap **ba bang mau tuy chon**, moi bang
 duoc phan phoi nhu stylesheet nen rieng de ban chi tra cho nhung gi
 ban su dung.
 
@@ -105,7 +105,7 @@ nhu `--cl-grey-100` … `--cl-grey-1000`.
 
 <hr class="hr-text" data-content="Thuong hieu">
 
-## Mau thuong hieu (v2.0.0 — do tuong phan AA)
+## Mau thuong hieu (v2.0.0 – do tuong phan AA)
 
 Trong v2.0.0, cac token primary va secondary da duoc lam dam hon de dat
 **WCAG 4,5:1** do tuong phan voi chu trang ngay tu dau.
@@ -123,7 +123,7 @@ Trong v2.0.0, cac token primary va secondary da duoc lam dam hon de dat
 </div>
 
 > **Luu y.** `--cl-tertiary` (#757c8a) dat ty le tuong phan 4.71:1
-> so voi mau trang — dat chuan AA cho **van ban lon** (tu 18 px dam /
+> so voi mau trang – dat chuan AA cho **van ban lon** (tu 18 px dam /
 > tu 24 px binh thuong) nhung khong dat cho van ban noi dung. Ket hop voi
 > nen toi hon hoac chi su dung cho cac yeu to trang tri khong thiet yeu.
 
@@ -132,7 +132,7 @@ Trong v2.0.0, cac token primary va secondary da duoc lam dam hon de dat
 ## Cac lop tien ich bang mau Tachyons
 
 Khi ban tai `skeletonic-tachyons.min.css`, ban se co bo day du cac lop
-mau don muc dich — cung san pham, mo-dun tuy chon.
+mau don muc dich – cung san pham, mo-dun tuy chon.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

@@ -1,14 +1,14 @@
 ---
 title: "安全与供应链"
-description: "Skeletonic Stylus v2.0.0 如何保护其构建管线、签署发布包，以及提供 SBOM。"
+description: "Skeletonic v2.0.0 如何保护其构建管线、签署发布包，以及提供 SBOM。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/an-quan/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css 安全, sbom, cyclonedx, npm 来源验证, openssf 评分, 供应链"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## 性能
 
 - **38.8&nbsp;KB 压缩后 · 7.7&nbsp;KB gzip · 6.7&nbsp;KB brotli**（完整核心样式表）。
-- **零 JavaScript** — 纯 Stylus 到纯 CSS，无运行时开销。
-- **级联层** — 覆盖样式无需 `!important`。
+- **零 JavaScript** – 纯 Stylus 到纯 CSS，无运行时开销。
+- **级联层** – 覆盖样式无需 `!important`。
 - **`size-limit` 预算** 在 CI 的每次提交中强制执行。
 
 性能本身就是一项安全控制。每少传输一个字节，就少一个需要审计、签名和验证的字节。

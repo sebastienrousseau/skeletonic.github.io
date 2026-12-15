@@ -1,14 +1,14 @@
 ---
 title: "Thanh phan"
-description: "Vi du HTML truc tiep cua moi thanh phan Skeletonic Stylus, duoc nhom lai, neo va hien thi voi chinh stylesheet dang duoc gioi thieu."
+description: "Vi du HTML truc tiep cua moi thanh phan Skeletonic, duoc nhom lai, neo va hien thi voi chinh stylesheet dang duoc gioi thieu."
 layout: page
 language: vi
 permalink: https://skeletonic.com/vi/thanh-phan/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "thanh phan skeletonic, nut bam, the, bieu mau, canh bao, huy hieu, header, navbar, hamburger css"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -65,11 +65,11 @@ sung. Sao chep bat ky doan ma nao vao tap HTML moi va no hoat dong.
 <nav aria-label="Tren trang nay">
 <p><strong>Tren trang nay</strong></p>
 <ul>
-<li><strong>Dau vao</strong> — <a href="#buttons">Nut bam</a> · <a href="#badges">Huy hieu</a></li>
-<li><strong>Phan hoi</strong> — <a href="#alerts">Canh bao</a></li>
-<li><strong>Be mat</strong> — <a href="#cards">The</a></li>
-<li><strong>Bieu mau</strong> — <a href="#form-fields">Truong bieu mau</a></li>
-<li><strong>Bo cuc</strong> — <a href="#grid">Luoi</a> · <a href="#header">Header &amp; menu hamburger</a></li>
+<li><strong>Dau vao</strong> – <a href="#buttons">Nut bam</a> · <a href="#badges">Huy hieu</a></li>
+<li><strong>Phan hoi</strong> – <a href="#alerts">Canh bao</a></li>
+<li><strong>Be mat</strong> – <a href="#cards">The</a></li>
+<li><strong>Bieu mau</strong> – <a href="#form-fields">Truong bieu mau</a></li>
+<li><strong>Bo cuc</strong> – <a href="#grid">Luoi</a> · <a href="#header">Header &amp; menu hamburger</a></li>
 </ul>
 </nav>
 
@@ -148,7 +148,7 @@ dinh de huy hieu thang hang voi van ban xung quanh.
 
 <h2 id="feedback">Phan hoi</h2>
 
-Cac be mat thong bao cho nguoi dung biet dieu gi da xay ra — hoac sap
+Cac be mat thong bao cho nguoi dung biet dieu gi da xay ra – hoac sap
 xay ra.
 
 <h3 id="alerts">Canh bao</h3>
@@ -262,7 +262,7 @@ Dau vao, nhan va nhom de thu thap du lieu nguoi dung.
 
 <h3 id="form-fields">Truong bieu mau</h3>
 
-Nhan, o van ban, vung van ban, fieldset va legend — tat ca deu co kich
+Nhan, o van ban, vung van ban, fieldset va legend – tat ca deu co kich
 thuoc nhat quan voi phan con lai cua he thong thiet ke.
 
 ```html
@@ -304,7 +304,7 @@ thuoc nhat quan voi phan con lai cua he thong thiet ke.
 
 <h2 id="layout">Bo cuc</h2>
 
-Cac primitives cau truc — luoi, container, header — dong khung toan
+Cac primitives cau truc – luoi, container, header – dong khung toan
 bo trang.
 
 <h3 id="grid">Luoi</h3>
@@ -338,7 +338,7 @@ tu dong gap va wrap.
 </section>
 
 > **Luu y tro nang.** Thu tu hien thi phai khop voi thu tu DOM. Tranh
-> sap xep lai hang voi `flex-direction: row-reverse` hoac `order:` —
+> sap xep lai hang voi `flex-direction: row-reverse` hoac `order:` –
 > trinh doc man hinh va nguoi dung ban phim theo nguon, khong phai hinh anh.
 
 <h3 id="header">Header &amp; menu hamburger</h3>
@@ -421,8 +421,8 @@ cach.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Cac thanh phan Skeletonic Stylus",
-  "description": "Moi thanh phan duoc cung cap trong Skeletonic Stylus v2.0.0.",
+  "name": "Cac thanh phan Skeletonic",
+  "description": "Moi thanh phan duoc cung cap trong Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

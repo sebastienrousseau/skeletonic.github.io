@@ -1,14 +1,14 @@
 ---
-title: "حول Skeletonic Stylus"
-description: "Skeletonic Stylus هي مكتبة CSS مفتوحة المصدر مبنية بـ Stylus لتنسيق واجهات مستخدم يسهل الوصول إليها، سريعة ومعيارية."
+title: "حول Skeletonic"
+description: "Skeletonic هي مكتبة CSS مفتوحة المصدر مبنية بـ Stylus لتنسيق واجهات مستخدم يسهل الوصول إليها، سريعة ومعيارية."
 layout: page
 permalink: https://skeletonic.com/ar/hawla/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, حول, stylus, إطار عمل css, فلسفة"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -69,7 +69,7 @@ text_dir: "rtl"
 
 ## باختصار
 
-**Skeletonic Stylus** هي مكتبة CSS مفتوحة المصدر مبنية بـ [Stylus](https://stylus-lang.com)
+**Skeletonic** هي مكتبة CSS مفتوحة المصدر مبنية بـ [Stylus](https://stylus-lang.com)
 صُمّمت لتنسيق واجهات مستخدم يسهل الوصول إليها، سريعة ومعيارية.
 
 وُلدت عام 2018 كتجربة شخصية في **تقليل حجم CSS المُرسل** دون التخلي
@@ -99,13 +99,13 @@ text_dir: "rtl"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="إمكانية الوصول" width="64" height="64" loading="lazy" decoding="async">
     <h3>إمكانية الوصول</h3>
-    <p>WCAG&nbsp;2.2 مدمج: حلقات focus-visible، تباين AA، مساعدات رابط التخطي، مكوّنات صديقة للوحة المفاتيح، دعم تقليل الحركة — بدون ورقة أنماط إضافية، وبدون نمطية <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 مدمج: حلقات focus-visible، تباين AA، مساعدات رابط التخطي، مكوّنات صديقة للوحة المفاتيح، دعم تقليل الحركة – بدون ورقة أنماط إضافية، وبدون نمطية <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="كتل مكوّنات" width="64" height="64" loading="lazy" decoding="async">
     <h3>مكتبة مكوّنات</h3>
-    <p>مكوّنات CSS معيارية وخلطات Stylus. أزرار، نماذج، بطاقات، تنبيهات، شارات، لوحات ألوان وحركات — نظيفة، معيارية، جاهزة للإضافة.</p>
+    <p>مكوّنات CSS معيارية وخلطات Stylus. أزرار، نماذج، بطاقات، تنبيهات، شارات، لوحات ألوان وحركات – نظيفة، معيارية، جاهزة للإضافة.</p>
   </article>
 
   <article class="feature-card">
@@ -121,7 +121,7 @@ text_dir: "rtl"
 والجداول ولوحات الألوان والحركات وفئات الأدوات المساعدة. بدون JavaScript. بدون
 خطوة بناء مطلوبة. بدون تبعيات نظيرة على Bootstrap أو Tailwind أو Bulma.
 
-| الميزة | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| الميزة | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | الحجم المضغوط | **~7.5&nbsp;كيلوبايت** | ~30&nbsp;كيلوبايت | ~10&nbsp;كيلوبايت JIT | ~30&nbsp;كيلوبايت |
 | توافق WCAG 2.2 | **مدمج** | جزئي | يدوي | جزئي |
@@ -139,7 +139,7 @@ text_dir: "rtl"
 2. **البايتات مهمة.** ورقة أنماط واحدة مُرسلة لا ينبغي أن تستنفد
    ميزانية وزن صفحتك. الحد الأقصى 8&nbsp;كيلوبايت مضغوط يُفرض في CI.
 3. **طبقات التسلسل تتغلب على حروب الخصوصية.** تجاوز أي شيء
-   بثقة — بدون `!important`، بدون حيل ترتيب DOM.
+   بثقة – بدون `!important`، بدون حيل ترتيب DOM.
 4. **Stylus لا يزال جيدًا.** موجز، معبّر، ويتيح للمكتبة
    البقاء في ~3,000 سطر قابل للقراءة.
 5. **البساطة ميزة.** بدون تبعيات JS. بدون سحر وقت البناء.
@@ -151,7 +151,7 @@ text_dir: "rtl"
 
 ## الإصدارات وsemver
 
-يتبع Skeletonic Stylus [الإصدار الدلالي 2.0](https://semver.org).
+يتبع Skeletonic [الإصدار الدلالي 2.0](https://semver.org).
 
 | نوع الترقية | متى | مثال |
 |---|---|---|
@@ -165,10 +165,10 @@ Stylus المُصدّرة هي جزء من واجهة البرمجة العام�
 
 ## الإشراف
 
-Skeletonic Stylus مصمّمة ومبنية وتتم صيانتها بواسطة
+Skeletonic مصمّمة ومبنية وتتم صيانتها بواسطة
 [Sebastien Rousseau](https://sebastienrousseau.com). مرخّصة بشكل مزدوج
 تحت [MIT](https://opensource.org/licenses/MIT) و
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-نرحب بالمشكلات والأفكار والمساهمات —
+نرحب بالمشكلات والأفكار والمساهمات –
 [انظر دليل المساهمة](/ar/al-musahama/).

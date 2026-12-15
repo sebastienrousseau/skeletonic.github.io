@@ -1,14 +1,14 @@
 ---
-title: "Toegankelijkheid — WCAG 2.2 in v2.0.0"
-description: "Wat v2.0.0 standaard levert voor WCAG 2.2-conformiteit — focusringen, contrast, skip-links, beweging en donkere modus."
+title: "Toegankelijkheid – WCAG 2.2 in v2.0.0"
+description: "Wat v2.0.0 standaard levert voor WCAG 2.2-conformiteit – focusringen, contrast, skip-links, beweging en donkere modus."
 layout: page
 permalink: https://skeletonic.com/nl/toegankelijkheid/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, toegankelijkheid, focus visible, skip link, prefers reduced motion, contrast"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 levert WCAG 2.2-conformiteit als standaard
+> **Skeletonic v2.0.0 levert WCAG 2.2-conformiteit als standaard
 > gedrag, niet als een optioneel thema.** Deze pagina documenteert wat er
 > ingebouwd is en welke mixins je kunt activeren voor meer controle.
 
@@ -68,14 +68,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Wat v2.0.0 doet | Hoe te verifiëren |
 |---|---|---|
-| **1.4.3 Contrast (Minimum) — AA** | `--cl-primary` en `--cl-secondary` donkerder gemaakt tot ≥ 4.5:1 tegen wit | DevTools → contrastcontrole |
-| **1.4.11 Niet-tekstcontrast — AA** | Formulierranden, knoppen, badges allemaal ≥ 3:1 | Idem |
-| **2.4.7 Focus zichtbaar — AA** | Elk focusbaar element heeft een `:focus-visible`-ring (geel op donkere achtergronden, blauw op lichte) | `Tab` door elke pagina |
-| **2.4.11 Focus niet bedekt — AA (nieuw in 2.2)** | Vaste header heeft gereduceerde hoogte + focus scroll-margin | `Tab` voorbij de vaste header |
-| **2.5.8 Doelgrootte — AA (nieuw in 2.2)** | Knoppen / links: ≥ 24×24 CSS px raakgebied | DevTools boxmodel |
-| **1.4.12 Tekstafstand — AA** | Alle elementen respecteren gebruikers-lijnhoogte / letterafstand-overschrijvingen | Overschrijf in DevTools |
-| **2.3.3 Animatie van interacties — AAA** | Alle animatieklassen zijn gewikkeld in `@media (prefers-reduced-motion: no-preference)` | OS-niveau beperkte beweging |
-| **1.4.10 Reflowing — AA** | Layout werkt op 320 px zonder horizontaal scrollen | DevTools smal viewport |
+| **1.4.3 Contrast (Minimum) – AA** | `--cl-primary` en `--cl-secondary` donkerder gemaakt tot ≥ 4.5:1 tegen wit | DevTools → contrastcontrole |
+| **1.4.11 Niet-tekstcontrast – AA** | Formulierranden, knoppen, badges allemaal ≥ 3:1 | Idem |
+| **2.4.7 Focus zichtbaar – AA** | Elk focusbaar element heeft een `:focus-visible`-ring (geel op donkere achtergronden, blauw op lichte) | `Tab` door elke pagina |
+| **2.4.11 Focus niet bedekt – AA (nieuw in 2.2)** | Vaste header heeft gereduceerde hoogte + focus scroll-margin | `Tab` voorbij de vaste header |
+| **2.5.8 Doelgrootte – AA (nieuw in 2.2)** | Knoppen / links: ≥ 24×24 CSS px raakgebied | DevTools boxmodel |
+| **1.4.12 Tekstafstand – AA** | Alle elementen respecteren gebruikers-lijnhoogte / letterafstand-overschrijvingen | Overschrijf in DevTools |
+| **2.3.3 Animatie van interacties – AAA** | Alle animatieklassen zijn gewikkeld in `@media (prefers-reduced-motion: no-preference)` | OS-niveau beperkte beweging |
+| **1.4.10 Reflowing – AA** | Layout werkt op 320 px zonder horizontaal scrollen | DevTools smal viewport |
 | **Donkere modus** | `prefers-color-scheme: dark` wisselt tokens automatisch | OS donkere-modus-schakelaar |
 
 <hr class="hr-text" data-content="Mixins">
@@ -115,7 +115,7 @@ Plaats dit **als eerste in `<body>`**:
 
 De klasse zit **niet** in het kernstylesheet (zodat het paginagewicht niet
 toeneemt); het is een fragment van 4 regels dat je zelf samenstelt of de
-meegeleverde `skip-link()` mixin gebruikt. Deze site gebruikt het — focus de
+meegeleverde `skip-link()` mixin gebruikt. Deze site gebruikt het – focus de
 pagina en druk op Tab om het links bovenin te zien verschijnen.
 
 <hr class="hr-text" data-content="Verificatie">

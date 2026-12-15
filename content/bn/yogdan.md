@@ -1,14 +1,14 @@
 ---
 title: "অবদান"
-description: "কীভাবে ইস্যু ফাইল করবেন, পরিবর্তন প্রস্তাব করবেন এবং Skeletonic Stylus-এ পুল রিকোয়েস্ট জমা দেবেন।"
+description: "কীভাবে ইস্যু ফাইল করবেন, পরিবর্তন প্রস্তাব করবেন এবং Skeletonic-এ পুল রিকোয়েস্ট জমা দেবেন।"
 layout: page
 permalink: https://skeletonic.com/bn/yogdan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "অবদান, ওপেন সোর্স, পুল রিকোয়েস্ট, ইস্যু, কনভেনশন"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,8 +53,8 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus একটি ওপেন-সোর্স প্রজেক্ট; সকল আকারের অবদান
-স্বাগত — টাইপো ফিক্স থেকে নতুন কম্পোনেন্ট পর্যন্ত।
+Skeletonic একটি ওপেন-সোর্স প্রজেক্ট; সকল আকারের অবদান
+স্বাগত – টাইপো ফিক্স থেকে নতুন কম্পোনেন্ট পর্যন্ত।
 
 <hr class="hr-text" data-content="দ্রুত শুরু">
 
@@ -96,7 +96,7 @@ node scripts/a11y-test.mjs
 
 ## পুল রিকোয়েস্ট
 
-1. তুচ্ছ নয় এমন কিছুর জন্য প্রথমে একটি ইস্যু খুলুন — পুনঃকাজ এড়ায়।
+1. তুচ্ছ নয় এমন কিছুর জন্য প্রথমে একটি ইস্যু খুলুন – পুনঃকাজ এড়ায়।
 2. PR ফোকাসড রাখুন: প্রতি PR-এ একটি যৌক্তিক পরিবর্তন।
 3. "Unreleased"-এর অধীনে `CHANGELOG.md` আপডেট করুন।
 4. রিভিউ অনুরোধের আগে CI সবুজ আছে নিশ্চিত করুন।

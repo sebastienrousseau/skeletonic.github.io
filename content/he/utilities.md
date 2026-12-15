@@ -1,14 +1,15 @@
 ---
 language: "he"
-title: "Utilities — Skeletonic Stylus"
-description: "Every utility class in Skeletonic Stylus, with the equivalent HTML attribute form. Layout, flex, text, sizing, visibility, spacing — class or attribute, your choice."
+title: "Utilities – Skeletonic"
+description: "Every utility class in Skeletonic, with the equivalent HTML attribute form. Layout, flex, text, sizing, visibility, spacing – class or attribute, your choice."
 layout: page
 permalink: https://skeletonic.com/he/utilities/
+canonical_guide: https://skeletonic.com/utilities/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css utilities, attribute selector, html data attributes, flex utilities, text utilities, css classes vs attributes"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +22,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,7 +57,7 @@ text_dir: "rtl"
 
 > **This documentation is provided in English. A full translation is in progress.** <!-- i18n-summary -->
 
-Skeletonic ships a small, opinionated set of utility classes — and
+Skeletonic ships a small, opinionated set of utility classes – and
 **every one of them has an equivalent HTML attribute form**.
 
 ```html
@@ -98,9 +99,9 @@ markup, where extra `class=" "` quotes add visual noise.
 
 | Class | Attribute | Effect |
 |---|---|---|
-| `.text-start`, `.text-left` | — | `text-align: start` (RTL-aware) |
-| `.text-center` | — | `text-align: center` |
-| `.text-end`, `.text-right` | — | `text-align: end` (RTL-aware) |
+| `.text-start`, `.text-left` | – | `text-align: start` (RTL-aware) |
+| `.text-center` | – | `text-align: center` |
+| `.text-end`, `.text-right` | – | `text-align: end` (RTL-aware) |
 | `.text-uppercase`, `.uppercase` | `[uppercase]` | `text-transform: uppercase` |
 | `.text-lowercase`, `.lowercase` | `[lowercase]` | `text-transform: lowercase` |
 | `.capitalized` | `[capitalized]` | `text-transform: capitalize` |
@@ -110,9 +111,9 @@ markup, where extra `class=" "` quotes add visual noise.
 
 | Class | Attribute | Effect |
 |---|---|---|
-| `.size-full-width` | — | `width: 100%` |
-| `.size-full-height` | — | `min-height: 100vh` |
-| `.size-full` | — | both — full viewport |
+| `.size-full-width` | – | `width: 100%` |
+| `.size-full-height` | – | `min-height: 100vh` |
+| `.size-full` | – | both – full viewport |
 
 ## Box reset
 
@@ -137,7 +138,7 @@ All values use the golden-ratio constant (`var(--gr) ≈ 1.62rem`).
 |---|---|---|
 | `.hidden` | `[hidden]` | `display: none` (also matches the native HTML `hidden` attribute) |
 
-## Spacing — physical and logical
+## Spacing – physical and logical
 
 The spacing utilities follow a five-step golden-ratio scale
 (`xs`, `sm`, `md`, `lg`, `xl`). See [the spacing ladder](/spacing/) for
@@ -177,10 +178,10 @@ Three reasons:
 2. **AI-generated HTML.** LLMs produce attributes more reliably than
    long `class=" "` lists. Attributes are harder to typo.
 3. **No runtime cost.** Both forms compile to the same selectors in
-   the same CSS rules — no JavaScript, no preprocessor toggles. Pick
+   the same CSS rules – no JavaScript, no preprocessor toggles. Pick
    either or both, freely mix.
 
-The attribute selectors are valid HTML — they are *custom data
+The attribute selectors are valid HTML – they are *custom data
 attributes* in the HTML5 sense. They render correctly, they round-trip
 through `outerHTML`, and they don't trigger any validator warnings.
 

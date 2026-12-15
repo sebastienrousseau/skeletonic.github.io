@@ -1,14 +1,14 @@
 ---
 title: "Contato"
-description: "Entre em contato sobre o Skeletonic Stylus — relatorios de bugs, ideias de funcionalidades, parcerias ou feedback geral."
+description: "Entre em contato sobre o Skeletonic – relatorios de bugs, ideias de funcionalidades, parcerias ou feedback geral."
 layout: contact
 permalink: https://skeletonic.com/pt-br/contato/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contato, suporte, feedback, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,11 +61,11 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-A maneira mais rapida de entrar em contato e pelo formulario abaixo — ele
+A maneira mais rapida de entrar em contato e pelo formulario abaixo – ele
 vai direto para minha caixa de entrada via [Formspree](https://formspree.io).
 Para qualquer assunto relacionado a codigo, por favor abra uma issue no
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues),
 para que a conversa seja publica e pesquisavel.
 
-Para **relatorios de seguranca**, veja a [pagina de seguranca](/pt-br/seguranca/) —
+Para **relatorios de seguranca**, veja a [pagina de seguranca](/pt-br/seguranca/) –
 por favor, nao registre issues publicas para vulnerabilidades.

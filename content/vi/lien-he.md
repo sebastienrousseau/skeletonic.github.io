@@ -1,14 +1,14 @@
 ---
 title: "Lien he"
-description: "Lien he ve Skeletonic Stylus — bao cao loi, y tuong tinh nang, hop tac, hoac phan hoi chung."
+description: "Lien he ve Skeletonic – bao cao loi, y tuong tinh nang, hop tac, hoac phan hoi chung."
 layout: contact
 language: vi
 permalink: https://skeletonic.com/vi/lien-he/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "lien he, ho tro, phan hoi, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,11 +61,11 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Cach nhanh nhat de lien he la bieu mau ben duoi — no gui thang vao hop
+Cach nhanh nhat de lien he la bieu mau ben duoi – no gui thang vao hop
 thu cua toi qua [Formspree](https://formspree.io). Doi voi bat ky dieu gi
 lien quan den ma nguon, vui long mo issue tren
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues)
 de cuoc trao doi duoc cong khai va co the tim kiem.
 
-Doi voi **bao cao bao mat**, xem [trang bao mat](/vi/bao-mat/) — vui long
+Doi voi **bao cao bao mat**, xem [trang bao mat](/vi/bao-mat/) – vui long
 khong tao issue cong khai cho lo hong.

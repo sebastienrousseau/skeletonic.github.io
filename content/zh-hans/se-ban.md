@@ -1,14 +1,14 @@
 ---
 title: "色板"
-description: "Skeletonic Stylus v2.0.0 内置的 Material、Tachyons 和 Web 安全配色方案。"
+description: "Skeletonic v2.0.0 内置的 Material、Tachyons 和 Web 安全配色方案。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/se-ban/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css 色板, material, tachyons, websafe, 设计令牌"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 附带**三个可选配色方案**，每个方案都作为独立的压缩样式表分发，你只需为所用的部分付出体积代价。
+Skeletonic v2.0.0 附带**三个可选配色方案**，每个方案都作为独立的压缩样式表分发，你只需为所用的部分付出体积代价。
 
 | 色板 | 文件 | 体积 (min) |
 |---|---|---|
@@ -101,7 +101,7 @@ Skeletonic Stylus v2.0.0 附带**三个可选配色方案**，每个方案都作
 
 <hr class="hr-text" data-content="品牌色">
 
-## 品牌色（v2.0.0 — AA 对比度）
+## 品牌色（v2.0.0 – AA 对比度）
 
 在 v2.0.0 中，主色和次色令牌已加深，以满足白色文本上 **WCAG 4.5:1** 的对比度开箱要求。
 
@@ -118,7 +118,7 @@ Skeletonic Stylus v2.0.0 附带**三个可选配色方案**，每个方案都作
 </div>
 
 > **注意。** `--cl-tertiary` (#757c8a) 相对于白色的对比度为 4.71:1
-> ——符合 AA 标准的**大号文本**（粗体不小于 18 px /
+> ––符合 AA 标准的**大号文本**（粗体不小于 18 px /
 > 常规不小于 24 px），但不适用于正文文本。请搭配深色背景使用，
 > 或仅将其用于非必要的装饰性元素。
 
@@ -126,7 +126,7 @@ Skeletonic Stylus v2.0.0 附带**三个可选配色方案**，每个方案都作
 
 ## Tachyons 色板工具类
 
-加载 `skeletonic-tachyons.min.css` 后，你将获得一整套单一用途的颜色类——同一分发产物，按需加载模块。
+加载 `skeletonic-tachyons.min.css` 后，你将获得一整套单一用途的颜色类––同一分发产物，按需加载模块。
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

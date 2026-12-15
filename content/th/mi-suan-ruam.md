@@ -1,14 +1,14 @@
 ---
 title: "มีส่วนร่วม"
-description: "วิธีแจ้งปัญหา เสนอการเปลี่ยนแปลง และส่ง pull request ไปยัง Skeletonic Stylus"
+description: "วิธีแจ้งปัญหา เสนอการเปลี่ยนแปลง และส่ง pull request ไปยัง Skeletonic"
 layout: page
 permalink: https://skeletonic.com/th/mi-suan-ruam/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "มีส่วนร่วม, โอเพนซอร์ส, pull request, issue, แบบแผน"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,8 +53,8 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus เป็นโปรเจกต์โอเพนซอร์ส; ยินดีรับการมีส่วนร่วม
-ทุกขนาด — ตั้งแต่แก้คำผิดไปจนถึงส่วนประกอบใหม่
+Skeletonic เป็นโปรเจกต์โอเพนซอร์ส; ยินดีรับการมีส่วนร่วม
+ทุกขนาด – ตั้งแต่แก้คำผิดไปจนถึงส่วนประกอบใหม่
 
 <hr class="hr-text" data-content="เริ่มต้นเร็ว">
 
@@ -95,7 +95,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requests
 
-1. เปิด issue ก่อนสำหรับสิ่งที่ไม่เล็กน้อย — ช่วยลดงานซ้ำ
+1. เปิด issue ก่อนสำหรับสิ่งที่ไม่เล็กน้อย – ช่วยลดงานซ้ำ
 2. ให้ PR มุ่งเน้น: หนึ่งการเปลี่ยนแปลงเชิงตรรกะต่อ PR
 3. อัปเดต `CHANGELOG.md` ภายใต้ "Unreleased"
 4. ตรวจสอบว่า CI ผ่านก่อนขอรีวิว

@@ -1,14 +1,14 @@
 ---
-title: "Skeletonic Stylus দিয়ে শুরু করুন"
-description: "npm বা CDN থেকে Skeletonic Stylus ইনস্টল করুন, আপনার Stylus বিল্ডে আমদানি করুন এবং সেকেন্ডে ভেরিয়েবল ওভাররাইড করুন।"
+title: "Skeletonic দিয়ে শুরু করুন"
+description: "npm বা CDN থেকে Skeletonic ইনস্টল করুন, আপনার Stylus বিল্ডে আমদানি করুন এবং সেকেন্ডে ভেরিয়েবল ওভাররাইড করুন।"
 layout: page
 permalink: https://skeletonic.com/bn/shuru/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "install skeletonic, stylus setup, css cdn, শুরু করুন"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,17 +60,17 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## ভূমিকা
 
-Skeletonic Stylus-এ নতুন? **v2.0.0**-এ আপনার প্রয়োজনীয় ফিচারগুলো
+Skeletonic-এ নতুন? **v2.0.0**-এ আপনার প্রয়োজনীয় ফিচারগুলো
 বেছে নেওয়া আগের চেয়ে সহজ। এর ক্ষুদ্র আকারের (~৭.৫&nbsp;KB
 gzipped মূল স্টাইলশিটের জন্য) কারণে, এটি যেকোনো ওয়েব অ্যাপে
-দ্রুত ইন্টিগ্রেট হয় — কোনো জাভাস্ক্রিপ্ট ফ্রেমওয়ার্ক লাগে না,
+দ্রুত ইন্টিগ্রেট হয় – কোনো জাভাস্ক্রিপ্ট ফ্রেমওয়ার্ক লাগে না,
 CDN ব্যবহার করলে কোনো বিল্ড স্টেপও লাগে না।
 
-প্রতিটি পদ্ধতি নিচে নথিভুক্ত — আপনার উপযুক্তটি বেছে নিন।
+প্রতিটি পদ্ধতি নিচে নথিভুক্ত – আপনার উপযুক্তটি বেছে নিন।
 
 ## ১. ডাউনলোড ও ইনস্টল
 
-আপনি **pnpm**, **npm** বা **yarn** এর মাধ্যমে Skeletonic Stylus ইনস্টল
+আপনি **pnpm**, **npm** বা **yarn** এর মাধ্যমে Skeletonic ইনস্টল
 করতে পারেন, অথবা সরাসরি CDN থেকে লোড করতে পারেন। আপনি চাইলে
 ডিস্ট্রিবিউশন ফাইল লোকালি সেলফ-হোস্টও করতে পারেন।
 
@@ -132,7 +132,7 @@ pnpm install
 pnpm run build
 ```
 
-> **টিপ:** আপনার কমিট সাইন করুন — প্রজেক্ট CI-তে স্বাক্ষরিত কমিট
+> **টিপ:** আপনার কমিট সাইন করুন – প্রজেক্ট CI-তে স্বাক্ষরিত কমিট
 > বাধ্যতামূলক করে। `git commit -S -m "..."` ব্যবহার করুন (অথবা আপনার
 > গ্লোবাল git config-এ `commit.gpgsign = true` সেট করুন)।
 
@@ -149,7 +149,7 @@ pnpm run build
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons ইউটিলিটি প্যালেট | 7.3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Web-safe প্যালেট | ≈3.5 KB |
 
-প্রতিটি মডিউল স্বাধীন — আপনার প্রয়োজনে সবচেয়ে ছোট সংমিশ্রণ বেছে নিন।
+প্রতিটি মডিউল স্বাধীন – আপনার প্রয়োজনে সবচেয়ে ছোট সংমিশ্রণ বেছে নিন।
 
 ## ৩. Stylus থেকে ব্যবহার করুন
 
@@ -184,7 +184,7 @@ Skeletonic তার ডিজাইন টোকেনগুলো **CSS কা
 }
 ```
 
-এতটুকুই — প্রাইমারি রঙ ব্যবহার করা প্রতিটি কম্পোনেন্ট স্বয়ংক্রিয়ভাবে অনুসরণ করবে।
+এতটুকুই – প্রাইমারি রঙ ব্যবহার করা প্রতিটি কম্পোনেন্ট স্বয়ংক্রিয়ভাবে অনুসরণ করবে।
 
 ## ৫. ইনস্টল যাচাই করুন
 
@@ -248,14 +248,14 @@ Stylus ট্রি পাবেন:
         └── skeletonic.styl  ← সব কিছু টানে এমন একক ইমপোর্ট
 ```
 
-প্রতিটি মডিউল স্বাধীন — আপনার CSS পেলোড যতটা সম্ভব ছোট রাখতে শুধু
+প্রতিটি মডিউল স্বাধীন – আপনার CSS পেলোড যতটা সম্ভব ছোট রাখতে শুধু
 প্রয়োজনীয় বান্ডেলগুলো টানুন।
 
 ## প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী
 
-**কীভাবে Skeletonic Stylus ইনস্টল করব?**
+**কীভাবে Skeletonic ইনস্টল করব?**
 `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` চালান। অথবা
-কম্পাইলড CSS সরাসরি CDN থেকে লোড করুন — কোনো বিল্ড স্টেপ লাগে না।
+কম্পাইলড CSS সরাসরি CDN থেকে লোড করুন – কোনো বিল্ড স্টেপ লাগে না।
 
 **এটি কি জাভাস্ক্রিপ্ট প্রয়োজন?**
 না। মূল স্টাইলশিট বিশুদ্ধ CSS, শূন্য রানটাইম খরচ সহ। কম্পোনেন্টগুলো
@@ -270,7 +270,7 @@ skip-link সহায়ক, reduced-motion সমর্থন এবং ডি
 সম্পূর্ণ মূল স্টাইলশিটের জন্য। ৮&nbsp;KB সীমা CI-তে বাধ্যতামূলক।
 
 **কোন লাইসেন্স ব্যবহার করা হয়?**
-MIT এবং Apache 2.0 দ্বৈত লাইসেন্সপ্রাপ্ত — আপনার প্রজেক্টের
+MIT এবং Apache 2.0 দ্বৈত লাইসেন্সপ্রাপ্ত – আপনার প্রজেক্টের
 প্রয়োজনে যেটি উপযুক্ত সেটি বেছে নিন। বাণিজ্যিক ও ব্যক্তিগত
 ব্যবহারের জন্য বিনামূল্যে।
 
@@ -281,15 +281,15 @@ MIT এবং Apache 2.0 দ্বৈত লাইসেন্সপ্রাপ
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "কীভাবে Skeletonic Stylus ইনস্টল করব?",
+      "name": "কীভাবে Skeletonic ইনস্টল করব?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 চালান। অথবা কম্পাইলড CSS সরাসরি CDN থেকে লোড করুন — কোনো বিল্ড স্টেপ লাগে না।"
+        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 চালান। অথবা কম্পাইলড CSS সরাসরি CDN থেকে লোড করুন – কোনো বিল্ড স্টেপ লাগে না।"
       }
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus কি জাভাস্ক্রিপ্ট প্রয়োজন?",
+      "name": "Skeletonic কি জাভাস্ক্রিপ্ট প্রয়োজন?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "না। মূল স্টাইলশিট বিশুদ্ধ CSS, শূন্য রানটাইম খরচ সহ। কম্পোনেন্টগুলো একটি লাইন জাভাস্ক্রিপ্ট ছাড়াই কাজ করে।"
@@ -297,7 +297,7 @@ MIT এবং Apache 2.0 দ্বৈত লাইসেন্সপ্রাপ
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus কি WCAG 2.2 প্রস্তুত?",
+      "name": "Skeletonic কি WCAG 2.2 প্রস্তুত?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "হ্যাঁ। v2.0.0 AA-সামঞ্জস্যপূর্ণ কনট্রাস্ট, focus-visible রিং, skip-link সহায়ক, reduced-motion সমর্থন এবং ডিফল্টরূপে ডার্ক মোড শিপ করে।"
@@ -305,7 +305,7 @@ MIT এবং Apache 2.0 দ্বৈত লাইসেন্সপ্রাপ
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus-এর gzipped আকার কত?",
+      "name": "Skeletonic-এর gzipped আকার কত?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "38.8 KB মিনিফাইড, ~৭.৫ KB gzipped, ~৬.৩ KB brotli সম্পূর্ণ মূল স্টাইলশিটের জন্য। ৮ KB সীমা প্রতিটি কমিটে CI-তে বাধ্যতামূলক।"
@@ -313,10 +313,10 @@ MIT এবং Apache 2.0 দ্বৈত লাইসেন্সপ্রাপ
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus কোন লাইসেন্স ব্যবহার করে?",
+      "name": "Skeletonic কোন লাইসেন্স ব্যবহার করে?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "MIT এবং Apache 2.0 দ্বৈত লাইসেন্সপ্রাপ্ত — আপনার প্রজেক্টের প্রয়োজনে যেটি উপযুক্ত সেটি বেছে নিন। বাণিজ্যিক ও ব্যক্তিগত ব্যবহারের জন্য বিনামূল্যে।"
+        "text": "MIT এবং Apache 2.0 দ্বৈত লাইসেন্সপ্রাপ্ত – আপনার প্রজেক্টের প্রয়োজনে যেটি উপযুক্ত সেটি বেছে নিন। বাণিজ্যিক ও ব্যক্তিগত ব্যবহারের জন্য বিনামূল্যে।"
       }
     }
   ]

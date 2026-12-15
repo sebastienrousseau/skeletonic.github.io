@@ -1,14 +1,14 @@
 ---
-title: "เกี่ยวกับ Skeletonic Stylus"
-description: "Skeletonic Stylus เป็นไลบรารี Stylus CSS แบบโอเพนซอร์ส สำหรับการจัดสไตล์ UI ที่เข้าถึงได้ รวดเร็ว และเป็นโมดูล"
+title: "เกี่ยวกับ Skeletonic"
+description: "Skeletonic เป็นไลบรารี Stylus CSS แบบโอเพนซอร์ส สำหรับการจัดสไตล์ UI ที่เข้าถึงได้ รวดเร็ว และเป็นโมดูล"
 layout: page
 permalink: https://skeletonic.com/th/kiao-kap/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, เกี่ยวกับ, stylus, css framework, ปรัชญา"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## สรุปสั้น ๆ
 
-**Skeletonic Stylus** เป็นไลบรารี CSS แบบ [Stylus](https://stylus-lang.com)
+**Skeletonic** เป็นไลบรารี CSS แบบ [Stylus](https://stylus-lang.com)
 โอเพนซอร์ส สำหรับการจัดสไตล์ UI ที่เข้าถึงได้ รวดเร็ว และเป็นโมดูล
 
 เริ่มต้นในปี 2018 ในฐานะการทดลองส่วนตัวเกี่ยวกับ **การส่ง CSS น้อยลง**
@@ -99,13 +99,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="การเข้าถึง" width="64" height="64" loading="lazy" decoding="async">
     <h3>การเข้าถึง</h3>
-    <p>รองรับ WCAG&nbsp;2.2 ตั้งแต่แรก: วงแหวน focus-visible คอนทราสต์ระดับ AA ตัวช่วยลิงก์ข้าม ส่วนประกอบที่ใช้คีย์บอร์ดได้ รองรับลดการเคลื่อนไหว — ไม่ต้องเพิ่มสไตล์ชีตหรือเขียน <code>aria-*</code> เพิ่ม</p>
+    <p>รองรับ WCAG&nbsp;2.2 ตั้งแต่แรก: วงแหวน focus-visible คอนทราสต์ระดับ AA ตัวช่วยลิงก์ข้าม ส่วนประกอบที่ใช้คีย์บอร์ดได้ รองรับลดการเคลื่อนไหว – ไม่ต้องเพิ่มสไตล์ชีตหรือเขียน <code>aria-*</code> เพิ่ม</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="บล็อกส่วนประกอบ" width="64" height="64" loading="lazy" decoding="async">
     <h3>ไลบรารีส่วนประกอบ</h3>
-    <p>ส่วนประกอบ CSS แบบโมดูลและ Stylus mixins ปุ่ม ฟอร์ม การ์ด แจ้งเตือน ป้ายกำกับ ชุดสี และแอนิเมชัน — สะอาด เป็นโมดูล พร้อมใช้งาน</p>
+    <p>ส่วนประกอบ CSS แบบโมดูลและ Stylus mixins ปุ่ม ฟอร์ม การ์ด แจ้งเตือน ป้ายกำกับ ชุดสี และแอนิเมชัน – สะอาด เป็นโมดูล พร้อมใช้งาน</p>
   </article>
 
   <article class="feature-card">
@@ -121,7 +121,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ตาราง ชุดสี แอนิเมชัน และคลาสอรรถประโยชน์ ไม่มี JavaScript ไม่ต้อง
 build step ไม่มี peer dependencies กับ Bootstrap, Tailwind หรือ Bulma
 
-| ฟีเจอร์ | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| ฟีเจอร์ | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | ขนาด gzipped | **7.7&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | รองรับ WCAG 2.2 | **มีในตัว** | บางส่วน | ต้องทำเอง | บางส่วน |
@@ -139,7 +139,7 @@ build step ไม่มี peer dependencies กับ Bootstrap, Tailwind ห�
 2. **ทุกไบต์มีความสำคัญ** สไตล์ชีตที่ส่งออกเพียงไฟล์เดียวไม่ควรเกิน
    งบประมาณขนาดหน้าเว็บ เพดาน 8&nbsp;KB gzipped ถูกบังคับใน CI
 3. **Cascade layers ชนะสงคราม specificity** แก้ไขอะไรก็ได้อย่างมั่นใจ
-   — ไม่ต้อง `!important` ไม่ต้องเทคนิคลำดับ DOM
+   – ไม่ต้อง `!important` ไม่ต้องเทคนิคลำดับ DOM
 4. **Stylus ยังคงดี** กระชับ แสดงออกได้ดี และทำให้ไลบรารี
    อยู่ในขนาด ~3,000 บรรทัดที่อ่านง่าย
 5. **ความน่าเบื่อคือฟีเจอร์** ไม่มี JS dependencies ไม่มี build-time
@@ -151,7 +151,7 @@ build step ไม่มี peer dependencies กับ Bootstrap, Tailwind ห�
 
 ## การกำหนดเวอร์ชันและ semver
 
-Skeletonic Stylus ใช้ [Semantic Versioning 2.0](https://semver.org)
+Skeletonic ใช้ [Semantic Versioning 2.0](https://semver.org)
 
 | ระดับการเปลี่ยน | เมื่อใด | ตัวอย่าง |
 |---|---|---|
@@ -165,10 +165,10 @@ Skeletonic Stylus ใช้ [Semantic Versioning 2.0](https://semver.org)
 
 ## การดูแลรักษา
 
-Skeletonic Stylus ออกแบบ สร้าง และดูแลโดย
+Skeletonic ออกแบบ สร้าง และดูแลโดย
 [Sebastien Rousseau](https://sebastienrousseau.com) สัญญาอนุญาตคู่
 ภายใต้ [MIT](https://opensource.org/licenses/MIT) และ
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0)
 
-ยินดีรับปัญหา แนวคิด และการมีส่วนร่วม —
+ยินดีรับปัญหา แนวคิด และการมีส่วนร่วม –
 [ดูคู่มือการมีส่วนร่วม](/th/mi-suan-ruam/)

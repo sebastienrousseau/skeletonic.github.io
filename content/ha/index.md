@@ -1,36 +1,35 @@
 ---
-title: "Skeletonic Stylus — CSS Mai Sauki, 7.7 KB gzipped"
-description: "Skeletonic Stylus wata dakin karatu ne na CSS na Stylus mai saukin nauyi kuma mai tsari — shirye-shiryen WCAG 2.2, tsari na cascade-layered, 7.7 KB gzipped — wanda aka tsara don sauƙaƙa ci gaban fasahar gina yanar gizo na zamani."
+title: "Skeletonic CSS | CSS mai sauƙi don shafuka masu daidaitawa"
+description: "Fara da Skeletonic Starter, wanda bai kai 1 kB ba bayan matsawar gzip. Ƙara maɓalli, fom da sauran sassa idan kana buƙatarsu."
 layout: index
 permalink: https://skeletonic.com/ha/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, css mai sauki, wcag 2.2, css mai saukin nauyi, cascade layers, tsarin ƙira"
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "Tsarin CSS mai sauƙi don shafuka masu daidaitawa"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Fara"
+nav_1_url: "/ha/fara/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,27 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS mai sauƙi don kowane allo"
+lead: "Fara da Skeletonic Starter, wanda bai kai 1 kB ba bayan matsawar gzip. Ƙara maɓalli, fom da sauran sassa idan kana buƙatarsu."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-CSS mai saukin amfani a cikin **ƙasa da 8&nbsp;KB gzipped**. Shirye-shiryen WCAG&nbsp;2.2.
-Tsari na cascade-layered. Babu JavaScript. Saka shi a kowace shafi.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Jikin Skeletonic
-
-Hanyoyi shida zuwa cikin ɗakin karatu. Zaɓi abin da kuke buƙata.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/ha/fara/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Fara" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Fara</h3>
-    <p>Shigar da shi sau ɗaya. Canza yanayi a cikin daƙiƙu. Daga CDN zuwa bututun Stylus.</p>
-  </a>
-  <a class="anatomy-card" href="/ha/abubuwan-hadi/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Abubuwan hadi" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Abubuwan hadi</h3>
-    <p>Maballin, faɗakarwa, alamomi, katunan, sifofi, kanun shafi — kowane ɓangare yana shirye don kwafewa.</p>
-  </a>
-  <a class="anatomy-card" href="/ha/launuka/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Launuka" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Launuka</h3>
-    <p>Tsarin launuka na Material, Tachyons da web-safe. Daidaitacce daga farko.</p>
-  </a>
-  <a class="anatomy-card" href="/ha/motsin-rai/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Motsin rai" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Motsin rai</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — an sarrafa su ta hanyar <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/ha/samun-dama/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Samun dama" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Samun dama</h3>
-    <p>Zoben mayar da hankali. Bambancin AA. Hanyoyin tsallake. Rage motsi. Yanayin dare. An gina su a ciki.</p>
-  </a>
-  <a class="anatomy-card" href="/ha/tsaro/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Tsaro" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Tsaro</h3>
-    <p>CycloneDX SBOM. Tabbacin npm. Abubuwan dogaro da aka ƙulla. An gyara CVE.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/ha/fara/">Fara</a>
+    <a class="roots-secondary" href="/ha/abubuwan-hadi/">Abubuwan hadi</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/ha/launuka/">Launuka</a>
+    <a href="/ha/motsin-rai/">Motsin rai</a>
+    <a href="/ha/samun-dama/">Samun dama</a>
+    <a href="/ha/tsaro/">Tsaro</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">Fara</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
+    <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="skeletonic-starter.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## Shirye idan kun shirya
-
-[Duba abubuwan hadi ❯](/ha/abubuwan-hadi/) &nbsp;·&nbsp; [Karanta takardun ❯](/ha/fara/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

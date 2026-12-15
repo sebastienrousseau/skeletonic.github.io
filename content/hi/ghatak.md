@@ -1,14 +1,14 @@
 ---
 title: "घटक"
-description: "Skeletonic Stylus के हर घटक के लाइव HTML उदाहरण, समूहीकृत, एंकर्ड, और उसी स्टाइलशीट से रेंडर जिसका डेमो दिया जा रहा है।"
+description: "Skeletonic के हर घटक के लाइव HTML उदाहरण, समूहीकृत, एंकर्ड, और उसी स्टाइलशीट से रेंडर जिसका डेमो दिया जा रहा है।"
 layout: page
 permalink: https://skeletonic.com/hi/ghatak/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic घटक, बटन, कार्ड, फ़ॉर्म, अलर्ट, बैज, हेडर, navbar, css only hamburger"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -66,11 +66,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <nav aria-label="इस पेज पर">
 <p><strong>इस पेज पर</strong></p>
 <ul>
-<li><strong>इनपुट</strong> — <a href="#buttons">बटन</a> · <a href="#badges">बैज</a></li>
-<li><strong>फ़ीडबैक</strong> — <a href="#alerts">अलर्ट</a></li>
-<li><strong>सतह</strong> — <a href="#cards">कार्ड</a></li>
-<li><strong>फ़ॉर्म</strong> — <a href="#form-fields">फ़ॉर्म फ़ील्ड</a></li>
-<li><strong>लेआउट</strong> — <a href="#grid">ग्रिड</a> · <a href="#header">हेडर और हैमबर्गर नेव</a></li>
+<li><strong>इनपुट</strong> – <a href="#buttons">बटन</a> · <a href="#badges">बैज</a></li>
+<li><strong>फ़ीडबैक</strong> – <a href="#alerts">अलर्ट</a></li>
+<li><strong>सतह</strong> – <a href="#cards">कार्ड</a></li>
+<li><strong>फ़ॉर्म</strong> – <a href="#form-fields">फ़ॉर्म फ़ील्ड</a></li>
+<li><strong>लेआउट</strong> – <a href="#grid">ग्रिड</a> · <a href="#header">हेडर और हैमबर्गर नेव</a></li>
 </ul>
 </nav>
 
@@ -149,7 +149,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="feedback">फ़ीडबैक</h2>
 
-वे सतहें जो विज़िटर को बताती हैं कि कुछ हुआ है — या होने वाला है।
+वे सतहें जो विज़िटर को बताती हैं कि कुछ हुआ है – या होने वाला है।
 
 <h3 id="alerts">अलर्ट</h3>
 
@@ -264,7 +264,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h3 id="form-fields">फ़ॉर्म फ़ील्ड</h3>
 
-लेबल, टेक्स्ट इनपुट, टेक्स्टएरिया, फ़ील्डसेट और लीजेंड — सब डिज़ाइन
+लेबल, टेक्स्ट इनपुट, टेक्स्टएरिया, फ़ील्डसेट और लीजेंड – सब डिज़ाइन
 सिस्टम के बाकी हिस्सों के साथ समान आकार में।
 
 ```html
@@ -306,7 +306,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="layout">लेआउट</h2>
 
-संरचनात्मक आधारभूत तत्व — ग्रिड, कंटेनर, हेडर — जो पूरे पेज को
+संरचनात्मक आधारभूत तत्व – ग्रिड, कंटेनर, हेडर – जो पूरे पेज को
 फ़्रेम करते हैं।
 
 <h3 id="grid">ग्रिड</h3>
@@ -341,7 +341,7 @@ flexbox पर निर्मित एक रिस्पॉन्सिव `f
 
 > **सुलभता नोट।** विज़ुअल क्रम DOM क्रम से मेल खाना चाहिए।
 > `flex-direction: row-reverse` या `order:` से पंक्तियों को पुनर्व्यवस्थित
-> करने से बचें — स्क्रीन रीडर और कीबोर्ड उपयोगकर्ता सोर्स का अनुसरण
+> करने से बचें – स्क्रीन रीडर और कीबोर्ड उपयोगकर्ता सोर्स का अनुसरण
 > करते हैं, पेंट का नहीं।
 
 <h3 id="header">हेडर और हैमबर्गर नेव</h3>
@@ -424,8 +424,8 @@ collapse, expand और focus trap करता है।
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic Stylus घटक",
-  "description": "Skeletonic Stylus v2.0.0 में शिप होने वाला हर घटक।",
+  "name": "Skeletonic घटक",
+  "description": "Skeletonic v2.0.0 में शिप होने वाला हर घटक।",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

@@ -1,14 +1,14 @@
 ---
 title: "Makipag-ugnayan"
-description: "Makipag-ugnayan tungkol sa Skeletonic Stylus — mga ulat ng bug, ideya para sa tampok, pakikipagtulungan, o pangkalahatang feedback."
+description: "Makipag-ugnayan tungkol sa Skeletonic – mga ulat ng bug, ideya para sa tampok, pakikipagtulungan, o pangkalahatang feedback."
 layout: contact
 permalink: https://skeletonic.com/fil/makipag-ugnayan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "makipag-ugnayan, suporta, feedback, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,8 +61,8 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Ang pinakamabilis na paraan upang makipag-ugnayan ay ang form sa ibaba — diretso itong napupunta sa aking inbox sa pamamagitan ng [Formspree](https://formspree.io). Para sa anumang bagay na may kaugnayan sa code, mangyaring magbukas ng isyu sa
+Ang pinakamabilis na paraan upang makipag-ugnayan ay ang form sa ibaba – diretso itong napupunta sa aking inbox sa pamamagitan ng [Formspree](https://formspree.io). Para sa anumang bagay na may kaugnayan sa code, mangyaring magbukas ng isyu sa
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues)
 sa halip, upang ang pag-uusap ay pampubliko at nahahanap.
 
-Para sa mga **ulat ng seguridad**, tingnan ang [pahina ng seguridad](/fil/seguridad/) — mangyaring huwag mag-file ng pampublikong isyu para sa mga kahinaan.
+Para sa mga **ulat ng seguridad**, tingnan ang [pahina ng seguridad](/fil/seguridad/) – mangyaring huwag mag-file ng pampublikong isyu para sa mga kahinaan.

@@ -1,40 +1,43 @@
 ---
-title: "Skeletonic Stylus | Lightweight Responsive CSS Framework"
-description: "Build responsive sites with Skeletonic Stylus. Explore modular CSS, flexible layouts, accessible controls, and live examples to start your project."
+title: "Skeletonic CSS | Lightweight Responsive CSS Framework"
+description: "Build responsive sites with Skeletonic Starter under 1 kB gzipped. Get fluid type and flexible layouts, with forms and components available separately."
 layout: index
 permalink: https://skeletonic.com/
 date: 2026-05-01
 author: Sebastien Rousseau
-theme_color: "oklch(0.55 0.2 250)"
-# manifest.json reads these two keys; theme-color is the sRGB colour
-# Chrome paints for oklch(0.55 0.2 250).
+theme_color: "#315777"
+# The manifest uses these keys for the short name and toolbar colour.
 short_name: "Skeletonic"
-theme-color: "#0071df"
+theme-color: "#315777"
 keywords: "css, stylus, css framework, oklch, css grid, container queries, view transitions, css cascade layers, accessible css, wcag 2.2, rtl, no javascript, htmx"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+headline: "Responsive CSS. Built to stay light."
+lead: "Build with plain HTML and one stylesheet. Get a responsive grid and fluid type, then add components when your project calls for them."
+nav_1_label: "Docs"
+nav_1_url: "/getting-started/"
+nav_4_label: "Templates"
+nav_4_url: "/templates/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -55,103 +58,82 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
-headline: "Skeletonic Stylus, a responsive CSS framework"
 ---
 
-**Skeletonic Stylus 2.0** — modern CSS for the post-bundler web.
-**7.7&nbsp;KB&nbsp;gzip · 6.7&nbsp;KB&nbsp;brotli**. OKLCH colours,
-native `@layer`, CSS Grid, container queries, view transitions.
-WCAG&nbsp;2.2 AA. RTL-ready. Zero JavaScript. One `<link>` and
-you're done.
-
-```bash
-npx @sebastienrousseau/skeletonic-stylus init
-```
-
-## What's new in 2.0
-
-Six 2026-baseline CSS features the library now ships natively.
-
-| Feature | Where it lives |
-|---|---|
-| **OKLCH colour system** | every brand / status / grey token, dark-mode included |
-| **Native `@layer`** | `skeletonic.{base,layout,elements,components}` — drop unlayered overrides anywhere and they win |
-| **CSS Grid layout** | `.grid` + `.grid-cols-1..12` + `.col-span-1..12` |
-| **Container queries** | `.card` reflows to its parent's width, not the viewport's |
-| **View Transitions API** | `.view-transition-name-{root,header,main,footer,article,section}` |
-| **Scroll-driven animation** | `.scroll-timeline`, `.animate-on-scroll` |
-
-[Full v2.0.0 release notes →](/changelog/)
-
-## The Anatomy of Skeletonic
-
-Six paths into the library. Pick what you need.
-
-<nav class="anatomy-grid" aria-label="Library areas">
-  <a class="anatomy-card" href="/getting-started/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="Get started" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Get started</h3>
-    <p>Install once. Theme in seconds. From CDN to Stylus pipeline.</p>
-  </a>
-  <a class="anatomy-card" href="/components/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="Components" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Components</h3>
-    <p>Buttons, alerts, badges, cards, forms, headers — every snippet copy-paste ready.</p>
-  </a>
-  <a class="anatomy-card" href="/palettes/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="Palettes" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Palettes</h3>
-    <p>Material, Tachyons and web-safe colour systems. Conformant out of the box.</p>
-  </a>
-  <a class="anatomy-card" href="/animations/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="Animations" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Animations</h3>
-    <p>Bounce, fade, pulse, shake, vanish &amp; zoom — gated behind <code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/accessibility/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="Accessibility" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Accessibility &amp; RTL</h3>
-    <p>WCAG 2.2 AA. Focus rings. Skip links. Reduced motion. Dark mode. Logical-property RTL — no extra stylesheet.</p>
-  </a>
-  <a class="anatomy-card" href="/security/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="Security" width="48" height="48" loading="lazy" decoding="async">
-    <h3>Security</h3>
-    <p>CycloneDX SBOM. npm provenance. Pinned dependencies. CVE-patched.</p>
-  </a>
-</nav>
-
-## Numbers, not promises
-
-CDN-served, no purging, measured with `gzip -9` and `brotli -q 11` on
-**2026-04-30**. The full table is on [the benchmarks page](/benchmarks/).
-
-| Framework | Version | Brotli | Gzip |
-|---|---|---:|---:|
-| **Skeletonic Stylus** | 2.0.0 | **6.7 KB** | **7.7 KB** |
-| Pico CSS | 2.1.1 | 10.1 KB | 11.6 KB |
-| Bootstrap | 5.3.8 | 23.0 KB | 30.9 KB |
-| Bulma | 1.0.4 | 36.3 KB | 64.9 KB |
-| Tailwind Play CDN (JS) | latest | 104.7 KB | 123.1 KB |
-
-## Built for the post-bundler web
-
-Skeletonic exists for the parts of the web where Tailwind v4's Oxide
-pipeline is overkill: HTMX apps, Hotwire and Phoenix LiveView,
-Astro MPA, every Hugo / Eleventy / **Shokunin** SSG, server-rendered
-Laravel / Django / Rails templates, and AI-scaffolded HTML. One
-`<link>`, no JavaScript, no compile step, real RTL, real WCAG 2.2 AA.
-No surprises in production.
-
-```html
-<link rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css">
-```
-
-That's the whole install.
-
-## Ready when you are
-
-[Browse components ❯](/components/) &nbsp;·&nbsp;
-[Framework benchmarks ❯](/benchmarks/) &nbsp;·&nbsp;
-[Read the docs ❯](/getting-started/) &nbsp;·&nbsp;
-[GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="#start">Add Skeletonic</a>
+    <a class="roots-secondary" href="/components/">Explore components</a>
+  </div>
+  <section class="roots-benefits" aria-label="What you get">
+    <div>
+      <h2>Under 1 kB gzipped</h2>
+      <p>Skeletonic Starter gives you fluid type, responsive layouts and basic controls from one stylesheet.</p>
+    </div>
+    <div>
+      <h2>Optional UI components</h2>
+      <p>Add buttons, forms and dialogs with the UI stylesheet. The library runs on CSS.</p>
+    </div>
+    <div>
+      <h2>Theme it with CSS</h2>
+      <p>Change colours and spacing with <a href="/tokens/">CSS custom properties</a>. Use the Stylus source when you want more control.</p>
+    </div>
+  </section>
+  <nav class="roots-nav" aria-label="On this page">
+    <a href="#start">Install</a>
+    <a href="#grid">Grid</a>
+    <a href="#type">Typography</a>
+    <a href="#forms">Forms</a>
+    <a href="/examples/">Examples</a>
+  </nav>
+  <section id="start" aria-labelledby="install-heading">
+    <h2 id="install-heading">Install Skeletonic CSS</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Download Skeletonic Starter</a> and save it beside your HTML file. Add this link inside your page’s <code>&lt;head&gt;</code>.</p>
+    <pre tabindex="0" role="region" aria-label="Stylesheet link"><code>&lt;link rel="stylesheet"
+  href="skeletonic-starter.min.css"&gt;</code></pre>
+    <p>For the full Core, optional UI bundle or Stylus source, see the <a href="/getting-started/">installation guide</a>.</p>
+  </section>
+  <section id="grid" aria-labelledby="grid-heading">
+    <h2 id="grid-heading">Responsive grid</h2>
+    <p>Add <code>.auto-grid</code> to a container. Its columns share the available space and stack on smaller screens.</p>
+    <div class="auto-grid roots-grid">
+      <div>First column</div>
+      <div>Second column</div>
+    </div>
+    <p><a href="/examples/#responsive-grid">See the responsive grid example</a></p>
+  </section>
+  <section id="type" aria-labelledby="type-heading">
+    <h2 id="type-heading">Fluid typography</h2>
+    <h3 class="roots-type">Room to read on every screen.</h3>
+    <p>Text, spacing and controls grow together as the viewport changes. Images fit their containers and keep their proportions. Body text uses your device’s system font.</p>
+  </section>
+  <section id="forms" aria-labelledby="forms-heading">
+    <h2 id="forms-heading">Forms</h2>
+    <p>See how Skeletonic styles <a href="/components/#form-fields">form controls and validation states</a>.</p>
+    <div id="project-demo" hidden>
+      <p>Give your project a name and choose how many columns to show.</p>
+      <div class="roots-fields">
+        <div>
+          <label for="project">Project name</label>
+          <input id="project" type="text" maxlength="60" placeholder="Weekend project">
+        </div>
+        <div>
+          <label for="layout">Layout</label>
+          <select id="layout">
+            <option value="1">Single column</option>
+            <option value="2">Two columns</option>
+            <option value="3">Three columns</option>
+          </select>
+        </div>
+      </div>
+      <div class="project-preview" role="group" aria-label="Layout preview">
+        <p id="project-preview-name">Weekend project</p>
+        <div id="project-preview-grid" class="project-preview-grid" data-columns="1" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+    <script src="/js/project-demo.js" defer></script>
+  </section>
+</div>

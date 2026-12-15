@@ -1,13 +1,13 @@
 ---
 title: "سجل التغييرات"
-description: "ملاحظات الإصدار لـ Skeletonic Stylus، مع الإصدار 2.0.0 بالكامل."
+description: "ملاحظات الإصدار لـ Skeletonic، مع الإصدار 2.0.0 بالكامل."
 layout: page
 permalink: https://skeletonic.com/ar/sijil-al-taghyirat/
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "سجل تغييرات skeletonic, ملاحظات الإصدار, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ text_dir: "rtl"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## الإصدار 2.0.0 — 2026-04 (الحالي)
+## الإصدار 2.0.0 – 2026-04 (الحالي)
 
 مرحلة "جاهزية الإصدار": إمكانية الوصول، سلسلة التوريد، نظافة المستودع.
 
@@ -73,7 +73,7 @@ text_dir: "rtl"
 - أُضيفت مساعدات **focus-not-obscured** لهوامش التمرير للترويسات الثابتة.
 
 ### البناء وسلسلة التوريد
-- **طبقات التسلسل** — كل كتلة الآن في
+- **طبقات التسلسل** – كل كتلة الآن في
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **قائمة مواد CycloneDX** تُولّد كجزء من حزمة npm.
 - **ميزانيات `size-limit`** تُفرض في CI: حد أقصى 8 كيلوبايت مضغوط
@@ -91,11 +91,11 @@ text_dir: "rtl"
 - سير عمل `.github/workflows/npm-publish.yml` الجديد يعتمد على الوسوم.
 
 ### إصلاحات أخطاء (P0)
-- **تراجع محدد `row $:after`** — استُبدل `$` الضال بـ `&`
+- **تراجع محدد `row $:after`** – استُبدل `$` الضال بـ `&`
   في `src/stylus/components/_grid.styl`.
 - **`.alternate`** كان يطبّق خطأً `animation-direction: reverse`
   بدلًا من `alternate`.
-- **تسمية `.alert-*`** — `.alert.success` ← `.alert.alert-success`
+- **تسمية `.alert-*`** – `.alert.success` ← `.alert.alert-success`
   لتجنب التعارض مع فئات الحالة.
 
 [ملاحظات إصدار v2.0.0 الكاملة على GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ text_dir: "rtl"
 
 ## الإصدارات السابقة
 
-- **v1.1.6** — تنظيف داخلي، ترقية التبعيات.
-- **v1.1.5** — أُضيفت لوحة ألوان Material.
-- **v1.1.0** — لوحة Tachyons + إعادة هيكلة الشبكة.
-- **v1.0.5** — آخر إصدار "قديم" قبل مسح WCAG 2.2.
-- **v1.0.0** — الإصدار العام الأول (2018).
+- **v1.1.6** – تنظيف داخلي، ترقية التبعيات.
+- **v1.1.5** – أُضيفت لوحة ألوان Material.
+- **v1.1.0** – لوحة Tachyons + إعادة هيكلة الشبكة.
+- **v1.0.5** – آخر إصدار "قديم" قبل مسح WCAG 2.2.
+- **v1.0.0** – الإصدار العام الأول (2018).
 
 للتاريخ التزامًا بالتزام انظر
 [صفحة إصدارات GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

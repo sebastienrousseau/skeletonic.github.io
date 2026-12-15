@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/pl/prywatnosc/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "prywatnosc, rodo, ciasteczka, brak sledzenia"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -64,7 +64,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Jakie dane sa zbierane
 
-1. **Logi dostepu GitHub Pages.** Gdy laduesz dowolna strone, GitHub rejestruje Twoj adres IP, URL zapytania i czas. Obowiazuje polityka prywatnosci GitHub — zobacz
+1. **Logi dostepu GitHub Pages.** Gdy laduesz dowolna strone, GitHub rejestruje Twoj adres IP, URL zapytania i czas. Obowiazuje polityka prywatnosci GitHub – zobacz
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Formularz kontaktowy.** Jesli przeslesz formularz na `/kontakt/`, dane przechodza przez [Formspree](https://formspree.io), ktory przekazuje je na email maintainera. Obowiazuje polityka prywatnosci Formspree.
 3. **Service worker.** Skrypt `sw.js` cachuje odpowiedzi HTML, CSS, JS i obrazow **lokalnie w Twojej przegladarce**, aby strona dzialala offline. Nic nie jest nigdzie wysylane.

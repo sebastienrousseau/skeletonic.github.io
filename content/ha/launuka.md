@@ -1,14 +1,14 @@
 ---
 title: "Launuka"
-description: "Tsarin launuka na Material, Tachyons da web-safe da Skeletonic Stylus v2.0.0 ke aikawa."
+description: "Tsarin launuka na Material, Tachyons da web-safe da Skeletonic v2.0.0 ke aikawa."
 layout: page
 permalink: https://skeletonic.com/ha/launuka/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ha
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "tsarin launuka na css, material, tachyons, websafe, alamomin ƙira"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 yana aika **tsarin launuka guda uku na zaɓi**, kowanne an rarraba shi azaman stylesheet ɗin sa da aka ƙaranta don haka kuna biyan abin da kuke amfani da shi kawai.
+Skeletonic v2.0.0 yana aika **tsarin launuka guda uku na zaɓi**, kowanne an rarraba shi azaman stylesheet ɗin sa da aka ƙaranta don haka kuna biyan abin da kuke amfani da shi kawai.
 
 | Launuka | Fayil | Girma (min) |
 |---|---|---|
@@ -101,7 +101,7 @@ Stylesheet na tushe yana zuwa da matakan toka 11 masu saukin amfani da aka bayya
 
 <hr class="hr-text" data-content="Alama">
 
-## Launukan alama (v2.0.0 — bambancin AA)
+## Launukan alama (v2.0.0 – bambancin AA)
 
 A cikin v2.0.0 an duhunta alamomin farko da na biyu don cika **bambancin WCAG 4.5:1** akan farin rubutu daga cikin akwatin.
 
@@ -118,7 +118,7 @@ A cikin v2.0.0 an duhunta alamomin farko da na biyu don cika **bambancin WCAG 4.
 </div>
 
 > **Lura.** `--cl-tertiary` (#757c8a) yana cimma rabon bambanci na
-> 4.71:1 a kan fari — ya dace da AA don **babban rubutu** (≥ 18 px mai
+> 4.71:1 a kan fari – ya dace da AA don **babban rubutu** (≥ 18 px mai
 > kauri / ≥ 24 px na al'ada) amma ba don rubutun jiki ba. Haɗa shi da
 > bango masu duhu ko yi amfani da shi kawai don abubuwan ado marasa
 > muhimmanci.
@@ -127,7 +127,7 @@ A cikin v2.0.0 an duhunta alamomin farko da na biyu don cika **bambancin WCAG 4.
 
 ## Azuzuwan amfanin launukan Tachyons
 
-Lokacin da kuka loda `skeletonic-tachyons.min.css` kuna samun cikakken saitin azuzuwan launuka masu manufa guda — an aika da shi a matsayin module na zaɓi.
+Lokacin da kuka loda `skeletonic-tachyons.min.css` kuna samun cikakken saitin azuzuwan launuka masu manufa guda – an aika da shi a matsayin module na zaɓi.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

@@ -1,14 +1,14 @@
 ---
-title: "Bẹrẹ pẹlu Skeletonic Stylus"
-description: "Fi Skeletonic Stylus sori ẹrọ lati npm tabi CDN, mu u wọle sinu ikọ Stylus rẹ, ki o si ṣe atunṣe awọn oniyipada ni iṣẹju-aaya."
+title: "Bẹrẹ pẹlu Skeletonic"
+description: "Fi Skeletonic sori ẹrọ lati npm tabi CDN, mu u wọle sinu ikọ Stylus rẹ, ki o si ṣe atunṣe awọn oniyipada ni iṣẹju-aaya."
 language: yo
 layout: page
 permalink: https://skeletonic.com/yo/bere-nibi/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "fi skeletonic sori ẹrọ, iṣeto stylus, css cdn, bẹrẹ nibi"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,17 +60,17 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Ifihan
 
-Ṣe o tuntun si Skeletonic Stylus? Ninu **v2.0.0** o rọrun ju ti tẹlẹ
+Ṣe o tuntun si Skeletonic? Ninu **v2.0.0** o rọrun ju ti tẹlẹ
 lọ lati yan awọn ẹya ti o nilo nikan. O ṣeun si iwọn kekere rẹ
 (7.7&nbsp;KB gzipped fun iwe-aṣa akọkọ), o darapọ mọ ohun elo wẹẹbu
-eyikeyi ni kiakia — ko si ilana JavaScript ti a beere, ko si igbesẹ ikọ
+eyikeyi ni kiakia – ko si ilana JavaScript ti a beere, ko si igbesẹ ikọ
 ti a nilo ti o ba lo CDN.
 
-Ṣe o setan lati fi sori ẹrọ? Gbogbo ọna ni a ṣe alaye ni isalẹ — yan eyi ti o ba ọ mu.
+Ṣe o setan lati fi sori ẹrọ? Gbogbo ọna ni a ṣe alaye ni isalẹ – yan eyi ti o ba ọ mu.
 
 ## 1. Gba silẹ ki o si fi sori ẹrọ
 
-O le fi Skeletonic Stylus sori ẹrọ nipasẹ **pnpm**, **npm** tabi
+O le fi Skeletonic sori ẹrọ nipasẹ **pnpm**, **npm** tabi
 **yarn**, tabi gba a taara lati CDN. O tun le gbalejo awọn faili
 pinpin ni agbegbe ti o ba fẹ.
 
@@ -133,7 +133,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Imọran:** fọwọsi awọn adehun rẹ — iṣẹ-akanṣe naa fi ipa mu awọn adehun ti a fọwọsi ninu CI.
+> **Imọran:** fọwọsi awọn adehun rẹ – iṣẹ-akanṣe naa fi ipa mu awọn adehun ti a fọwọsi ninu CI.
 > Lo `git commit -S -m "..."` (tabi ṣeto `commit.gpgsign = true` ninu git config gbogbogbo rẹ).
 
 ## 2. Lo CSS ti a ṣajọ
@@ -149,7 +149,7 @@ Ile-ikawe naa fi ọpọlọpọ awọn akopọ ti a ti kọ tẹlẹ ranṣẹ 
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Palẹti iwulo Tachyons | 7.3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Palẹti aabo wẹẹbu | ≈3.5 KB |
 
-Modulu kọọkan jẹ ominira — yan apapọ ti o kere julọ ti o nilo.
+Modulu kọọkan jẹ ominira – yan apapọ ti o kere julọ ti o nilo.
 
 ## 3. Lo o lati Stylus
 
@@ -183,7 +183,7 @@ nitorinaa o le ṣe aṣa rẹ laisi atunṣe Stylus:
 }
 ```
 
-Iyẹn ni — gbogbo paati ti o lo awọ akọkọ yoo tẹle.
+Iyẹn ni – gbogbo paati ti o lo awọ akọkọ yoo tẹle.
 
 ## 5. Ṣe idaniloju ifisori ẹrọ
 
@@ -247,14 +247,14 @@ nipasẹ ẹka:
         └── skeletonic.styl  ← agbewọle kan ti o fa ohun gbogbo
 ```
 
-Modulu kọọkan jẹ ominira — fa awọn akopọ ti o nilo nikan lati jẹ ki
+Modulu kọọkan jẹ ominira – fa awọn akopọ ti o nilo nikan lati jẹ ki
 aṣẹ CSS rẹ kere bi o ti ṣee.
 
 ## Awọn ibeere ti a ma n beere nigbagbogbo
 
-**Bawo ni MO ṣe le fi Skeletonic Stylus sori ẹrọ?**
+**Bawo ni MO ṣe le fi Skeletonic sori ẹrọ?**
 Ṣiṣẹ `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Tabi gba
-CSS ti a ṣajọ taara lati CDN — ko si igbesẹ ikọ ti a beere.
+CSS ti a ṣajọ taara lati CDN – ko si igbesẹ ikọ ti a beere.
 
 **Ṣe o nilo JavaScript?**
 Rara. Iwe-aṣa akọkọ jẹ CSS mimọ, pẹlu iye owo iṣiṣẹ odo. Awọn paati
@@ -270,7 +270,7 @@ nipasẹ aiyipada ranṣẹ.
 iwe-aṣa akọkọ ni kikun. Opin 8&nbsp;KB ni a fi ipa mu ninu CI.
 
 **Kini iwe-aṣẹ ti o lo?**
-Ti a fun ni iwe-aṣẹ meji labẹ MIT ati Apache 2.0 — yan eyikeyi ti
+Ti a fun ni iwe-aṣẹ meji labẹ MIT ati Apache 2.0 – yan eyikeyi ti
 iṣẹ-akanṣe rẹ nilo. Ọfẹ fun lilo iṣowo ati ti ara ẹni.
 
 <script type="application/ld+json">
@@ -280,15 +280,15 @@ iṣẹ-akanṣe rẹ nilo. Ọfẹ fun lilo iṣowo ati ti ara ẹni.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Bawo ni MO ṣe le fi Skeletonic Stylus sori ẹrọ?",
+      "name": "Bawo ni MO ṣe le fi Skeletonic sori ẹrọ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ṣiṣẹ pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Tabi gba CSS ti a ṣajọ taara lati CDN — ko si igbesẹ ikọ ti a beere."
+        "text": "Ṣiṣẹ pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Tabi gba CSS ti a ṣajọ taara lati CDN – ko si igbesẹ ikọ ti a beere."
       }
     },
     {
       "@type": "Question",
-      "name": "Ṣe Skeletonic Stylus nilo JavaScript?",
+      "name": "Ṣe Skeletonic nilo JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rara. Iwe-aṣa akọkọ jẹ CSS mimọ, pẹlu iye owo iṣiṣẹ odo. Awọn paati ṣiṣẹ laisi ila JavaScript kan."
@@ -296,7 +296,7 @@ iṣẹ-akanṣe rẹ nilo. Ọfẹ fun lilo iṣowo ati ti ara ẹni.
     },
     {
       "@type": "Question",
-      "name": "Ṣe Skeletonic Stylus setan fun WCAG 2.2?",
+      "name": "Ṣe Skeletonic setan fun WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bẹẹni. v2.0.0 fi iyatọ ti o ni ibamu AA, awọn oruka focus-visible, awọn oluranlọwọ skip-link, atilẹyin idinku-iṣipopada ati ipo dudu nipasẹ aiyipada ranṣẹ."
@@ -304,7 +304,7 @@ iṣẹ-akanṣe rẹ nilo. Ọfẹ fun lilo iṣowo ati ti ara ẹni.
     },
     {
       "@type": "Question",
-      "name": "Kini iwọn gzipped ti Skeletonic Stylus?",
+      "name": "Kini iwọn gzipped ti Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "38.8 KB minified, 7.7 KB gzipped, 6.7 KB brotli fun iwe-aṣa akọkọ ni kikun. Opin 8 KB ni a fi ipa mu ninu CI lori gbogbo adehun."
@@ -312,10 +312,10 @@ iṣẹ-akanṣe rẹ nilo. Ọfẹ fun lilo iṣowo ati ti ara ẹni.
     },
     {
       "@type": "Question",
-      "name": "Kini iwe-aṣẹ ti Skeletonic Stylus lo?",
+      "name": "Kini iwe-aṣẹ ti Skeletonic lo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ti a fun ni iwe-aṣẹ meji labẹ MIT ati Apache 2.0 — yan eyikeyi ti iṣẹ-akanṣe rẹ nilo. Ọfẹ fun lilo iṣowo ati ti ara ẹni."
+        "text": "Ti a fun ni iwe-aṣẹ meji labẹ MIT ati Apache 2.0 – yan eyikeyi ti iṣẹ-akanṣe rẹ nilo. Ọfẹ fun lilo iṣowo ati ti ara ẹni."
       }
     }
   ]

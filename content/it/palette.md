@@ -1,14 +1,14 @@
 ---
 title: "Palette"
-description: "Palette di colori Material, Tachyons e web-safe incluse in Skeletonic Stylus v2.0.0."
+description: "Palette di colori Material, Tachyons e web-safe incluse in Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/it/palette/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "palette css, material, tachyons, websafe, design token"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 include **tre palette di colori opzionali**, ognuna distribuita come foglio di stile minificato separato cosi paghi solo quello che usi.
+Skeletonic v2.0.0 include **tre palette di colori opzionali**, ognuna distribuita come foglio di stile minificato separato cosi paghi solo quello che usi.
 
 | Palette | File | Dimensione (min) |
 |---|---|---|
@@ -101,7 +101,7 @@ Il foglio di stile principale include una scala di grigi accessibile a 11 livell
 
 <hr class="hr-text" data-content="Brand">
 
-## Colori del brand (v2.0.0 — contrasto AA)
+## Colori del brand (v2.0.0 – contrasto AA)
 
 Nella v2.0.0 i token primario e secondario sono stati scuriti per soddisfare il **rapporto di contrasto WCAG 4,5:1** contro il testo bianco fin da subito.
 
@@ -118,7 +118,7 @@ Nella v2.0.0 i token primario e secondario sono stati scuriti per soddisfare il 
 </div>
 
 > **Nota.** `--cl-tertiary` (#757c8a) raggiunge un rapporto di contrasto
-> di 4.71:1 rispetto al bianco — conforme AA per **testo grande**
+> di 4.71:1 rispetto al bianco – conforme AA per **testo grande**
 > (≥ 18 px grassetto / ≥ 24 px normale) ma non per il testo del corpo.
 > Abbinalo a sfondi piu scuri o usalo solo per elementi decorativi non
 > essenziali.
@@ -127,7 +127,7 @@ Nella v2.0.0 i token primario e secondario sono stati scuriti per soddisfare il 
 
 ## Classi utility della palette Tachyons
 
-Quando carichi `skeletonic-tachyons.min.css` ottieni un set completo di classi colore a scopo singolo — stesso artefatto distribuito, modulo opt-in.
+Quando carichi `skeletonic-tachyons.min.css` ottieni un set completo di classi colore a scopo singolo – stesso artefatto distribuito, modulo opt-in.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

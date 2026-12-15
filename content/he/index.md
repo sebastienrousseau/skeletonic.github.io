@@ -1,36 +1,35 @@
 ---
-title: "Skeletonic Stylus — CSS נגיש, כ-7.7 KB בדחיסת gzip"
-description: "Skeletonic Stylus היא ספריית CSS קלת משקל ומודולרית מבוססת Stylus — תואמת WCAG 2.2, מאורגנת בשכבות קסקייד, כ-7.7 KB בדחיסת gzip — שתוכננה לייעל פיתוח ממשקי משתמש מודרניים."
+title: "Skeletonic CSS | ספריית CSS קלה לאתרים רספונסיביים"
+description: "מתחילים עם Skeletonic Starter, גיליון סגנונות בגודל של פחות מ־1 ק״ב בדחיסת gzip. אפשר להוסיף כפתורים, טפסים ורכיבים נוספים לפי הצורך."
 layout: index
 permalink: https://skeletonic.com/he/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, css נגיש, wcag 2.2, css קל משקל, שכבות קסקייד, מערכת עיצוב"
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "ספריית CSS קלה לאתרים רספונסיביים"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "התחלה"
+nav_1_url: "/he/hatkhala/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -52,52 +51,27 @@ foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
+headline: "CSS רספונסיבי עם ליבה קלה"
+lead: "מתחילים עם Skeletonic Starter, גיליון סגנונות בגודל של פחות מ־1 ק״ב בדחיסת gzip. אפשר להוסיף כפתורים, טפסים ורכיבים נוספים לפי הצורך."
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-CSS נגיש ב**פחות מ-8&nbsp;KB בדחיסת gzip**. תואם WCAG&nbsp;2.2.
-מאורגן בשכבות קסקייד. אפס JavaScript. מוכן לשילוב בכל דף.
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## האנטומיה של Skeletonic
-
-שש דרכים אל הספרייה. בחרו את מה שאתם צריכים.
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/he/hatkhala/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="התחלה" width="48" height="48" loading="lazy" decoding="async">
-    <h3>התחלה</h3>
-    <p>התקנה חד-פעמית. התאמה אישית תוך שניות. מ-CDN ועד צינור Stylus.</p>
-  </a>
-  <a class="anatomy-card" href="/he/rekhivim/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="רכיבים" width="48" height="48" loading="lazy" decoding="async">
-    <h3>רכיבים</h3>
-    <p>כפתורים, התראות, תגיות, כרטיסים, טפסים, כותרות — כל קטע קוד מוכן להעתקה והדבקה.</p>
-  </a>
-  <a class="anatomy-card" href="/he/paleta/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="פלטות" width="48" height="48" loading="lazy" decoding="async">
-    <h3>פלטות</h3>
-    <p>מערכות צבע Material, Tachyons ו-web-safe. תואמות ישירות מהקופסה.</p>
-  </a>
-  <a class="anatomy-card" href="/he/animatsyot/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="אנימציות" width="48" height="48" loading="lazy" decoding="async">
-    <h3>אנימציות</h3>
-    <p>קפיצה, דעיכה, פעימה, רעידה, היעלמות וזום — מותנות ב-<code>prefers-reduced-motion</code>.</p>
-  </a>
-  <a class="anatomy-card" href="/he/negishut/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="נגישות" width="48" height="48" loading="lazy" decoding="async">
-    <h3>נגישות</h3>
-    <p>טבעות פוקוס. ניגודיות AA. קישורי דילוג. תנועה מופחתת. מצב כהה. מובנה.</p>
-  </a>
-  <a class="anatomy-card" href="/he/avtakha/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="אבטחה" width="48" height="48" loading="lazy" decoding="async">
-    <h3>אבטחה</h3>
-    <p>SBOM מסוג CycloneDX. מקוריות npm. תלויות נעוצות. תוקנו CVE.</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/he/hatkhala/">התחלה</a>
+    <a class="roots-secondary" href="/he/rekhivim/">רכיבים</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/he/paleta/">פלטות</a>
+    <a href="/he/animatsyot/">אנימציות</a>
+    <a href="/he/negishut/">נגישות</a>
+    <a href="/he/avtakha/">אבטחה</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">התחלה</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
+    <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="skeletonic-starter.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## מוכנים כשאתם מוכנים
-
-[עיינו ברכיבים ❯](/he/rekhivim/) &nbsp;·&nbsp; [קראו את התיעוד ❯](/he/hatkhala/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

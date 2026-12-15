@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/fil/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 Ang pahina na sinubukan mong buksan ay hindi pa naka-cache, at hindi maabot ng iyong browser ang network sa ngayon.
 
-Maaari mo pa ring i-browse ang anumang nabisita mo na — ang mga pahinang iyon ay nasa iyong lokal na **service worker cache**.
+Maaari mo pa ring i-browse ang anumang nabisita mo na – ang mga pahinang iyon ay nasa iyong lokal na **service worker cache**.
 
 <p class="text-center margin-top-3">
   <a href="/fil/" class="button primary">← Bumalik sa home</a>

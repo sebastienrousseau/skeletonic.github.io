@@ -1,13 +1,13 @@
 ---
 title: "Registro de cambios"
-description: "Notas de version de Skeletonic Stylus, con v2.0.0 en detalle."
+description: "Notas de version de Skeletonic, con v2.0.0 en detalle."
 layout: page
 permalink: https://skeletonic.com/es/registro-de-cambios/
 author: Sebastien Rousseau
 language: es
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic changelog, notas de version, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (actual)
+## v2.0.0 – 2026-04 (actual)
 
 El pase de "preparacion para release": a11y, cadena de suministro, higiene del repositorio.
 
@@ -73,7 +73,7 @@ El pase de "preparacion para release": a11y, cadena de suministro, higiene del r
 - Se anadieron helpers **focus-not-obscured** de scroll-margin para encabezados fijos.
 
 ### Build y cadena de suministro
-- **Capas de cascada** — cada bloque ahora vive en
+- **Capas de cascada** – cada bloque ahora vive en
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **SBOM CycloneDX** generado como parte del tarball npm.
 - **Presupuestos `size-limit`** aplicados en CI: limite de 8 KB gzipped en la
@@ -91,11 +91,11 @@ El pase de "preparacion para release": a11y, cadena de suministro, higiene del r
 - Nuevo `.github/workflows/npm-publish.yml` dirigido por tags.
 
 ### Correcciones de errores (P0)
-- **Regresion del selector padre `row $:after`** — se reemplazo el `$`
+- **Regresion del selector padre `row $:after`** – se reemplazo el `$`
   erroneo por `&` en `src/stylus/components/_grid.styl`.
 - **`.alternate`** aplicaba por error `animation-direction: reverse`
   en lugar de `alternate`.
-- **Namespacing de `.alert-*`** — `.alert.success` → `.alert.alert-success`
+- **Namespacing de `.alert-*`** – `.alert.success` → `.alert.alert-success`
   para evitar colisiones con clases de estado.
 
 [Notas completas de la version v2.0.0 en GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -104,11 +104,11 @@ El pase de "preparacion para release": a11y, cadena de suministro, higiene del r
 
 ## Versiones anteriores
 
-- **v1.1.6** — limpieza interna, actualizaciones de dependencias.
-- **v1.1.5** — se anadio la paleta Material.
-- **v1.1.0** — paleta Tachyons + refactorizacion de la cuadricula.
-- **v1.0.5** — ultima release "legacy" antes del barrido WCAG 2.2.
-- **v1.0.0** — release publica inicial (2018).
+- **v1.1.6** – limpieza interna, actualizaciones de dependencias.
+- **v1.1.5** – se anadio la paleta Material.
+- **v1.1.0** – paleta Tachyons + refactorizacion de la cuadricula.
+- **v1.0.5** – ultima release "legacy" antes del barrido WCAG 2.2.
+- **v1.0.0** – release publica inicial (2018).
 
 Para un historial commit-a-commit, consulta la
 [pagina de Releases en GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

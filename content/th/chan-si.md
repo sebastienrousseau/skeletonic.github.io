@@ -1,14 +1,14 @@
 ---
 title: "ชุดสี"
-description: "ชุดสี Material, Tachyons และ Web-safe ที่มาพร้อมกับ Skeletonic Stylus v2.0.0"
+description: "ชุดสี Material, Tachyons และ Web-safe ที่มาพร้อมกับ Skeletonic v2.0.0"
 layout: page
 permalink: https://skeletonic.com/th/chan-si/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: th
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ชุดสี css, material, tachyons, websafe, design tokens"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 มาพร้อม **ชุดสีเสริมสามชุด** แต่ละชุด
+Skeletonic v2.0.0 มาพร้อม **ชุดสีเสริมสามชุด** แต่ละชุด
 จัดจำหน่ายเป็นสไตล์ชีตที่ minify แยกต่างหาก จึงจ่ายเฉพาะที่ใช้
 
 | ชุดสี | ไฟล์ | ขนาด (min) |
@@ -104,7 +104,7 @@ Skeletonic Stylus v2.0.0 มาพร้อม **ชุดสีเสริม�
 
 <hr class="hr-text" data-content="แบรนด์">
 
-## สีแบรนด์ (v2.0.0 — คอนทราสต์ AA)
+## สีแบรนด์ (v2.0.0 – คอนทราสต์ AA)
 
 ใน v2.0.0 โทเค็น primary และ secondary ถูกทำให้เข้มขึ้นเพื่อให้ได้
 **คอนทราสต์ WCAG 4.5:1** กับข้อความสีขาวทันทีที่ใช้งาน
@@ -122,7 +122,7 @@ Skeletonic Stylus v2.0.0 มาพร้อม **ชุดสีเสริม�
 </div>
 
 > **หมายเหตุ.** `--cl-tertiary` (#757c8a) มีอัตราส่วนคอนทราสต์ 4.71:1
-> เทียบกับสีขาว — ผ่านระดับ AA สำหรับ**ข้อความขนาดใหญ่** (ตั้งแต่ 18 px ตัวหนา /
+> เทียบกับสีขาว – ผ่านระดับ AA สำหรับ**ข้อความขนาดใหญ่** (ตั้งแต่ 18 px ตัวหนา /
 > ตั้งแต่ 24 px ปกติ) แต่ไม่ผ่านสำหรับข้อความเนื้อหา ควรใช้คู่กับ
 > พื้นหลังสีเข้มหรือใช้เฉพาะสำหรับองค์ประกอบตกแต่งที่ไม่จำเป็น
 
@@ -131,7 +131,7 @@ Skeletonic Stylus v2.0.0 มาพร้อม **ชุดสีเสริม�
 ## คลาสอรรถประโยชน์ชุดสี Tachyons
 
 เมื่อโหลด `skeletonic-tachyons.min.css` คุณจะได้ชุดคลาสสี
-วัตถุประสงค์เดียวครบชุด — artefact เดียวกัน โมดูลเลือกเปิด
+วัตถุประสงค์เดียวครบชุด – artefact เดียวกัน โมดูลเลือกเปิด
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

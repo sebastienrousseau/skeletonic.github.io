@@ -1,14 +1,14 @@
 ---
-title: "Komponenten — Skeletonic Stylus"
-description: "Live-HTML-Beispiele aller Skeletonic-Stylus-Komponenten — gruppiert, verankert und mit genau dem Stylesheet gerendert, das hier vorgestellt wird."
+title: "Komponenten – Skeletonic"
+description: "Live-HTML-Beispiele aller Skeletonic-Stylus-Komponenten – gruppiert, verankert und mit genau dem Stylesheet gerendert, das hier vorgestellt wird."
 layout: page
 permalink: https://skeletonic.com/de/komponenten/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 language: de
 keywords: "skeletonic komponenten, schaltflaechen, karten, formulare, hinweise, badges, kopfzeile, navigation, css hamburger menue"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,16 +61,16 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Jedes Beispiel auf dieser Seite wird **mit genau dem Stylesheet gerendert,
 das hier vorgestellt wird**. Kein Praeprozessor. Kein JavaScript. Keine
 zusaetzlichen Abhaengigkeiten. Jeden Ausschnitt in eine leere HTML-Datei
-kopieren — fertig.
+kopieren – fertig.
 
 <nav aria-label="Auf dieser Seite">
 <p><strong>Auf dieser Seite</strong></p>
 <ul>
-<li><strong>Eingaben</strong> — <a href="#buttons">Schaltflaechen</a> · <a href="#badges">Badges</a></li>
-<li><strong>Rueckmeldungen</strong> — <a href="#alerts">Hinweise</a></li>
-<li><strong>Oberflaechen</strong> — <a href="#cards">Karten</a></li>
-<li><strong>Formulare</strong> — <a href="#form-fields">Formularfelder</a></li>
-<li><strong>Layout</strong> — <a href="#grid">Raster</a> · <a href="#header">Kopfzeile &amp; Hamburger-Navigation</a></li>
+<li><strong>Eingaben</strong> – <a href="#buttons">Schaltflaechen</a> · <a href="#badges">Badges</a></li>
+<li><strong>Rueckmeldungen</strong> – <a href="#alerts">Hinweise</a></li>
+<li><strong>Oberflaechen</strong> – <a href="#cards">Karten</a></li>
+<li><strong>Formulare</strong> – <a href="#form-fields">Formularfelder</a></li>
+<li><strong>Layout</strong> – <a href="#grid">Raster</a> · <a href="#header">Kopfzeile &amp; Hamburger-Navigation</a></li>
 </ul>
 </nav>
 
@@ -150,7 +150,7 @@ ist fixiert, damit Badges sich am umgebenden Text ausrichten.
 
 <h2 id="feedback">Rueckmeldungen</h2>
 
-Oberflaechen, die Besuchende informieren, dass etwas geschehen ist — oder
+Oberflaechen, die Besuchende informieren, dass etwas geschehen ist – oder
 bald geschehen wird.
 
 <h3 id="alerts">Hinweise</h3>
@@ -267,7 +267,7 @@ Eingabefelder, Labels und Gruppierungen zur Erfassung von Benutzerdaten.
 
 <h3 id="form-fields">Formularfelder</h3>
 
-Labels, Textfelder, Textbereiche, Fieldsets und Legenden — alle
+Labels, Textfelder, Textbereiche, Fieldsets und Legenden – alle
 einheitlich zum restlichen Designsystem dimensioniert.
 
 ```html
@@ -310,7 +310,7 @@ einheitlich zum restlichen Designsystem dimensioniert.
 
 <h2 id="layout">Layout</h2>
 
-Strukturelle Grundbausteine — Raster, Container, Kopfzeile — die das
+Strukturelle Grundbausteine – Raster, Container, Kopfzeile – die das
 gesamte Seitenlayout bilden.
 
 <h3 id="grid">Raster</h3>
@@ -345,14 +345,14 @@ Der `.row`-Elterncontainer fuegt Abstaende ein und umbricht automatisch.
 
 > **Hinweis zur Barrierefreiheit.** Die visuelle Reihenfolge sollte der
 > DOM-Reihenfolge entsprechen. Zeilen nicht mit
-> `flex-direction: row-reverse` oder `order:` umordnen — Screenreader
+> `flex-direction: row-reverse` oder `order:` umordnen – Screenreader
 > und Tastaturnutzende folgen dem Quelltext, nicht der Darstellung.
 
 <h3 id="header">Kopfzeile &amp; Hamburger-Navigation</h3>
 
 Eine vollstaendige, rein CSS-basierte Kopfzeile mit responsivem
 Hamburger-Toggle. **Kein JavaScript.** Den folgenden Ausschnitt in eine
-leere HTML-Seite kopieren, die bereits `skeletonic.min.css` laedt — das
+leere HTML-Seite kopieren, die bereits `skeletonic.min.css` laedt – das
 Menue klappt sich korrekt ein, aus und haelt den Fokus selbststaendig.
 
 ```html
@@ -431,7 +431,7 @@ Menue klappt sich korrekt ein, aus und haelt den Fokus selbststaendig.
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Skeletonic-Stylus-Komponenten",
-  "description": "Alle Komponenten aus Skeletonic Stylus v2.0.0.",
+  "description": "Alle Komponenten aus Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

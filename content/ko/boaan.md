@@ -1,14 +1,14 @@
 ---
 title: "보안 &amp; 공급망"
-description: "Skeletonic Stylus v2.0.0이 빌드 파이프라인을 보호하고, 릴리스에 서명하며, SBOM을 제공하는 방법입니다."
+description: "Skeletonic v2.0.0이 빌드 파이프라인을 보호하고, 릴리스에 서명하며, SBOM을 제공하는 방법입니다."
 layout: page
 permalink: https://skeletonic.com/ko/boaan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css 보안, sbom, cyclonedx, npm 출처 증명, openssf scorecard, 공급망"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## 성능
 
 - **38.8&nbsp;KB 최소화 · 7.7&nbsp;KB gzipped · 6.7&nbsp;KB brotli** (전체 코어 스타일시트 기준).
-- **JavaScript 없음** — 순수 Stylus → 순수 CSS, 런타임 비용 없음.
-- **캐스케이드 레이어** — `!important` 없이 오버라이드가 적용됩니다.
+- **JavaScript 없음** – 순수 Stylus → 순수 CSS, 런타임 비용 없음.
+- **캐스케이드 레이어** – `!important` 없이 오버라이드가 적용됩니다.
 - **`size-limit` 예산이 CI에서** 매 커밋마다 적용됩니다.
 
 성능은 보안 통제입니다. 전송하지 않는 모든 바이트는 감사, 서명 및 검증할 바이트가 하나 줄어드는 것입니다.

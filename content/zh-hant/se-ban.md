@@ -1,14 +1,14 @@
 ---
 title: "色板"
-description: "Skeletonic Stylus v2.0.0 隨附的 Material、Tachyons 與 Web 安全色板。"
+description: "Skeletonic v2.0.0 隨附的 Material、Tachyons 與 Web 安全色板。"
 language: zh-hant
 layout: page
 permalink: https://skeletonic.com/zh-hant/se-ban/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css 色板, material, tachyons, websafe, 設計 token"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 隨附**三套可選色板**，每套均以獨立的壓縮樣式表形式發佈，讓您只需為所用的部分付出代價。
+Skeletonic v2.0.0 隨附**三套可選色板**，每套均以獨立的壓縮樣式表形式發佈，讓您只需為所用的部分付出代價。
 
 | 色板 | 檔案 | 大小（min） |
 |---|---|---|
@@ -101,7 +101,7 @@ Skeletonic Stylus v2.0.0 隨附**三套可選色板**，每套均以獨立的壓
 
 <hr class="hr-text" data-content="品牌色">
 
-## 品牌色彩（v2.0.0 — AA 對比度）
+## 品牌色彩（v2.0.0 – AA 對比度）
 
 在 v2.0.0 中，主色與次色 token 加深處理，以在白色文字背景下開箱即達 **WCAG 4.5:1** 對比度。
 
@@ -118,7 +118,7 @@ Skeletonic Stylus v2.0.0 隨附**三套可選色板**，每套均以獨立的壓
 </div>
 
 > **注意。** `--cl-tertiary` (#757c8a) 相對於白色的對比度為 4.71:1
-> ——符合 AA 標準的**大號文字**（粗體不小於 18 px /
+> ––符合 AA 標準的**大號文字**（粗體不小於 18 px /
 > 常規不小於 24 px），但不���用於內文。請搭配深色背景使用，
 > 或僅將其用於非必要的裝飾性元素。
 
@@ -126,7 +126,7 @@ Skeletonic Stylus v2.0.0 隨附**三套可選色板**，每套均以獨立的壓
 
 ## Tachyons 色板工具類別
 
-當您載入 `skeletonic-tachyons.min.css` 後，即可獲得一整套單一用途的色彩類別——同一發行產物，選擇性啟用模組。
+當您載入 `skeletonic-tachyons.min.css` 後，即可獲得一整套單一用途的色彩類別––同一發行產物，選擇性啟用模組。
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

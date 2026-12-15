@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/fr/confidentialite/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "confidentialité, rgpd, cookies, pas de suivi"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -67,7 +67,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **Journaux d'accès GitHub Pages.** Lorsque vous chargez une page,
    GitHub enregistre votre adresse IP, l'URL demandée et l'horodatage.
-   La politique de confidentialité de GitHub s'applique — voir
+   La politique de confidentialité de GitHub s'applique – voir
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Le formulaire de contact.** Si vous soumettez le formulaire sur
    `/contact/`, les données transitent par

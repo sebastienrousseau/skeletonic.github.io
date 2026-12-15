@@ -5,33 +5,37 @@ layout: page
 permalink: https://skeletonic.com/animations/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css animations, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -56,24 +60,20 @@ headline: "CSS animations and reduced motion"
 ---
 
 <p class="anim-lede">
-  <strong>45 keyframes</strong> across <strong>9 families</strong>, every
-  one gated behind <code>@media (prefers-reduced-motion: no-preference)</code>.
-  Hover any card to replay. Click a card to copy the class.
+  Add motion with the optional animation stylesheet. Preview a movement
+  below and copy its class when you find the one you want.
 </p>
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
-  <strong>JavaScript is disabled.</strong> The animation gallery needs JS
-  for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
-  <code>skeletonic-animations.min.css</code> into your page and applying
-  any class on this page works without any script.
+  The preview controls use JavaScript. The animation classes work with
+  CSS once you load <code>skeletonic-animations.min.css</code>.
 </p>
 </noscript>
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">
@@ -352,7 +352,7 @@ headline: "CSS animations and reduced motion"
 ## Usage
 
 Pull the optional animations bundle into your page (this site does
-exactly that — see the `<link>` tag in the head when this page is
+exactly that – see the `<link>` tag in the head when this page is
 loaded):
 
 ```html
@@ -369,7 +369,7 @@ Apply any class from the gallery above and it works:
 <div class="fadeIn">Fades in over 1 s and stays visible.</div>
 ```
 
-Every animation class ships with sensible defaults — `1 s` duration,
+Every animation class ships with sensible defaults – `1 s` duration,
 `ease-in-out` timing, `both` fill mode, and `1` iteration for
 one-shots, `infinite` for the continuous loops (`pulse`, `heartbeat`,
 `spinLeft`, `spinRight`, `chameleonbackground`, `chameleontext`).
@@ -383,7 +383,7 @@ To customise:
 }
 ```
 
-Single declaration, WCAG 2.3.3 compliant — every keyframe sits inside
+Single declaration, WCAG 2.3.3 compliant – every keyframe sits inside
 `@media (prefers-reduced-motion: no-preference)`, so a user who has set
 "reduce motion" at the OS level sees no motion at all.
 

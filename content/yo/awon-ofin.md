@@ -1,14 +1,14 @@
 ---
 title: "Awọn ofin lilo"
-description: "Awọn ofin ti o ṣakoso lilo rẹ ti skeletonic.com ati ile-ikawe Skeletonic Stylus."
+description: "Awọn ofin ti o ṣakoso lilo rẹ ti skeletonic.com ati ile-ikawe Skeletonic."
 language: yo
 layout: page
 permalink: https://skeletonic.com/yo/awon-ofin/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "awọn ofin lilo, iwe-aṣẹ, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,7 +55,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. Ile-ikawe naa
 
-**Skeletonic Stylus** ni a fun ni iwe-aṣẹ meji labẹ
+**Skeletonic** ni a fun ni iwe-aṣẹ meji labẹ
 [Iwe-aṣẹ MIT](https://opensource.org/licenses/MIT) ati
 [Iwe-aṣẹ Apache 2.0](https://opensource.org/licenses/Apache-2.0). O
 le lo, daakọ, ṣe atunṣe, dapọ, tẹ jade, pin, fun ni iwe-aṣẹ abẹlẹ,
@@ -71,7 +71,7 @@ oniduro ti ọja, ibamu fun idi kan pato, ati aisi irufin.
 Akoonu `skeletonic.com` (ọrọ, awọn apẹẹrẹ, awọn aworan iboju, awọn eto)
 jẹ Ẹtọ Ẹda © 2021 - 2026 Skeletonic CSS, gbogbo ẹtọ ni a pamọ, ti a
 si fun ni iwe-aṣẹ labẹ
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — o le ṣe
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – o le ṣe
 asọye, tumọ, tabi tun ṣe niwọn igba ti o ba ṣe itọkasi orisun.
 
 ## 3. Awọn ami iṣowo

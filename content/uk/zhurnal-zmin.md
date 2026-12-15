@@ -1,13 +1,13 @@
 ---
 title: "Журнал змін"
-description: "Примітки до релізів Skeletonic Stylus з повним описом v2.0.0."
+description: "Примітки до релізів Skeletonic з повним описом v2.0.0."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/zhurnal-zmin/
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic журнал змін, примітки до релізу, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (поточний)
+## v2.0.0 – 2026-04 (поточний)
 
 Прохід «готовність до релізу»: a11y, ланцюг постачання, гігієна
 репозиторію.
@@ -69,19 +69,19 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - Додано **кільця focus-visible** на кожному інтерактивному елементі.
 - Додано обгортку **`@media (prefers-reduced-motion)`** навколо модуля
   анімацій.
-- Додано **`prefers-color-scheme: dark`** — автоматичну заміну токенів.
+- Додано **`prefers-color-scheme: dark`** – автоматичну заміну токенів.
 - Додано міксин **target-size(24px)** для відповідності WCAG 2.2
   SC 2.5.8.
 - Додано хелпери **focus-not-obscured** зі scroll-margin для липких
   заголовків.
 
 ### Збірка та ланцюг постачання
-- **Каскадні шари** — кожен блок тепер знаходиться в
+- **Каскадні шари** – кожен блок тепер знаходиться в
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** генерується як частина npm-архіву.
 - **Бюджети `size-limit`** контролюються в CI: обмеження 8 КБ gzip
   для основної таблиці стилів.
-- **CVE-2023-44270** (postcss — переноси рядків) виправлено через
+- **CVE-2023-44270** (postcss – переноси рядків) виправлено через
   `pnpm.overrides`.
 - Провенанс + підпис у робочому процесі npm publish
   (`--provenance --access public`).
@@ -95,11 +95,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - Новий `.github/workflows/npm-publish.yml` працює за тегами.
 
 ### Виправлення помилок (P0)
-- **Регресія батьківського селектора `row $:after`** — помилковий `$`
+- **Регресія батьківського селектора `row $:after`** – помилковий `$`
   замінено на `&` у `src/stylus/components/_grid.styl`.
 - **`.alternate`** помилково застосовувався
   `animation-direction: reverse` замість `alternate`.
-- **Простір імен `.alert-*`** — `.alert.success` → `.alert.alert-success`
+- **Простір імен `.alert-*`** – `.alert.success` → `.alert.alert-success`
   для уникнення конфліктів із класами стану.
 
 [Повні примітки до релізу v2.0.0 на GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
@@ -108,11 +108,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Попередні релізи
 
-- **v1.1.6** — внутрішнє очищення, оновлення залежностей.
-- **v1.1.5** — додано палітру Material.
-- **v1.1.0** — палітра Tachyons + рефакторинг сітки.
-- **v1.0.5** — останній «класичний» реліз перед проходом WCAG 2.2.
-- **v1.0.0** — перший публічний реліз (2018).
+- **v1.1.6** – внутрішнє очищення, оновлення залежностей.
+- **v1.1.5** – додано палітру Material.
+- **v1.1.0** – палітра Tachyons + рефакторинг сітки.
+- **v1.0.5** – останній «класичний» реліз перед проходом WCAG 2.2.
+- **v1.0.0** – перший публічний реліз (2018).
 
 Для покомітної історії дивіться
 [сторінку релізів на GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

@@ -1,14 +1,14 @@
 ---
-title: "Skeletonic Stylus 소개"
-description: "Skeletonic Stylus는 접근성 높고 빠르며 모듈화된 UI 스타일링을 위한 오픈소스 Stylus CSS 라이브러리입니다."
+title: "Skeletonic 소개"
+description: "Skeletonic는 접근성 높고 빠르며 모듈화된 UI 스타일링을 위한 오픈소스 Stylus CSS 라이브러리입니다."
 layout: page
 permalink: https://skeletonic.com/ko/sogae/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ko
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, 소개, stylus, css 프레임워크, 철학"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 요약
 
-**Skeletonic Stylus**는 접근성 높고 빠르며 모듈화된 UI 스타일링을 위한 오픈소스 [Stylus](https://stylus-lang.com) CSS 라이브러리입니다.
+**Skeletonic**는 접근성 높고 빠르며 모듈화된 UI 스타일링을 위한 오픈소스 [Stylus](https://stylus-lang.com) CSS 라이브러리입니다.
 
 2018년에 실제 컴포넌트 라이브러리의 편의성을 유지하면서 **더 적은 CSS를 전달하기** 위한 개인 실험으로 시작되었습니다. 8년이 지난 지금도 그 목표는 변하지 않았습니다.
 
@@ -96,13 +96,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="접근성" width="64" height="64" loading="lazy" decoding="async">
     <h3>접근성</h3>
-    <p>WCAG&nbsp;2.2 기본 내장: focus-visible 링, AA 대비, 스킵 링크 도우미, 키보드 친화적 구성 요소, 모션 감소 지원 — 추가 스타일시트 불필요, <code>aria-*</code> 보일러플레이트 불필요.</p>
+    <p>WCAG&nbsp;2.2 기본 내장: focus-visible 링, AA 대비, 스킵 링크 도우미, 키보드 친화적 구성 요소, 모션 감소 지원 – 추가 스타일시트 불필요, <code>aria-*</code> 보일러플레이트 불필요.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="구성 요소 블록" width="64" height="64" loading="lazy" decoding="async">
     <h3>구성 요소 라이브러리</h3>
-    <p>모듈화된 CSS 구성 요소와 Stylus 믹스인. 버튼, 폼, 카드, 알림, 뱃지, 팔레트 및 애니메이션 — 깔끔하고 모듈화되어 바로 사용할 수 있습니다.</p>
+    <p>모듈화된 CSS 구성 요소와 Stylus 믹스인. 버튼, 폼, 카드, 알림, 뱃지, 팔레트 및 애니메이션 – 깔끔하고 모듈화되어 바로 사용할 수 있습니다.</p>
   </article>
 
   <article class="feature-card">
@@ -116,7 +116,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 하나의 자체 호스팅 스타일시트로 타이포그래피, 버튼, 폼, 카드, 테이블, 팔레트, 애니메이션 및 유틸리티 클래스를 모두 지원합니다. JavaScript 없음. 빌드 단계 불필요. Bootstrap, Tailwind, Bulma에 대한 피어 종속성 없음.
 
-| 기능 | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| 기능 | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Gzipped 크기 | **약 7.7&nbsp;KB** | 약 30&nbsp;KB | 약 10&nbsp;KB (varies) | 약 30&nbsp;KB |
 | WCAG 2.2 준수 | **기본 내장** | 부분적 | 수동 | 부분적 |
@@ -139,7 +139,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 버전 관리 &amp; 시맨틱 버전
 
-Skeletonic Stylus는 [Semantic Versioning 2.0](https://semver.org)을 따릅니다.
+Skeletonic는 [Semantic Versioning 2.0](https://semver.org)을 따릅니다.
 
 | 범위 | 시기 | 예시 |
 |---|---|---|
@@ -151,7 +151,7 @@ Skeletonic Stylus는 [Semantic Versioning 2.0](https://semver.org)을 따릅니�
 
 ## 관리
 
-Skeletonic Stylus는 [Sebastien Rousseau](https://sebastienrousseau.com)가 설계, 개발 및 유지관리합니다. [MIT](https://opensource.org/licenses/MIT) 및 [Apache 2.0](https://opensource.org/licenses/Apache-2.0) 이중 라이선스입니다.
+Skeletonic는 [Sebastien Rousseau](https://sebastienrousseau.com)가 설계, 개발 및 유지관리합니다. [MIT](https://opensource.org/licenses/MIT) 및 [Apache 2.0](https://opensource.org/licenses/Apache-2.0) 이중 라이선스입니다.
 
-이슈, 아이디어 및 기여를 환영합니다 —
+이슈, 아이디어 및 기여를 환영합니다 –
 [기여 가이드를 확인하십시오](/ko/giyeo/).

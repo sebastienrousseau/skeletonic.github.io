@@ -1,36 +1,35 @@
 ---
-title: "Skeletonic Stylus — অ্যাক্সেসিবল CSS, ~৭.৫ KB gzipped"
-description: "Skeletonic Stylus একটি হালকা, মডুলার Stylus CSS লাইব্রেরি — WCAG 2.2 সমর্থিত, cascade-layered, ~৭.৫ KB gzipped — আধুনিক ওয়েব UI ডেভেলপমেন্টকে সহজতর করতে ডিজাইন করা হয়েছে।"
+title: "Skeletonic CSS | রেসপনসিভ সাইটের জন্য হালকা CSS ফ্রেমওয়ার্ক"
+description: "gzip-এ 1 kB-এর কম Skeletonic Starter দিয়ে শুরু করুন। প্রয়োজন হলে বোতাম, ফর্ম ও অতিরিক্ত কম্পোনেন্ট যোগ করুন।"
 layout: index
 permalink: https://skeletonic.com/bn/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css, stylus, css framework, accessible css, wcag 2.2, lightweight css, cascade layers, design system"
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
-extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "রেসপনসিভ সাইটের জন্য হালকা CSS ফ্রেমওয়ার্ক"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "শুরু করুন"
+nav_1_url: "/bn/shuru/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,52 +50,27 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "হালকা CSS। রেসপনসিভ লেআউট।"
+lead: "gzip-এ 1 kB-এর কম Skeletonic Starter দিয়ে শুরু করুন। প্রয়োজন হলে বোতাম, ফর্ম ও অতিরিক্ত কম্পোনেন্ট যোগ করুন।"
+banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ---
 
-অ্যাক্সেসিবল CSS **৮&nbsp;KB gzipped-এর কম**। WCAG&nbsp;2.2 সমর্থিত।
-Cascade-layered। জাভাস্ক্রিপ্ট শূন্য। যেকোনো পেজে ড্রপ করুন।
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-```
-
-## Skeletonic-এর গঠনতন্ত্র
-
-লাইব্রেরিতে ছয়টি পথ। আপনার প্রয়োজনমতো বেছে নিন।
-
-<div class="anatomy-grid">
-  <a class="anatomy-card" href="/bn/shuru/">
-    <img class="anatomy-icon" src="/images/icons/content.min.svg" alt="শুরু করুন" width="48" height="48" loading="lazy" decoding="async">
-    <h3>শুরু করুন</h3>
-    <p>একবার ইনস্টল করুন। সেকেন্ডে থিম কাস্টমাইজ করুন। CDN থেকে Stylus পাইপলাইন পর্যন্ত।</p>
-  </a>
-  <a class="anatomy-card" href="/bn/upadan/">
-    <img class="anatomy-icon" src="/images/icons/components.min.svg" alt="উপাদান" width="48" height="48" loading="lazy" decoding="async">
-    <h3>উপাদান</h3>
-    <p>বাটন, অ্যালার্ট, ব্যাজ, কার্ড, ফর্ম, হেডার — প্রতিটি স্নিপেট কপি-পেস্ট রেডি।</p>
-  </a>
-  <a class="anatomy-card" href="/bn/rong-palat/">
-    <img class="anatomy-icon" src="/images/icons/colors.min.svg" alt="প্যালেট" width="48" height="48" loading="lazy" decoding="async">
-    <h3>রঙ প্যালেট</h3>
-    <p>Material, Tachyons এবং web-safe রঙ ব্যবস্থা। বাক্সের বাইরেই সামঞ্জস্যপূর্ণ।</p>
-  </a>
-  <a class="anatomy-card" href="/bn/animations/">
-    <img class="anatomy-icon" src="/images/icons/animations.min.svg" alt="অ্যানিমেশন" width="48" height="48" loading="lazy" decoding="async">
-    <h3>অ্যানিমেশন</h3>
-    <p>Bounce, fade, pulse, shake, vanish এবং zoom — <code>prefers-reduced-motion</code> দ্বারা নিয়ন্ত্রিত।</p>
-  </a>
-  <a class="anatomy-card" href="/bn/probeshadhikar/">
-    <img class="anatomy-icon" src="/images/icons/accessibility.min.svg" alt="প্রবেশাধিকার" width="48" height="48" loading="lazy" decoding="async">
-    <h3>প্রবেশাধিকার</h3>
-    <p>ফোকাস রিং। AA কনট্রাস্ট। স্কিপ লিংক। রিডিউসড মোশন। ডার্ক মোড। অন্তর্নির্মিত।</p>
-  </a>
-  <a class="anatomy-card" href="/bn/nirapotta/">
-    <img class="anatomy-icon" src="/images/icons/github.min.svg" alt="নিরাপত্তা" width="48" height="48" loading="lazy" decoding="async">
-    <h3>নিরাপত্তা</h3>
-    <p>CycloneDX SBOM। npm provenance। পিন করা ডিপেন্ডেন্সি। CVE-প্যাচড।</p>
-  </a>
+<div class="roots-guide">
+  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <div class="roots-start">
+    <a class="roots-button" href="/bn/shuru/">শুরু করুন</a>
+    <a class="roots-secondary" href="/bn/upadan/">উপাদান</a>
+  </div>
+  <nav class="roots-nav" aria-label="Skeletonic CSS">
+    <a href="/bn/rong-palat/">রঙ প্যালেট</a>
+    <a href="/bn/animations/">অ্যানিমেশন</a>
+    <a href="/bn/probeshadhikar/">প্রবেশাধিকার</a>
+    <a href="/bn/nirapotta/">নিরাপত্তা</a>
+  </nav>
+  <section aria-labelledby="install-heading">
+    <h2 id="install-heading">শুরু করুন</h2>
+    <p><a href="/css/skeletonic-starter.min.css" download>Skeletonic Starter</a></p>
+    <pre tabindex="0" role="region" aria-label="HTML"><code>&lt;link rel="stylesheet"
+  href="skeletonic-starter.min.css"&gt;</code></pre>
+  </section>
 </div>
-
-## আপনি প্রস্তুত হলেই
-
-[উপাদান দেখুন ❯](/bn/upadan/) &nbsp;·&nbsp; [ডকুমেন্টেশন পড়ুন ❯](/bn/shuru/) &nbsp;·&nbsp; [GitHub ❯](https://github.com/sebastienrousseau/skeletonic-stylus)

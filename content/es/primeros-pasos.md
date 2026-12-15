@@ -1,14 +1,14 @@
 ---
-title: "Primeros pasos con Skeletonic Stylus"
-description: "Instala Skeletonic Stylus desde npm o un CDN, importalo en tu build Stylus y sobrescribe variables en segundos."
+title: "Primeros pasos con Skeletonic"
+description: "Instala Skeletonic desde npm o un CDN, importalo en tu build Stylus y sobrescribe variables en segundos."
 layout: page
 permalink: https://skeletonic.com/es/primeros-pasos/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: es
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "instalar skeletonic, configuracion stylus, css cdn, primeros pasos"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,17 +60,17 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Introduccion
 
-Nuevo en Skeletonic Stylus? En **v2.0.0** es mas facil que nunca elegir
+Nuevo en Skeletonic? En **v2.0.0** es mas facil que nunca elegir
 solo las funcionalidades que necesitas. Gracias a su huella minima
 (8,3&nbsp;KB gzipped para la hoja de estilos principal), se integra
-rapidamente en cualquier aplicacion web — sin necesidad de framework
+rapidamente en cualquier aplicacion web – sin necesidad de framework
 JavaScript, sin paso de compilacion si usas el CDN.
 
-Cada metodo esta documentado a continuacion — elige el tuyo.
+Cada metodo esta documentado a continuacion – elige el tuyo.
 
 ## 1. Descarga e instalacion
 
-Puedes instalar Skeletonic Stylus mediante **pnpm**, **npm** o **yarn**, o
+Puedes instalar Skeletonic mediante **pnpm**, **npm** o **yarn**, o
 cargarlo directamente desde un CDN. Tambien puedes alojar los archivos de
 distribucion localmente si lo prefieres.
 
@@ -133,7 +133,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Consejo:** firma tus commits — el proyecto exige commits firmados en CI.
+> **Consejo:** firma tus commits – el proyecto exige commits firmados en CI.
 > Usa `git commit -S -m "..."` (o establece `commit.gpgsign = true` en tu
 > configuracion global de git).
 
@@ -150,7 +150,7 @@ La biblioteca incluye varios bundles preconstruidos bajo
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Paleta de utilidades Tachyons | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Paleta web-safe | ≈3.5 KB |
 
-Cada modulo es independiente — elige la combinacion mas ligera que necesites.
+Cada modulo es independiente – elige la combinacion mas ligera que necesites.
 
 ## 3. Usarlo desde Stylus
 
@@ -184,7 +184,7 @@ para que puedas personalizarlo sin recompilar Stylus:
 }
 ```
 
-Eso es todo — cada componente que usa el color primario lo seguira.
+Eso es todo – cada componente que usa el color primario lo seguira.
 
 ## 5. Verificar la instalacion
 
@@ -248,14 +248,14 @@ organizado por categoria:
         └── skeletonic.styl  ← import unico que incluye todo
 ```
 
-Cada modulo es independiente — incluye solo los bundles que necesites para
+Cada modulo es independiente – incluye solo los bundles que necesites para
 mantener tu carga CSS lo mas ligera posible.
 
 ## Preguntas frecuentes
 
-**Como instalo Skeletonic Stylus?**
+**Como instalo Skeletonic?**
 Ejecuta `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. O carga el
-CSS compilado directamente desde un CDN — sin paso de compilacion requerido.
+CSS compilado directamente desde un CDN – sin paso de compilacion requerido.
 
 **Requiere JavaScript?**
 No. La hoja de estilos principal es CSS puro, con cero coste en tiempo de
@@ -270,7 +270,7 @@ helpers, soporte de movimiento reducido y modo oscuro por defecto.
 la hoja de estilos principal completa. El limite de 8&nbsp;KB se aplica en CI.
 
 **Que licencia utiliza?**
-Doble licencia MIT y Apache 2.0 — elige la que tu proyecto necesite.
+Doble licencia MIT y Apache 2.0 – elige la que tu proyecto necesite.
 Gratuito para uso comercial y personal.
 
 <script type="application/ld+json">
@@ -280,15 +280,15 @@ Gratuito para uso comercial y personal.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Como instalo Skeletonic Stylus?",
+      "name": "Como instalo Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ejecuta pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. O carga el CSS compilado directamente desde un CDN — sin paso de compilacion requerido."
+        "text": "Ejecuta pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. O carga el CSS compilado directamente desde un CDN – sin paso de compilacion requerido."
       }
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus requiere JavaScript?",
+      "name": "Skeletonic requiere JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. La hoja de estilos principal es CSS puro, con cero coste en tiempo de ejecucion. Los componentes funcionan sin una sola linea de JavaScript."
@@ -296,7 +296,7 @@ Gratuito para uso comercial y personal.
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus es compatible con WCAG 2.2?",
+      "name": "Skeletonic es compatible con WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Si. v2.0.0 incluye contraste conforme AA, anillos focus-visible, skip-link helpers, soporte de movimiento reducido y modo oscuro por defecto."
@@ -304,7 +304,7 @@ Gratuito para uso comercial y personal.
     },
     {
       "@type": "Question",
-      "name": "Cual es el tamano gzipped de Skeletonic Stylus?",
+      "name": "Cual es el tamano gzipped de Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB minificado, 8,3 KB gzipped, 6,9 KB brotli para la hoja de estilos principal completa. El limite de 8 KB se aplica en CI en cada commit."
@@ -312,10 +312,10 @@ Gratuito para uso comercial y personal.
     },
     {
       "@type": "Question",
-      "name": "Que licencia utiliza Skeletonic Stylus?",
+      "name": "Que licencia utiliza Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Doble licencia MIT y Apache 2.0 — elige la que tu proyecto necesite. Gratuito para uso comercial y personal."
+        "text": "Doble licencia MIT y Apache 2.0 – elige la que tu proyecto necesite. Gratuito para uso comercial y personal."
       }
     }
   ]

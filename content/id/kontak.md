@@ -1,14 +1,14 @@
 ---
 title: "Kontak"
-description: "Hubungi kami tentang Skeletonic Stylus — laporan bug, ide fitur, kemitraan, atau umpan balik umum."
+description: "Hubungi kami tentang Skeletonic – laporan bug, ide fitur, kemitraan, atau umpan balik umum."
 layout: contact
 permalink: https://skeletonic.com/id/kontak/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "kontak, dukungan, umpan balik, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,8 +61,8 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Cara tercepat untuk menghubungi kami adalah formulir di bawah — pesan langsung masuk ke inbox saya melalui [Formspree](https://formspree.io). Untuk hal yang berkaitan dengan kode, silakan buka isu di
+Cara tercepat untuk menghubungi kami adalah formulir di bawah – pesan langsung masuk ke inbox saya melalui [Formspree](https://formspree.io). Untuk hal yang berkaitan dengan kode, silakan buka isu di
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues)
 agar percakapan bersifat publik dan dapat dicari.
 
-Untuk **laporan keamanan**, lihat [halaman keamanan](/id/keamanan/) — harap jangan mengajukan isu publik untuk kerentanan.
+Untuk **laporan keamanan**, lihat [halaman keamanan](/id/keamanan/) – harap jangan mengajukan isu publik untuk kerentanan.

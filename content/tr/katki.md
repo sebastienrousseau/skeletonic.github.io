@@ -1,14 +1,14 @@
 ---
 title: "Katki Saglama"
-description: "Skeletonic Stylus'a sorun bildirme, degisiklik onerme ve pull request gonderme rehberi."
+description: "Skeletonic'a sorun bildirme, degisiklik onerme ve pull request gonderme rehberi."
 layout: page
 permalink: https://skeletonic.com/tr/katki/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "katki, acik kaynak, pull request, sorun, kurallar"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus acik kaynakli bir projedir; yazim hatasi
+Skeletonic acik kaynakli bir projedir; yazim hatasi
 duzeltmelerinden yeni bilesenlere kadar her boyutta katki
 memnuniyetle karsilanir.
 
@@ -98,7 +98,7 @@ node scripts/a11y-test.mjs
 
 ## Pull request'ler
 
-1. Onemli her sey icin once bir sorun acin — gereksiz isi onler.
+1. Onemli her sey icin once bir sorun acin – gereksiz isi onler.
 2. PR'lari odakli tutun: PR basina tek bir mantiksal degisiklik.
 3. `CHANGELOG.md` dosyasini "Unreleased" altinda guncelleyin.
 4. Inceleme istemeden once CI'nin yesil oldugundan emin olun.

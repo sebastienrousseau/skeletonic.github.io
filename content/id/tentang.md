@@ -1,14 +1,14 @@
 ---
-title: "Tentang Skeletonic Stylus"
-description: "Skeletonic Stylus adalah pustaka CSS Stylus sumber terbuka untuk penataan UI yang aksesibel, cepat, dan modular."
+title: "Tentang Skeletonic"
+description: "Skeletonic adalah pustaka CSS Stylus sumber terbuka untuk penataan UI yang aksesibel, cepat, dan modular."
 layout: page
 permalink: https://skeletonic.com/id/tentang/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, tentang, stylus, css framework, filosofi"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Versi singkat
 
-**Skeletonic Stylus** adalah pustaka CSS [Stylus](https://stylus-lang.com) sumber terbuka untuk penataan UI yang aksesibel, cepat, dan modular.
+**Skeletonic** adalah pustaka CSS [Stylus](https://stylus-lang.com) sumber terbuka untuk penataan UI yang aksesibel, cepat, dan modular.
 
 Lahir pada 2018 sebagai eksperimen pribadi dalam **mengirimkan lebih sedikit CSS** tanpa mengorbankan ergonomi pustaka komponen sesungguhnya. Delapan tahun kemudian, tujuannya tidak berubah.
 
@@ -96,13 +96,13 @@ Lahir pada 2018 sebagai eksperimen pribadi dalam **mengirimkan lebih sedikit CSS
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Aksesibilitas" width="64" height="64" loading="lazy" decoding="async">
     <h3>Aksesibilitas</h3>
-    <p>WCAG&nbsp;2.2 sudah terintegrasi: cincin focus-visible, kontras AA, pembantu skip-link, komponen ramah keyboard, dukungan reduced-motion — tanpa stylesheet tambahan, tanpa boilerplate <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 sudah terintegrasi: cincin focus-visible, kontras AA, pembantu skip-link, komponen ramah keyboard, dukungan reduced-motion – tanpa stylesheet tambahan, tanpa boilerplate <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Blok komponen" width="64" height="64" loading="lazy" decoding="async">
     <h3>Pustaka komponen</h3>
-    <p>Komponen CSS modular dan mixin Stylus. Tombol, formulir, kartu, peringatan, badge, palet, dan animasi — bersih, modular, siap pakai.</p>
+    <p>Komponen CSS modular dan mixin Stylus. Tombol, formulir, kartu, peringatan, badge, palet, dan animasi – bersih, modular, siap pakai.</p>
   </article>
 
   <article class="feature-card">
@@ -116,7 +116,7 @@ Lahir pada 2018 sebagai eksperimen pribadi dalam **mengirimkan lebih sedikit CSS
 
 Satu stylesheet mandiri mencakup tipografi, tombol, formulir, kartu, tabel, palet, animasi, dan kelas utilitas. Tanpa JavaScript. Tanpa langkah build yang diperlukan. Tanpa dependensi peer terhadap Bootstrap, Tailwind, atau Bulma.
 
-| Fitur | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Fitur | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Ukuran gzipped | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | Kesesuaian WCAG 2.2 | **Bawaan** | Sebagian | Manual | Sebagian |
@@ -131,7 +131,7 @@ Satu stylesheet mandiri mencakup tipografi, tombol, formulir, kartu, tabel, pale
 
 1. **Aksesibilitas adalah fondasi, bukan tambahan.** Kesesuaian WCAG 2.2 tertanam di setiap komponen, tidak pernah ditempelkan sebagai "tema".
 2. **Setiap byte penting.** Satu stylesheet yang dikirimkan tidak boleh membengkakkan anggaran berat halaman. Batas 8&nbsp;KB gzipped ditegakkan di CI.
-3. **Cascade layers mengalahkan perang spesifisitas.** Timpa apa pun dengan percaya diri — tanpa `!important`, tanpa trik urutan DOM.
+3. **Cascade layers mengalahkan perang spesifisitas.** Timpa apa pun dengan percaya diri – tanpa `!important`, tanpa trik urutan DOM.
 4. **Stylus tetap bagus.** Ringkas, ekspresif, dan memungkinkan pustaka tetap dalam ~3.000 baris yang mudah dibaca.
 5. **Membosankan itu fitur.** Tanpa dependensi JS. Tanpa sihir build-time. Tanpa perubahan nama yang merusak. Kelas CSS yang melakukan persis seperti namanya.
 6. **Dapat disesuaikan dalam hitungan detik.** CSS custom properties native untuk warna, spasi, tipografi, dan radius.
@@ -139,7 +139,7 @@ Satu stylesheet mandiri mencakup tipografi, tombol, formulir, kartu, tabel, pale
 
 ## Versioning &amp; semver
 
-Skeletonic Stylus mengikuti [Semantic Versioning 2.0](https://semver.org).
+Skeletonic mengikuti [Semantic Versioning 2.0](https://semver.org).
 
 | Level | Kapan | Contoh |
 |---|---|---|
@@ -151,10 +151,10 @@ Semua nama kelas publik, semua CSS custom properties, dan semua mixin Stylus yan
 
 ## Pengelolaan
 
-Skeletonic Stylus dirancang, dibangun, dan dipelihara oleh
+Skeletonic dirancang, dibangun, dan dipelihara oleh
 [Sebastien Rousseau](https://sebastienrousseau.com). Berlisensi ganda
 di bawah [MIT](https://opensource.org/licenses/MIT) dan
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Isu, ide, dan kontribusi dipersilakan —
+Isu, ide, dan kontribusi dipersilakan –
 [lihat panduan kontribusi](/id/kontribusi/).

@@ -1,14 +1,14 @@
 ---
-title: "Доступність — WCAG 2.2 у v2.0.0"
-description: "Що постачається із коробки у v2.0.0 для відповідності WCAG 2.2 — кільця фокусу, контраст, skip-посилання, рух та темний режим."
+title: "Доступність – WCAG 2.2 у v2.0.0"
+description: "Що постачається із коробки у v2.0.0 для відповідності WCAG 2.2 – кільця фокусу, контраст, skip-посилання, рух та темний режим."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/dostupnist/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, доступність, focus visible, skip link, prefers reduced motion, контраст"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 постачає відповідність WCAG 2.2 як
+> **Skeletonic v2.0.0 постачає відповідність WCAG 2.2 як
 > поведінку за замовчуванням, а не як опціональну тему.** Ця сторінка
 > документує те, що вбудовано, та які міксини ви можете підключити для
 > тонкого налаштування.
@@ -69,14 +69,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Що робить v2.0.0 | Як перевірити |
 |---|---|---|
-| **1.4.3 Контраст (Мінімум) — AA** | `--cl-primary` та `--cl-secondary` затемнені до ≥ 4.5:1 відносно білого | DevTools → перевірка контрасту |
-| **1.4.11 Нетекстовий контраст — AA** | Рамки форм, кнопки, значки — всі ≥ 3:1 | Аналогічно |
-| **2.4.7 Видимий фокус — AA** | Кожен фокусований елемент має кільце `:focus-visible` (жовте на темному тлі, синє на світлому) | `Tab` по будь-якій сторінці |
-| **2.4.11 Фокус не перекритий — AA (нове в 2.2)** | Липкий заголовок має зменшену висоту + scroll-margin для фокусу | `Tab` повз липкий заголовок |
-| **2.5.8 Розмір цілі — AA (нове в 2.2)** | Кнопки / посилання: ≥ 24×24 CSS пкс зона дотику | DevTools → box model |
-| **1.4.12 Інтервали тексту — AA** | Усі елементи поважають користувацькі налаштування line-height / letter-spacing | Перевизначення в DevTools |
-| **2.3.3 Анімації від взаємодій — AAA** | Усі класи анімацій загорнуті в `@media (prefers-reduced-motion: no-preference)` | Зменшення руху на рівні ОС |
-| **1.4.10 Переплив — AA** | Макет працює при 320 пкс без горизонтальної прокрутки | DevTools → вузький viewport |
+| **1.4.3 Контраст (Мінімум) – AA** | `--cl-primary` та `--cl-secondary` затемнені до ≥ 4.5:1 відносно білого | DevTools → перевірка контрасту |
+| **1.4.11 Нетекстовий контраст – AA** | Рамки форм, кнопки, значки – всі ≥ 3:1 | Аналогічно |
+| **2.4.7 Видимий фокус – AA** | Кожен фокусований елемент має кільце `:focus-visible` (жовте на темному тлі, синє на світлому) | `Tab` по будь-якій сторінці |
+| **2.4.11 Фокус не перекритий – AA (нове в 2.2)** | Липкий заголовок має зменшену висоту + scroll-margin для фокусу | `Tab` повз липкий заголовок |
+| **2.5.8 Розмір цілі – AA (нове в 2.2)** | Кнопки / посилання: ≥ 24×24 CSS пкс зона дотику | DevTools → box model |
+| **1.4.12 Інтервали тексту – AA** | Усі елементи поважають користувацькі налаштування line-height / letter-spacing | Перевизначення в DevTools |
+| **2.3.3 Анімації від взаємодій – AAA** | Усі класи анімацій загорнуті в `@media (prefers-reduced-motion: no-preference)` | Зменшення руху на рівні ОС |
+| **1.4.10 Переплив – AA** | Макет працює при 320 пкс без горизонтальної прокрутки | DevTools → вузький viewport |
 | **Темний режим** | `prefers-color-scheme: dark` автоматично перемикає токени | Перемикач темного режиму ОС |
 
 <hr class="hr-text" data-content="Міксини">
@@ -117,7 +117,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Цей клас **не** входить до основної таблиці стилів (щоб не збільшувати
 вагу сторінки); це 4-рядковий фрагмент, який ви складаєте самостійно
 або використовуєте вбудований міксин `skip-link()`. Цей сайт
-використовує його — сфокусуйте сторінку та натисніть Tab, щоб побачити
+використовує його – сфокусуйте сторінку та натисніть Tab, щоб побачити
 його у верхньому лівому куті.
 
 <hr class="hr-text" data-content="Перевірка">

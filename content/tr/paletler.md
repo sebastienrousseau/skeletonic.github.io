@@ -1,14 +1,14 @@
 ---
-title: "Paletler — Skeletonic Stylus"
-description: "Skeletonic Stylus v2.0.0 ile gelen Material, Tachyons ve web-safe renk paletleri."
+title: "Paletler – Skeletonic"
+description: "Skeletonic v2.0.0 ile gelen Material, Tachyons ve web-safe renk paletleri."
 layout: page
 permalink: https://skeletonic.com/tr/paletler/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palet, material, tachyons, websafe, tasarim tokenlari"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0, her biri ayri kucultulmus bir stil sayfasi
+Skeletonic v2.0.0, her biri ayri kucultulmus bir stil sayfasi
 olarak dagitilan **uc istege bagli renk paleti** sunar; boylece yalnizca
 kullandiginiz icin odeme yaparsiniz.
 
@@ -105,7 +105,7 @@ acilan erisilebilir 11 adimli bir gri olcegi sunar.
 
 <hr class="hr-text" data-content="Marka">
 
-## Marka renkleri (v2.0.0 — AA kontrast)
+## Marka renkleri (v2.0.0 – AA kontrast)
 
 v2.0.0'de birincil ve ikincil token'lar, beyaz metin uzerinde kutudan
 ciktiginda **WCAG 4,5:1** kontrast oranini karsilamak icin
@@ -124,7 +124,7 @@ karartilmistir.
 </div>
 
 > **Not.** `--cl-tertiary` (#757c8a) beyaza karsi 4.71:1 kontrast oranina
-> ulasmaktadir — **buyuk metin** icin AA uyumludur (en az 18 px kalin /
+> ulasmaktadir – **buyuk metin** icin AA uyumludur (en az 18 px kalin /
 > en az 24 px normal) ancak govde metni icin degil. Daha koyu arka
 > planlarla eslestirin veya yalnizca zorunlu olmayan dekoratif ogeler
 > icin kullanin.
@@ -134,7 +134,7 @@ karartilmistir.
 ## Tachyons palet yardimci siniflari
 
 `skeletonic-tachyons.min.css` dosyasini yuklediginizde, tam bir tek
-amacli renk sinifi seti elde edersiniz — ayni gonderilen urun, istege
+amacli renk sinifi seti elde edersiniz – ayni gonderilen urun, istege
 bagli modul.
 
 ```html

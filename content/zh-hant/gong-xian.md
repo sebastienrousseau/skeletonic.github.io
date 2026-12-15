@@ -1,14 +1,14 @@
 ---
 title: "貢獻"
-description: "如何提交問題、提議變更以及向 Skeletonic Stylus 提交拉取請求。"
+description: "如何提交問題、提議變更以及向 Skeletonic 提交拉取請求。"
 language: zh-hant
 layout: page
 permalink: https://skeletonic.com/zh-hant/gong-xian/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "貢獻, 開源, 拉取請求, issue, 慣例"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus 是一個開源專案；歡迎各種規模的貢獻——從錯字修正到新組件。
+Skeletonic 是一個開源專案；歡迎各種規模的貢獻––從錯字修正到新組件。
 
 <hr class="hr-text" data-content="快速開始">
 
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## 拉取請求
 
-1. 對於非瑣碎的變更，請先開啟 issue——避免重複工作。
+1. 對於非瑣碎的變更，請先開啟 issue––避免重複工作。
 2. 保持 PR 聚焦：每個 PR 一個邏輯變更。
 3. 在「未發行」下方更新 `CHANGELOG.md`。
 4. 在請求審查前確保 CI 為綠色。

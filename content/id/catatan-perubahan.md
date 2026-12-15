@@ -1,13 +1,13 @@
 ---
 title: "Catatan Perubahan"
-description: "Catatan rilis untuk Skeletonic Stylus, dengan v2.0.0 secara lengkap."
+description: "Catatan rilis untuk Skeletonic, dengan v2.0.0 secara lengkap."
 layout: page
 permalink: https://skeletonic.com/id/catatan-perubahan/
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "catatan perubahan skeletonic, catatan rilis, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (terkini)
+## v2.0.0 – 2026-04 (terkini)
 
 Tahap "kesiapan rilis": a11y, rantai pasokan, kebersihan repositori.
 
@@ -71,7 +71,7 @@ Tahap "kesiapan rilis": a11y, rantai pasokan, kebersihan repositori.
 - Ditambahkan pembantu **focus-not-obscured** scroll-margin untuk header sticky.
 
 ### Build &amp; rantai pasokan
-- **Cascade layers** — setiap blok sekarang berada di `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
+- **Cascade layers** – setiap blok sekarang berada di `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** dibuat sebagai bagian dari tarball npm.
 - **Anggaran `size-limit`** ditegakkan di CI: batas 8 KB gzipped pada stylesheet inti.
 - **CVE-2023-44270** (line return postcss) dipatch melalui `pnpm.overrides`.
@@ -85,9 +85,9 @@ Tahap "kesiapan rilis": a11y, rantai pasokan, kebersihan repositori.
 - `.github/workflows/npm-publish.yml` baru berbasis tag.
 
 ### Perbaikan bug (P0)
-- **Regresi parent-selector `row $:after`** — `$` yang tersesat diganti dengan `&` di `src/stylus/components/_grid.styl`.
+- **Regresi parent-selector `row $:after`** – `$` yang tersesat diganti dengan `&` di `src/stylus/components/_grid.styl`.
 - **`.alternate`** salah menerapkan `animation-direction: reverse` alih-alih `alternate`.
-- **Namespace `.alert-*`** — `.alert.success` → `.alert.alert-success` untuk menghindari tabrakan dengan kelas state.
+- **Namespace `.alert-*`** – `.alert.success` → `.alert.alert-success` untuk menghindari tabrakan dengan kelas state.
 
 [Catatan rilis v2.0.0 lengkap di GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
 
@@ -95,11 +95,11 @@ Tahap "kesiapan rilis": a11y, rantai pasokan, kebersihan repositori.
 
 ## Rilis sebelumnya
 
-- **v1.1.6** — pembersihan internal, pembaruan dependensi.
-- **v1.1.5** — ditambahkan palet Material.
-- **v1.1.0** — palet Tachyons + refaktor grid.
-- **v1.0.5** — rilis "legacy" terakhir sebelum penyapuan WCAG 2.2.
-- **v1.0.0** — rilis publik awal (2018).
+- **v1.1.6** – pembersihan internal, pembaruan dependensi.
+- **v1.1.5** – ditambahkan palet Material.
+- **v1.1.0** – palet Tachyons + refaktor grid.
+- **v1.0.5** – rilis "legacy" terakhir sebelum penyapuan WCAG 2.2.
+- **v1.0.0** – rilis publik awal (2018).
 
 Untuk riwayat commit-by-commit, lihat
 [halaman GitHub Releases ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

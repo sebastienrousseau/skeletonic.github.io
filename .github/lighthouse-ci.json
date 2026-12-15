@@ -5,6 +5,8 @@
       "url": [
         "http://localhost/index.html",
         "http://localhost/components/index.html",
+        "http://localhost/examples/index.html",
+        "http://localhost/templates/index.html",
         "http://localhost/getting-started/index.html"
       ],
       "numberOfRuns": 5
@@ -12,9 +14,10 @@
     "assert": {
       "assertions": {
         "categories:performance": [
-          "warn",
+          "error",
           {
-            "minScore": 0.9
+            "minScore": 1,
+            "aggregationMethod": "median"
           }
         ],
         "categories:accessibility": [
@@ -33,6 +36,20 @@
           "error",
           {
             "minScore": 0.9
+          }
+        ],
+        "total-byte-weight": [
+          "error",
+          {
+            "maxNumericValue": 61440,
+            "aggregationMethod": "median"
+          }
+        ],
+        "errors-in-console": [
+          "error",
+          {
+            "minScore": 1,
+            "aggregationMethod": "median"
           }
         ]
       }

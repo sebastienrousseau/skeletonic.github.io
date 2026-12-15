@@ -1,14 +1,14 @@
 ---
-title: "Aksesibilitas — WCAG 2.2 di v2.0.0"
-description: "Apa yang disertakan v2.0.0 secara bawaan untuk kesesuaian WCAG 2.2 — cincin fokus, kontras, skip link, gerakan, dan mode gelap."
+title: "Aksesibilitas – WCAG 2.2 di v2.0.0"
+description: "Apa yang disertakan v2.0.0 secara bawaan untuk kesesuaian WCAG 2.2 – cincin fokus, kontras, skip link, gerakan, dan mode gelap."
 layout: page
 permalink: https://skeletonic.com/id/aksesibilitas/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, aksesibilitas, focus visible, skip link, prefers reduced motion, kontras"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 menyertakan kesesuaian WCAG 2.2 sebagai perilaku bawaan, bukan sebagai tema opsional.** Halaman ini mendokumentasikan apa yang sudah bawaan dan mixin apa yang dapat Anda pilih untuk kontrol lebih halus.
+> **Skeletonic v2.0.0 menyertakan kesesuaian WCAG 2.2 sebagai perilaku bawaan, bukan sebagai tema opsional.** Halaman ini mendokumentasikan apa yang sudah bawaan dan mixin apa yang dapat Anda pilih untuk kontrol lebih halus.
 
 <hr class="hr-text" data-content="Bawaan">
 
@@ -66,14 +66,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | Apa yang dilakukan v2.0.0 | Cara memverifikasi |
 |---|---|---|
-| **1.4.3 Kontras (Minimum) — AA** | `--cl-primary` dan `--cl-secondary` digelapkan ke >= 4,5:1 terhadap putih | DevTools → pemeriksa kontras |
-| **1.4.11 Kontras Non-teks — AA** | Batas formulir, tombol, badge semua >= 3:1 | Sama |
-| **2.4.7 Fokus Terlihat — AA** | Setiap elemen yang dapat difokuskan memiliki cincin `:focus-visible` (kuning di latar gelap, biru di latar terang) | `Tab` di halaman mana pun |
-| **2.4.11 Fokus Tidak Tertutup — AA (baru di 2.2)** | Header sticky memiliki tinggi dikurangi + scroll-margin fokus | `Tab` melewati header sticky |
-| **2.5.8 Ukuran Target — AA (baru di 2.2)** | Tombol / tautan: area sentuh >= 24x24 CSS px | DevTools box model |
-| **1.4.12 Jarak Teks — AA** | Semua elemen menghormati penimpaan line-height / letter-spacing pengguna | Timpa di DevTools |
-| **2.3.3 Animasi dari Interaksi — AAA** | Semua kelas animasi dibungkus dalam `@media (prefers-reduced-motion: no-preference)` | Kurangi gerakan tingkat OS |
-| **1.4.10 Reflow — AA** | Tata letak berfungsi di 320 px tanpa scroll horizontal | DevTools viewport sempit |
+| **1.4.3 Kontras (Minimum) – AA** | `--cl-primary` dan `--cl-secondary` digelapkan ke >= 4,5:1 terhadap putih | DevTools → pemeriksa kontras |
+| **1.4.11 Kontras Non-teks – AA** | Batas formulir, tombol, badge semua >= 3:1 | Sama |
+| **2.4.7 Fokus Terlihat – AA** | Setiap elemen yang dapat difokuskan memiliki cincin `:focus-visible` (kuning di latar gelap, biru di latar terang) | `Tab` di halaman mana pun |
+| **2.4.11 Fokus Tidak Tertutup – AA (baru di 2.2)** | Header sticky memiliki tinggi dikurangi + scroll-margin fokus | `Tab` melewati header sticky |
+| **2.5.8 Ukuran Target – AA (baru di 2.2)** | Tombol / tautan: area sentuh >= 24x24 CSS px | DevTools box model |
+| **1.4.12 Jarak Teks – AA** | Semua elemen menghormati penimpaan line-height / letter-spacing pengguna | Timpa di DevTools |
+| **2.3.3 Animasi dari Interaksi – AAA** | Semua kelas animasi dibungkus dalam `@media (prefers-reduced-motion: no-preference)` | Kurangi gerakan tingkat OS |
+| **1.4.10 Reflow – AA** | Tata letak berfungsi di 320 px tanpa scroll horizontal | DevTools viewport sempit |
 | **Mode gelap** | `prefers-color-scheme: dark` menukar token secara otomatis | Toggle mode gelap OS |
 
 <hr class="hr-text" data-content="Mixin">
@@ -110,7 +110,7 @@ Letakkan ini **sebagai hal pertama di dalam `<body>`**:
 <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
 ```
 
-Kelas ini **tidak** ada di stylesheet inti (sehingga berat halaman tidak bertambah); ini adalah cuplikan 4 baris yang Anda buat sendiri atau gunakan mixin `skip-link()` yang disertakan. Situs ini menggunakannya — fokuskan halaman dan tekan Tab untuk melihatnya muncul di kiri atas.
+Kelas ini **tidak** ada di stylesheet inti (sehingga berat halaman tidak bertambah); ini adalah cuplikan 4 baris yang Anda buat sendiri atau gunakan mixin `skip-link()` yang disertakan. Situs ini menggunakannya – fokuskan halaman dan tekan Tab untuk melihatnya muncul di kiri atas.
 
 <hr class="hr-text" data-content="Verifikasi">
 

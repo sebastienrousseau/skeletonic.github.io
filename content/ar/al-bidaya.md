@@ -1,14 +1,14 @@
 ---
-title: "البدء مع Skeletonic Stylus"
-description: "ثبّت Skeletonic Stylus من npm أو CDN، واستوردها في خط أنابيب Stylus الخاص بك، وعدّل المتغيرات في ثوانٍ."
+title: "البدء مع Skeletonic"
+description: "ثبّت Skeletonic من npm أو CDN، واستوردها في خط أنابيب Stylus الخاص بك، وعدّل المتغيرات في ثوانٍ."
 layout: page
 permalink: https://skeletonic.com/ar/al-bidaya/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "تثبيت skeletonic, إعداد stylus, css cdn, البدء"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,16 +61,16 @@ text_dir: "rtl"
 
 ## مقدمة
 
-جديد على Skeletonic Stylus؟ في **الإصدار 2.0.0** أصبح من الأسهل من أي
+جديد على Skeletonic؟ في **الإصدار 2.0.0** أصبح من الأسهل من أي
 وقت مضى اختيار الميزات التي تحتاجها فقط. بفضل حجمها الصغير (~7.5&nbsp;كيلوبايت
 مضغوط لورقة الأنماط الأساسية)، تتكامل بسرعة مع أي تطبيق ويب
-— لا يتطلب إطار عمل JavaScript، ولا خطوة بناء إذا استخدمت CDN.
+– لا يتطلب إطار عمل JavaScript، ولا خطوة بناء إذا استخدمت CDN.
 
-كل طريقة موثّقة أدناه — اختر ما يناسبك.
+كل طريقة موثّقة أدناه – اختر ما يناسبك.
 
 ## 1. التحميل والتثبيت
 
-يمكنك تثبيت Skeletonic Stylus عبر **pnpm** أو **npm** أو **yarn**، أو
+يمكنك تثبيت Skeletonic عبر **pnpm** أو **npm** أو **yarn**، أو
 تحميلها مباشرة من CDN. يمكنك أيضًا استضافة ملفات التوزيع محليًا إذا كنت تفضل ذلك.
 
 ### من مدير الحزم (مُوصى به)
@@ -132,7 +132,7 @@ pnpm install
 pnpm run build
 ```
 
-> **نصيحة:** وقّع التزاماتك — المشروع يفرض التزامات موقّعة في CI.
+> **نصيحة:** وقّع التزاماتك – المشروع يفرض التزامات موقّعة في CI.
 > استخدم `git commit -S -m "..."` (أو اضبط `commit.gpgsign = true` في
 > إعدادات git العامة).
 
@@ -149,7 +149,7 @@ pnpm run build
 | `palettes/tachyons/skeletonic-tachyons.min.css` | لوحة أدوات Tachyons | 7.3 كيلوبايت |
 | `palettes/websafe/skeletonic-websafe.min.css` | لوحة الألوان الآمنة للويب | ≈4 كيلوبايت |
 
-كل وحدة مستقلة — اختر أصغر تركيبة تحتاجها.
+كل وحدة مستقلة – اختر أصغر تركيبة تحتاجها.
 
 ## 3. استخدامها من Stylus
 
@@ -183,7 +183,7 @@ pnpm run build
 }
 ```
 
-هذا كل شيء — كل مكوّن يستخدم اللون الأساسي سيتبعه.
+هذا كل شيء – كل مكوّن يستخدم اللون الأساسي سيتبعه.
 
 ## 5. التحقق من التثبيت
 
@@ -245,14 +245,14 @@ pnpm run build
         └── skeletonic.styl  ← استيراد واحد يسحب كل شيء
 ```
 
-كل وحدة مستقلة — أضف فقط الحزم التي تحتاجها للحفاظ على
+كل وحدة مستقلة – أضف فقط الحزم التي تحتاجها للحفاظ على
 حمولة CSS الخاصة بك بأصغر حجم ممكن.
 
 ## الأسئلة الشائعة
 
-**كيف أثبّت Skeletonic Stylus؟**
+**كيف أثبّت Skeletonic؟**
 شغّل `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. أو حمّل CSS
-المُجمّع مباشرة من CDN — بدون خطوة بناء مطلوبة.
+المُجمّع مباشرة من CDN – بدون خطوة بناء مطلوبة.
 
 **هل تتطلب JavaScript؟**
 لا. ورقة الأنماط الأساسية هي CSS خالص، بدون تكلفة تشغيل. المكوّنات
@@ -267,7 +267,7 @@ pnpm run build
 لورقة الأنماط الأساسية الكاملة. الحد الأقصى 8&nbsp;كيلوبايت يُفرض في CI.
 
 **ما الترخيص المستخدم؟**
-مرخّصة بشكل مزدوج تحت MIT وApache 2.0 — اختر أيهما يناسب مشروعك.
+مرخّصة بشكل مزدوج تحت MIT وApache 2.0 – اختر أيهما يناسب مشروعك.
 مجانية للاستخدام التجاري والشخصي.
 
 <script type="application/ld+json">
@@ -277,15 +277,15 @@ pnpm run build
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "كيف أثبّت Skeletonic Stylus؟",
+      "name": "كيف أثبّت Skeletonic؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "شغّل pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. أو حمّل CSS المُجمّع مباشرة من CDN — بدون خطوة بناء مطلوبة."
+        "text": "شغّل pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. أو حمّل CSS المُجمّع مباشرة من CDN – بدون خطوة بناء مطلوبة."
       }
     },
     {
       "@type": "Question",
-      "name": "هل تتطلب Skeletonic Stylus استخدام JavaScript؟",
+      "name": "هل تتطلب Skeletonic استخدام JavaScript؟",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "لا. ورقة الأنماط الأساسية هي CSS خالص، بدون تكلفة تشغيل. المكوّنات تعمل بدون سطر واحد من JavaScript."
@@ -293,7 +293,7 @@ pnpm run build
     },
     {
       "@type": "Question",
-      "name": "هل Skeletonic Stylus متوافقة مع WCAG 2.2؟",
+      "name": "هل Skeletonic متوافقة مع WCAG 2.2؟",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "نعم. الإصدار 2.0.0 يشحن تباين AA، وحلقات focus-visible، ومساعدات رابط التخطي، ودعم تقليل الحركة، والوضع الداكن افتراضيًا."
@@ -301,7 +301,7 @@ pnpm run build
     },
     {
       "@type": "Question",
-      "name": "ما الحجم المضغوط لـ Skeletonic Stylus؟",
+      "name": "ما الحجم المضغوط لـ Skeletonic؟",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "39.9 كيلوبايت مصغّر، ~7.5 كيلوبايت مضغوط، ~6.3 كيلوبايت brotli لورقة الأنماط الأساسية الكاملة. الحد الأقصى 8 كيلوبايت يُفرض في CI مع كل التزام."
@@ -309,10 +309,10 @@ pnpm run build
     },
     {
       "@type": "Question",
-      "name": "ما الترخيص المستخدم في Skeletonic Stylus؟",
+      "name": "ما الترخيص المستخدم في Skeletonic؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "مرخّصة بشكل مزدوج تحت MIT وApache 2.0 — اختر أيهما يناسب مشروعك. مجانية للاستخدام التجاري والشخصي."
+        "text": "مرخّصة بشكل مزدوج تحت MIT وApache 2.0 – اختر أيهما يناسب مشروعك. مجانية للاستخدام التجاري والشخصي."
       }
     }
   ]

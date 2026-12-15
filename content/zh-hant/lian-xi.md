@@ -1,14 +1,14 @@
 ---
 title: "聯繫"
-description: "就 Skeletonic Stylus 與我們聯繫——錯誤報告、功能建議、合作或一般回饋。"
+description: "就 Skeletonic 與我們聯繫––錯誤報告、功能建議、合作或一般回饋。"
 language: zh-hant
 layout: contact
 permalink: https://skeletonic.com/zh-hant/lian-xi/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "聯繫, 支援, 回饋, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,6 +61,6 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-最快的聯繫方式是下方的表單——它會透過 [Formspree](https://formspree.io) 直接送到我的收件匣。如果是程式碼相關的問題，請改為在 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues) 上開啟 issue，以便對話公開且可搜尋。
+最快的聯繫方式是下方的表單––它會透過 [Formspree](https://formspree.io) 直接送到我的收件匣。如果是程式碼相關的問題，請改為在 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues) 上開啟 issue，以便對話公開且可搜尋。
 
-如需提交**安全報告**，請參閱[安全頁面](/zh-hant/an-quan/)——請勿為漏洞提交公開 issue。
+如需提交**安全報告**，請參閱[安全頁面](/zh-hant/an-quan/)––請勿為漏洞提交公開 issue。

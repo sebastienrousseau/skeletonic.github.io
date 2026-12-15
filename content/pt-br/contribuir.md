@@ -1,14 +1,14 @@
 ---
 title: "Contribuir"
-description: "Como registrar issues, propor mudancas e enviar pull requests para o Skeletonic Stylus."
+description: "Como registrar issues, propor mudancas e enviar pull requests para o Skeletonic."
 layout: page
 permalink: https://skeletonic.com/pt-br/contribuir/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "contribuir, codigo aberto, pull request, issue, convencoes"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,8 +53,8 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus e um projeto de codigo aberto; contribuicoes de todos
-os tamanhos sao bem-vindas — de correcoes de digitacao a novos
+Skeletonic e um projeto de codigo aberto; contribuicoes de todos
+os tamanhos sao bem-vindas – de correcoes de digitacao a novos
 componentes.
 
 <hr class="hr-text" data-content="Inicio rapido">
@@ -100,7 +100,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requests
 
-1. Abra uma issue primeiro para qualquer coisa nao trivial — economiza retrabalho.
+1. Abra uma issue primeiro para qualquer coisa nao trivial – economiza retrabalho.
 2. Mantenha os PRs focados: uma mudanca logica por PR.
 3. Atualize o `CHANGELOG.md` na secao "Unreleased".
 4. Certifique-se de que o CI esteja verde antes de solicitar revisao.

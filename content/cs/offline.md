@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/cs/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: cs
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "offline, service worker, pwa"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 Stranka, kterou jste se pokusili otevrit, jeste nebyla ulozena do cache
 a vas prohlizec se momentalne nemuze pripojit k siti.
 
-Stale muzete prochazet cokoli, co jste jiz navstivili — tyto stranky
+Stale muzete prochazet cokoli, co jste jiz navstivili – tyto stranky
 jsou ulozeny ve vasem lokalnim **cache service workeru**.
 
 <p class="text-center margin-top-3">

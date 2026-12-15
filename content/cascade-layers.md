@@ -1,36 +1,40 @@
 ---
-title: "Cascade layers — overrides without specificity wars"
-description: "Skeletonic ships inside @layer skeletonic so any CSS you write outside that layer wins, regardless of selector specificity. No more !important, no more order tricks."
+title: "CSS Cascade Layers | Skeletonic"
+description: "Load Skeletonic in a named CSS cascade layer and customise it with your own styles. See the loading order and practical override examples."
 layout: page
 permalink: https://skeletonic.com/cascade-layers/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css cascade layers, @layer, css specificity, !important, override css, framework override"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,6 +55,7 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS Cascade Layers"
 ---
 
 Every rule shipped by Skeletonic is wrapped in a single CSS
@@ -71,7 +76,7 @@ reset → tokens → layout → elements → components → utilities.
 ## Why this matters
 
 **Anything you write outside a layer always wins.** That includes
-your component CSS, your dark-mode tweaks, your one-off page styles —
+your component CSS, your dark-mode tweaks, your one-off page styles –
 they take effect without specificity tricks, without `!important`,
 without trying to out-specify the framework's selectors.
 
@@ -84,7 +89,7 @@ Try it. Drop this into any page that already loads Skeletonic:
 }
 ```
 
-The button override applies — even though Skeletonic's own `.button`
+The button override applies – even though Skeletonic's own `.button`
 selector targets exactly the same element. The unlayered rule wins
 because **the unlayered cascade tier is always above any named layer**.
 
@@ -128,7 +133,7 @@ dead`, all of which support `@layer`.
 
 In the unlikely case you need to support an older browser, an
 unsupported browser will see Skeletonic's rules with their natural
-specificity — the rules still apply, you just can't override with
+specificity – the rules still apply, you just can't override with
 unlayered CSS. That's a graceful degradation, not a breakage.
 
 [Read the @layer spec on MDN ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer) ·

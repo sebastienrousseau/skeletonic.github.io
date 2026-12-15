@@ -5,32 +5,36 @@ layout: page
 permalink: https://skeletonic.com/accessibility/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, accessibility, focus visible, skip link, prefers reduced motion, contrast"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -54,24 +58,25 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Accessibility in Skeletonic CSS"
 ---
 
-> **Skeletonic Stylus v2.0.0 ships WCAG 2.2 conformance as the default
-> behaviour, not as an optional theme.** This page documents what's
-> baked in and what mixins you can opt into for finer control.
+Start with semantic HTML. Skeletonic supplies visible focus styles,
+reduced-motion support and CSS logical properties for right-to-left layouts.
+Use the checks below to verify the colours, labels and keyboard behaviour
+of the pages you build.
 
 <hr class="hr-text" data-content="Out of the box">
 
-## What you get for free
+## Accessibility features
 
-| WCAG 2.2 SC | What v2.0.0 does | How to verify |
+| WCAG 2.2 SC | What the library provides | How to verify |
 |---|---|---|
-| **1.4.3 Contrast (Minimum) — AA** | `--cl-primary` and `--cl-secondary` darkened to ≥ 4.5:1 against white | DevTools → contrast checker |
-| **1.4.11 Non-text Contrast — AA** | Form borders, buttons, badges all ≥ 3:1 | Same |
-| **2.4.7 Focus Visible — AA** | Every focusable element has a `:focus-visible` ring (yellow on dark backgrounds, blue on light) | `Tab` through any page |
-| **2.4.11 Focus Not Obscured — AA (new in 2.2)** | Sticky header has reduced height + focus scroll-margin | `Tab` past the sticky header |
-| **2.5.8 Target Size — AA (new in 2.2)** | Buttons / links: ≥ 24×24 CSS px hit area | DevTools box model |
-| **1.4.12 Text Spacing — AA** | All elements honour user line-height / letter-spacing overrides | Override in DevTools |
-| **2.3.3 Animation from Interactions — AAA** | All animation classes are wrapped in `@media (prefers-reduced-motion: no-preference)` | OS-level reduce-motion |
-| **1.4.10 Reflow — AA** | Layout works at 320 px without horizontal scroll | DevTools narrow viewport |
+| **1.4.3 Contrast (Minimum) – AA** | `--cl-primary` and `--cl-secondary` darkened to ≥ 4.5:1 against white | DevTools → contrast checker |
+| **1.4.11 Non-text Contrast – AA** | Form borders, buttons, badges all ≥ 3:1 | Same |
+| **2.4.7 Focus Visible – AA** | Every focusable element has a `:focus-visible` ring (yellow on dark backgrounds, blue on light) | `Tab` through any page |
+| **2.4.11 Focus Not Obscured – AA (new in 2.2)** | Sticky header has reduced height + focus scroll-margin | `Tab` past the sticky header |
+| **2.5.8 Target Size – AA (new in 2.2)** | Buttons / links: ≥ 24×24 CSS px hit area | DevTools box model |
+| **1.4.12 Text Spacing – AA** | All elements honour user line-height / letter-spacing overrides | Override in DevTools |
+| **2.3.3 Animation from Interactions – AAA** | All animation classes are wrapped in `@media (prefers-reduced-motion: no-preference)` | OS-level reduce-motion |
+| **1.4.10 Reflow – AA** | Layout works at 320 px without horizontal scroll | DevTools narrow viewport |
 | **Dark mode** | `prefers-color-scheme: dark` swaps tokens automatically | OS dark-mode toggle |
 | **RTL & logical properties (3.1.2 / 1.4.10)** | All directional CSS uses `margin-inline-*`, `padding-inline-*`, `border-inline-*`, `inset-inline-*`, `text-align: start/end`. Sidebars, link reveals, code-block accent stripes flip on `<html dir="rtl">` | `<html dir="rtl">` toggle |
 | **`forced-colors: active`** (Windows HCM) | Every focus rule has a `CanvasText` outline fallback. No content disappears in HCM | Edge → Settings → High Contrast |
@@ -113,7 +118,7 @@ Drop this **first thing inside `<body>`**:
 
 The class is **not** in the core stylesheet (so the page weight doesn't
 budge); it's a 4-line snippet you compose yourself or use the included
-`skip-link()` mixin. This site uses it — focus the page and press Tab
+`skip-link()` mixin. This site uses it – focus the page and press Tab
 to see it appear in the top-left.
 
 <hr class="hr-text" data-content="RTL">

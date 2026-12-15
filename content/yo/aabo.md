@@ -1,14 +1,14 @@
 ---
 title: "Aabo &amp; ẹwọn ipese"
-description: "Bawo ni Skeletonic Stylus v2.0.0 ṣe ni aabo fun opo ikọ rẹ, fọwọsi awọn itusilẹ, ati fi SBOM ranṣẹ."
+description: "Bawo ni Skeletonic v2.0.0 ṣe ni aabo fun opo ikọ rẹ, fọwọsi awọn itusilẹ, ati fi SBOM ranṣẹ."
 language: yo
 layout: page
 permalink: https://skeletonic.com/yo/aabo/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "aabo css, sbom, cyclonedx, npm provenance, openssf scorecard, ẹwọn ipese"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Iṣẹ-ṣiṣe
 
 - **38.8&nbsp;KB minified · 7.7&nbsp;KB gzipped · 6.7&nbsp;KB brotli** fun iwe-aṣa ipilẹ ni kikun.
-- **JavaScript kankan** — Stylus mimọ → CSS mimọ, ko si iye owo iṣiṣẹ.
-- **Ti a fi cascade-layer ṣe** — awọn atunṣe bori laisi `!important`.
+- **JavaScript kankan** – Stylus mimọ → CSS mimọ, ko si iye owo iṣiṣẹ.
+- **Ti a fi cascade-layer ṣe** – awọn atunṣe bori laisi `!important`.
 - **Isuna `size-limit` ti a fi ipa mu** ninu CI lori adehun kọọkan.
 
 Iṣẹ-ṣiṣe jẹ iṣakoso aabo. Baiti kọọkan ti a ko fi ranṣẹ jẹ baiti

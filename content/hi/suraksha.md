@@ -1,14 +1,14 @@
 ---
 title: "सुरक्षा और आपूर्ति श्रृंखला"
-description: "Skeletonic Stylus v2.0.0 अपनी बिल्ड पाइपलाइन को कैसे सुरक्षित करती है, रिलीज़ साइन करती है, और SBOM शिप करती है।"
+description: "Skeletonic v2.0.0 अपनी बिल्ड पाइपलाइन को कैसे सुरक्षित करती है, रिलीज़ साइन करती है, और SBOM शिप करती है।"
 layout: page
 permalink: https://skeletonic.com/hi/suraksha/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css सुरक्षा, sbom, cyclonedx, npm provenance, openssf scorecard, आपूर्ति श्रृंखला"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## प्रदर्शन
 
 - **38.8&nbsp;KB minified · 7.7&nbsp;KB gzipped · 6.7&nbsp;KB brotli** पूर्ण कोर स्टाइलशीट के लिए।
-- **शून्य JavaScript** — शुद्ध Stylus → शुद्ध CSS, कोई रनटाइम लागत नहीं।
-- **Cascade-layered** — ओवरराइड `!important` के बिना जीतते हैं।
+- **शून्य JavaScript** – शुद्ध Stylus → शुद्ध CSS, कोई रनटाइम लागत नहीं।
+- **Cascade-layered** – ओवरराइड `!important` के बिना जीतते हैं।
 - **`size-limit` बजट** हर कमिट पर CI में लागू।
 
 प्रदर्शन एक सुरक्षा नियंत्रण है। हर बाइट जो शिप नहीं होती, वो एक

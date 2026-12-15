@@ -1,14 +1,14 @@
 ---
 title: "Komponen"
-description: "Contoh HTML langsung dari setiap komponen Skeletonic Stylus, dikelompokkan, diberi jangkar, dan dirender dengan stylesheet yang sama yang sedang didemonstrasikan."
+description: "Contoh HTML langsung dari setiap komponen Skeletonic, dikelompokkan, diberi jangkar, dan dirender dengan stylesheet yang sama yang sedang didemonstrasikan."
 layout: page
 permalink: https://skeletonic.com/id/komponen/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "komponen skeletonic, tombol, kartu, formulir, peringatan, badge, header, navbar, hamburger css"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -63,11 +63,11 @@ Setiap contoh di bawah ini **dirender dengan stylesheet yang sama yang sedang di
 <nav aria-label="Di halaman ini">
 <p><strong>Di halaman ini</strong></p>
 <ul>
-<li><strong>Input</strong> — <a href="#buttons">Tombol</a> · <a href="#badges">Badge</a></li>
-<li><strong>Umpan balik</strong> — <a href="#alerts">Peringatan</a></li>
-<li><strong>Permukaan</strong> — <a href="#cards">Kartu</a></li>
-<li><strong>Formulir</strong> — <a href="#form-fields">Kolom formulir</a></li>
-<li><strong>Tata letak</strong> — <a href="#grid">Grid</a> · <a href="#header">Header &amp; navigasi hamburger</a></li>
+<li><strong>Input</strong> – <a href="#buttons">Tombol</a> · <a href="#badges">Badge</a></li>
+<li><strong>Umpan balik</strong> – <a href="#alerts">Peringatan</a></li>
+<li><strong>Permukaan</strong> – <a href="#cards">Kartu</a></li>
+<li><strong>Formulir</strong> – <a href="#form-fields">Kolom formulir</a></li>
+<li><strong>Tata letak</strong> – <a href="#grid">Grid</a> · <a href="#header">Header &amp; navigasi hamburger</a></li>
 </ul>
 </nav>
 
@@ -137,7 +137,7 @@ Label ringkas untuk status, jumlah, atau kategori. Ukuran teks tetap sehingga ba
 
 <h2 id="feedback">Umpan balik</h2>
 
-Permukaan yang memberi tahu pengunjung bahwa sesuatu telah terjadi — atau akan terjadi.
+Permukaan yang memberi tahu pengunjung bahwa sesuatu telah terjadi – atau akan terjadi.
 
 <h3 id="alerts">Peringatan</h3>
 
@@ -242,7 +242,7 @@ Input, label, dan pengelompokan untuk mengumpulkan data pengguna.
 
 <h3 id="form-fields">Kolom formulir</h3>
 
-Label, input teks, textarea, fieldset, dan legend — semua berukuran konsisten dengan seluruh sistem desain.
+Label, input teks, textarea, fieldset, dan legend – semua berukuran konsisten dengan seluruh sistem desain.
 
 ```html
 <form>
@@ -280,7 +280,7 @@ Label, input teks, textarea, fieldset, dan legend — semua berukuran konsisten 
 
 <h2 id="layout">Tata letak</h2>
 
-Primitif struktural — grid, kontainer, header — yang membingkai seluruh halaman.
+Primitif struktural – grid, kontainer, header – yang membingkai seluruh halaman.
 
 <h3 id="grid">Grid</h3>
 
@@ -311,7 +311,7 @@ Grid `flex-N` responsif (1 → 12 kolom) yang dibangun di atas flexbox. Parent `
 </div>
 </section>
 
-> **Catatan aksesibilitas.** Urutan visual harus sesuai dengan urutan DOM. Hindari menyusun ulang baris dengan `flex-direction: row-reverse` atau `order:` — screen reader dan pengguna keyboard mengikuti sumber, bukan tampilan.
+> **Catatan aksesibilitas.** Urutan visual harus sesuai dengan urutan DOM. Hindari menyusun ulang baris dengan `flex-direction: row-reverse` atau `order:` – screen reader dan pengguna keyboard mengikuti sumber, bukan tampilan.
 
 <h3 id="header">Header &amp; navigasi hamburger</h3>
 
@@ -387,8 +387,8 @@ Header lengkap khusus CSS dengan toggle hamburger responsif. **Tanpa JavaScript.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Komponen Skeletonic Stylus",
-  "description": "Setiap komponen yang disertakan dalam Skeletonic Stylus v2.0.0.",
+  "name": "Komponen Skeletonic",
+  "description": "Setiap komponen yang disertakan dalam Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

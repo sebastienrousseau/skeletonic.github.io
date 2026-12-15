@@ -1,14 +1,14 @@
 ---
-title: "Bilesenler — Skeletonic Stylus"
-description: "Skeletonic Stylus'un tum bilesenlerinin canli HTML ornekleri — gruplanmis, baglantili ve gosterilen stil sayfasiyla render edilmis."
+title: "Bilesenler – Skeletonic"
+description: "Skeletonic'un tum bilesenlerinin canli HTML ornekleri – gruplanmis, baglantili ve gosterilen stil sayfasiyla render edilmis."
 layout: page
 permalink: https://skeletonic.com/tr/bilesenler/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic bilesenler, butonlar, kartlar, formlar, uyarilar, rozetler, baslik, navbar, css hamburger menu"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -65,11 +65,11 @@ kod parcasini bos bir HTML dosyasina kopyalayin ve calisir.
 <nav aria-label="Bu sayfada">
 <p><strong>Bu sayfada</strong></p>
 <ul>
-<li><strong>Girisler</strong> — <a href="#buttons">Butonlar</a> · <a href="#badges">Rozetler</a></li>
-<li><strong>Geri bildirim</strong> — <a href="#alerts">Uyarilar</a></li>
-<li><strong>Yuzey</strong> — <a href="#cards">Kartlar</a></li>
-<li><strong>Formlar</strong> — <a href="#form-fields">Form alanlari</a></li>
-<li><strong>Duzen</strong> — <a href="#grid">Izgara</a> · <a href="#header">Baslik ve hamburger navigasyon</a></li>
+<li><strong>Girisler</strong> – <a href="#buttons">Butonlar</a> · <a href="#badges">Rozetler</a></li>
+<li><strong>Geri bildirim</strong> – <a href="#alerts">Uyarilar</a></li>
+<li><strong>Yuzey</strong> – <a href="#cards">Kartlar</a></li>
+<li><strong>Formlar</strong> – <a href="#form-fields">Form alanlari</a></li>
+<li><strong>Duzen</strong> – <a href="#grid">Izgara</a> · <a href="#header">Baslik ve hamburger navigasyon</a></li>
 </ul>
 </nav>
 
@@ -149,7 +149,7 @@ oldugundan rozetler cevresindeki metinle hizalanir.
 
 <h2 id="feedback">Geri bildirim</h2>
 
-Ziyaretciye bir seyin oldugunu — veya olmak uzere oldugunu bildiren
+Ziyaretciye bir seyin oldugunu – veya olmak uzere oldugunu bildiren
 yuzeyler.
 
 <h3 id="alerts">Uyarilar</h3>
@@ -268,7 +268,7 @@ gruplamalar.
 <h3 id="form-fields">Form alanlari</h3>
 
 Etiketler, metin girisleri, metin alanlari, fieldset'ler ve
-legend'ler — tamami tasarim sisteminin geri kalasiyla tutarli
+legend'ler – tamami tasarim sisteminin geri kalasiyla tutarli
 boyutlandirilmistir.
 
 ```html
@@ -311,7 +311,7 @@ boyutlandirilmistir.
 
 <h2 id="layout">Duzen</h2>
 
-Tum sayfayi cerceveleyen yapisal temel ogeler — izgara, konteyner,
+Tum sayfayi cerceveleyen yapisal temel ogeler – izgara, konteyner,
 baslik.
 
 <h3 id="grid">Izgara</h3>
@@ -346,14 +346,14 @@ Flexbox uzerine kurulu duyarli bir `flex-N` izgarasi (1 → 12 sutun).
 
 > **Erisilebilirlik notu.** Gorsel sira DOM sirasina uygun olmalidir.
 > Satirlari `flex-direction: row-reverse` veya `order:` ile yeniden
-> siralamaktan kacinin — ekran okuyuculari ve klavye kullanicilari
+> siralamaktan kacinin – ekran okuyuculari ve klavye kullanicilari
 > goruntulemeyi degil kaynagi takip eder.
 
 <h3 id="header">Baslik ve hamburger navigasyon</h3>
 
 Duyarli hamburger acma/kapama ile tam bir salt-CSS baslik. **Sifir
 JavaScript.** Asagidaki kod parcasini zaten `skeletonic.min.css`
-yukleyen bos bir HTML sayfasina kopyalayin — menu kendi basina
+yukleyen bos bir HTML sayfasina kopyalayin – menu kendi basina
 dogru sekilde acilir, kapanir ve odagi yakalar.
 
 ```html
@@ -431,8 +431,8 @@ dogru sekilde acilir, kapanir ve odagi yakalar.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic Stylus bilesenleri",
-  "description": "Skeletonic Stylus v2.0.0 ile gelen tum bilesenler.",
+  "name": "Skeletonic bilesenleri",
+  "description": "Skeletonic v2.0.0 ile gelen tum bilesenler.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

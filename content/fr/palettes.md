@@ -1,14 +1,14 @@
 ---
 title: "Palettes"
-description: "Palettes de couleurs Material, Tachyons et web-safe livrées dans Skeletonic Stylus v2.0.0."
+description: "Palettes de couleurs Material, Tachyons et web-safe livrées dans Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/fr/palettes/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "palette css, material, tachyons, websafe, design tokens"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 livre **trois palettes de couleurs optionnelles**,
+Skeletonic v2.0.0 livre **trois palettes de couleurs optionnelles**,
 chacune distribuée sous forme de feuille de style minifiée afin de ne
 charger que le nécessaire.
 
@@ -105,7 +105,7 @@ La feuille de style principale propose une échelle de gris accessible en
 
 <hr class="hr-text" data-content="Marque">
 
-## Couleurs de marque (v2.0.0 — contraste AA)
+## Couleurs de marque (v2.0.0 – contraste AA)
 
 Dans la v2.0.0, les jetons primaire et secondaire ont été assombris
 pour atteindre un **contraste WCAG 4,5:1** contre le texte blanc par
@@ -124,7 +124,7 @@ défaut.
 </div>
 
 > **Note.** `--cl-tertiary` (#757c8a) atteint un rapport de contraste de
-> 4.71:1 sur fond blanc — conforme AA pour le **texte de grande taille**
+> 4.71:1 sur fond blanc – conforme AA pour le **texte de grande taille**
 > (≥ 18 px gras / ≥ 24 px normal) mais pas pour le corps de texte.
 > Associez-le à des arrière-plans plus sombres ou utilisez-le uniquement
 > pour des éléments décoratifs non essentiels.
@@ -134,7 +134,7 @@ défaut.
 ## Classes utilitaires de la palette Tachyons
 
 En chargeant `skeletonic-tachyons.min.css`, vous obtenez un ensemble
-complet de classes de couleur à usage unique — même artefact livré,
+complet de classes de couleur à usage unique – même artefact livré,
 module optionnel.
 
 ```html

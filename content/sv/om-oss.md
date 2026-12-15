@@ -1,14 +1,14 @@
 ---
-title: "Om Skeletonic Stylus"
-description: "Skeletonic Stylus ar ett CSS-bibliotek med oppen kallkod byggt i Stylus for tillganglig, snabb och modular UI-styling."
+title: "Om Skeletonic"
+description: "Skeletonic ar ett CSS-bibliotek med oppen kallkod byggt i Stylus for tillganglig, snabb och modular UI-styling."
 layout: page
 permalink: https://skeletonic.com/sv/om-oss/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: sv
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, om oss, stylus, css ramverk, filosofi"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Kortversionen
 
-**Skeletonic Stylus** ar ett [Stylus](https://stylus-lang.com)-CSS-bibliotek med oppen kallkod for tillganglig, snabb och modular UI-styling.
+**Skeletonic** ar ett [Stylus](https://stylus-lang.com)-CSS-bibliotek med oppen kallkod for tillganglig, snabb och modular UI-styling.
 
 Det foddes 2018 som ett personligt experiment i att **leverera mindre CSS** utan att ge upp ergonomin hos ett riktigt komponentbibliotek. Atta ar senare ar malet oforandrat.
 
@@ -96,13 +96,13 @@ Det foddes 2018 som ett personligt experiment i att **leverera mindre CSS** utan
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Tillganglighet" width="64" height="64" loading="lazy" decoding="async">
     <h3>Tillganglighet</h3>
-    <p>WCAG&nbsp;2.2 inbyggt: focus-visible-ringar, AA-kontrast, skip-link-hjalp, tangentbordsvanliga komponenter, stod for reducerad rorelse — inget extra stylesheet, inget <code>aria-*</code>-boilerplate.</p>
+    <p>WCAG&nbsp;2.2 inbyggt: focus-visible-ringar, AA-kontrast, skip-link-hjalp, tangentbordsvanliga komponenter, stod for reducerad rorelse – inget extra stylesheet, inget <code>aria-*</code>-boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Komponentblock" width="64" height="64" loading="lazy" decoding="async">
     <h3>Komponentbibliotek</h3>
-    <p>Modulara CSS-komponenter och Stylus-mixins. Knappar, formular, kort, notiser, marken, paletter och animationer — rent, modulart, redo att anvanda.</p>
+    <p>Modulara CSS-komponenter och Stylus-mixins. Knappar, formular, kort, notiser, marken, paletter och animationer – rent, modulart, redo att anvanda.</p>
   </article>
 
   <article class="feature-card">
@@ -116,7 +116,7 @@ Det foddes 2018 som ett personligt experiment i att **leverera mindre CSS** utan
 
 Ett enda, egenhostat stylesheet tacker typografi, knappar, formular, kort, tabeller, paletter, animationer och utility-klasser. Inget JavaScript. Inget byggsteg kravs. Inga peer-beroenden till Bootstrap, Tailwind eller Bulma.
 
-| Funktion | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Funktion | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Gzippad storlek | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | WCAG 2.2-uppfyllnad | **Inbyggt** | Delvis | Manuellt | Delvis |
@@ -131,7 +131,7 @@ Ett enda, egenhostat stylesheet tacker typografi, knappar, formular, kort, tabel
 
 1. **Tillganglighet ar golvet, inte taket.** WCAG 2.2-uppfyllnad ar inbyggt i varje komponent, inte paklistrat som ett "tema".
 2. **Varje byte raknas.** Ett enda utlevererat stylesheet ska inte spranga sidviktsbudgeten. Taket pa 8&nbsp;KB gzippat tillapas i CI.
-3. **Cascade layers slar specificitetskrig.** Overskriv vad som helst med sjalvfortroende — inget `!important`, inga DOM-ordningstrick.
+3. **Cascade layers slar specificitetskrig.** Overskriv vad som helst med sjalvfortroende – inget `!important`, inga DOM-ordningstrick.
 4. **Stylus ar fortfarande bra.** Koncist, uttrycksfullt och haller biblioteket pa ~3 000 lasbara rader.
 5. **Tradigt ar en funktion.** Inga JS-beroenden. Ingen magi vid byggtid. Inga brotande namnbyten. CSS-klasser som gor exakt det deras namn sager.
 6. **Anpassningsbart pa sekunder.** Nativa CSS custom properties for farger, avstand, typografi och radier.
@@ -139,7 +139,7 @@ Ett enda, egenhostat stylesheet tacker typografi, knappar, formular, kort, tabel
 
 ## Versionshantering &amp; semver
 
-Skeletonic Stylus foljer [Semantic Versioning 2.0](https://semver.org).
+Skeletonic foljer [Semantic Versioning 2.0](https://semver.org).
 
 | Niva | Nar | Exempel |
 |---|---|---|
@@ -151,10 +151,10 @@ Alla offentliga klassnamn, alla CSS custom properties och alla exporterade Stylu
 
 ## Forvaltning
 
-Skeletonic Stylus ar designat, byggt och underhallet av
+Skeletonic ar designat, byggt och underhallet av
 [Sebastien Rousseau](https://sebastienrousseau.com). Dubbellicensierat
 under [MIT](https://opensource.org/licenses/MIT) och
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Arenden, ideer och bidrag ar valkomna —
+Arenden, ideer och bidrag ar valkomna –
 [se bidragsguiden](/sv/bidra/).

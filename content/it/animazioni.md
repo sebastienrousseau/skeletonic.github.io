@@ -1,15 +1,15 @@
 ---
 title: "Animazioni"
-description: "Modulo animazioni opzionale incluso in Skeletonic Stylus v2.0.0 — bounce, pulse, fade, zoom, shake e altro, il tutto dietro prefers-reduced-motion."
+description: "Modulo animazioni opzionale incluso in Skeletonic v2.0.0 – bounce, pulse, fade, zoom, shake e altro, il tutto dietro prefers-reduced-motion."
 layout: page
 permalink: https://skeletonic.com/it/animazioni/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: it
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "animazioni css, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -22,7 +22,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -63,13 +63,13 @@ Il **modulo animazioni** e distribuito come file opzionale separato cosi il fogl
 ```
 
 Ogni classe di animazione e racchiusa in un blocco
-**`@media (prefers-reduced-motion: no-preference)`** nella v2.0.0, il che significa che un utente che ha impostato "ridurre il movimento" a livello di sistema operativo non vedra alcuna animazione — il layout funziona comunque, il movimento viene semplicemente soppresso.
+**`@media (prefers-reduced-motion: no-preference)`** nella v2.0.0, il che significa che un utente che ha impostato "ridurre il movimento" a livello di sistema operativo non vedra alcuna animazione – il layout funziona comunque, il movimento viene semplicemente soppresso.
 
 <noscript>
 <p class="anim-banner anim-banner--warn">
   <strong>JavaScript is disabled.</strong> The animation gallery needs JS
   for the hover-replay and copy-class interactions, but every animation
-  itself is pure CSS — pulling
+  itself is pure CSS – pulling
   <code>skeletonic-animations.min.css</code> into your page and applying
   any class on this page works without any script.
 </p>
@@ -77,7 +77,7 @@ Ogni classe di animazione e racchiusa in un blocco
 
 <aside id="anim-rm-banner" class="anim-banner anim-banner--info" hidden>
   <strong>Your OS has Reduce Motion enabled.</strong>
-  Skeletonic correctly honours that — every keyframe is gated behind
+  Skeletonic correctly honours that – every keyframe is gated behind
   <code>prefers-reduced-motion: no-preference</code>, so the targets below
   will stay still. To preview the demos:
   <span class="anim-banner-actions">

@@ -28,6 +28,9 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Test the 404 Worker
+        run: make test
+
       - name: Install ssg
         run: |
           archive="ssg-v${SSG_VERSION}-x86_64-unknown-linux-musl.tar.gz"
@@ -84,6 +87,7 @@ jobs:
             --exclude '^https://skeletonic\.io'
             --exclude '^https://(www\.)?skeletonic\.com'
             --exclude '^https?://(www\.)?npmjs\.com'
+            --exclude '^https?://(www\.)?unsplash\.com'
             public/**/*.html
 
   # The layouts come from the scaffold theme in ssg-themes.github.io.

@@ -29,7 +29,6 @@ from __future__ import annotations
 import json
 import re
 import shutil
-import subprocess
 import sys
 from pathlib import Path
 
@@ -153,14 +152,32 @@ def prune_feeds(out: Path) -> None:
         )
 
 
-def _last_commit_date() -> str:
-    result = subprocess.run(
-        ["git", "log", "-1", "--format=%cs"],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    return result.stdout.strip() or "1970-01-01"
+CANONICAL_GUIDE = re.compile(r"^canonical_guide:\s*(\S+)\s*$", re.MULTILINE)
+HREFLANG = re.compile(r'<link rel="alternate"[^>]*\bhreflang="[^"]+"[^>]*>')
+
+
+def canonicalize_english_guides(out: Path, base_url: str) -> int:
+    count = 0
+    for source in (REPO / "content").glob("*/*.md"):
+        frontmatter = source.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+        target = CANONICAL_GUIDE.search(frontmatter)
+        if not target:
+            continue
+        permalink = PERMALINK.search(frontmatter)
+        if not permalink or not permalink.group(1).startswith(base_url + "/"):
+            sys.exit(f"prune-output: invalid permalink in {source}")
+        canonical_url = target.group(1)
+        if canonical_url != f"{base_url}/{source.stem}/" or not (out / source.stem / "index.html").is_file():
+            sys.exit(f"prune-output: {source} must name its published English guide")
+        route = permalink.group(1).removeprefix(base_url + "/")
+        page = out / route / "index.html"
+        original = page.read_text(encoding="utf-8")
+        updated, replacements = CANONICAL.subn(f'<link rel="canonical" href="{canonical_url}"', original)
+        if replacements != 1:
+            sys.exit(f"prune-output: expected one canonical link in {page}")
+        page.write_text(HREFLANG.sub("", updated), encoding="utf-8")
+        count += 1
+    return count
 
 
 def _canonical_urls(out: Path, base_url: str) -> list[str]:
@@ -177,10 +194,9 @@ def _canonical_urls(out: Path, base_url: str) -> list[str]:
 
 
 def write_sitemap(out: Path, base_url: str) -> int:
-    date = _last_commit_date()
     urls = _canonical_urls(out, base_url)
     entries = "".join(
-        f"  <url><loc>{u}</loc><lastmod>{date}</lastmod></url>\n" for u in urls
+        f"  <url><loc>{u}</loc></url>\n" for u in urls
     )
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -205,11 +221,12 @@ def main(argv: list[str]) -> None:
     publish_not_found(out)
     prune_feeds(out)
     thanks = mark_thanks_noindex(out, base_url)
+    english_copies = canonicalize_english_guides(out, base_url)
     pages = write_sitemap(out, base_url)
     publish_security_txt(out)
     print(
         f"prune-output: removed {removed} nested copies; 404.html only; "
-        f"{thanks} thank-you pages noindex; {pages} pages in sitemap.xml"
+        f"{thanks} thank-you pages noindex; {english_copies} English copies canonicalized; {pages} pages in sitemap.xml"
     )
 
 

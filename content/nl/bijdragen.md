@@ -1,14 +1,14 @@
 ---
 title: "Bijdragen"
-description: "Hoe je issues kunt indienen, wijzigingen kunt voorstellen en pull requests kunt insturen voor Skeletonic Stylus."
+description: "Hoe je issues kunt indienen, wijzigingen kunt voorstellen en pull requests kunt insturen voor Skeletonic."
 layout: page
 permalink: https://skeletonic.com/nl/bijdragen/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: nl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "bijdragen, open source, pull request, issue, conventies"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,8 +53,8 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus is een open-sourceproject; bijdragen van elke omvang
-zijn welkom — van typecorrecties tot nieuwe componenten.
+Skeletonic is een open-sourceproject; bijdragen van elke omvang
+zijn welkom – van typecorrecties tot nieuwe componenten.
 
 <hr class="hr-text" data-content="Snel starten">
 
@@ -95,7 +95,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requests
 
-1. Open eerst een issue voor alles wat niet triviaal is — bespaart herwerk.
+1. Open eerst een issue voor alles wat niet triviaal is – bespaart herwerk.
 2. Houd PR's gefocust: één logische wijziging per PR.
 3. Werk de `CHANGELOG.md` bij onder "Unreleased".
 4. Zorg dat CI groen is voordat je een review aanvraagt.

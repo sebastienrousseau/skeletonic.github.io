@@ -1,14 +1,14 @@
 ---
 title: "Bao mat &amp; chuoi cung ung"
-description: "Cach Skeletonic Stylus v2.0.0 bao mat pipeline build, ky ban phat hanh va cung cap SBOM."
+description: "Cach Skeletonic v2.0.0 bao mat pipeline build, ky ban phat hanh va cung cap SBOM."
 layout: page
 language: vi
 permalink: https://skeletonic.com/vi/bao-mat/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "bao mat css, sbom, cyclonedx, npm provenance, openssf scorecard, chuoi cung ung"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,8 +56,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Hieu suat
 
 - **45,7&nbsp;KB nen · 8,3&nbsp;KB gzip · 6,9&nbsp;KB brotli** cho stylesheet chinh day du.
-- **Khong JavaScript** — Stylus thuan → CSS thuan, khong ton chi phi thoi gian chay.
-- **Phan tang cascade** — ghi de thang ma khong can `!important`.
+- **Khong JavaScript** – Stylus thuan → CSS thuan, khong ton chi phi thoi gian chay.
+- **Phan tang cascade** – ghi de thang ma khong can `!important`.
 - **Ngan sach `size-limit` duoc thuc thi** trong CI moi commit.
 
 Hieu suat la mot kiem soat bao mat. Moi byte khong duoc giao la mot

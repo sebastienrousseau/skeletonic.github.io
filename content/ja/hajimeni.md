@@ -1,14 +1,14 @@
 ---
-title: "Skeletonic Stylus をはじめる"
-description: "Skeletonic Stylus を npm または CDN からインストールし、Stylus ビルドにインポートして、数秒で変数をオーバーライドする方法を解説します。"
+title: "Skeletonic をはじめる"
+description: "Skeletonic を npm または CDN からインストールし、Stylus ビルドにインポートして、数秒で変数をオーバーライドする方法を解説します。"
 layout: page
 permalink: https://skeletonic.com/ja/hajimeni/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic インストール, stylus セットアップ, css cdn, はじめに"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,13 +60,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## はじめに
 
-Skeletonic Stylus を初めて使いますか？ **v2.0.0** では、必要な機能だけを選ぶのがこれまで以上に簡単になりました。コアスタイルシートのフットプリントが非常に小さい（gzip圧縮で約7.7&nbsp;KB）ため、どの Web アプリにも素早く統合できます。JavaScript フレームワーク不要、CDN を使えばビルドステップも不要です。
+Skeletonic を初めて使いますか？ **v2.0.0** では、必要な機能だけを選ぶのがこれまで以上に簡単になりました。コアスタイルシートのフットプリントが非常に小さい（gzip圧縮で約7.7&nbsp;KB）ため、どの Web アプリにも素早く統合できます。JavaScript フレームワーク不要、CDN を使えばビルドステップも不要です。
 
 以下にすべての方法を網羅しています。必要なものを選んでください。
 
 ## 1. ダウンロードとインストール
 
-Skeletonic Stylus は **pnpm**、**npm**、**yarn** でインストールするか、CDN から直接読み込むことができます。お好みでディストリビューションファイルをローカルにセルフホストすることも可能です。
+Skeletonic は **pnpm**、**npm**、**yarn** でインストールするか、CDN から直接読み込むことができます。お好みでディストリビューションファイルをローカルにセルフホストすることも可能です。
 
 ### パッケージマネージャーから（推奨）
 
@@ -123,7 +123,7 @@ pnpm install
 pnpm run build
 ```
 
-> **ヒント:** コミットに署名してください — プロジェクトは CI で署名済みコミットを必須としています。`git commit -S -m "..."` を使うか、グローバル git 設定で `commit.gpgsign = true` を設定してください。
+> **ヒント:** コミットに署名してください – プロジェクトは CI で署名済みコミットを必須としています。`git commit -S -m "..."` を使うか、グローバル git 設定で `commit.gpgsign = true` を設定してください。
 
 ## 2. コンパイル済み CSS を使用する
 
@@ -137,7 +137,7 @@ pnpm run build
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons ユーティリティパレット | 7.3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | ウェブセーフパレット | 約4 KB |
 
-各モジュールは独立しています — 必要最小限の組み合わせを選んでください。
+各モジュールは独立しています – 必要最小限の組み合わせを選んでください。
 
 ## 3. Stylus から使用する
 
@@ -169,7 +169,7 @@ Skeletonic はデザイントークンを **CSS カスタムプロパティ** �
 }
 ```
 
-これだけです — プライマリカラーを使用するすべてのコンポーネントが追従します。
+これだけです – プライマリカラーを使用するすべてのコンポーネントが追従します。
 
 ## 5. インストールの確認
 
@@ -230,12 +230,12 @@ Skeletonic はデザイントークンを **CSS カスタムプロパティ** �
         └── skeletonic.styl  ← すべてを読み込む単一インポート
 ```
 
-各モジュールは独立しています — 必要なバンドルだけを取り込んで、CSS ペイロードを可能な限り小さく保ちましょう。
+各モジュールは独立しています – 必要なバンドルだけを取り込んで、CSS ペイロードを可能な限り小さく保ちましょう。
 
 ## よくある質問
 
-**Skeletonic Stylus はどのようにインストールしますか？**
-`pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます — ビルドステップは不要です。
+**Skeletonic はどのようにインストールしますか？**
+`pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます – ビルドステップは不要です。
 
 **JavaScript は必要ですか？**
 いいえ。コアスタイルシートは純粋な CSS であり、ランタイムコストはゼロです。コンポーネントは JavaScript なしで動作します。
@@ -247,7 +247,7 @@ Skeletonic はデザイントークンを **CSS カスタムプロパティ** �
 ミニファイ済みで38.8&nbsp;KB、**gzip圧縮で約7.7&nbsp;KB**、brotli で約6.7&nbsp;KB（フルコアスタイルシート）。8&nbsp;KB の上限は CI で強制されています。
 
 **どのライセンスを使用していますか？**
-MIT と Apache 2.0 のデュアルライセンスです — プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。
+MIT と Apache 2.0 のデュアルライセンスです – プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。
 
 <script type="application/ld+json">
 {
@@ -256,15 +256,15 @@ MIT と Apache 2.0 のデュアルライセンスです — プロジェクト�
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus はどのようにインストールしますか？",
+      "name": "Skeletonic はどのようにインストールしますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます — ビルドステップは不要です。"
+        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます – ビルドステップは不要です。"
       }
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus に JavaScript は必要ですか？",
+      "name": "Skeletonic に JavaScript は必要ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "いいえ。コアスタイルシートは純粋な CSS であり、ランタイムコストはゼロです。コンポーネントは JavaScript なしで動作します。"
@@ -272,7 +272,7 @@ MIT と Apache 2.0 のデュアルライセンスです — プロジェクト�
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus は WCAG 2.2 に対応していますか？",
+      "name": "Skeletonic は WCAG 2.2 に対応していますか？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "はい。v2.0.0 では、AA 準拠のコントラスト、focus-visible リング、スキップリンクヘルパー、モーション軽減対応、ダークモードがデフォルトで提供されます。"
@@ -280,7 +280,7 @@ MIT と Apache 2.0 のデュアルライセンスです — プロジェクト�
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus の gzip 圧縮後のサイズは？",
+      "name": "Skeletonic の gzip 圧縮後のサイズは？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "ミニファイ済みで 38.8 KB、gzip 圧縮で約 7.7 KB、brotli で約 6.7 KB（フルコアスタイルシート）。8 KB の上限はすべてのコミットで CI により強制されています。"
@@ -288,10 +288,10 @@ MIT と Apache 2.0 のデュアルライセンスです — プロジェクト�
     },
     {
       "@type": "Question",
-      "name": "Skeletonic Stylus はどのライセンスを使用していますか？",
+      "name": "Skeletonic はどのライセンスを使用していますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "MIT と Apache 2.0 のデュアルライセンスです — プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。"
+        "text": "MIT と Apache 2.0 のデュアルライセンスです – プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。"
       }
     }
   ]

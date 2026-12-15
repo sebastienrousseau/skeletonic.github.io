@@ -1,14 +1,14 @@
 ---
 title: "لوحات الألوان"
-description: "لوحات ألوان Material وTachyons والألوان الآمنة للويب المُشحونة مع Skeletonic Stylus الإصدار 2.0.0."
+description: "لوحات ألوان Material وTachyons والألوان الآمنة للويب المُشحونة مع Skeletonic الإصدار 2.0.0."
 layout: page
 permalink: https://skeletonic.com/ar/al-alwan/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "لوحة ألوان css, material, tachyons, websafe, رموز التصميم"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
 ---
 
-يشحن Skeletonic Stylus الإصدار 2.0.0 **ثلاث لوحات ألوان اختيارية**، كل
+يشحن Skeletonic الإصدار 2.0.0 **ثلاث لوحات ألوان اختيارية**، كل
 منها موزّعة كورقة أنماط مصغّرة خاصة بها حتى لا تدفع إلا ثمن ما تستخدمه.
 
 | اللوحة | الملف | الحجم (min) |
@@ -105,7 +105,7 @@ text_dir: "rtl"
 
 <hr class="hr-text" data-content="العلامة التجارية">
 
-## ألوان العلامة التجارية (الإصدار 2.0.0 — تباين AA)
+## ألوان العلامة التجارية (الإصدار 2.0.0 – تباين AA)
 
 في الإصدار 2.0.0 تم تغميق رموز الأساسي والثانوي لتحقيق
 **نسبة تباين WCAG بقيمة 4.5:1** مقابل النص الأبيض مباشرة.
@@ -123,7 +123,7 @@ text_dir: "rtl"
 </div>
 
 > **ملاحظة.** `--cl-tertiary` (#757c8a) يحقق نسبة تباين 4.71:1
-> على خلفية بيضاء — متوافق مع AA لـ **النص الكبير** (≥ 18 px غامق /
+> على خلفية بيضاء – متوافق مع AA لـ **النص الكبير** (≥ 18 px غامق /
 > ≥ 24 px عادي) لكن ليس لنص المتن. استخدمه مع خلفيات أغمق أو
 > استخدمه فقط للعناصر الزخرفية غير الأساسية.
 
@@ -132,7 +132,7 @@ text_dir: "rtl"
 ## فئات أدوات لوحة Tachyons
 
 عند تحميل `skeletonic-tachyons.min.css` تحصل على مجموعة كاملة من
-فئات الألوان أحادية الغرض — نفس الأداة المُشحونة، وحدة اختيارية.
+فئات الألوان أحادية الغرض – نفس الأداة المُشحونة، وحدة اختيارية.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

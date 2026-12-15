@@ -1,14 +1,14 @@
 ---
 title: "Безопасность и цепочка поставок"
-description: "Как Skeletonic Stylus v2.0.0 защищает конвейер сборки, подписывает релизы и поставляет SBOM."
+description: "Как Skeletonic v2.0.0 защищает конвейер сборки, подписывает релизы и поставляет SBOM."
 layout: page
 permalink: https://skeletonic.com/ru/bezopasnost/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css безопасность, sbom, cyclonedx, npm провенанс, openssf scorecard, цепочка поставок"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -56,11 +56,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ## Производительность
 
 - **45,7&nbsp;КБ минифицированный · 8,3&nbsp;КБ gzip · 6,9&nbsp;КБ brotli** для полного основного файла стилей.
-- **Без JavaScript** — чистый Stylus → чистый CSS, без затрат времени выполнения.
-- **Каскадные слои** — переопределения работают без `!important`.
+- **Без JavaScript** – чистый Stylus → чистый CSS, без затрат времени выполнения.
+- **Каскадные слои** – переопределения работают без `!important`.
 - **Бюджет `size-limit`** контролируется в CI при каждом коммите.
 
-Производительность — это элемент безопасности. Каждый не отправленный байт — это один байт меньше для аудита, подписания и проверки.
+Производительность – это элемент безопасности. Каждый не отправленный байт – это один байт меньше для аудита, подписания и проверки.
 
 ## Краткое резюме по цепочке поставок
 
@@ -70,7 +70,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 | **npm-провенанс** | Включён (`--provenance --access public`) |
 | **Подписанные git-теги** | Подписаны SSH-ключом мейнтейнера |
 | **Закреплённый Dependabot** | Еженедельные обновления, автоматическая проверка |
-| **Бюджеты размера** | `size-limit` — потолок 8 КБ gzip, при превышении CI падает |
+| **Бюджеты размера** | `size-limit` – потолок 8 КБ gzip, при превышении CI падает |
 | **Линтинг** | `stylelint` + проверки доступности при каждом push |
 | **CodeQL** | Включён для `javascript` и конфигурационных файлов |
 | **CVE-2023-44270** | **Исправлена** через `pnpm.overrides`, обновляющий `postcss@7` |

@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/fil/pagkapribado/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: fil
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "pagkapribado, gdpr, cookie, walang tracking"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -66,7 +66,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 1. **GitHub Pages access log.** Kapag nag-load ka ng anumang pahina, itinatala ng GitHub
    ang iyong IP address, ang URL ng kahilingan, at ang oras. Naaangkop ang privacy
-   policy ng GitHub — tingnan ang
+   policy ng GitHub – tingnan ang
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Ang contact form.** Kung isinumite mo ang form sa `/fil/makipag-ugnayan/`, ang
    data ay dumadaan sa [Formspree](https://formspree.io), na nagpapasa

@@ -1,6 +1,6 @@
-# Skeletonic Stylus 2.0 — Complete Technical & API Reference
+# Skeletonic 2.0 – Complete Technical & API Reference
 
-> Skeletonic Stylus is an accessible, modular, cascade-layered CSS library engineered for the post-bundler web. It delivers WCAG AAA compliance, OKLCH colours, and 100% native browser baselines in under 7.7 KB gzip.
+> Skeletonic is an accessible, modular, cascade-layered CSS library engineered for the post-bundler web. It delivers WCAG AAA compliance, OKLCH colours, and 100% native browser baselines in under 7.7 KB gzip.
 
 ## Quick Installation
 
@@ -15,7 +15,7 @@ npx @sebastienrousseau/skeletonic-stylus init
 
 ## Cascade Layer Architecture (@layer)
 
-Skeletonic Stylus structures its rules inside explicit native `@layer` blocks:
+Skeletonic structures its rules inside explicit native `@layer` blocks:
 - `@layer skeletonic.base`: Resets, HTML normalize, root custom properties, system font stacks.
 - `@layer skeletonic.layout`: Grid container, flexbox layout system, media query breakpoints.
 - `@layer skeletonic.elements`: Core HTML element primitives (buttons, inputs, tables, lists, code blocks).

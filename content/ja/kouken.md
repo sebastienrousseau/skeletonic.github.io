@@ -1,14 +1,14 @@
 ---
 title: "コントリビューション"
-description: "Skeletonic Stylus への Issue の報告、変更の提案、プルリクエストの提出方法。"
+description: "Skeletonic への Issue の報告、変更の提案、プルリクエストの提出方法。"
 layout: page
 permalink: https://skeletonic.com/ja/kouken/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "コントリビューション, オープンソース, プルリクエスト, issue, 規約"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus はオープンソースプロジェクトです。タイプミスの修正から新しいコンポーネントまで、あらゆる規模のコントリビューションを歓迎します。
+Skeletonic はオープンソースプロジェクトです。タイプミスの修正から新しいコンポーネントまで、あらゆる規模のコントリビューションを歓迎します。
 
 <hr class="hr-text" data-content="クイックスタート">
 
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## プルリクエスト
 
-1. 些細でない変更については、まず Issue を開いてください — 手戻りを防げます。
+1. 些細でない変更については、まず Issue を開いてください – 手戻りを防げます。
 2. PR は焦点を絞ってください：1つの論理的な変更につき1つの PR。
 3. 「Unreleased」の下の `CHANGELOG.md` を更新してください。
 4. レビューをリクエストする前に CI がグリーンであることを確認してください。

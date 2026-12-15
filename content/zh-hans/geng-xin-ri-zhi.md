@@ -1,13 +1,13 @@
 ---
 title: "更新日志"
-description: "Skeletonic Stylus 发布说明，包含 v2.0.0 完整详情。"
+description: "Skeletonic 发布说明，包含 v2.0.0 完整详情。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/geng-xin-ri-zhi/
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic 更新日志, 发布说明, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04（当前版本）
+## v2.0.0 – 2026-04（当前版本）
 
 "发布就绪"审查：无障碍、供应链、仓库整理。
 
@@ -71,7 +71,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - 添加 **focus-not-obscured** scroll-margin 辅助，用于固定页头。
 
 ### 构建与供应链
-- **级联层** — 每个块现在都位于 `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}` 中。
+- **级联层** – 每个块现在都位于 `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}` 中。
 - **CycloneDX SBOM** 作为 npm 压缩包的一部分生成。
 - **`size-limit` 预算** 在 CI 中强制执行：核心样式表 8 KB gzip 上限。
 - **CVE-2023-44270**（postcss 换行）通过 `pnpm.overrides` 修补。
@@ -85,9 +85,9 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 - 新的 `.github/workflows/npm-publish.yml` 基于标签驱动。
 
 ### Bug 修复（P0）
-- **`row $:after` 父选择器回归** — 将 `src/stylus/components/_grid.styl` 中错误的 `$` 替换为 `&`。
+- **`row $:after` 父选择器回归** – 将 `src/stylus/components/_grid.styl` 中错误的 `$` 替换为 `&`。
 - **`.alternate`** 错误地应用了 `animation-direction: reverse` 而非 `alternate`。
-- **`.alert-*` 命名空间** — `.alert.success` → `.alert.alert-success`，避免与状态类冲突。
+- **`.alert-*` 命名空间** – `.alert.success` → `.alert.alert-success`，避免与状态类冲突。
 
 [GitHub 上的完整 v2.0.0 发布说明 ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
 
@@ -95,10 +95,10 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 历史版本
 
-- **v1.1.6** — 内部清理，依赖更新。
-- **v1.1.5** — 新增 Material 色板。
-- **v1.1.0** — Tachyons 色板 + 栅格重构。
-- **v1.0.5** — WCAG 2.2 全面审查前的最后一个"遗留"版本。
-- **v1.0.0** — 首个公开发布（2018）。
+- **v1.1.6** – 内部清理，依赖更新。
+- **v1.1.5** – 新增 Material 色板。
+- **v1.1.0** – Tachyons 色板 + 栅格重构。
+- **v1.0.5** – WCAG 2.2 全面审查前的最后一个"遗留"版本。
+- **v1.0.0** – 首个公开发布（2018）。
 
 逐提交历史请查看 [GitHub Releases 页面 ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)。

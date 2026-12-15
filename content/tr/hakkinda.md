@@ -1,14 +1,14 @@
 ---
-title: "Skeletonic Stylus Hakkinda"
-description: "Skeletonic Stylus, erisilebilir, hizli ve moduler arayuz stillemesi icin olusturulmus acik kaynakli bir Stylus CSS kutuphanesidir."
+title: "Skeletonic Hakkinda"
+description: "Skeletonic, erisilebilir, hizli ve moduler arayuz stillemesi icin olusturulmus acik kaynakli bir Stylus CSS kutuphanesidir."
 layout: page
 permalink: https://skeletonic.com/tr/hakkinda/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: tr
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, hakkinda, stylus, css framework, felsefe"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Kisa ozet
 
-**Skeletonic Stylus**, erisilebilir, hizli ve moduler arayuz stillemesi
+**Skeletonic**, erisilebilir, hizli ve moduler arayuz stillemesi
 icin olusturulmus acik kaynakli bir
 [Stylus](https://stylus-lang.com) CSS kutuphanesidir.
 
@@ -100,13 +100,13 @@ yil sonra hedef degismedi.
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Erisilebilirlik simgesi" width="64" height="64" loading="lazy" decoding="async">
     <h3>Erisilebilirlik</h3>
-    <p>WCAG&nbsp;2.2 yerlesik: focus-visible halkalari, AA kontrast, atlama baglantisi yardimcilari, klavye dostu bilesenler, azaltilmis hareket destegi — ekstra stil sayfasi yok, <code>aria-*</code> sablonu yok.</p>
+    <p>WCAG&nbsp;2.2 yerlesik: focus-visible halkalari, AA kontrast, atlama baglantisi yardimcilari, klavye dostu bilesenler, azaltilmis hareket destegi – ekstra stil sayfasi yok, <code>aria-*</code> sablonu yok.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Bilesen bloklari" width="64" height="64" loading="lazy" decoding="async">
     <h3>Bilesen kutuphanesi</h3>
-    <p>Moduler CSS bilesenleri ve Stylus mixin'leri. Butonlar, formlar, kartlar, uyarilar, rozetler, paletler ve animasyonlar — temiz, moduler, kullanima hazir.</p>
+    <p>Moduler CSS bilesenleri ve Stylus mixin'leri. Butonlar, formlar, kartlar, uyarilar, rozetler, paletler ve animasyonlar – temiz, moduler, kullanima hazir.</p>
   </article>
 
   <article class="feature-card">
@@ -123,7 +123,7 @@ tablolar, paletler, animasyonlar ve yardimci siniflari kapsar. JavaScript
 yok. Derleme adimi gerekmez. Bootstrap, Tailwind veya Bulma'ya bagimlilik
 yok.
 
-| Ozellik | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Ozellik | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Gzipped boyut | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | WCAG 2.2 uyumlulugu | **Yerlesik** | Kismi | Manuel | Kismi |
@@ -141,7 +141,7 @@ yok.
 2. **Baytlar onemlidir.** Tek gonderilen stil sayfasi sayfa agirligi
    butcenizi asmamaldir. 8&nbsp;KB gzipped tavani CI'da zorunlu kilindi.
 3. **Cascade layer'lar ozgunluk savaslarini yener.** Herhangi bir seyi
-   guvenle gecersiz kilin — `!important` yok, DOM sirasi hileleri yok.
+   guvenle gecersiz kilin – `!important` yok, DOM sirasi hileleri yok.
 4. **Stylus hala iyidir.** Ozlu, ifadeli ve kutuphanenin ~3.000 okunabilir
    satirda kalmasini saglar.
 5. **Sikici olmak bir ozelliktir.** JS bagimliligi yok. Derleme zamani
@@ -154,7 +154,7 @@ yok.
 
 ## Surumleme ve semver
 
-Skeletonic Stylus, [Semantik Surumleme 2.0](https://semver.org) standartlarini takip eder.
+Skeletonic, [Semantik Surumleme 2.0](https://semver.org) standartlarini takip eder.
 
 | Artis | Ne zaman | Ornek |
 |---|---|---|
@@ -168,10 +168,10 @@ artis ve bir gecis rehberi gerektirir.
 
 ## Yonetim
 
-Skeletonic Stylus, [Sebastien Rousseau](https://sebastienrousseau.com)
+Skeletonic, [Sebastien Rousseau](https://sebastienrousseau.com)
 tarafindan tasarlanmis, gelistirilmis ve bakimi yapilmaktadir.
 [MIT](https://opensource.org/licenses/MIT) ve
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0) cift lisanslidir.
 
-Sorunlar, fikirler ve katkilar memnuniyetle karsilanir —
+Sorunlar, fikirler ve katkilar memnuniyetle karsilanir –
 [katki rehberine bakin](/tr/katki/).

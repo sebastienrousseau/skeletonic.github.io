@@ -1,14 +1,14 @@
 ---
-title: "Sobre o Skeletonic Stylus"
-description: "Skeletonic Stylus e uma biblioteca CSS Stylus de codigo aberto para estilizacao de interfaces acessiveis, rapidas e modulares."
+title: "Sobre o Skeletonic"
+description: "Skeletonic e uma biblioteca CSS Stylus de codigo aberto para estilizacao de interfaces acessiveis, rapidas e modulares."
 layout: page
 permalink: https://skeletonic.com/pt-br/sobre/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pt-br
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, sobre, stylus, css framework, filosofia"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## A versao resumida
 
-**Skeletonic Stylus** e uma biblioteca CSS [Stylus](https://stylus-lang.com) de codigo aberto para estilizacao de interfaces acessiveis, rapidas e modulares.
+**Skeletonic** e uma biblioteca CSS [Stylus](https://stylus-lang.com) de codigo aberto para estilizacao de interfaces acessiveis, rapidas e modulares.
 
 Nasceu em 2018 como um experimento pessoal em **entregar menos CSS** sem abrir mao da ergonomia de uma biblioteca de componentes real. Oito anos depois, o objetivo continua o mesmo.
 
@@ -96,13 +96,13 @@ Nasceu em 2018 como um experimento pessoal em **entregar menos CSS** sem abrir m
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Acessibilidade" width="64" height="64" loading="lazy" decoding="async">
     <h3>Acessibilidade</h3>
-    <p>WCAG&nbsp;2.2 integrado: aneis focus-visible, contraste AA, helpers de skip-link, componentes amigaveis ao teclado, suporte a movimento reduzido — sem stylesheet extra, sem boilerplate <code>aria-*</code>.</p>
+    <p>WCAG&nbsp;2.2 integrado: aneis focus-visible, contraste AA, helpers de skip-link, componentes amigaveis ao teclado, suporte a movimento reduzido – sem stylesheet extra, sem boilerplate <code>aria-*</code>.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Blocos de componentes" width="64" height="64" loading="lazy" decoding="async">
     <h3>Biblioteca de componentes</h3>
-    <p>Componentes CSS modulares e mixins Stylus. Botoes, formularios, cards, alertas, badges, paletas e animacoes — limpos, modulares, prontos para usar.</p>
+    <p>Componentes CSS modulares e mixins Stylus. Botoes, formularios, cards, alertas, badges, paletas e animacoes – limpos, modulares, prontos para usar.</p>
   </article>
 
   <article class="feature-card">
@@ -116,7 +116,7 @@ Nasceu em 2018 como um experimento pessoal em **entregar menos CSS** sem abrir m
 
 Uma unica folha de estilos auto-hospedada cobre tipografia, botoes, formularios, cards, tabelas, paletas, animacoes e classes utilitarias. Sem JavaScript. Sem etapa de build obrigatoria. Sem dependencias de Bootstrap, Tailwind ou Bulma.
 
-| Recurso | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Recurso | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Tamanho gzipped | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | Conformidade WCAG 2.2 | **Integrada** | Parcial | Manual | Parcial |
@@ -131,7 +131,7 @@ Uma unica folha de estilos auto-hospedada cobre tipografia, botoes, formularios,
 
 1. **Acessibilidade e o piso, nao o teto.** A conformidade com WCAG 2.2 esta integrada em cada componente, nunca adicionada como um "tema".
 2. **Cada byte importa.** Uma unica folha de estilos entregue nao deve estourar seu orcamento de peso de pagina. O limite de 8&nbsp;KB gzipped e aplicado no CI.
-3. **Cascade layers vencem guerras de especificidade.** Sobrescreva qualquer coisa com confianca — sem `!important`, sem truques de ordem no DOM.
+3. **Cascade layers vencem guerras de especificidade.** Sobrescreva qualquer coisa com confianca – sem `!important`, sem truques de ordem no DOM.
 4. **Stylus continua sendo uma otima opcao.** Conciso, expressivo e permite manter a biblioteca em ~3.000 linhas legiveis.
 5. **Chato e um recurso.** Sem dependencias JS. Sem magica em tempo de build. Sem renomeacoes que quebram compatibilidade. Classes CSS que fazem exatamente o que dizem.
 6. **Personalizavel em segundos.** CSS custom properties nativas para cores, espacamento, tipografia e bordas arredondadas.
@@ -139,7 +139,7 @@ Uma unica folha de estilos auto-hospedada cobre tipografia, botoes, formularios,
 
 ## Versionamento &amp; semver
 
-Skeletonic Stylus segue o [Semantic Versioning 2.0](https://semver.org).
+Skeletonic segue o [Semantic Versioning 2.0](https://semver.org).
 
 | Nivel | Quando | Exemplo |
 |---|---|---|
@@ -151,10 +151,10 @@ Todos os nomes de classes publicas, todas as CSS custom properties e todos os mi
 
 ## Responsabilidade
 
-Skeletonic Stylus e projetado, desenvolvido e mantido por
+Skeletonic e projetado, desenvolvido e mantido por
 [Sebastien Rousseau](https://sebastienrousseau.com). Licenciado sob
 [MIT](https://opensource.org/licenses/MIT) e
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Issues, ideias e contribuicoes sao bem-vindas —
+Issues, ideias e contribuicoes sao bem-vindas –
 [veja o guia de contribuicao](/pt-br/contribuir/).

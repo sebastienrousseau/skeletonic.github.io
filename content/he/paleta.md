@@ -1,14 +1,14 @@
 ---
 title: "פלטות"
-description: "פלטות צבעים של Material, Tachyons ו-web-safe הנשלחות עם Skeletonic Stylus v2.0.0."
+description: "פלטות צבעים של Material, Tachyons ו-web-safe הנשלחות עם Skeletonic v2.0.0."
 layout: page
 permalink: https://skeletonic.com/he/paleta/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: he
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "פלטת css, material, tachyons, websafe, טוקני עיצוב"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -54,7 +54,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
 ---
 
-Skeletonic Stylus v2.0.0 מגיעה עם **שלוש פלטות צבעים אופציונליות**,
+Skeletonic v2.0.0 מגיעה עם **שלוש פלטות צבעים אופציונליות**,
 כל אחת מופצת כגיליון סגנונות ממוזער נפרד כך שאתם משלמים רק על מה
 שאתם משתמשים.
 
@@ -106,7 +106,7 @@ Skeletonic Stylus v2.0.0 מגיעה עם **שלוש פלטות צבעים אופ
 
 <hr class="hr-text" data-content="מותג">
 
-## צבעי מותג (v2.0.0 — ניגודיות AA)
+## צבעי מותג (v2.0.0 – ניגודיות AA)
 
 ב-v2.0.0 טוקני הראשי והמשני הוכהו כדי לעמוד ביחס ניגודיות
 **WCAG 4.5:1** מול טקסט לבן ישירות מהקופסה.
@@ -124,7 +124,7 @@ Skeletonic Stylus v2.0.0 מגיעה עם **שלוש פלטות צבעים אופ
 </div>
 
 > **הערה.** `--cl-tertiary` (#757c8a) משיג יחס ניגודיות של 4.71:1
-> מול לבן — עומד בדרישות AA עבור **טקסט גדול** (≥ 18 px מודגש /
+> מול לבן – עומד בדרישות AA עבור **טקסט גדול** (≥ 18 px מודגש /
 > ≥ 24 px רגיל) אך לא עבור טקסט גוף. שלבו אותו עם רקעים כהים יותר
 > או השתמשו בו רק לאלמנטים דקורטיביים לא חיוניים.
 
@@ -133,7 +133,7 @@ Skeletonic Stylus v2.0.0 מגיעה עם **שלוש פלטות צבעים אופ
 ## מחלקות שירות של פלטת Tachyons
 
 כשאתם טוענים את `skeletonic-tachyons.min.css` אתם מקבלים סט מלא של
-מחלקות צבע חד-תכליתיות — אותו ארטיפקט נשלח, מודול הצטרפות.
+מחלקות צבע חד-תכליתיות – אותו ארטיפקט נשלח, מודול הצטרפות.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

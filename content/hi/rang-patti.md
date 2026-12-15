@@ -1,14 +1,14 @@
 ---
 title: "रंग पट्टी"
-description: "Skeletonic Stylus v2.0.0 में शिप Material, Tachyons और web-safe रंग पैलेट।"
+description: "Skeletonic v2.0.0 में शिप Material, Tachyons और web-safe रंग पैलेट।"
 layout: page
 permalink: https://skeletonic.com/hi/rang-patti/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css पैलेट, material, tachyons, websafe, डिज़ाइन टोकन"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 **तीन वैकल्पिक रंग पैलेट** शिप करती है,
+Skeletonic v2.0.0 **तीन वैकल्पिक रंग पैलेट** शिप करती है,
 प्रत्येक अपनी minified स्टाइलशीट के रूप में ताकि आप केवल उतना ही
 भुगतान करें जितना इस्तेमाल करें।
 
@@ -105,7 +105,7 @@ Skeletonic Stylus v2.0.0 **तीन वैकल्पिक रंग पै�
 
 <hr class="hr-text" data-content="ब्रांड">
 
-## ब्रांड रंग (v2.0.0 — AA कंट्रास्ट)
+## ब्रांड रंग (v2.0.0 – AA कंट्रास्ट)
 
 v2.0.0 में प्राइमरी और सेकंडरी टोकन को गहरा किया गया ताकि सफ़ेद
 टेक्स्ट के विरुद्ध **WCAG 4.5:1** कंट्रास्ट बॉक्स से निकलते ही पूरा
@@ -124,7 +124,7 @@ v2.0.0 में प्राइमरी और सेकंडरी टोक
 </div>
 
 > **ध्यान दें.** `--cl-tertiary` (#757c8a) सफ़ेद पृष्ठभूमि पर 4.71:1
-> कंट्रास्ट अनुपात प्राप्त करता है — **बड़े टेक्स्ट** (18 px बोल्ड /
+> कंट्रास्ट अनुपात प्राप्त करता है – **बड़े टेक्स्ट** (18 px बोल्ड /
 > 24 px सामान्य या अधिक) के लिए AA-अनुरूप, लेकिन बॉडी टेक्स्ट के लिए
 > नहीं। गहरे रंग की पृष्ठभूमि के साथ जोड़ें या केवल गैर-आवश्यक
 > सजावटी तत्वों के लिए उपयोग करें।
@@ -134,7 +134,7 @@ v2.0.0 में प्राइमरी और सेकंडरी टोक
 ## Tachyons पैलेट यूटिलिटी क्लास
 
 जब आप `skeletonic-tachyons.min.css` लोड करते हैं तो आपको एकल-उद्देश्य
-रंग क्लास का पूरा सेट मिलता है — वही शिप आर्टिफ़ैक्ट, ऑप्ट-इन
+रंग क्लास का पूरा सेट मिलता है – वही शिप आर्टिफ़ैक्ट, ऑप्ट-इन
 मॉड्यूल।
 
 ```html

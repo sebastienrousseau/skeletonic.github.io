@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/hi/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: hi
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "ऑफ़लाइन, service worker, pwa"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 जो पेज आपने खोलने की कोशिश की वह अभी कैश नहीं हुआ है, और आपका
 ब्राउज़र इस समय नेटवर्क तक नहीं पहुँच पा रहा।
 
-आप जो भी पहले विज़िट कर चुके हैं उसे अभी भी ब्राउज़ कर सकते हैं —
+आप जो भी पहले विज़िट कर चुके हैं उसे अभी भी ब्राउज़ कर सकते हैं –
 वे पेज आपके स्थानीय **service worker कैश** में हैं।
 
 <p class="text-center margin-top-3">

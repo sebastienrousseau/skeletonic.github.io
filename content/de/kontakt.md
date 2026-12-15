@@ -1,14 +1,14 @@
 ---
 title: "Kontakt"
-description: "Kontaktaufnahme zu Skeletonic Stylus — Fehlerberichte, Feature-Ideen, Partnerschaften oder allgemeines Feedback."
+description: "Kontaktaufnahme zu Skeletonic – Fehlerberichte, Feature-Ideen, Partnerschaften oder allgemeines Feedback."
 layout: contact
 permalink: https://skeletonic.com/de/kontakt/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: de
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "kontakt, support, feedback, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,7 +61,7 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-Der schnellste Weg zur Kontaktaufnahme ist das untenstehende Formular — es wird direkt über [Formspree](https://formspree.io) zugestellt. Für alles, was Code betrifft, bitte ein Issue auf
+Der schnellste Weg zur Kontaktaufnahme ist das untenstehende Formular – es wird direkt über [Formspree](https://formspree.io) zugestellt. Für alles, was Code betrifft, bitte ein Issue auf
 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues) eröffnen, damit die Konversation öffentlich und durchsuchbar bleibt.
 
-Für **Sicherheitsmeldungen** die [Sicherheitsseite](/de/sicherheit/) beachten — für Schwachstellen bitte keine öffentlichen Issues anlegen.
+Für **Sicherheitsmeldungen** die [Sicherheitsseite](/de/sicherheit/) beachten – für Schwachstellen bitte keine öffentlichen Issues anlegen.

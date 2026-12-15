@@ -1,14 +1,14 @@
 ---
-title: "Nipa Skeletonic Stylus"
-description: "Skeletonic Stylus jẹ ile-ikawe CSS Stylus orisun-ṣiṣi fun aṣa UI ti a le wọle si, ti o yara, ti o ni modulu."
+title: "Nipa Skeletonic"
+description: "Skeletonic jẹ ile-ikawe CSS Stylus orisun-ṣiṣi fun aṣa UI ti a le wọle si, ti o yara, ti o ni modulu."
 language: yo
 layout: page
 permalink: https://skeletonic.com/yo/nipa/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic, nipa, stylus, ilana css, imọran"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -68,7 +68,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Ni ṣoki
 
-**Skeletonic Stylus** jẹ ile-ikawe CSS [Stylus](https://stylus-lang.com)
+**Skeletonic** jẹ ile-ikawe CSS [Stylus](https://stylus-lang.com)
 orisun-ṣiṣi fun aṣa UI ti a le wọle si, ti o yara, ti o ni modulu.
 
 A bi i ni ọdun 2018 gẹgẹbi idanwo ti ara ẹni ninu **fifiranṣẹ CSS ti
@@ -99,13 +99,13 @@ o kere** laisi fifun awọn ọna iṣẹ ti ile-ikawe paati gidi silẹ. Lẹhi
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Eniyan irayẹ-si" width="64" height="64" loading="lazy" decoding="async">
     <h3>Irayẹ-si</h3>
-    <p>WCAG&nbsp;2.2 ti a fi sinu: awọn oruka focus-visible, iyatọ AA, awọn oluranlọwọ skip-link, awọn paati ti o rọrun fun itẹwe, atilẹyin idinku-iṣipopada — ko si iwe-aṣa afikun, ko si <code>aria-*</code> boilerplate.</p>
+    <p>WCAG&nbsp;2.2 ti a fi sinu: awọn oruka focus-visible, iyatọ AA, awọn oluranlọwọ skip-link, awọn paati ti o rọrun fun itẹwe, atilẹyin idinku-iṣipopada – ko si iwe-aṣa afikun, ko si <code>aria-*</code> boilerplate.</p>
   </article>
 
   <article class="feature-card">
     <img class="feature-icon" src="/images/icons/components.min.svg" alt="Awọn bulọọki paati" width="64" height="64" loading="lazy" decoding="async">
     <h3>Ile-ikawe paati</h3>
-    <p>Awọn paati CSS modulu ati awọn adalu Stylus. Awọn bọtini, awọn fọọmu, awọn kaadi, awọn itaniji, awọn aami, awọn palẹti ati awọn ere idasọnu — mimọ, modulu, ti setan lati fi sii.</p>
+    <p>Awọn paati CSS modulu ati awọn adalu Stylus. Awọn bọtini, awọn fọọmu, awọn kaadi, awọn itaniji, awọn aami, awọn palẹti ati awọn ere idasọnu – mimọ, modulu, ti setan lati fi sii.</p>
   </article>
 
   <article class="feature-card">
@@ -122,7 +122,7 @@ kaadi, awọn tabili, awọn palẹti, awọn ere idasọnu ati awọn kilasi
 iwulo. JavaScript kankan ko si. Ko si igbesẹ ikọ ti a beere. Ko si awọn
 igbarale ẹlẹgbẹ lori Bootstrap, Tailwind tabi Bulma.
 
-| Ẹya | Skeletonic Stylus | Bootstrap 5 | Tailwind CSS | Bulma |
+| Ẹya | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
 |---|---|---|---|---|
 | Iwọn gzipped | **7.7&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
 | Ibamu WCAG 2.2 | **Ti a kọ sinu** | Apakan | Afọwọṣe | Apakan |
@@ -141,7 +141,7 @@ igbarale ẹlẹgbẹ lori Bootstrap, Tailwind tabi Bulma.
    bọ isuna iwuwo oju-iwe rẹ. Opin 8&nbsp;KB gzipped ni a fi ipa mu
    ninu CI.
 3. **Awọn ipele cascade bori ogun specificity.** Ṣe atunṣe ohunkohun
-   pẹlu igboya — ko si `!important`, ko si awọn ẹtan aṣẹ-DOM.
+   pẹlu igboya – ko si `!important`, ko si awọn ẹtan aṣẹ-DOM.
 4. **Stylus si dara.** Kukuru, ifarahan, o si jẹ ki ile-ikawe wa ninu
    ~3,000 awọn ila ti a le ka.
 5. **Aibikita jẹ ẹya.** Ko si awọn igbarale JS. Ko si idan akoko-ikọ.
@@ -155,7 +155,7 @@ igbarale ẹlẹgbẹ lori Bootstrap, Tailwind tabi Bulma.
 
 ## Ẹya ati semver
 
-Skeletonic Stylus tẹle [Semantic Versioning 2.0](https://semver.org).
+Skeletonic tẹle [Semantic Versioning 2.0](https://semver.org).
 
 | Ilọsiwaju | Nigba ti | Apẹẹrẹ |
 |---|---|---|
@@ -169,10 +169,10 @@ Iyipada ti o fọ nkan ni ere ilọsiwaju pataki ati itọsọna iṣiwa.
 
 ## Iṣakoso
 
-Skeletonic Stylus ni a ṣe apẹrẹ, kọ, ati ṣe itọju nipasẹ
+Skeletonic ni a ṣe apẹrẹ, kọ, ati ṣe itọju nipasẹ
 [Sebastien Rousseau](https://sebastienrousseau.com). Ti a fun ni
 iwe-aṣẹ meji labẹ [MIT](https://opensource.org/licenses/MIT) ati
 [Apache 2.0](https://opensource.org/licenses/Apache-2.0).
 
-Awọn ọran, awọn ero, ati awọn ilowosi ni a kaabo —
+Awọn ọran, awọn ero, ati awọn ilowosi ni a kaabo –
 [wo itọsọna ilowosi](/yo/se-alabapin/).

@@ -1,14 +1,14 @@
 ---
-title: "Memulai dengan Skeletonic Stylus"
-description: "Instal Skeletonic Stylus dari npm atau CDN, impor ke dalam build Stylus Anda, dan timpa variabel dalam hitungan detik."
+title: "Memulai dengan Skeletonic"
+description: "Instal Skeletonic dari npm atau CDN, impor ke dalam build Stylus Anda, dan timpa variabel dalam hitungan detik."
 layout: page
 permalink: https://skeletonic.com/id/memulai/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: id
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "instal skeletonic, setup stylus, css cdn, memulai"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -60,13 +60,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Pendahuluan
 
-Baru mengenal Skeletonic Stylus? Di **v2.0.0** lebih mudah dari sebelumnya untuk memilih fitur yang Anda butuhkan. Berkat jejak yang kecil (8,3&nbsp;KB gzipped untuk stylesheet inti), ia terintegrasi dengan cepat ke dalam aplikasi web apa pun — tidak perlu framework JavaScript, tidak perlu langkah build jika Anda menggunakan CDN.
+Baru mengenal Skeletonic? Di **v2.0.0** lebih mudah dari sebelumnya untuk memilih fitur yang Anda butuhkan. Berkat jejak yang kecil (8,3&nbsp;KB gzipped untuk stylesheet inti), ia terintegrasi dengan cepat ke dalam aplikasi web apa pun – tidak perlu framework JavaScript, tidak perlu langkah build jika Anda menggunakan CDN.
 
-Setiap jalur dibahas di bawah — pilih yang sesuai.
+Setiap jalur dibahas di bawah – pilih yang sesuai.
 
 ## 1. Unduh dan instal
 
-Anda dapat menginstal Skeletonic Stylus melalui **pnpm**, **npm**, atau **yarn**, atau memuatnya langsung dari CDN. Anda juga dapat meng-host sendiri file distribusi secara lokal jika diinginkan.
+Anda dapat menginstal Skeletonic melalui **pnpm**, **npm**, atau **yarn**, atau memuatnya langsung dari CDN. Anda juga dapat meng-host sendiri file distribusi secara lokal jika diinginkan.
 
 ### Dari pengelola paket (direkomendasikan)
 
@@ -125,7 +125,7 @@ pnpm install
 pnpm run build
 ```
 
-> **Tips:** tandatangani commit Anda — proyek ini mewajibkan commit yang ditandatangani di CI.
+> **Tips:** tandatangani commit Anda – proyek ini mewajibkan commit yang ditandatangani di CI.
 > Gunakan `git commit -S -m "..."` (atau atur `commit.gpgsign = true` di konfigurasi git global Anda).
 
 ## 2. Gunakan CSS yang sudah dikompilasi
@@ -140,7 +140,7 @@ Pustaka ini menyediakan beberapa bundle yang sudah dibuat sebelumnya di bawah `d
 | `palettes/tachyons/skeletonic-tachyons.min.css` | Palet utilitas Tachyons | 7,3 KB |
 | `palettes/websafe/skeletonic-websafe.min.css` | Palet web-safe | ≈3.5 KB |
 
-Setiap modul berdiri sendiri — pilih kombinasi terkecil yang Anda butuhkan.
+Setiap modul berdiri sendiri – pilih kombinasi terkecil yang Anda butuhkan.
 
 ## 3. Gunakan dari Stylus
 
@@ -172,7 +172,7 @@ Skeletonic mengekspos token desainnya sebagai **CSS custom properties** sehingga
 }
 ```
 
-Selesai — setiap komponen yang menggunakan warna primer akan mengikuti.
+Selesai – setiap komponen yang menggunakan warna primer akan mengikuti.
 
 ## 5. Verifikasi instalasi
 
@@ -233,12 +233,12 @@ Di dalam paket Anda akan menemukan setiap file sumber, bundle CSS yang dikompila
         └── skeletonic.styl  ← satu impor yang menarik semuanya
 ```
 
-Setiap modul berdiri sendiri — ambil hanya bundle yang Anda butuhkan untuk menjaga payload CSS sekecil mungkin.
+Setiap modul berdiri sendiri – ambil hanya bundle yang Anda butuhkan untuk menjaga payload CSS sekecil mungkin.
 
 ## Pertanyaan yang sering diajukan
 
-**Bagaimana cara menginstal Skeletonic Stylus?**
-Jalankan `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Atau muat CSS yang sudah dikompilasi langsung dari CDN — tidak perlu langkah build.
+**Bagaimana cara menginstal Skeletonic?**
+Jalankan `pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0`. Atau muat CSS yang sudah dikompilasi langsung dari CDN – tidak perlu langkah build.
 
 **Apakah memerlukan JavaScript?**
 Tidak. Stylesheet inti adalah CSS murni, tanpa biaya runtime. Komponen bekerja tanpa satu baris pun JS.
@@ -250,7 +250,7 @@ Ya. v2.0.0 menyertakan kontras sesuai AA, cincin focus-visible, pembantu skip-li
 45,7&nbsp;KB diminifikasi, **8,3&nbsp;KB gzipped**, 6,9&nbsp;KB brotli untuk stylesheet inti lengkap. Batas 8&nbsp;KB ditegakkan di CI.
 
 **Lisensi apa yang digunakan?**
-Berlisensi ganda di bawah MIT dan Apache 2.0 — pilih yang sesuai kebutuhan proyek Anda. Gratis untuk penggunaan komersial dan pribadi.
+Berlisensi ganda di bawah MIT dan Apache 2.0 – pilih yang sesuai kebutuhan proyek Anda. Gratis untuk penggunaan komersial dan pribadi.
 
 <script type="application/ld+json">
 {
@@ -259,15 +259,15 @@ Berlisensi ganda di bawah MIT dan Apache 2.0 — pilih yang sesuai kebutuhan pro
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Bagaimana cara menginstal Skeletonic Stylus?",
+      "name": "Bagaimana cara menginstal Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jalankan pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Atau muat CSS yang sudah dikompilasi langsung dari CDN — tidak perlu langkah build."
+        "text": "Jalankan pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0. Atau muat CSS yang sudah dikompilasi langsung dari CDN – tidak perlu langkah build."
       }
     },
     {
       "@type": "Question",
-      "name": "Apakah Skeletonic Stylus memerlukan JavaScript?",
+      "name": "Apakah Skeletonic memerlukan JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tidak. Stylesheet inti adalah CSS murni, tanpa biaya runtime. Komponen bekerja tanpa satu baris pun JavaScript."
@@ -275,7 +275,7 @@ Berlisensi ganda di bawah MIT dan Apache 2.0 — pilih yang sesuai kebutuhan pro
     },
     {
       "@type": "Question",
-      "name": "Apakah Skeletonic Stylus siap WCAG 2.2?",
+      "name": "Apakah Skeletonic siap WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ya. v2.0.0 menyertakan kontras sesuai AA, cincin focus-visible, pembantu skip-link, dukungan reduced-motion, dan mode gelap secara bawaan."
@@ -283,7 +283,7 @@ Berlisensi ganda di bawah MIT dan Apache 2.0 — pilih yang sesuai kebutuhan pro
     },
     {
       "@type": "Question",
-      "name": "Berapa ukuran gzipped Skeletonic Stylus?",
+      "name": "Berapa ukuran gzipped Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "45,7 KB diminifikasi, 8,3 KB gzipped, 6,9 KB brotli untuk stylesheet inti lengkap. Batas 8 KB ditegakkan di CI pada setiap commit."
@@ -291,10 +291,10 @@ Berlisensi ganda di bawah MIT dan Apache 2.0 — pilih yang sesuai kebutuhan pro
     },
     {
       "@type": "Question",
-      "name": "Lisensi apa yang digunakan Skeletonic Stylus?",
+      "name": "Lisensi apa yang digunakan Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Berlisensi ganda di bawah MIT dan Apache 2.0 — pilih yang sesuai kebutuhan proyek Anda. Gratis untuk penggunaan komersial dan pribadi."
+        "text": "Berlisensi ganda di bawah MIT dan Apache 2.0 – pilih yang sesuai kebutuhan proyek Anda. Gratis untuk penggunaan komersial dan pribadi."
       }
     }
   ]

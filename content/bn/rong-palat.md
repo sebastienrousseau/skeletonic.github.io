@@ -1,14 +1,14 @@
 ---
 title: "রঙ প্যালেট"
-description: "Skeletonic Stylus v2.0.0-এর সাথে শিপ করা Material, Tachyons এবং web-safe রঙ প্যালেট।"
+description: "Skeletonic v2.0.0-এর সাথে শিপ করা Material, Tachyons এবং web-safe রঙ প্যালেট।"
 layout: page
 permalink: https://skeletonic.com/bn/rong-palat/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palette, material, tachyons, websafe, design tokens"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 **তিনটি ঐচ্ছিক রঙ প্যালেট** শিপ করে,
+Skeletonic v2.0.0 **তিনটি ঐচ্ছিক রঙ প্যালেট** শিপ করে,
 প্রতিটি নিজস্ব মিনিফাইড স্টাইলশিট হিসেবে বিতরিত যাতে আপনি শুধু
 যা ব্যবহার করেন তার জন্যই খরচ করেন।
 
@@ -105,7 +105,7 @@ Skeletonic Stylus v2.0.0 **তিনটি ঐচ্ছিক রঙ প্য�
 
 <hr class="hr-text" data-content="ব্র্যান্ড">
 
-## ব্র্যান্ড রঙ (v2.0.0 — AA কনট্রাস্ট)
+## ব্র্যান্ড রঙ (v2.0.0 – AA কনট্রাস্ট)
 
 v2.0.0-এ প্রাইমারি ও সেকেন্ডারি টোকেন সাদা টেক্সটের বিপরীতে
 **WCAG 4.5:1** কনট্রাস্ট পূরণ করতে গাঢ় করা হয়েছে।
@@ -123,7 +123,7 @@ v2.0.0-এ প্রাইমারি ও সেকেন্ডারি টো
 </div>
 
 > **টীকা।** `--cl-tertiary` (#757c8a) সাদা পটভূমির বিপরীতে 4.71:1
-> কনট্রাস্ট অনুপাত অর্জন করে — **বড় টেক্সটের** জন্য AA-সামঞ্জস্যপূর্ণ
+> কনট্রাস্ট অনুপাত অর্জন করে – **বড় টেক্সটের** জন্য AA-সামঞ্জস্যপূর্ণ
 > (≥ 18 px বোল্ড / ≥ 24 px রেগুলার) কিন্তু বডি টেক্সটের জন্য নয়।
 > গাঢ় পটভূমির সাথে জোড়া দিন অথবা শুধু অপ্রয়োজনীয় সজ্জাসংক্রান্ত
 > উপাদানের জন্য ব্যবহার করুন।
@@ -133,7 +133,7 @@ v2.0.0-এ প্রাইমারি ও সেকেন্ডারি টো
 ## Tachyons প্যালেট ইউটিলিটি ক্লাস
 
 আপনি `skeletonic-tachyons.min.css` লোড করলে একক-উদ্দেশ্যের রঙ
-ক্লাসের একটি সম্পূর্ণ সেট পাবেন — একই শিপড আর্টিফ্যাক্ট, অপ্ট-ইন মডিউল।
+ক্লাসের একটি সম্পূর্ণ সেট পাবেন – একই শিপড আর্টিফ্যাক্ট, অপ্ট-ইন মডিউল।
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

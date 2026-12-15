@@ -6,9 +6,9 @@ permalink: https://skeletonic.com/ru/konfidentsialnost/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "конфиденциальность, gdpr, cookies, без отслеживания"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -64,7 +64,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## Какие данные собираются
 
-1. **Журналы доступа GitHub Pages.** При загрузке любой страницы GitHub записывает ваш IP-адрес, URL запроса и время. Применяется политика конфиденциальности GitHub — смотрите
+1. **Журналы доступа GitHub Pages.** При загрузке любой страницы GitHub записывает ваш IP-адрес, URL запроса и время. Применяется политика конфиденциальности GitHub – смотрите
    [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 2. **Контактная форма.** Если вы отправите форму на `/ru/kontakt/`, данные пройдут через [Formspree](https://formspree.io), который перенаправит их на почту мейнтейнера. Применяется политика конфиденциальности Formspree.
 3. **Service worker.** Скрипт `sw.js` кеширует HTML, CSS, JS и изображения **локально в вашем браузере**, чтобы сайт работал офлайн. Ничего никуда не отправляется.

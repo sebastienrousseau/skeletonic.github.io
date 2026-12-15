@@ -1,14 +1,14 @@
 ---
 title: "Компоненты"
-description: "Живые HTML-примеры каждого компонента Skeletonic Stylus — сгруппированные, с якорями, отрисованные тем же файлом стилей, который демонстрируется."
+description: "Живые HTML-примеры каждого компонента Skeletonic – сгруппированные, с якорями, отрисованные тем же файлом стилей, который демонстрируется."
 layout: page
 permalink: https://skeletonic.com/ru/komponenty/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ru
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "компоненты skeletonic, кнопки, карточки, формы, уведомления, бейджи, заголовок, навигация, css-only гамбургер"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,16 +58,16 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-Каждый пример ниже **отрисован тем же файлом стилей, который демонстрируется**. Без препроцессора. Без JavaScript. Без дополнительных зависимостей. Скопируйте любой фрагмент в чистый HTML-файл — и он работает.
+Каждый пример ниже **отрисован тем же файлом стилей, который демонстрируется**. Без препроцессора. Без JavaScript. Без дополнительных зависимостей. Скопируйте любой фрагмент в чистый HTML-файл – и он работает.
 
 <nav aria-label="На этой странице">
 <p><strong>На этой странице</strong></p>
 <ul>
-<li><strong>Элементы ввода</strong> — <a href="#buttons">Кнопки</a> · <a href="#badges">Бейджи</a></li>
-<li><strong>Обратная связь</strong> — <a href="#alerts">Уведомления</a></li>
-<li><strong>Поверхности</strong> — <a href="#cards">Карточки</a></li>
-<li><strong>Формы</strong> — <a href="#form-fields">Поля форм</a></li>
-<li><strong>Макет</strong> — <a href="#grid">Сетка</a> · <a href="#header">Заголовок и навигация-гамбургер</a></li>
+<li><strong>Элементы ввода</strong> – <a href="#buttons">Кнопки</a> · <a href="#badges">Бейджи</a></li>
+<li><strong>Обратная связь</strong> – <a href="#alerts">Уведомления</a></li>
+<li><strong>Поверхности</strong> – <a href="#cards">Карточки</a></li>
+<li><strong>Формы</strong> – <a href="#form-fields">Поля форм</a></li>
+<li><strong>Макет</strong> – <a href="#grid">Сетка</a> · <a href="#header">Заголовок и навигация-гамбургер</a></li>
 </ul>
 </nav>
 
@@ -143,7 +143,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="feedback">Обратная связь</h2>
 
-Поверхности, сообщающие посетителю, что что-то произошло — или вот-вот произойдёт.
+Поверхности, сообщающие посетителю, что что-то произошло – или вот-вот произойдёт.
 
 <h3 id="alerts">Уведомления</h3>
 
@@ -256,7 +256,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h3 id="form-fields">Поля форм</h3>
 
-Метки, текстовые поля, текстовые области, fieldset и legend — всё согласовано по размерам с остальной дизайн-системой.
+Метки, текстовые поля, текстовые области, fieldset и legend – всё согласовано по размерам с остальной дизайн-системой.
 
 ```html
 <form>
@@ -297,7 +297,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h2 id="layout">Макет</h2>
 
-Структурные примитивы — сетка, контейнер, заголовок — формирующие всю страницу.
+Структурные примитивы – сетка, контейнер, заголовок – формирующие всю страницу.
 
 <h3 id="grid">Сетка</h3>
 
@@ -330,12 +330,12 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 > **Примечание о доступности.** Визуальный порядок должен соответствовать
 > порядку в DOM. Избегайте изменения порядка строк с помощью
-> `flex-direction: row-reverse` или `order:` — экранные читалки и
+> `flex-direction: row-reverse` или `order:` – экранные читалки и
 > пользователи клавиатуры следуют исходному коду, а не отрисовке.
 
 <h3 id="header">Заголовок и навигация-гамбургер</h3>
 
-Полноценный заголовок на чистом CSS с адаптивным переключателем-гамбургером. **Без JavaScript.** Скопируйте фрагмент ниже в чистый HTML-файл, уже подключающий `skeletonic.min.css`, — и меню сворачивается, раскрывается и корректно удерживает фокус самостоятельно.
+Полноценный заголовок на чистом CSS с адаптивным переключателем-гамбургером. **Без JavaScript.** Скопируйте фрагмент ниже в чистый HTML-файл, уже подключающий `skeletonic.min.css`, – и меню сворачивается, раскрывается и корректно удерживает фокус самостоятельно.
 
 ```html
 <style>
@@ -411,8 +411,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Компоненты Skeletonic Stylus",
-  "description": "Все компоненты, входящие в Skeletonic Stylus v2.0.0.",
+  "name": "Компоненты Skeletonic",
+  "description": "Все компоненты, входящие в Skeletonic v2.0.0.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

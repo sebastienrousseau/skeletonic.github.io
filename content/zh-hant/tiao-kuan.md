@@ -1,14 +1,14 @@
 ---
 title: "使用條款"
-description: "管轄您使用 skeletonic.com 和 Skeletonic Stylus 函式庫的條款。"
+description: "管轄您使用 skeletonic.com 和 Skeletonic 函式庫的條款。"
 language: zh-hant
 layout: page
 permalink: https://skeletonic.com/zh-hant/tiao-kuan/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "使用條款, 授權, mit, apache 2"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -55,13 +55,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ## 1. 函式庫
 
-**Skeletonic Stylus** 採用 [MIT 授權條款](https://opensource.org/licenses/MIT) 和 [Apache 授權條款 2.0](https://opensource.org/licenses/Apache-2.0) 雙授權。您可以使用、複製、修改、合併、發佈、散佈、再授權和/或銷售本軟體的副本，但須遵守任一授權條款。
+**Skeletonic** 採用 [MIT 授權條款](https://opensource.org/licenses/MIT) 和 [Apache 授權條款 2.0](https://opensource.org/licenses/Apache-2.0) 雙授權。您可以使用、複製、修改、合併、發佈、散佈、再授權和/或銷售本軟體的副本，但須遵守任一授權條款。
 
 本函式庫以**「現狀」提供，不附帶任何形式的擔保**，無論明示或暗示，包括但不限於適銷性、特定用途適用性和不侵權的擔保。
 
 ## 2. 本網站
 
-`skeletonic.com` 的內容（文字、範例、截圖、版面）版權所有 © 2021 - 2026 Skeletonic CSS，保留所有權利，並以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權——您可以引用、翻譯或改編，但須註明出處。
+`skeletonic.com` 的內容（文字、範例、截圖、版面）版權所有 © 2021 - 2026 Skeletonic CSS，保留所有權利，並以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權––您可以引用、翻譯或改編，但須註明出處。
 
 ## 3. 商標
 

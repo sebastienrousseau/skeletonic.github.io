@@ -1,14 +1,14 @@
 ---
 title: "联系我们"
-description: "就 Skeletonic Stylus 的 Bug 报告、功能建议、合作或一般反馈与我们取得联系。"
+description: "就 Skeletonic 的 Bug 报告、功能建议、合作或一般反馈与我们取得联系。"
 language: zh-hans
 layout: contact
 permalink: https://skeletonic.com/zh-hans/lian-xi/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "联系, 支持, 反馈, skeletonic"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -61,6 +61,6 @@ form_message_label: "Message"
 form_submit_label: "Send Message"
 ---
 
-最快的联系方式是下方的表单——消息将通过 [Formspree](https://formspree.io) 直接发送到我的收件箱。与代码相关的问题请在 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues) 上创建 issue，以便讨论公开且可搜索。
+最快的联系方式是下方的表单––消息将通过 [Formspree](https://formspree.io) 直接发送到我的收件箱。与代码相关的问题请在 [GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues) 上创建 issue，以便讨论公开且可搜索。
 
-如需提交**安全报告**，请查看[安全页面](/zh-hans/an-quan/)——请勿为漏洞创建公开 issue。
+如需提交**安全报告**，请查看[安全页面](/zh-hans/an-quan/)––请勿为漏洞创建公开 issue。

@@ -1,14 +1,14 @@
 ---
-title: "প্রবেশাধিকার — v2.0.0-এ WCAG 2.2"
-description: "WCAG 2.2 সামঞ্জস্যের জন্য v2.0.0 বাক্সের বাইরে কী শিপ করে — ফোকাস রিং, কনট্রাস্ট, স্কিপ লিংক, মোশন এবং ডার্ক মোড।"
+title: "প্রবেশাধিকার – v2.0.0-এ WCAG 2.2"
+description: "WCAG 2.2 সামঞ্জস্যের জন্য v2.0.0 বাক্সের বাইরে কী শিপ করে – ফোকাস রিং, কনট্রাস্ট, স্কিপ লিংক, মোশন এবং ডার্ক মোড।"
 layout: page
 permalink: https://skeletonic.com/bn/probeshadhikar/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: bn
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wcag 2.2, প্রবেশাধিকার, focus visible, skip link, prefers reduced motion, কনট্রাস্ট"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -58,7 +58,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-> **Skeletonic Stylus v2.0.0 WCAG 2.2 সামঞ্জস্যকে ডিফল্ট আচরণ
+> **Skeletonic v2.0.0 WCAG 2.2 সামঞ্জস্যকে ডিফল্ট আচরণ
 > হিসেবে শিপ করে, ঐচ্ছিক থিম হিসেবে নয়।** এই পেজ ডকুমেন্ট করে
 > কী অন্তর্নির্মিত এবং সূক্ষ্ম নিয়ন্ত্রণের জন্য কোন মিক্সিনে
 > অপ্ট ইন করতে পারেন।
@@ -69,14 +69,14 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 | WCAG 2.2 SC | v2.0.0 কী করে | কীভাবে যাচাই করবেন |
 |---|---|---|
-| **1.4.3 কনট্রাস্ট (ন্যূনতম) — AA** | `--cl-primary` ও `--cl-secondary` সাদার বিপরীতে ≥ 4.5:1 এ গাঢ় করা | DevTools → contrast checker |
-| **1.4.11 নন-টেক্সট কনট্রাস্ট — AA** | ফর্ম বর্ডার, বাটন, ব্যাজ সব ≥ 3:1 | একই |
-| **2.4.7 ফোকাস ভিজিবল — AA** | প্রতিটি ফোকাসযোগ্য এলিমেন্টে একটি `:focus-visible` রিং (অন্ধকার পটভূমিতে হলুদ, হালকায় নীল) | যেকোনো পেজে `Tab` চাপুন |
-| **2.4.11 ফোকাস নট অবস্কিউরড — AA (2.2-এ নতুন)** | স্টিকি হেডারের হ্রাসকৃত উচ্চতা + ফোকাস scroll-margin | স্টিকি হেডারের পরে `Tab` চাপুন |
-| **2.5.8 টার্গেট সাইজ — AA (2.2-এ নতুন)** | বাটন / লিংক: ≥ 24×24 CSS px হিট এরিয়া | DevTools box model |
-| **1.4.12 টেক্সট স্পেসিং — AA** | সকল এলিমেন্ট ব্যবহারকারীর line-height / letter-spacing ওভাররাইড সম্মান করে | DevTools-এ ওভাররাইড করুন |
-| **2.3.3 ইন্টারেকশন থেকে অ্যানিমেশন — AAA** | সকল অ্যানিমেশন ক্লাস `@media (prefers-reduced-motion: no-preference)` এ মোড়ানো | OS-স্তরের reduce-motion |
-| **1.4.10 রিফ্লো — AA** | ৩২০ px-এ হরাইজন্টাল স্ক্রোল ছাড়া লেআউট কাজ করে | DevTools সরু ভিউপোর্ট |
+| **1.4.3 কনট্রাস্ট (ন্যূনতম) – AA** | `--cl-primary` ও `--cl-secondary` সাদার বিপরীতে ≥ 4.5:1 এ গাঢ় করা | DevTools → contrast checker |
+| **1.4.11 নন-টেক্সট কনট্রাস্ট – AA** | ফর্ম বর্ডার, বাটন, ব্যাজ সব ≥ 3:1 | একই |
+| **2.4.7 ফোকাস ভিজিবল – AA** | প্রতিটি ফোকাসযোগ্য এলিমেন্টে একটি `:focus-visible` রিং (অন্ধকার পটভূমিতে হলুদ, হালকায় নীল) | যেকোনো পেজে `Tab` চাপুন |
+| **2.4.11 ফোকাস নট অবস্কিউরড – AA (2.2-এ নতুন)** | স্টিকি হেডারের হ্রাসকৃত উচ্চতা + ফোকাস scroll-margin | স্টিকি হেডারের পরে `Tab` চাপুন |
+| **2.5.8 টার্গেট সাইজ – AA (2.2-এ নতুন)** | বাটন / লিংক: ≥ 24×24 CSS px হিট এরিয়া | DevTools box model |
+| **1.4.12 টেক্সট স্পেসিং – AA** | সকল এলিমেন্ট ব্যবহারকারীর line-height / letter-spacing ওভাররাইড সম্মান করে | DevTools-এ ওভাররাইড করুন |
+| **2.3.3 ইন্টারেকশন থেকে অ্যানিমেশন – AAA** | সকল অ্যানিমেশন ক্লাস `@media (prefers-reduced-motion: no-preference)` এ মোড়ানো | OS-স্তরের reduce-motion |
+| **1.4.10 রিফ্লো – AA** | ৩২০ px-এ হরাইজন্টাল স্ক্রোল ছাড়া লেআউট কাজ করে | DevTools সরু ভিউপোর্ট |
 | **ডার্ক মোড** | `prefers-color-scheme: dark` স্বয়ংক্রিয়ভাবে টোকেন পরিবর্তন করে | OS ডার্ক-মোড টগল |
 
 <hr class="hr-text" data-content="মিক্সিন">
@@ -116,7 +116,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 ক্লাসটি মূল স্টাইলশিটে **নেই** (তাই পেজ ওয়েট নড়ে না); এটি
 একটি ৪-লাইন স্নিপেট যা আপনি নিজে তৈরি করেন অথবা অন্তর্ভুক্ত
-`skip-link()` মিক্সিন ব্যবহার করেন। এই সাইট এটি ব্যবহার করে —
+`skip-link()` মিক্সিন ব্যবহার করেন। এই সাইট এটি ব্যবহার করে –
 পেজে ফোকাস করে Tab চাপুন, উপরে-বাঁয়ে দেখতে পাবেন।
 
 <hr class="hr-text" data-content="যাচাই">

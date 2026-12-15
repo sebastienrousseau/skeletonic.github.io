@@ -5,32 +5,36 @@ layout: page
 permalink: https://skeletonic.com/palettes/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css palette, material, tachyons, websafe, design tokens"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -54,15 +58,15 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "CSS colour palettes and brand tokens"
 ---
 
-Skeletonic Stylus v2.0.0 ships **three optional colour palettes**, each
-distributed as its own minified stylesheet so you only pay for what you
-use.
+Pick the colour palette that suits your project. Material, Tachyons and
+web-safe colours are available as separate stylesheets, ready to load
+alongside the core.
 
 | Palette | File | Size (min) |
 |---|---|---|
-| Material | `dist/css/palettes/material/skeletonic-material.min.css` | ≈17.4 KB |
-| Tachyons | `dist/css/palettes/tachyons/skeletonic-tachyons.min.css` | 7.3 KB |
-| Web-safe | `dist/css/palettes/websafe/skeletonic-websafe.min.css` | ≈3.5 KB |
+| Material | `css/palettes/material/skeletonic-material.min.css` | ≈17.4 KB |
+| Tachyons | `css/palettes/tachyons/skeletonic-tachyons.min.css` | 7.3 KB |
+| Web-safe | `css/palettes/websafe/skeletonic-websafe.min.css` | ≈3.5 KB |
 
 This page is loading the **Tachyons** palette so the colour utility
 classes below render correctly.
@@ -131,7 +135,7 @@ The core stylesheet ships an accessible 11-step grey scale exposed as
 
 <hr class="hr-text" data-content="Brand">
 
-## Brand colours (v2.0.0 — AA contrast)
+## Brand colours (v2.0.0 – AA contrast)
 
 In v2.0.0 the primary and secondary tokens were darkened to meet
 **WCAG 4.5:1** contrast against white text out of the box.
@@ -149,7 +153,7 @@ In v2.0.0 the primary and secondary tokens were darkened to meet
 </div>
 
 > **Note.** `--cl-tertiary` (#757c8a) achieves a 4.71:1 contrast ratio
-> against white — AA-conformant for **large text** (≥ 18 px bold /
+> against white – AA-conformant for **large text** (≥ 18 px bold /
 > ≥ 24 px regular) but not for body text. Pair it with darker
 > backgrounds or use it only for non-essential decorative elements.
 
@@ -158,7 +162,7 @@ In v2.0.0 the primary and secondary tokens were darkened to meet
 ## Tachyons palette utility classes
 
 When you load `skeletonic-tachyons.min.css` you get a full set of
-single-purpose colour classes — same shipped artefact, opt-in module.
+single-purpose colour classes – same shipped artefact, opt-in module.
 
 ```html
 <span class="bg-blue white pa2">.bg-blue .white</span>

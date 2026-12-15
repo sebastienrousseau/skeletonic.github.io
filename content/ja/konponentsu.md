@@ -1,14 +1,14 @@
 ---
 title: "コンポーネント"
-description: "Skeletonic Stylus の全コンポーネントのライブ HTML サンプル。グループ化、アンカー付き、デモ対象のスタイルシートでレンダリングされています。"
+description: "Skeletonic の全コンポーネントのライブ HTML サンプル。グループ化、アンカー付き、デモ対象のスタイルシートでレンダリングされています。"
 layout: page
 permalink: https://skeletonic.com/ja/konponentsu/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ja
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "skeletonic コンポーネント, ボタン, カード, フォーム, アラート, バッジ, ヘッダー, ナビバー, css ハンバーガー"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -63,11 +63,11 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 <nav aria-label="このページの内容">
 <p><strong>このページの内容</strong></p>
 <ul>
-<li><strong>入力</strong> — <a href="#buttons">ボタン</a> · <a href="#badges">バッジ</a></li>
-<li><strong>フィードバック</strong> — <a href="#alerts">アラート</a></li>
-<li><strong>サーフェス</strong> — <a href="#cards">カード</a></li>
-<li><strong>フォーム</strong> — <a href="#form-fields">フォームフィールド</a></li>
-<li><strong>レイアウト</strong> — <a href="#grid">グリッド</a> · <a href="#header">ヘッダーとハンバーガーナビ</a></li>
+<li><strong>入力</strong> – <a href="#buttons">ボタン</a> · <a href="#badges">バッジ</a></li>
+<li><strong>フィードバック</strong> – <a href="#alerts">アラート</a></li>
+<li><strong>サーフェス</strong> – <a href="#cards">カード</a></li>
+<li><strong>フォーム</strong> – <a href="#form-fields">フォームフィールド</a></li>
+<li><strong>レイアウト</strong> – <a href="#grid">グリッド</a> · <a href="#header">ヘッダーとハンバーガーナビ</a></li>
 </ul>
 </nav>
 
@@ -242,7 +242,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 
 <h3 id="form-fields">フォームフィールド</h3>
 
-ラベル、テキスト入力、テキストエリア、フィールドセット、レジェンド — すべてデザインシステムの他の部分と一貫したサイズで提供されます。
+ラベル、テキスト入力、テキストエリア、フィールドセット、レジェンド – すべてデザインシステムの他の部分と一貫したサイズで提供されます。
 
 ```html
 <form>
@@ -311,7 +311,7 @@ flexbox ベースのレスポンシブ `flex-N` グリッド（1 → 12カラム
 </div>
 </section>
 
-> **アクセシビリティに関する注記。** 視覚的な順序は DOM の順序と一致させてください。`flex-direction: row-reverse` や `order:` で行を並び替えるのは避けてください — スクリーンリーダーとキーボードユーザーは描画ではなくソースに従います。
+> **アクセシビリティに関する注記。** 視覚的な順序は DOM の順序と一致させてください。`flex-direction: row-reverse` や `order:` で行を並び替えるのは避けてください – スクリーンリーダーとキーボードユーザーは描画ではなくソースに従います。
 
 <h3 id="header">ヘッダーとハンバーガーナビ</h3>
 
@@ -387,8 +387,8 @@ flexbox ベースのレスポンシブ `flex-N` グリッド（1 → 12カラム
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic Stylus コンポーネント",
-  "description": "Skeletonic Stylus v2.0.0 に含まれるすべてのコンポーネント。",
+  "name": "Skeletonic コンポーネント",
+  "description": "Skeletonic v2.0.0 に含まれるすべてのコンポーネント。",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 7,
   "itemListElement": [

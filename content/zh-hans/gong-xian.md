@@ -1,14 +1,14 @@
 ---
 title: "贡献"
-description: "如何提交问题、提出变更建议以及向 Skeletonic Stylus 提交拉取请求。"
+description: "如何提交问题、提出变更建议以及向 Skeletonic 提交拉取请求。"
 language: zh-hans
 layout: page
 permalink: https://skeletonic.com/zh-hans/gong-xian/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "贡献, 开源, 拉取请求, issue, 规范"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus 是一个开源项目；我们欢迎各种规模的贡献——从修正错别字到新增组件。
+Skeletonic 是一个开源项目；我们欢迎各种规模的贡献––从修正错别字到新增组件。
 
 <hr class="hr-text" data-content="快速开始">
 
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## 拉取请求
 
-1. 非琐碎的变更请先创建 issue——避免返工。
+1. 非琐碎的变更请先创建 issue––避免返工。
 2. PR 保持聚焦：每个 PR 一个逻辑变更。
 3. 在 `CHANGELOG.md` 的"未发布"部分更新内容。
 4. 请求审查前确保 CI 通过。

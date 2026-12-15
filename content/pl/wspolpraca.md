@@ -1,14 +1,14 @@
 ---
 title: "Wspolpraca"
-description: "Jak zglaszac problemy, proponowac zmiany i przesylac pull requesty do Skeletonic Stylus."
+description: "Jak zglaszac problemy, proponowac zmiany i przesylac pull requesty do Skeletonic."
 layout: page
 permalink: https://skeletonic.com/pl/wspolpraca/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: pl
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "wspolpraca, open source, pull request, zgloszenie, konwencje"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus to projekt open source; wklad kazdego rozmiaru jest mile widziany — od poprawek literowek po nowe komponenty.
+Skeletonic to projekt open source; wklad kazdego rozmiaru jest mile widziany – od poprawek literowek po nowe komponenty.
 
 <hr class="hr-text" data-content="Szybki start">
 
@@ -90,7 +90,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requesty
 
-1. Najpierw otworz issue dla wszystkiego, co nie jest trywialne — oszczedzi przerobek.
+1. Najpierw otworz issue dla wszystkiego, co nie jest trywialne – oszczedzi przerobek.
 2. PR powinien byc skupiony: jedna logiczna zmiana na PR.
 3. Zaktualizuj `CHANGELOG.md` w sekcji „Unreleased".
 4. Upewnij sie, ze CI jest zielone przed proba o review.

@@ -1,14 +1,14 @@
 ---
 title: "Палітри"
-description: "Кольорові палітри Material, Tachyons та Web-safe, що постачаються зі Skeletonic Stylus v2.0.0."
+description: "Кольорові палітри Material, Tachyons та Web-safe, що постачаються зі Skeletonic v2.0.0."
 layout: page
 language: uk
 permalink: https://skeletonic.com/uk/palitry/
 date: 2026-04-08
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css палітра, material, tachyons, websafe, дизайн-токени"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -53,7 +53,7 @@ foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Skeletonic Stylus v2.0.0 постачається з **трьома опціональними кольоровими
+Skeletonic v2.0.0 постачається з **трьома опціональними кольоровими
 палітрами**, кожна з яких розповсюджується як окремий мініфікований файл
 стилів, тож ви платите лише за те, що використовуєте.
 
@@ -105,7 +105,7 @@ Skeletonic Stylus v2.0.0 постачається з **трьома опціон
 
 <hr class="hr-text" data-content="Бренд">
 
-## Фірмові кольори (v2.0.0 — контраст AA)
+## Фірмові кольори (v2.0.0 – контраст AA)
 
 У v2.0.0 токени primary та secondary були затемнені для досягнення
 контрасту **WCAG 4.5:1** відносно білого тексту із коробки.
@@ -123,7 +123,7 @@ Skeletonic Stylus v2.0.0 постачається з **трьома опціон
 </div>
 
 > **Примітка.** `--cl-tertiary` (#757c8a) забезпечує коефіцієнт контрастності 4.71:1
-> відносно білого — відповідає рівню AA для **великого тексту** (від 18 px жирний /
+> відносно білого – відповідає рівню AA для **великого тексту** (від 18 px жирний /
 > від 24 px звичайний), але не для основного тексту. Використовуйте його на темних
 > фонах або лише для ��екоративних елементів, що не несуть змістового навантаження.
 
@@ -132,7 +132,7 @@ Skeletonic Stylus v2.0.0 постачається з **трьома опціон
 ## Утилітарні класи палітри Tachyons
 
 Коли ви підключаєте `skeletonic-tachyons.min.css`, ви отримуєте повний
-набір однофункціональних кольорових класів — той самий артефакт збірки,
+набір однофункціональних кольорових класів – той самий артефакт збірки,
 опціональний модуль.
 
 ```html

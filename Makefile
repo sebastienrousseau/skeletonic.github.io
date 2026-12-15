@@ -1,6 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-# Semantic Version: v0.0.3
-.PHONY: all build serve audit contrast validate compress prune theme-sync clean help
+.PHONY: all build serve test audit contrast validate compress prune theme-sync clean help
 
 all: build
 
@@ -26,8 +25,10 @@ build:
 	rm -rf public
 	bash scripts/build.sh
 	python3 scripts/prune-output.py public https://skeletonic.com
+	python3 scripts/sync-primary-nav.py public
 	ssg audit -o public -f ssg.toml --skip-network
 	python3 scripts/check-sri.py public
+	python3 -c 'from subprocess import check_output; size = len(check_output(["gzip", "-n", "-9", "-c", "public/css/skeletonic-starter.min.css"])); print(f"Skeletonic Starter gzip: {size} bytes"); assert size < 1000, "Starter must be under 1,000 bytes gzipped"'
 
 serve: build
 	python3 -m http.server 8000 --bind 127.0.0.1 --directory public
@@ -39,6 +40,9 @@ theme-sync:
 	rm -rf _layouts
 	cp -R "$(THEME_DIR)/_layouts" _layouts
 	@git --no-pager diff --stat -- _layouts
+
+test:
+	node --experimental-test-coverage --test --test-coverage-include=worker/notFound.js --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 scripts/test-worker.mjs
 
 audit: contrast validate
 	@if command -v pa11y-ci >/dev/null 2>&1; then \

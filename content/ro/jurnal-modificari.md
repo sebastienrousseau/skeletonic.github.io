@@ -1,13 +1,13 @@
 ---
 title: "Jurnal de modificări"
-description: "Note de lansare pentru Skeletonic Stylus, cu v2.0.0 detaliat complet."
+description: "Note de lansare pentru Skeletonic, cu v2.0.0 detaliat complet."
 layout: page
 permalink: https://skeletonic.com/ro/jurnal-modificari/
 author: Sebastien Rousseau
 language: ro
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "jurnal de modificări skeletonic, note de lansare, v2.0.0, semver"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -20,7 +20,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -57,7 +57,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 > while these translations catch up. See <https://skeletonic.com/about/> ·
 > <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
 
-## v2.0.0 — 2026-04 (curent)
+## v2.0.0 – 2026-04 (curent)
 
 Runda de „pregătire pentru lansare": accesibilitate, lanț de aprovizionare, igienă depozit.
 
@@ -71,7 +71,7 @@ Runda de „pregătire pentru lansare": accesibilitate, lanț de aprovizionare, 
 - Adăugat helpere **focus-not-obscured** scroll-margin pentru headere sticky.
 
 ### Build &amp; lanț de aprovizionare
-- **Cascade layers** — fiecare bloc locuiește acum în
+- **Cascade layers** – fiecare bloc locuiește acum în
   `@layer skeletonic.{reset,tokens,layout,elements,components,utilities}`.
 - **CycloneDX SBOM** generat ca parte a tarball-ului npm.
 - **Bugete `size-limit`** impuse în CI: limită 8 KB gzipped pe stylesheet-ul principal.
@@ -87,9 +87,9 @@ Runda de „pregătire pentru lansare": accesibilitate, lanț de aprovizionare, 
 - Noul `.github/workflows/npm-publish.yml` este bazat pe tag-uri.
 
 ### Remedieri de erori (P0)
-- **Regresie selectorului părinte `row $:after`** — `$` înlocuit cu `&` în `src/stylus/components/_grid.styl`.
+- **Regresie selectorului părinte `row $:after`** – `$` înlocuit cu `&` în `src/stylus/components/_grid.styl`.
 - **`.alternate`** aplica eronat `animation-direction: reverse` în loc de `alternate`.
-- **Prefixare `.alert-*`** — `.alert.success` → `.alert.alert-success` pentru a evita coliziunile cu clasele de stare.
+- **Prefixare `.alert-*`** – `.alert.success` → `.alert.alert-success` pentru a evita coliziunile cu clasele de stare.
 
 [Note complete lansare v2.0.0 pe GitHub ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases)
 
@@ -97,11 +97,11 @@ Runda de „pregătire pentru lansare": accesibilitate, lanț de aprovizionare, 
 
 ## Lansări anterioare
 
-- **v1.1.6** — curățenie internă, actualizări dependențe.
-- **v1.1.5** — adăugată paleta Material.
-- **v1.1.0** — paleta Tachyons + refactorizare grid.
-- **v1.0.5** — ultima lansare „legacy" înaintea revizuirii WCAG 2.2.
-- **v1.0.0** — lansarea publică inițială (2018).
+- **v1.1.6** – curățenie internă, actualizări dependențe.
+- **v1.1.5** – adăugată paleta Material.
+- **v1.1.0** – paleta Tachyons + refactorizare grid.
+- **v1.0.5** – ultima lansare „legacy" înaintea revizuirii WCAG 2.2.
+- **v1.0.0** – lansarea publică inițială (2018).
 
 Pentru un istoric commit cu commit, vezi
 [pagina GitHub Releases ↗](https://github.com/sebastienrousseau/skeletonic-stylus/releases).

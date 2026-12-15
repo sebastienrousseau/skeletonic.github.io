@@ -1,14 +1,14 @@
 ---
 title: "المساهمة"
-description: "كيفية تقديم المشكلات واقتراح التغييرات وإرسال طلبات السحب إلى Skeletonic Stylus."
+description: "كيفية تقديم المشكلات واقتراح التغييرات وإرسال طلبات السحب إلى Skeletonic."
 layout: page
 permalink: https://skeletonic.com/ar/al-musahama/
 date: 2026-04-08
 author: Sebastien Rousseau
 language: ar
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "المساهمة, مفتوح المصدر, طلب سحب, مشكلة, اتفاقيات"
-name: "Skeletonic Stylus"
+name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -21,7 +21,7 @@ org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -54,8 +54,8 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 text_dir: "rtl"
 ---
 
-Skeletonic Stylus هو مشروع مفتوح المصدر؛ نرحب بالمساهمات من جميع
-الأحجام — من إصلاحات الأخطاء المطبعية إلى المكوّنات الجديدة.
+Skeletonic هو مشروع مفتوح المصدر؛ نرحب بالمساهمات من جميع
+الأحجام – من إصلاحات الأخطاء المطبعية إلى المكوّنات الجديدة.
 
 <hr class="hr-text" data-content="بداية سريعة">
 
@@ -96,7 +96,7 @@ node scripts/a11y-test.mjs
 
 ## طلبات السحب
 
-1. افتح مشكلة أولًا لأي تغيير غير بسيط — يوفّر إعادة العمل.
+1. افتح مشكلة أولًا لأي تغيير غير بسيط – يوفّر إعادة العمل.
 2. اجعل طلبات السحب مركّزة: تغيير منطقي واحد لكل طلب سحب.
 3. حدّث `CHANGELOG.md` تحت "غير مُصدر".
 4. تأكد أن CI أخضر قبل طلب المراجعة.

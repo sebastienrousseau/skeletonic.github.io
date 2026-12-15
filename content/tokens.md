@@ -1,36 +1,40 @@
 ---
-title: "Design tokens — runtime CSS custom properties"
-description: "Every CSS custom property exposed by Skeletonic Stylus v2.0.0 — colours, headings, line heights, golden-ratio constants, focus ring, link colours."
+title: "CSS Design Tokens and Custom Properties | Skeletonic"
+description: "Customise Skeletonic CSS colours, typography, spacing and focus styles with CSS custom properties, and see how to scope changes to one section."
 layout: page
 permalink: https://skeletonic.com/tokens/
 date: 2026-04-30
 author: Sebastien Rousseau
-theme_color: "hsl(210, 100%, 42%)"
+theme_color: "#315777"
 keywords: "css custom properties, design tokens, theme, dark mode, css variables, retheme"
 language: en-GB
-name: "Skeletonic Stylus"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+name: "Skeletonic"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An accessible, modular Stylus CSS library: WCAG 2.2 ready, cascade-layered, about 7.5 KB gzipped."
+tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
 copyright_year: "2021-2026"
 licence_note: "All rights reserved."
-software_name: "Skeletonic Stylus"
+software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "3.0.1"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
+nav_1_label: "Get started"
+nav_1_url: "/getting-started/"
+nav_2_label: "Components"
+nav_2_url: "/components/"
+nav_3_label: "Examples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
 foot_a_title: "About"
 foot_a_1_label: "About us"
 foot_a_1_url: "/about/index.html"
@@ -51,11 +55,12 @@ foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS Design Tokens and Custom Properties"
 ---
 
-Skeletonic exposes its design system as CSS custom properties on
-`:root`. Override any of them on any ancestor element to retheme that
-subtree at runtime — **no Stylus recompile, no rebuild step**.
+Change your theme with CSS. Skeletonic exposes its design tokens as custom
+properties. Set them on `:root` for the whole page or on a single section
+to style that part of your site.
 
 ```css
 .my-section {
@@ -68,7 +73,7 @@ Every component that resolves these tokens through the cascade picks
 up the override automatically.
 
 > **OKLCH since v2.0.** Every brand, status, and grey token is
-> defined in [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/oklch) —
+> defined in [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/oklch) –
 > perceptually uniform contrast, native wide-gamut (P3) support, and
 > a single colour space that behaves the same way under
 > `prefers-color-scheme: dark`.
@@ -108,7 +113,7 @@ declared on `:root` so native form controls and scrollbars also flip.
 
 ## Greyscale (10 stops)
 
-`--cl-grey-100` … `--cl-grey-1000` — single-hue ladder used for borders,
+`--cl-grey-100` … `--cl-grey-1000` – single-hue ladder used for borders,
 shadows, neutral backgrounds.
 
 ## Link colours
@@ -134,7 +139,7 @@ shadows, neutral backgrounds.
 
 ## Heading scale (consumed by `<h1>`–`<h6>`)
 
-These are the tokens that actually drive heading sizes in v2.0.0 — set
+These are the tokens that actually drive heading sizes in v2.0.0 – set
 them on any ancestor to retheme typography.
 
 | Token | Default |
@@ -146,7 +151,7 @@ them on any ancestor to retheme typography.
 | `--gr-h5` | `1.6rem` |
 | `--gr-h6` | `1.3rem` |
 
-The default scale uses a 1.27 (minor third) ratio — chosen for visual
+The default scale uses a 1.27 (minor third) ratio – chosen for visual
 rhythm at every size, not for Φⁿ purity.
 
 ## Line heights

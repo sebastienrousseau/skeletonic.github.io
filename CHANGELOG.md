@@ -3,8 +3,65 @@ Changelog
 
 All notable changes to Skeletonic Stylus are documented in this file.
 
-v0.0.3 - 2026-12 (current)
---------------------------
+## [Unreleased]
+
+### Changed
+
+- Refresh all 59 theme previews and publish the generator’s measured
+  quality scorecards as a comparison table and a downloadable report.
+
+- Describe the purpose of every SSG template, make the catalogue searchable
+  by use case and refresh the redesigned preview screens.
+
+- Align breadcrumb text and separators, contain the full media frame image
+  and show the native accordion after the SSG transform. Keep the preview
+  table inside its keyboard-scrollable region when text is enlarged.
+- Add an assistant, a CloudCDN photo carousel, a frosted bento grid and a
+  review workbench. Browse 59 SSG themes from Templates.
+
+- Add live examples for file input, meters, steps and summary lists, alongside
+  more form controls, navigation and empty or loading states.
+- Replace isolated snippets on Examples with four responsive layouts readers
+  can explore, copy or download.
+
+- Group the Components guide by purpose, with live previews, expandable HTML
+  and a directory that fits both touchscreens and wide displays.
+
+- Publish the framework’s Starter stylesheet and verify the homepage’s
+  under 1 kB gzip claim against the built file.
+- Use the same framework builds in both component references, including ten
+  distinct divider treatments and a golden-ratio media example.
+- Use the English guides as canonicals for translated shells that still
+  contain English copies. Keep the preview out of search results.
+
+
+- Reserve scrollbar space. Buttons animate colour changes without animating size.
+
+
+- Typography, gutters, gaps and control sizes scale together with the viewport.
+  The form and its code sample reflow based on the space inside the guide.
+
+- The theme control uses drawn icons, and navigation hover states use visible
+  underlines. The homepage’s project name and layout fields update the preview.
+
+- The site uses Skeletonic as the brand name, with the logo’s blue-grey
+  palette. The form preview uses a single aligned column of fields and
+  larger touch controls. Shared type, spacing and colour tints derive from
+  the golden ratio. The form and markup stack on narrow screens.
+
+- The component reference pairs the live contact form with its HTML and adds
+  a section index. The site uses a shared spacing scale and light and dark
+  palettes. Code tokens stay inline even when they share names with utilities.
+- The homepage now uses the official Skeletonic logo and explains the core,
+  the optional UI bundle and CSS theming. English pages have page-specific
+  search titles and descriptions, and the main guides use current examples. The 27 translated homepages
+  share the new masthead and link directly to their local guides.
+
+### Added
+
+- The home page puts installation, grid, typography and native form examples
+  in one guide with direct links to the component documentation. The
+  examples page shows working grid, form and alert patterns alongside their HTML.
 
 ### Fixed
 
@@ -26,9 +83,6 @@ v0.0.3 - 2026-12 (current)
   `oklch(0.55 0.2 250)`).
 - The footer reads `© 2021-2026 Sebastien Rousseau`, from the year the
   project started on GitHub (skeletonic.github.io, May 2021).
-
-v0.0.2 - 2026-12
-----------------
 
 ### Hosting and build
 
@@ -80,7 +134,7 @@ v0.0.2 - 2026-12
 - Dependabot: codeql-action 4.39.5 (PR #81); the `bundler` entry, for a
   Gemfile the repository does not have, is removed.
 
-v1.1.8 — 2026-08
+v1.1.8 - 2026-08
 ---------------------------
 
 ### Build & supply chain
