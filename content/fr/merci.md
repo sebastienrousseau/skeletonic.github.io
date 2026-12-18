@@ -1,21 +1,22 @@
 ---
-title: "Merci !"
-description: "Votre message a bien été envoyé."
+title: "Message reçu | Skeletonic CSS"
+description: "Le projet Skeletonic CSS a bien reçu votre message. Revenez à la documentation : installation, exemples ou référence des composants."
+headline: "Message reçu"
 layout: thanks
 permalink: https://skeletonic.com/fr/merci/
 date: 2026-04-08
 author: Sebastien Rousseau
-language: fr
 theme_color: "#315777"
 keywords: "merci"
+language: fr
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Commencez avec Skeletonic Starter, une feuille de style de moins de 1 ko en gzip."
+tagline: "Un framework CSS open source qui démarre sous 1 ko gzippé, avec des mises en page adaptatives, une typographie fluide et des composants d'interface optionnels."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,39 +26,42 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Premiers pas"
+nav_1_url: "/fr/premiers-pas/"
+nav_2_label: "Composants"
+nav_2_url: "/fr/composants/"
+nav_3_label: "Exemples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "À propos"
+foot_a_1_label: "À propos"
+foot_a_1_url: "/fr/a-propos/"
+foot_a_2_label: "Réalisé avec SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "Mentions légales"
+foot_b_1_label: "Accessibilité"
+foot_b_1_url: "/fr/accessibilite/"
+foot_b_2_label: "Conditions d'utilisation"
+foot_b_2_url: "/fr/conditions/"
+foot_b_3_label: "Politique de confidentialité"
+foot_b_3_url: "/fr/confidentialite/"
+foot_c_title: "Assistance"
+foot_c_1_label: "Nous contacter"
+foot_c_1_url: "/fr/contact/"
+foot_d_title: "Suivez-nous"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-Votre message a été transmis. Je lis chaque courriel et réponds sous
-quelques jours ouvrés.
+Votre message a bien été reçu. Je lis tous les e-mails et j'y réponds dans un délai de quelques jours ouvrés.
 
-En attendant, si ce n'est pas déjà fait :
+En attendant, si vous ne l'avez pas encore fait :
 
-- ⭐ [Mettre une étoile au projet sur GitHub](https://github.com/sebastienrousseau/skeletonic-stylus)
-- 📦 [Parcourir le paquet npm](https://www.npmjs.com/package/@sebastienrousseau/skeletonic-stylus)
-- 📖 [Lire le journal des modifications v2.0.0](/fr/journal/)
+- ⭐ [Ajoutez une étoile à ce projet sur GitHub](https://github.com/sebastienrousseau/skeletonic-stylus)
+- 📦 [Découvrez le paquet npm](https://www.npmjs.com/package/@sebastienrousseau/skeletonic-stylus)
+- 📖 [Consultez le journal des modifications de la version 2.0.0](/fr/journal/)

@@ -1,22 +1,21 @@
 ---
-language: "fr"
-title: "Design Tokens – variables sémantiques pour la cohérence"
-description: "Every CSS custom property exposed by Skeletonic v2.0.0 – colours, headings, line heights, golden-ratio constants, focus ring, link colours."
+title: "Design tokens CSS et propriétés personnalisées | Skeletonic"
+description: "Personnalisez couleurs, typographie, espacement et focus de Skeletonic CSS avec des propriétés personnalisées, pour la page ou une section."
 layout: page
 permalink: https://skeletonic.com/fr/tokens/
-canonical_guide: https://skeletonic.com/tokens/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css custom properties, design tokens, theme, dark mode, css variables, retheme"
+keywords: "propriétés CSS personnalisées, design tokens, thème, mode sombre, variables CSS, changement de thème"
+language: "fr"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Commencez avec Skeletonic Starter, une feuille de style de moins de 1 ko en gzip."
+tagline: "Un framework CSS open source qui démarre sous 1 ko gzippé, avec des mises en page adaptatives, une typographie fluide et des composants d'interface optionnels."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,39 +25,40 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Premiers pas"
+nav_1_url: "/fr/premiers-pas/"
+nav_2_label: "Composants"
+nav_2_url: "/fr/composants/"
+nav_3_label: "Exemples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "À propos"
+foot_a_1_label: "À propos"
+foot_a_1_url: "/fr/a-propos/"
+foot_a_2_label: "Réalisé avec SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "Mentions légales"
+foot_b_1_label: "Accessibilité"
+foot_b_1_url: "/fr/accessibilite/"
+foot_b_2_label: "Conditions d'utilisation"
+foot_b_2_url: "/fr/conditions/"
+foot_b_3_label: "Politique de confidentialité"
+foot_b_3_url: "/fr/confidentialite/"
+foot_c_title: "Assistance"
+foot_c_1_label: "Nous contacter"
+foot_c_1_url: "/fr/contact/"
+foot_d_title: "Suivez-nous"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Design tokens CSS et propriétés personnalisées"
 ---
 
-> **La documentation détaillée de cette section est actuellement fournie en anglais ci-dessous. Nous travaillons à sa traduction complète.** <!-- i18n-summary -->
-
-Skeletonic exposes its design system as CSS custom properties on
-`:root`. Override any of them on any ancestor element to retheme that
-subtree at runtime – **no Stylus recompile, no rebuild step**.
+Modifiez votre thème à l'aide du CSS. Skeletonic expose ses design tokens sous forme de propriétés personnalisées. Appliquez-les à l'élément `:root` pour l'ensemble de la page ou à une section spécifique afin de personnaliser l'apparence de cette partie de votre site.
 
 ```css
 .my-section {
@@ -67,80 +67,73 @@ subtree at runtime – **no Stylus recompile, no rebuild step**.
 }
 ```
 
-Every component that resolves these tokens through the cascade picks
-up the override automatically.
+Chaque composant qui résout ces tokens via la cascade reprend automatiquement la surcharge.
 
-> **OKLCH since v2.0.** Every brand, status, and grey token is
-> defined in [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/oklch) –
-> perceptually uniform contrast, native wide-gamut (P3) support, and
-> a single colour space that behaves the same way under
+> **OKLCH depuis la v2.0.** Chaque token de marque, d'état et de gris est
+> défini en [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/oklch) :
+> un contraste perceptuellement uniforme, la prise en charge native de la gamme étendue (P3) et
+> un espace colorimétrique unique qui se comporte de la même façon sous
 > `prefers-color-scheme: dark`.
 
-<hr class="hr-text" data-content="Brand">
+<hr class="hr-text" data-content="Marque">
 
-## Brand and status colours
+## Couleurs de marque et d'état
 
-Click any swatch to copy the token name. Hover to preview the live
-value resolved against the current palette + colour-scheme.
+Cliquez sur n'importe quel échantillon pour copier le nom du token. Passez la souris dessus pour prévisualiser la valeur en temps réel, telle qu'elle s'applique à la palette et au schéma de couleurs actuels.
 
 <ul class="token-grid" data-token-grid>
-  <li><button type="button" class="token-card" data-token="--cl-primary"  style="--swatch:var(--cl-primary)"  aria-label="Copy --cl-primary"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-primary</span><span class="token-use">Primary buttons, badges, links</span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-secondary" style="--swatch:var(--cl-secondary)" aria-label="Copy --cl-secondary"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-secondary</span><span class="token-use">Secondary buttons, code accent</span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-success"   style="--swatch:var(--cl-success)"   aria-label="Copy --cl-success"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-success</span><span class="token-use">Success alert, <code>code.success</code></span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-info"      style="--swatch:var(--cl-info)"      aria-label="Copy --cl-info"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-info</span><span class="token-use">Info alert, <code>.alert-info</code></span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-warning"   style="--swatch:var(--cl-warning)"   aria-label="Copy --cl-warning"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-warning</span><span class="token-use">Warning alert, <code>code.warning</code></span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-danger"    style="--swatch:var(--cl-danger)"    aria-label="Copy --cl-danger"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-danger</span><span class="token-use">Error alert, <code>.input-error</code></span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-grey-300"  style="--swatch:var(--cl-grey-300)"  aria-label="Copy --cl-grey-300"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-grey-300</span><span class="token-use">Borders, dividers</span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-grey-700"  style="--swatch:var(--cl-grey-700)"  aria-label="Copy --cl-grey-700"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-grey-700</span><span class="token-use">Body text on light surface</span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-primary"  style="--swatch:var(--cl-primary)"  aria-label="Copier --cl-primary"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-primary</span><span class="token-use">Boutons principaux, badges, liens</span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-secondary" style="--swatch:var(--cl-secondary)" aria-label="Copier --cl-secondary"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-secondary</span><span class="token-use">Boutons secondaires, mise en évidence de code</span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-success"   style="--swatch:var(--cl-success)"   aria-label="Copier --cl-success"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-success</span><span class="token-use">Alerte de réussite, <code>code.success</code></span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-info"      style="--swatch:var(--cl-info)"      aria-label="Copier --cl-info"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-info</span><span class="token-use">Alerte d'information, <code>.alert-info</code></span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-warning"   style="--swatch:var(--cl-warning)"   aria-label="Copier --cl-warning"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-warning</span><span class="token-use">Alerte d’avertissement, <code>code.warning</code></span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-danger"    style="--swatch:var(--cl-danger)"    aria-label="Copier --cl-danger"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-danger</span><span class="token-use">Alerte d'erreur, <code>.input-error</code></span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-grey-300"  style="--swatch:var(--cl-grey-300)"  aria-label="Copier --cl-grey-300"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-grey-300</span><span class="token-use">Bordures, séparateurs</span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-grey-700"  style="--swatch:var(--cl-grey-700)"  aria-label="Copier --cl-grey-700"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-grey-700</span><span class="token-use">Texte du corps sur fond clair</span></button></li>
 </ul>
 
-Each colour has a paired background token (`--bg-primary`,
-`--bg-secondary`, …) for tinted surfaces.
+Chaque couleur est associée à un token d'arrière-plan (`--bg-primary`, `--bg-secondary`, …) pour les surfaces teintées.
 
-## Surface and text
+## Surface et texte
 
-| Token | Light default | Dark default |
+| Token | Défaut clair | Défaut sombre |
 |---|---|---|
 | `--background-color` | `#ffffff` | `#0d0d10` |
 | `--foreground-color` | `#000000` | `#f5f5f7` |
 | `--focus-ring-color` | `var(--link-color, #007aff)` | `var(--link-color, #4ea1ff)` |
 
-Dark values are applied automatically inside
-`@media (prefers-color-scheme: dark)`. `color-scheme: light dark` is
-declared on `:root` so native form controls and scrollbars also flip.
+Les valeurs sombres sont appliquées automatiquement à l'intérieur de `@media (prefers-color-scheme: dark)`. `color-scheme: light dark` est déclaré sur `:root`, ce qui fait que les contrôles de formulaire natifs et les barres de défilement changent également de couleur.
 
-## Greyscale (10 stops)
+## Échelle de gris (10 niveaux)
 
-`--cl-grey-100` … `--cl-grey-1000` – single-hue ladder used for borders,
-shadows, neutral backgrounds.
+`--cl-grey-100`… `--cl-grey-1000` – échelle monochrome utilisée pour les bordures, les ombres et les arrière-plans neutres.
 
-## Link colours
+## Couleurs des liens
 
-| Token | Default | When |
+| Token | Par défaut | Quand |
 |---|---|---|
-| `--link-color` | brand blue | Default link colour |
-| `--link-color-active` | red | `:active` state |
-| `--link-color-focus` | red | `:focus-visible` ring base |
-| `--link-color-hover` | red | `:hover` state |
-| `--link-color-visited` | purple | `:visited` |
+| `--link-color` | bleu de marque | Couleur par défaut des liens |
+| `--link-color-active` | rouge | État `:active` |
+| `--link-color-focus` | rouge | Base de l'anneau `:focus-visible` |
+| `--link-color-hover` | rouge | État `:hover` |
+| `--link-color-visited` | violet | `:visited` |
 
-<hr class="hr-text" data-content="Typography">
+<hr class="hr-text" data-content="Typographie">
 
-## Type scale
+## Échelle typographique
 
-| Token | Default | Notes |
+| Token | Par défaut | Remarques |
 |---|---|---|
-| `--gr-fsb` | `1.62rem` | Body large |
-| `--gr-fsl` | `2.01rem` | Body extra-large |
-| `--gr-fsm` | `1.62rem` | Body medium |
-| `--gr-fss` | `1.23rem` | Body small |
+| `--gr-fsb` | `1.62rem` | Corps grand |
+| `--gr-fsl` | `2.01rem` | Corps très grand |
+| `--gr-fsm` | `1.62rem` | Corps moyen |
+| `--gr-fss` | `1.23rem` | Corps petit |
 
-## Heading scale (consumed by `<h1>`–`<h6>`)
+## Échelle des titres (utilisée par `<h1>` – `<h6>`)
 
-These are the tokens that actually drive heading sizes in v2.0.0 – set
-them on any ancestor to retheme typography.
+Ce sont ces tokens qui déterminent réellement la taille des titres dans la version 2.0.0 : définissez-les sur n'importe quel élément parent pour changer la typographie.
 
-| Token | Default |
+| Token | Par défaut |
 |---|---|
 | `--gr-h1` | `4.2rem` |
 | `--gr-h2` | `3.3rem` |
@@ -149,30 +142,25 @@ them on any ancestor to retheme typography.
 | `--gr-h5` | `1.6rem` |
 | `--gr-h6` | `1.3rem` |
 
-The default scale uses a 1.27 (minor third) ratio – chosen for visual
-rhythm at every size, not for Φⁿ purity.
+L'échelle par défaut utilise un rapport de 1,27 (tierce mineure) – choisi pour créer un rythme visuel à toutes les tailles, et non pour respecter la pureté de Φⁿ.
 
-## Line heights
+## Hauteurs de ligne
 
-Body and heading line-height tokens, paired with the size tokens above:
+Les tokens de hauteur de ligne du corps et des titres, associés aux tokens de taille ci-dessus :
 
-`--gr-lh`, `--gr-lhl`, `--gr-lhm`, `--gr-lhs`,
-`--gr-lh-h1`, `--gr-lh-h2`, `--gr-lh-h3`, `--gr-lh-h4`, `--gr-lh-h5`, `--gr-lh-h6`.
+`--gr-lh`, `--gr-lhl`, `--gr-lhm`, `--gr-lhs`, `--gr-lh-h1`, `--gr-lh-h2`, `--gr-lh-h3`, `--gr-lh-h4`, `--gr-lh-h5`, `--gr-lh-h6`.
 
-<hr class="hr-text" data-content="Constants">
+<hr class="hr-text" data-content="Constantes">
 
-## Golden-ratio constants
+## Constantes du nombre d'or
 
-Used by the spacing scale, radius utilities, and wherever a "natural"
-proportion is needed.
+Utilisées par l'échelle d'espacement, les utilitaires d'arrondi et partout où une proportion « naturelle » est nécessaire.
 
-| Token | Value | Purpose |
+| Token | Valeur | Rôle |
 |---|---|---|
-| `--gr` | `1.62` | Φ (the golden ratio) |
+| `--gr` | `1.62` | Φ (le nombre d'or) |
 | `--gr-large` | `0.62` | 1/Φ |
-| `--gr-medium` | `0.50` | midpoint of `gr-small` and `gr-large` |
+| `--gr-medium` | `0.50` | point médian entre `gr-small` et `gr-large` |
 | `--gr-small` | `0.38` | 1 − 1/Φ |
 
-[Read about the components →](/components/) ·
-[See the utility classes →](/utilities/) ·
-[Spacing ladder →](/spacing/)
+[En savoir plus sur les composants →](/fr/composants/) · [Découvrez les classes utilitaires →](/fr/utilities/) · [Échelle d'espacement →](/fr/spacing/)
