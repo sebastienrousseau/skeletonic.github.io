@@ -2,7 +2,7 @@
 title: "オフライン | Skeletonic CSS"
 description: "オフラインです。接続が戻ったら Skeletonic CSS のドキュメントに戻る方法をご覧ください。"
 headline: "オフラインです"
-layout: page
+layout: offline
 permalink: https://skeletonic.com/ja/offline/
 date: 2026-04-08
 author: Sebastien Rousseau

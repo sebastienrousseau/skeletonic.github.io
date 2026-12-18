@@ -2,7 +2,7 @@
 title: "Hors ligne | Skeletonic CSS"
 description: "Vous êtes hors ligne. Voici comment revenir à la documentation de Skeletonic CSS dès que votre connexion sera rétablie."
 headline: "Vous êtes hors ligne"
-layout: page
+layout: offline
 permalink: https://skeletonic.com/fr/hors-ligne/
 date: 2026-04-08
 author: Sebastien Rousseau

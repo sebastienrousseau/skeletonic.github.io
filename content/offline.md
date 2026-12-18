@@ -2,7 +2,7 @@
 title: "Offline | Skeletonic CSS"
 description: "You are offline. Learn how to return to the Skeletonic CSS documentation when your connection is available again."
 headline: "You’re offline"
-layout: page
+layout: offline
 permalink: https://skeletonic.com/offline/
 date: 2026-04-08
 author: Sebastien Rousseau

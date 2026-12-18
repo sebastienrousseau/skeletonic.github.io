@@ -2,7 +2,7 @@
 title: "Sin conexión | Skeletonic CSS"
 description: "Estás sin conexión. Cuando vuelvas a tener conexión, podrás regresar a la documentación de Skeletonic CSS y seguir donde lo dejaste."
 headline: "Estás sin conexión"
-layout: page
+layout: offline
 permalink: https://skeletonic.com/es/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
