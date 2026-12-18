@@ -13,6 +13,8 @@
   they are removed, and every 404 item is dropped from the feeds.
 - The form thank-you pages (content with `layout: thanks`) are marked
   noindex and left out of the sitemap.
+- Every page of a locale that locale-indexing.json does not list as
+  indexed is marked noindex, so it is left out of the sitemap too.
 - sitemap.xml is written here, one <loc> per page by its canonical URL:
   the one ssg 0.0.77 writes is assembled while pages are still being
   written and comes out empty on most builds.
@@ -47,6 +49,7 @@ CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 REPO = Path(__file__).resolve().parent.parent
 SECURITY_TXT = REPO / "security.txt"
 NOINDEX = '<meta name="robots" content="noindex, follow">'
+LOCALE_INDEXING = REPO / "locale-indexing.json"
 THANKS_LAYOUT = re.compile(r"^layout:\s*thanks\s*$", re.MULTILINE)
 PERMALINK = re.compile(r"^permalink:\s*(\S+)\s*$", re.MULTILINE)
 
@@ -63,6 +66,27 @@ def force_noindex(text: str, page: Path) -> str:
     first = ROBOTS_META.search(text)
     head, tail = text[: first.start()], text[first.end() :]
     return head + NOINDEX + ROBOTS_META.sub("", tail)
+
+
+def unindexed_locales(out: Path, policy: Path = LOCALE_INDEXING) -> list[str]:
+    """Locale directories of the output that locale-indexing.json does not index."""
+    indexed = json.loads(policy.read_text(encoding="utf-8"))["indexed"]
+    if "en" not in indexed:
+        sys.exit("prune-output: locale-indexing.json must index en")
+    return sorted(
+        d.name for d in out.iterdir()
+        if d.is_dir() and (d / "index.html").is_file() and len(d.name) == 2 and d.name not in indexed
+    )
+
+
+def mark_locales_noindex(out: Path, policy: Path = LOCALE_INDEXING) -> int:
+    count = 0
+    for locale in unindexed_locales(out, policy):
+        for page in (out / locale).rglob("index.html"):
+            text = page.read_text(encoding="utf-8")
+            page.write_text(force_noindex(text, page), encoding="utf-8")
+            count += 1
+    return count
 
 
 def drop_generated_extras(out: Path) -> int:
@@ -221,12 +245,13 @@ def main(argv: list[str]) -> None:
     publish_not_found(out)
     prune_feeds(out)
     thanks = mark_thanks_noindex(out, base_url)
+    unindexed = mark_locales_noindex(out)
     english_copies = canonicalize_english_guides(out, base_url)
     pages = write_sitemap(out, base_url)
     publish_security_txt(out)
     print(
         f"prune-output: removed {removed} nested copies; 404.html only; "
-        f"{thanks} thank-you pages noindex; {english_copies} English copies canonicalized; {pages} pages in sitemap.xml"
+        f"{thanks} thank-you pages noindex; {unindexed} unindexed-locale pages noindex; {english_copies} English copies canonicalized; {pages} pages in sitemap.xml"
     )
 
 

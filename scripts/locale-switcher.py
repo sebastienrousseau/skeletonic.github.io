@@ -9,8 +9,13 @@ page in different languages: the selector links each language to that page,
 or to the language's homepage when the page has no translation, and the head
 lists every translation with hreflang. The selector is a <details> disclosure,
 so it needs no script. The rewrite is idempotent.
+
+Only the locales locale-indexing.json lists as indexed join hreflang
+clusters: the others are noindex (prune-output.py), so a page of theirs
+lists no alternates and no indexed page lists them.
 """
 
+import json
 import re
 import sys
 from html import escape
@@ -40,6 +45,11 @@ THEME_TOGGLE = '<button class="theme-toggle"'
 # The Worker serves this file for every unknown URL: it links each language
 # to its homepage and lists no translations.
 ERROR_PAGE = "/404.html"
+POLICY = Path(__file__).resolve().parents[1] / "locale-indexing.json"
+
+
+def indexed_locales(policy: Path = POLICY) -> frozenset[str]:
+    return frozenset(json.loads(policy.read_text(encoding="utf-8"))["indexed"])
 
 
 def front_matter(page: Path) -> dict[str, str]:
@@ -94,11 +104,11 @@ def selector(current: str, links: dict[str, str]) -> str:
     )
 
 
-def alternates(group: dict[str, str]) -> str:
+def alternates(group: dict[str, str], indexed: frozenset[str]) -> str:
     links = [
         f'<link rel="alternate" href="{ORIGIN}{group[code]}" hreflang="{LANGUAGES[code][1]}" />'
         for code in LANGUAGES
-        if code in group
+        if code in group and code in indexed
     ]
     if "en" in group:
         links.append(f'<link rel="alternate" href="{ORIGIN}{group["en"]}" hreflang="x-default" />')
@@ -110,7 +120,7 @@ def page_path(site: Path, page: Path) -> str:
     return path.removesuffix("index.html")
 
 
-def rewrite(html: str, current: str, group: dict[str, str]) -> str:
+def rewrite(html: str, current: str, group: dict[str, str], indexed: frozenset[str]) -> str:
     links = {code: group.get(code, "/" if code == "en" else f"/{code}/") for code in LANGUAGES}
     html = SELECTOR.sub("", html)
     if THEME_TOGGLE not in html:
@@ -118,11 +128,12 @@ def rewrite(html: str, current: str, group: dict[str, str]) -> str:
     html = html.replace(THEME_TOGGLE, selector(current, links) + THEME_TOGGLE, 1)
     if group:
         html = ALTERNATES.sub("", html)
-        html = html.replace("</title>", "</title>" + alternates(group), 1)
+        if current in indexed:
+            html = html.replace("</title>", "</title>" + alternates(group, indexed), 1)
     return html
 
 
-def sync(site: Path, content: Path) -> int:
+def sync(site: Path, content: Path, indexed: frozenset[str]) -> int:
     by_path, language = translations(site, content)
     count = 0
     for page in sorted(site.rglob("*.html")):
@@ -134,7 +145,7 @@ def sync(site: Path, content: Path) -> int:
         else:
             continue
         html = page.read_text(encoding="utf-8")
-        updated = rewrite(html, current, group)
+        updated = rewrite(html, current, group, indexed)
         if updated != html:
             page.write_text(updated, encoding="utf-8")
         count += 1
@@ -142,7 +153,7 @@ def sync(site: Path, content: Path) -> int:
 
 
 def main(argv: list[str]) -> None:
-    pages = sync(Path(argv[1]), Path(__file__).resolve().parents[1] / "content")
+    pages = sync(Path(argv[1]), Path(__file__).resolve().parents[1] / "content", indexed_locales())
     if not pages:
         sys.exit("No rendered page took the language selector")
     print(f"Language selector added to {pages} pages")
