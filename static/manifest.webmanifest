@@ -9,13 +9,13 @@
   "theme_color": "#315777",
   "icons": [
     {
-      "src": "/images/logo.svg",
+      "src": "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/images/favicon.ico",
+      "src": "https://cloudcdn.pro/skeletonic/v1/images/favicon.ico",
       "sizes": "16x16 32x32",
       "type": "image/x-icon"
     }

@@ -11,7 +11,7 @@ language: ja
 schema_type: "TechArticle"
 translation_key: "/components/"
 name: "Skeletonic"
-logo: "/images/logo.svg"
+logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
@@ -1028,7 +1028,7 @@ lead: "各コンポーネントを試して、HTML をコピーしてくださ�
 <div class="component-preview">
 <section aria-labelledby="avatars">
 <div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain logo-frame">
-  <img src="/images/logo.svg" alt="Skeletonic のロゴ" width="642" height="565" loading="lazy">
+  <img src="https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg" alt="Skeletonic のロゴ" width="642" height="565" loading="lazy">
 </div>
 </section>
 </div>
@@ -1036,7 +1036,7 @@ lead: "各コンポーネントを試して、HTML をコピーしてくださ�
 <details class="component-code">
 <summary>HTML を表示</summary>
 <div class="component-code-tools"><button type="button" class="component-copy" hidden>HTML をコピー</button><span role="status"></span></div>
-<pre tabindex="0" role="region" aria-label="HTML の例"><code>&lt;div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain"&gt;&#10;  &lt;img src="/images/logo.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy"&gt;&#10;&lt;/div&gt;</code></pre>
+<pre tabindex="0" role="region" aria-label="HTML の例"><code>&lt;div class="aspect-ratio aspect-ratio-golden aspect-ratio-contain"&gt;&#10;  &lt;img src="https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg" alt="Skeletonic logo" width="642" height="565" loading="lazy"&gt;&#10;&lt;/div&gt;</code></pre>
 </details>
 
 </article>

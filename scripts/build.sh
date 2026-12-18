@@ -52,7 +52,6 @@ if true; then
   for f in static/????????????????????????????????.txt; do
     [ -f "$f" ] && cp "$f" public/
   done
-  [ -f "static/images/favicon.ico" ] && cp "static/images/favicon.ico" "public/favicon.ico" 
 
   # Strip Shokunin v0.0.34's bogus integrity attributes from <link>
   # tags in rendered HTML. The SSG's `assets::sha256_hex` is actually
@@ -276,7 +275,6 @@ find public -type f -name '*.html' -print0 \
 # Ensure cross-origin CloudCDN images carry crossorigin="anonymous" so CORP: same-site is satisfied via CORS.
 find public -type f -name '*.html' -print0 \
   | xargs -0 perl -i -pe 's{(<img\s+src="https://cloudcdn\.pro/[^"]+")(?!\s+crossorigin)}{$1 crossorigin="anonymous"}g'
-[ -f "static/images/favicon.ico" ] && cp "static/images/favicon.ico" "public/favicon.ico"
 
 # Re-quote and darken syntect's inline pre background.
 find public -type f -name '*.html' -print0 \

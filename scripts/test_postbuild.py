@@ -27,6 +27,7 @@ nav = load("sync-primary-nav")
 prune = load("prune-output")
 enrich = load("enrich-jsonld")
 indexnow = load("indexnow")
+images = load("check-images")
 EVERY = frozenset(switcher.LANGUAGES)
 
 PAGE = (
@@ -438,6 +439,77 @@ class IndexNowTest(unittest.TestCase):
         for argv in (["indexnow.py"], ["indexnow.py", "a", "b", "c", "--wet"]):
             with self.assertRaises(SystemExit):
                 indexnow.main(argv)
+
+
+class CheckImagesTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.site = Path(self.tmp.name)
+        (self.site / "css").mkdir()
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def write(self, name: str, text: str) -> None:
+        (self.site / name).write_text(text, encoding="utf-8")
+
+    def test_accepts_cloudcdn_images_and_inline_data(self) -> None:
+        self.write("index.html", '<img src="https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg">')
+        self.write("css/site.css", "a{background:url(\"data:image/svg+xml,%3Csvg%3E\")}")
+        self.assertEqual(images.findings(self.site), [])
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(images.main(["check-images.py", str(self.site)]), 0)
+        self.assertIn("images: 0 served", out.getvalue())
+
+    def test_refuses_an_image_file(self) -> None:
+        (self.site / "favicon.ICO").write_bytes(b"\0")
+        self.assertEqual(images.findings(self.site), ["FILE favicon.ICO"])
+
+    def test_refuses_images_at_other_addresses(self) -> None:
+        self.write(
+            "index.html",
+            '<meta content="https://skeletonic.com/og.png"><img srcset="/a.avif 1x, b.webp 2x">'
+            '<img src="https://cloudcdn.pro.evil.test/x.jpg">',
+        )
+        self.write("site.webmanifest", '{"icons":[{"src":"/icon.svg"}]}')
+        self.write("css/site.css", "b{background:url(../hero.JPEG)}")
+        self.assertEqual(
+            images.findings(self.site),
+            [
+                "LINK css/site.css -> ../hero.JPEG",
+                "LINK index.html -> https://skeletonic.com/og.png",
+                "LINK index.html -> /a.avif",
+                "LINK index.html -> b.webp",
+                "LINK index.html -> https://cloudcdn.pro.evil.test/x.jpg",
+                "LINK site.webmanifest -> /icon.svg",
+            ],
+        )
+
+    def test_main_reports_and_fails(self) -> None:
+        for n in range(12):
+            (self.site / f"{n:02}.png").write_bytes(b"\0")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(images.main(["check-images.py", str(self.site)]), 1)
+        self.assertIn("FILE 09.png", out.getvalue())
+        self.assertNotIn("FILE 10.png", out.getvalue())
+        self.assertIn("images: 12 served outside cloudcdn.pro", out.getvalue())
+
+    def test_main_checks_arguments(self) -> None:
+        for argv in (["check-images.py"], ["check-images.py", str(self.site / "missing")]):
+            with self.assertRaises(SystemExit):
+                images.main(argv)
+
+    def test_entry_point(self) -> None:
+        argv = sys.argv
+        sys.argv = ["check-images.py", str(self.site)]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as done:
+                runpy.run_path(str(SCRIPTS / "check-images.py"), run_name="__main__")
+        finally:
+            sys.argv = argv
+        self.assertEqual(done.exception.code, 0)
 
 
 class EntryPointTest(unittest.TestCase):
