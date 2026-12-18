@@ -1,5 +1,5 @@
 ---
-title: "Offline | Skeletonic CSS"
+title: "Sie sind offline | Skeletonic CSS"
 description: "Sie sind offline. So kehren Sie zur Dokumentation von Skeletonic CSS zurück, sobald Ihre Verbindung wieder steht."
 headline: "Sie sind offline"
 layout: page

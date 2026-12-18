@@ -1002,7 +1002,7 @@ lead: "Testen Sie jede Komponente und kopieren Sie dann ihr HTML."
   <input class="sk-toggle" id="sk-nav-toggle" type="checkbox" aria-label="Navigation ein- oder ausblenden">
   <label class="sk-burger" for="sk-nav-toggle" aria-hidden="true">☰</label>
   <ul class="sk-menu">
-    <li><a href="#">Start</a></li>
+    <li><a href="#">Startseite</a></li>
     <li><a href="#">Doku</a></li>
     <li><a href="#">Komponenten</a></li>
     <li><a href="#">Über uns</a></li>
@@ -1057,7 +1057,7 @@ lead: "Testen Sie jede Komponente und kopieren Sie dann ihr HTML."
 <div class="component-preview">
 <nav class="breadcrumb" aria-label="Beispiel-Brotkrumennavigation">
   <ol class="breadcrumb-list">
-    <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Start</a></li>
+    <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Startseite</a></li>
     <li class="breadcrumb-separator" aria-hidden="true"></li>
     <li class="breadcrumb-item"><span class="breadcrumb-page" aria-current="page">Komponenten</span></li>
   </ol>

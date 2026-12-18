@@ -1,5 +1,5 @@
 ---
-title: "CSS Cascade Layers | Skeletonic"
+title: "CSS Cascade Layers anpassen | Skeletonic"
 description: "Laden Sie Skeletonic in einen benannten CSS Cascade Layer und passen Sie es mit eigenen Styles an. Mit Ladereihenfolge und Beispielen zum Überschreiben."
 layout: page
 permalink: https://skeletonic.com/de/cascade-layers/
