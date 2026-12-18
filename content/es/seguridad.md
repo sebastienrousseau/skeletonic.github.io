@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "seguridad css, sbom, cyclonedx, provenance de npm, openssf scorecard, cadena de suministro"
 language: es
+translation_key: "/security/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

@@ -11,6 +11,7 @@ short_name: "Skeletonic"
 theme-color: "#315777"
 keywords: "CSS, stylus, framework CSS, oklch, grille CSS, requêtes de conteneur, transitions d'affichage, couches de cascade CSS, CSS accessible, WCAG 2.2, RTL, sans JavaScript, HTMX"
 language: fr
+translation_key: "/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"

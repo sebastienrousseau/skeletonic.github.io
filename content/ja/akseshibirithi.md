@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "wcag 2.2、アクセシビリティ、フォーカスの可視化、スキップリンク、prefers-reduced-motion、コントラスト"
 language: ja
+translation_key: "/accessibility/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

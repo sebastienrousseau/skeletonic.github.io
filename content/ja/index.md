@@ -11,6 +11,7 @@ short_name: "Skeletonic"
 theme-color: "#315777"
 keywords: "css、stylus、css フレームワーク、oklch、css grid、コンテナクエリ、view transitions、css カスケードレイヤー、アクセシブルな css、wcag 2.2、rtl、javascript 不要、htmx"
 language: ja
+translation_key: "/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"

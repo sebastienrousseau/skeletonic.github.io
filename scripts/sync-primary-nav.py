@@ -6,14 +6,18 @@ import re
 import sys
 from html import escape, unescape
 from pathlib import Path
-from urllib.parse import urlsplit
 
 NAV = re.compile(r'(<nav\b[^>]*\bid="navMenu"[^>]*>)(.*?)(</nav>)', re.DOTALL)
 LEADING_LINKS = re.compile(r'\s*(?:<a\b[^>]*>.*?</a>\s*)*', re.DOTALL)
 COMPONENT_DEMO = re.compile(r'<h3[^>]*\bid="buttons"')
 REPOSITORY = "https://github.com/sebastienrousseau/skeletonic-stylus"
-ENGLISH_START = ("/getting-started/", "Get started")
-ENGLISH_COMPONENTS = ("/components/", "Components")
+ENGLISH = (
+    ("/getting-started/", "Get started"),
+    ("/components/", "Components"),
+    ("/examples/", "Examples"),
+    ("/templates/", "Templates"),
+)
+ENGLISH_ONLY = ("/components/", "/examples/", "/templates/")
 
 
 def metadata(path: Path, key: str) -> str:
@@ -24,22 +28,25 @@ def metadata(path: Path, key: str) -> str:
     return unescape(match[1].strip('"'))
 
 
-def localized_links(content: Path) -> dict[str, tuple[tuple[str, str], tuple[str, str]]]:
+def localized_links(content: Path) -> dict[str, tuple[tuple[str, str], ...]]:
+    """Each locale's primary links, labelled as its component guide labels them."""
     result = {}
     for homepage in sorted(content.glob("*/index.md")):
         locale = homepage.parent.name
-        start = (metadata(homepage, "nav_1_url"), metadata(homepage, "nav_1_label"))
         candidates = [
             page for page in homepage.parent.glob("*.md")
             if page != homepage and COMPONENT_DEMO.search(page.read_text(encoding="utf-8"))
         ]
         if len(candidates) > 1:
             raise ValueError(f"Multiple component guides for {locale}")
-        components = ENGLISH_COMPONENTS
         if candidates:
-            page = candidates[0]
-            components = (urlsplit(metadata(page, "permalink")).path, metadata(page, "title"))
-        result[locale] = (start, components)
+            links = tuple(
+                (metadata(candidates[0], f"nav_{n}_url"), metadata(candidates[0], f"nav_{n}_label"))
+                for n in range(1, 5)
+            )
+        else:
+            links = ((metadata(homepage, "nav_1_url"), metadata(homepage, "nav_1_label")), *ENGLISH[1:])
+        result[locale] = links
     return result
 
 
@@ -55,8 +62,7 @@ def sync(site: Path, content: Path) -> int:
         current = "/" + "/".join(parts)
         if current.endswith("/index.html"):
             current = current.removesuffix("index.html")
-        start, components = locales.get(parts[0], (ENGLISH_START, ENGLISH_COMPONENTS))
-        destinations = (start, components, ("/examples/", "Examples"), ("/templates/", "Templates"))
+        destinations = locales.get(parts[0], ENGLISH)
         links = []
         for href, label in destinations:
             target = site / href.lstrip("/")
@@ -65,9 +71,7 @@ def sync(site: Path, content: Path) -> int:
             if not target.is_file():
                 raise ValueError(f"{page} links to missing navigation destination {href}")
             active = ' aria-current="page"' if current == href else ""
-            language = ' hreflang="en"' if parts[0] in locales and href in (
-                ENGLISH_COMPONENTS[0], "/examples/", "/templates/"
-            ) else ""
+            language = ' hreflang="en"' if parts[0] in locales and href in ENGLISH_ONLY else ""
             links.append(f'<a href="{escape(href, quote=True)}"{active}{language}>{escape(label)}</a>')
         links.append(f'<a class="nav-cta" href="{REPOSITORY}">GitHub</a>')
         remainder = LEADING_LINKS.sub("", match[2], count=1)
@@ -79,8 +83,12 @@ def sync(site: Path, content: Path) -> int:
     return count
 
 
-if __name__ == "__main__":
-    pages = sync(Path(sys.argv[1]), Path(__file__).resolve().parents[1] / "content")
+def main(argv: list[str]) -> None:
+    pages = sync(Path(argv[1]), Path(__file__).resolve().parents[1] / "content")
     if not pages:
         sys.exit("No rendered page navigation found")
     print(f"Primary navigation verified on {pages} pages")
+
+
+if __name__ == "__main__":
+    main(sys.argv)

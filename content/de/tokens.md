@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "CSS Custom Properties, Design-Tokens, Theme, Dark Mode, CSS-Variablen, Theme wechseln"
 language: "de"
+translation_key: "/tokens/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

@@ -7,6 +7,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "journal des modifications skeletonic, notes de version, v2.0.0, oklch, CSS Grid, requêtes de conteneur, transitions de vue, SemVer"
 language: fr
+translation_key: "/changelog/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

@@ -7,6 +7,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "skeletonic Changelog, Release Notes, v2.0.0, OKLCH, CSS Grid, Container Queries, View Transitions, SemVer"
 language: de
+translation_key: "/changelog/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

@@ -9,6 +9,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "offline, Service Worker, PWA"
 language: de
+translation_key: "/offline/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

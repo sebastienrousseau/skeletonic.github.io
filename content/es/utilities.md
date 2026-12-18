@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "utilidades css, selector de atributo, atributos data html, utilidades flex, utilidades de texto, clases css o atributos"
 language: "es"
+translation_key: "/utilities/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

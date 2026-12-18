@@ -9,6 +9,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "hors ligne, service worker, PWA"
 language: fr
+translation_key: "/offline/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

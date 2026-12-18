@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "taille du framework CSS, benchmark Brotli, taille de Tailwind v4, taille de Pico CSS, taille de Bulma, taille de Bootstrap, taille de skeletonic stylus"
 language: "fr"
+translation_key: "/benchmarks/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

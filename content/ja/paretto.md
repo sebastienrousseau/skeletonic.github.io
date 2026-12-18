@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css カラーパレット、マテリアル、tachyons、web セーフカラー、デザイントークン"
 language: ja
+translation_key: "/palettes/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

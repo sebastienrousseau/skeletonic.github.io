@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "composants skeletonic, boutons, cartes, formulaires, alertes, badges, en-tête, barre de navigation, menu « hamburger » en CSS uniquement"
 language: fr
+translation_key: "/components/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

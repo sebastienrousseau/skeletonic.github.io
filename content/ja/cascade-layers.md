@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css カスケードレイヤー、@layer、css 詳細度、!important、css の上書き、フレームワークの上書き"
 language: "ja"
+translation_key: "/cascade-layers/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

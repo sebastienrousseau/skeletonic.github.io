@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "skeletonic コンポーネント、ボタン、カード、フォーム、アラート、バッジ、ヘッダー、ナビゲーションバー、css のみのハンバーガーメニュー"
 language: ja
+translation_key: "/components/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

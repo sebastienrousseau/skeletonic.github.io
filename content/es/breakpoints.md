@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "breakpoints css, diseño adaptable, mobile first, container queries, breakpoints em"
 language: "es"
+translation_key: "/breakpoints/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
