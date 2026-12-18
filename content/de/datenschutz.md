@@ -61,21 +61,21 @@ headline: "Datenschutzerklärung der Skeletonic-Website"
 
 ## Kurz gesagt
 
-> **skeletonic.com setzt keine Tracking-Cookies und nutzt kein Analyse-Tag von Drittanbietern.** Die Website besteht aus statischem HTML, CSS und einer einzigen Service-Worker-Datei. Ihre Anfragen werden nicht über die üblichen Zugriffsprotokolle von GitHub Pages hinaus protokolliert.
+> **skeletonic.com setzt keine Tracking-Cookies und nutzt kein Analyse-Tag von Drittanbietern.** Die Website besteht aus statischen HTML-, CSS- und JavaScript-Dateien, die Cloudflare ausliefert. Cloudflare verarbeitet jede Anfrage, um die Seite auszuliefern; die Website selbst führt kein eigenes Protokoll.
 
 <hr class="hr-text" data-content="Details">
 
 ## Welche Daten erfasst werden
 
-1. **Zugriffsprotokolle von GitHub Pages.** Wenn Sie eine Seite laden, speichert GitHub Ihre IP-Adresse, die angefragte URL und die Uhrzeit. Es gilt die Datenschutzerklärung von GitHub – siehe [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+1. **Anfragedaten bei Cloudflare.** Die Website wird auf Cloudflare Workers gehostet. Wenn Sie eine Seite laden, verarbeitet Cloudflare Ihre IP-Adresse, die angefragte URL und die Uhrzeit, um sie auszuliefern. Es gilt die Datenschutzerklärung von Cloudflare; siehe [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/).
 2. **Das Kontaktformular.** Wenn Sie das Formular auf `/contact/` absenden, laufen die Daten über [Formspree](https://formspree.io), das sie an die E-Mail-Adresse des Maintainers weiterleitet. Es gilt die Datenschutzerklärung von Formspree.
-3. **Service Worker.** Das Skript `sw.js` speichert HTML-, CSS-, JS- und Bildantworten **lokal in Ihrem Browser**, damit die Website offline funktioniert. Es wird nichts übertragen.
+3. **Design-Einstellung.** Wenn Sie den hellen oder dunklen Modus wählen, wird diese Wahl **im lokalen Speicher Ihres Browsers** unter dem Schlüssel `theme` abgelegt. Sie verlässt Ihr Gerät nie, und das Löschen der Website-Daten entfernt sie. Frühere Versionen der Website installierten einen Service Worker (`sw.js`), der Seiten für die Offline-Nutzung zwischenspeicherte; bei Ihrem nächsten Besuch löscht er diesen Cache und entfernt sich selbst.
 
 ## Was *nicht* erfasst wird
 
 - ❌ Google Analytics, Plausible, Fathom oder andere Analyse-Tags.
 - ❌ Cookies jeglicher Art. Die Website setzt keine.
-- ❌ Local Storage oder IndexedDB über den Service-Worker-Cache hinaus.
+- ❌ Local Storage über die Design-Einstellung hinaus sowie IndexedDB.
 - ❌ Fingerprinting, Werbenetzwerke oder Tracker von Drittanbietern.
 
 ## Ihre Rechte

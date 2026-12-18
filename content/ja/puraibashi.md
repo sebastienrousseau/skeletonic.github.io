@@ -61,21 +61,21 @@ headline: "Skeletonic ウェブサイトのプライバシーポリシー"
 
 ## 要約
 
-> **skeletonic.com はトラッキング Cookie を設定せず、サードパーティの分析タグも使いません。**このサイトは HTML、CSS、1 つの Service Worker ファイルからなる静的サイトです。あなたのリクエストは、標準の GitHub Pages のアクセスログ以外には記録されません。
+> **skeletonic.com はトラッキング Cookie を設定せず、サードパーティの分析タグも使いません。**このサイトは、Cloudflare が配信する HTML、CSS、JavaScript ファイルからなる静的サイトです。Cloudflare はページを届けるために各リクエストを処理しますが、サイト独自のログは残しません。
 
 <hr class="hr-text" data-content="詳細">
 
 ## 収集するもの
 
-1. **GitHub Pages のアクセスログ。**ページを読み込むと、GitHub が IP アドレス、リクエストの URL、時刻を記録します。GitHub のプライバシーポリシーが適用されます。[docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) をご覧ください。
+1. **Cloudflare でのリクエストデータ。**このサイトは Cloudflare Workers でホストされています。ページを読み込むと、Cloudflare はページを届けるために IP アドレス、リクエストの URL、時刻を処理します。Cloudflare のプライバシーポリシーが適用されます。[cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/) をご覧ください。
 2. **お問い合わせフォーム。**`/contact/` のフォームを送信すると、データは [Formspree](https://formspree.io) を経由してメンテナーのメールに転送されます。Formspree のプライバシーポリシーが適用されます。
-3. **Service Worker。**`sw.js` のスクリプトは、サイトがオフラインでも動くように HTML、CSS、JS、画像のレスポンスを**ブラウザ内にローカルで**キャッシュします。どこにも送信しません。
+3. **テーマの設定。**ライトモードまたはダークモードを選ぶと、その選択は**ブラウザの localStorage** に `theme` というキーで保存されます。お使いの端末の外に出ることはなく、サイトのデータを消去すると削除されます。以前のバージョンのサイトは、オフラインで読めるようにページをキャッシュする Service Worker（`sw.js`）をインストールしていました。次回の訪問時に、そのキャッシュを削除し、自身を登録解除します。
 
 ## 収集しないもの
 
 - ❌ Google Analytics、Plausible、Fathom などの分析タグ。
 - ❌ あらゆる種類の Cookie。このサイトは Cookie を設定しません。
-- ❌ Service Worker のキャッシュ以外の localStorage や IndexedDB。
+- ❌ テーマの設定以外の localStorage、および IndexedDB。
 - ❌ フィンガープリンティング、広告ネットワーク、サードパーティのトラッカー。
 
 ## あなたの権利

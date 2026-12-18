@@ -23,6 +23,8 @@ def load(name: str):
 
 switcher = load("locale-switcher")
 nav = load("sync-primary-nav")
+prune = load("prune-output")
+EVERY = frozenset(switcher.LANGUAGES)
 
 PAGE = (
     '<html><head><title>T</title><link rel="alternate" href="https://skeletonic.com{path}" '
@@ -69,7 +71,7 @@ class LocaleSwitcherTest(unittest.TestCase):
         self.tmp.cleanup()
 
     def test_links_each_language_to_the_same_page(self) -> None:
-        self.assertEqual(switcher.sync(self.site, self.content), 4)
+        self.assertEqual(switcher.sync(self.site, self.content, EVERY), 4)
         html = self.fr.read_text(encoding="utf-8")
         self.assertIn('<a href="/components/" lang="en-GB">', html)
         self.assertIn('<a href="/fr/composants/" lang="fr" aria-current="true">', html)
@@ -79,7 +81,7 @@ class LocaleSwitcherTest(unittest.TestCase):
         self.assertNotIn("<script", html)
 
     def test_lists_every_translation_in_the_head(self) -> None:
-        switcher.sync(self.site, self.content)
+        switcher.sync(self.site, self.content, EVERY)
         html = self.en.read_text(encoding="utf-8")
         self.assertIn('href="https://skeletonic.com/fr/composants/" hreflang="fr"', html)
         self.assertIn('href="https://skeletonic.com/components/" hreflang="x-default"', html)
@@ -88,19 +90,19 @@ class LocaleSwitcherTest(unittest.TestCase):
     def test_no_default_without_english(self) -> None:
         page(self.content, "de/nur", "/de/nur/", "de", "/nur/")
         german = render(self.site, "/de/nur/", "de")
-        switcher.sync(self.site, self.content)
+        switcher.sync(self.site, self.content, EVERY)
         html = german.read_text(encoding="utf-8")
         self.assertIn('href="https://skeletonic.com/de/nur/" hreflang="de" />', html)
         self.assertNotIn("x-default", html)
 
     def test_untranslated_page_links_to_homepages(self) -> None:
-        switcher.sync(self.site, self.content)
+        switcher.sync(self.site, self.content, EVERY)
         html = self.examples.read_text(encoding="utf-8")
         self.assertIn('<a href="/fr/" lang="fr">', html)
         self.assertNotIn('hreflang="fr" />', html)
 
     def test_error_page_keeps_its_head(self) -> None:
-        switcher.sync(self.site, self.content)
+        switcher.sync(self.site, self.content, EVERY)
         html = self.error.read_text(encoding="utf-8")
         self.assertIn('class="lang-switcher"', html)
         self.assertIn('href="https://skeletonic.com/404/" hreflang="en-GB" />', html)
@@ -111,14 +113,14 @@ class LocaleSwitcherTest(unittest.TestCase):
         self.assertNotIn("/ja/404/", by_path)
 
     def test_running_twice_changes_nothing(self) -> None:
-        switcher.sync(self.site, self.content)
+        switcher.sync(self.site, self.content, EVERY)
         first = self.fr.read_text(encoding="utf-8")
-        switcher.sync(self.site, self.content)
+        switcher.sync(self.site, self.content, EVERY)
         self.assertEqual(self.fr.read_text(encoding="utf-8"), first)
 
     def test_page_without_theme_toggle_is_an_error(self) -> None:
         with self.assertRaises(ValueError):
-            switcher.rewrite("<html></html>", "en", {})
+            switcher.rewrite("<html></html>", "en", {}, EVERY)
 
     def test_main_reports_and_refuses_an_empty_site(self) -> None:
         with self.assertRaises(SystemExit):
@@ -127,6 +129,52 @@ class LocaleSwitcherTest(unittest.TestCase):
     def test_unknown_language_is_an_error(self) -> None:
         with self.assertRaises(ValueError):
             switcher.language_of("it")
+
+    def test_unindexed_locales_leave_the_cluster(self) -> None:
+        switcher.sync(self.site, self.content, frozenset({"en"}))
+        english = self.en.read_text(encoding="utf-8")
+        self.assertNotIn('hreflang="fr"', english)
+        self.assertIn('hreflang="x-default"', english)
+        french = self.fr.read_text(encoding="utf-8")
+        self.assertNotIn("hreflang=", french)
+        self.assertIn('<a href="/components/" lang="en-GB">', french)
+
+    def test_policy_lists_english_and_french(self) -> None:
+        self.assertEqual(switcher.indexed_locales(), frozenset({"en", "fr"}))
+
+
+ROBOTS = '<meta name="robots" content="index, follow">'
+
+
+class LocaleIndexingTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        self.site, self.policy = root / "public", root / "policy.json"
+        self.policy.write_text('{"indexed": ["en", "fr"]}', encoding="utf-8")
+        for path in ("", "fr", "de", "de/komponenten", "js"):
+            (self.site / path).mkdir(parents=True, exist_ok=True)
+        for path in ("index.html", "fr/index.html", "de/index.html", "de/komponenten/index.html"):
+            (self.site / path).write_text(f"<head>{ROBOTS}</head>", encoding="utf-8")
+        (self.site / "js" / "app.js").write_text("", encoding="utf-8")
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def test_only_unindexed_locale_directories_are_listed(self) -> None:
+        self.assertEqual(prune.unindexed_locales(self.site, self.policy), ["de"])
+
+    def test_unindexed_pages_become_noindex(self) -> None:
+        self.assertEqual(prune.mark_locales_noindex(self.site, self.policy), 2)
+        german = (self.site / "de/komponenten/index.html").read_text(encoding="utf-8")
+        self.assertEqual(german, f"<head>{prune.NOINDEX}</head>")
+        french = (self.site / "fr/index.html").read_text(encoding="utf-8")
+        self.assertIn(ROBOTS, french)
+
+    def test_policy_must_index_english(self) -> None:
+        self.policy.write_text('{"indexed": ["fr"]}', encoding="utf-8")
+        with self.assertRaises(SystemExit):
+            prune.unindexed_locales(self.site, self.policy)
 
 
 class PrimaryNavTest(unittest.TestCase):

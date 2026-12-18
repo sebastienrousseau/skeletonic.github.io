@@ -1,0 +1,4 @@
+{
+  "_comment": "Which locales search engines may index, as on sebastienrousseau.com (ADR-0015). Every locale stays published and reachable through the language selector; a locale not listed in 'indexed' gets <meta name=\"robots\" content=\"noindex, follow\"> on every page (scripts/prune-output.py), is left out of sitemap.xml and is removed from every hreflang cluster (scripts/locale-switcher.py). German, Spanish and Japanese join once a native speaker has checked them. 'en' must always be listed.",
+  "indexed": ["en", "fr"]
+}
