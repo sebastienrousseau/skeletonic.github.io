@@ -59,6 +59,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Benchmarks zur Größe von CSS-Bundles"
 ---
 
+<style>
+  .calc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
+  .calc-field { flex: 1; min-inline-size: 200px; }
+  .calc-label { display: block; margin-block-end: .5rem; font-weight: 600; }
+  .calc-input { inline-size: 100%; padding: .5rem; border: 1px solid var(--line-soft); border-radius: .375rem; background: var(--surface); color: var(--ink); }
+</style>
+
 Die Bundle-Größe hängt davon ab, was Sie laden. Dieser Benchmark hält die minifizierten, gzip- und Brotli-Größen ausgewählter CDN-Bundles am 30. April 2026 fest. Mit den Befehlen unten wiederholen Sie die Messungen für die Versionen, die Sie ausliefern möchten. Die aktuellen Größen von Core und UI von Skeletonic stehen in der [Installationsanleitung](/de/erste-schritte/).
 
 <hr class="hr-text" data-content="Rechner">
@@ -78,19 +85,19 @@ Das Ergebnis misst das Starter-Stylesheet. Die Tabelle unten erfasst die ältere
 Wählen Sie ein konkurrierendes Framework und schätzen Sie, wie viel Bandbreite Skeletonic Ihren Nutzern auf Ihrer gesamten Website spart.
 
 <div class="calc-card" id="frameworkCalc">
-  <div style="display:flex; gap:1.5rem; flex-wrap:wrap; align-items:center;">
-    <div style="flex:1; min-width:200px;">
-      <label for="calcFramework" style="font-weight:600; display:block; margin-bottom:.5rem;">Vergleichen mit:</label>
-      <select id="calcFramework" style="width:100%; padding:.5rem; border-radius:.375rem; border:1px solid var(--c-border); background:var(--c-bg); color:var(--c-text);">
+  <div class="calc-row">
+    <div class="calc-field">
+      <label for="calcFramework" class="calc-label">Vergleichen mit:</label>
+      <select id="calcFramework" class="calc-input">
         <option value="bootstrap" selected>Bootstrap 5.3 (30,9 KB gzip)</option>
         <option value="tailwind">Tailwind Play CDN (123,1 KB gzip)</option>
         <option value="bulma">Bulma 1.0 (64,9 KB gzip)</option>
         <option value="pico">Pico CSS 2.1 (11,6 KB gzip)</option>
       </select>
     </div>
-    <div style="flex:1; min-width:200px;">
-      <label for="calcPages" style="font-weight:600; display:block; margin-bottom:.5rem;">Seitenaufrufe pro Monat (in Tausend):</label>
-      <input type="number" id="calcPages" value="50" min="1" max="100000" style="width:100%; padding:.5rem; border-radius:.375rem; border:1px solid var(--c-border); background:var(--c-bg); color:var(--c-text);">
+    <div class="calc-field">
+      <label for="calcPages" class="calc-label">Seitenaufrufe pro Monat (in Tausend):</label>
+      <input type="number" id="calcPages" value="50" min="1" max="100000" class="calc-input">
     </div>
   </div>
   <div class="calc-grid">

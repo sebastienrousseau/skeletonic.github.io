@@ -59,6 +59,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "Comparatif de taille des bundles CSS"
 ---
 
+<style>
+  .calc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
+  .calc-field { flex: 1; min-inline-size: 200px; }
+  .calc-label { display: block; margin-block-end: .5rem; font-weight: 600; }
+  .calc-input { inline-size: 100%; padding: .5rem; border: 1px solid var(--line-soft); border-radius: .375rem; background: var(--surface); color: var(--ink); }
+</style>
+
 La taille d'un bundle dépend de ce que vous chargez. Ce comparatif relève les tailles (minifiées, compressées au format gzip et Brotli) des bundles CDN sélectionnés au 30 avril 2026. Les commandes ci-dessous vous permettent de répéter ces mesures pour les versions que vous prévoyez de déployer. Pour connaître les tailles actuelles de Skeletonic Core et UI, consultez le [guide d'installation](/fr/premiers-pas/).
 
 <hr class="hr-text" data-content="Calculateur">
@@ -78,19 +85,19 @@ Le résultat mesure la feuille de style Starter. Le tableau ci-dessous reprend l
 Sélectionnez un framework concurrent et estimez les économies de bande passante que Skeletonic apporte à vos utilisateurs sur l'ensemble de votre site.
 
 <div class="calc-card" id="frameworkCalc">
-  <div style="display:flex; gap:1.5rem; flex-wrap:wrap; align-items:center;">
-    <div style="flex:1; min-width:200px;">
-      <label for="calcFramework" style="font-weight:600; display:block; margin-bottom:.5rem;">À comparer avec :</label>
-      <select id="calcFramework" style="width:100%; padding:.5rem; border-radius:.375rem; border:1px solid var(--c-border); background:var(--c-bg); color:var(--c-text);">
+  <div class="calc-row">
+    <div class="calc-field">
+      <label for="calcFramework" class="calc-label">À comparer avec :</label>
+      <select id="calcFramework" class="calc-input">
         <option value="bootstrap" selected>Bootstrap 5.3 (30,9 Ko gzip)</option>
         <option value="tailwind">Tailwind Play CDN (123,1 Ko gzip)</option>
         <option value="bulma">Bulma 1.0 (64,9 Ko gzip)</option>
         <option value="pico">Pico CSS 2.1 (11,6 Ko gzip)</option>
       </select>
     </div>
-    <div style="flex:1; min-width:200px;">
-      <label for="calcPages" style="font-weight:600; display:block; margin-bottom:.5rem;">Nombre de pages vues par mois (en milliers) :</label>
-      <input type="number" id="calcPages" value="50" min="1" max="100000" style="width:100%; padding:.5rem; border-radius:.375rem; border:1px solid var(--c-border); background:var(--c-bg); color:var(--c-text);">
+    <div class="calc-field">
+      <label for="calcPages" class="calc-label">Nombre de pages vues par mois (en milliers) :</label>
+      <input type="number" id="calcPages" value="50" min="1" max="100000" class="calc-input">
     </div>
   </div>
   <div class="calc-grid">

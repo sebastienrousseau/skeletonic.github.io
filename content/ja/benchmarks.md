@@ -59,6 +59,13 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "CSS バンドルサイズのベンチマーク"
 ---
 
+<style>
+  .calc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
+  .calc-field { flex: 1; min-inline-size: 200px; }
+  .calc-label { display: block; margin-block-end: .5rem; font-weight: 600; }
+  .calc-input { inline-size: 100%; padding: .5rem; border: 1px solid var(--line-soft); border-radius: .375rem; background: var(--surface); color: var(--ink); }
+</style>
+
 バンドルサイズは、何を読み込むかで決まります。このベンチマークは、2026 年 4 月 30 日時点で選んだ CDN バンドルのミニファイ、gzip、Brotli のサイズを記録したものです。下のコマンドで、リリース予定のバージョンについて測定を繰り返せます。現在の Skeletonic のコアと UI のサイズは[インストールガイド](/ja/hajimeni/)をご覧ください。
 
 <hr class="hr-text" data-content="計算ツール">
@@ -78,19 +85,19 @@ gzip -n -9 -c skeletonic-starter.min.css | wc -c
 競合フレームワークを選んで、Skeletonic がサイト全体でユーザーにもたらす帯域幅の節約量を見積もります。
 
 <div class="calc-card" id="frameworkCalc">
-  <div style="display:flex; gap:1.5rem; flex-wrap:wrap; align-items:center;">
-    <div style="flex:1; min-width:200px;">
-      <label for="calcFramework" style="font-weight:600; display:block; margin-bottom:.5rem;">比較対象：</label>
-      <select id="calcFramework" style="width:100%; padding:.5rem; border-radius:.375rem; border:1px solid var(--c-border); background:var(--c-bg); color:var(--c-text);">
+  <div class="calc-row">
+    <div class="calc-field">
+      <label for="calcFramework" class="calc-label">比較対象：</label>
+      <select id="calcFramework" class="calc-input">
         <option value="bootstrap" selected>Bootstrap 5.3（30.9 KB gzip）</option>
         <option value="tailwind">Tailwind Play CDN（123.1 KB gzip）</option>
         <option value="bulma">Bulma 1.0（64.9 KB gzip）</option>
         <option value="pico">Pico CSS 2.1（11.6 KB gzip）</option>
       </select>
     </div>
-    <div style="flex:1; min-width:200px;">
-      <label for="calcPages" style="font-weight:600; display:block; margin-bottom:.5rem;">月間ページビュー（千）：</label>
-      <input type="number" id="calcPages" value="50" min="1" max="100000" style="width:100%; padding:.5rem; border-radius:.375rem; border:1px solid var(--c-border); background:var(--c-bg); color:var(--c-text);">
+    <div class="calc-field">
+      <label for="calcPages" class="calc-label">月間ページビュー（千）：</label>
+      <input type="number" id="calcPages" value="50" min="1" max="100000" class="calc-input">
     </div>
   </div>
   <div class="calc-grid">

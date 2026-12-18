@@ -78,15 +78,62 @@ CSS でテーマを変えられます。Skeletonic はデザイントークン�
 
 スウォッチをクリックするとトークン名をコピーします。カーソルを合わせると、現在のパレットと配色で解決された実際の値を確認できます。
 
+<style>
+  .token-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: .75rem;
+    margin: 1rem 0 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+  .prose .token-grid > li { margin: 0; }
+  .token-grid .token-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: stretch;
+    align-content: start;
+    align-items: start;
+    gap: .375rem;
+    inline-size: 100%;
+    min-block-size: 0;
+    padding: .875rem;
+    border: 1px solid var(--line-soft);
+    border-radius: .625rem;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    line-height: 1.3;
+    text-align: start;
+    cursor: pointer;
+  }
+  .token-grid .token-card:hover { border-color: color-mix(in oklch, var(--swatch) 65%, var(--line-soft)); }
+  .token-swatch {
+    block-size: 3rem;
+    border: 1px solid color-mix(in oklch, var(--swatch) 40%, transparent);
+    border-radius: .375rem;
+    background: var(--swatch);
+  }
+  .token-name { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .8125rem; font-weight: 600; overflow-wrap: anywhere; }
+  .token-use { color: var(--ink-muted); font-size: .75rem; line-height: 1.4; }
+  .token-card[data-token="--cl-primary"] { --swatch: var(--cl-primary); }
+  .token-card[data-token="--cl-secondary"] { --swatch: var(--cl-secondary); }
+  .token-card[data-token="--cl-success"] { --swatch: var(--cl-success); }
+  .token-card[data-token="--cl-info"] { --swatch: var(--cl-info); }
+  .token-card[data-token="--cl-warning"] { --swatch: var(--cl-warning); }
+  .token-card[data-token="--cl-danger"] { --swatch: var(--cl-danger); }
+  .token-card[data-token="--cl-grey-300"] { --swatch: var(--cl-grey-300); }
+  .token-card[data-token="--cl-grey-700"] { --swatch: var(--cl-grey-700); }
+</style>
 <ul class="token-grid" data-token-grid>
-  <li><button type="button" class="token-card" data-token="--cl-primary"  style="--swatch:var(--cl-primary)"  aria-label="--cl-primary をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-primary</span><span class="token-use">プライマリボタン、バッジ、リンク</span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-secondary" style="--swatch:var(--cl-secondary)" aria-label="--cl-secondary をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-secondary</span><span class="token-use">セカンダリボタン、コードのアクセント</span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-success"   style="--swatch:var(--cl-success)"   aria-label="--cl-success をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-success</span><span class="token-use">成功のアラート、<code>code.success</code></span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-info"      style="--swatch:var(--cl-info)"      aria-label="--cl-info をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-info</span><span class="token-use">情報のアラート、<code>.alert-info</code></span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-warning"   style="--swatch:var(--cl-warning)"   aria-label="--cl-warning をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-warning</span><span class="token-use">警告のアラート、<code>code.warning</code></span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-danger"    style="--swatch:var(--cl-danger)"    aria-label="--cl-danger をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-danger</span><span class="token-use">エラーのアラート、<code>.input-error</code></span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-grey-300"  style="--swatch:var(--cl-grey-300)"  aria-label="--cl-grey-300 をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-grey-300</span><span class="token-use">枠線、区切り線</span></button></li>
-  <li><button type="button" class="token-card" data-token="--cl-grey-700"  style="--swatch:var(--cl-grey-700)"  aria-label="--cl-grey-700 をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-grey-700</span><span class="token-use">明るい背景の上の文字</span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-primary" aria-label="--cl-primary をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-primary</span><span class="token-use">プライマリボタン、バッジ、リンク</span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-secondary" aria-label="--cl-secondary をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-secondary</span><span class="token-use">セカンダリボタン、コードのアクセント</span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-success" aria-label="--cl-success をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-success</span><span class="token-use">成功のアラート、<code>code.success</code></span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-info" aria-label="--cl-info をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-info</span><span class="token-use">情報のアラート、<code>.alert-info</code></span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-warning" aria-label="--cl-warning をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-warning</span><span class="token-use">警告のアラート、<code>code.warning</code></span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-danger" aria-label="--cl-danger をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-danger</span><span class="token-use">エラーのアラート、<code>.input-error</code></span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-grey-300" aria-label="--cl-grey-300 をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-grey-300</span><span class="token-use">枠線、区切り線</span></button></li>
+  <li><button type="button" class="token-card" data-token="--cl-grey-700" aria-label="--cl-grey-700 をコピー"><span class="token-swatch" aria-hidden="true"></span><span class="token-name">--cl-grey-700</span><span class="token-use">明るい背景の上の文字</span></button></li>
 </ul>
 
 各色には、色付きの面に使う背景トークン（`--bg-primary`、`--bg-secondary`、…）が対になっています。

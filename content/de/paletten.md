@@ -59,6 +59,21 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "CSS-Farbpaletten und Marken-Tokens"
 ---
 
+<style>
+  .swatch-grey-100 { background-color: var(--cl-grey-100); }
+  .swatch-grey-200 { background-color: var(--cl-grey-200); }
+  .swatch-grey-300 { background-color: var(--cl-grey-300); }
+  .swatch-grey-400 { background-color: var(--cl-grey-400); }
+  .swatch-grey-500 { background-color: var(--cl-grey-500); color: #fff; }
+  .swatch-grey-600 { background-color: var(--cl-grey-600); color: #fff; }
+  .swatch-grey-700 { background-color: var(--cl-grey-700); color: #fff; }
+  .swatch-grey-900 { background-color: var(--cl-grey-900); color: #fff; }
+  .swatch-primary { background-color: hsl(210, 100%, 42%); color: #fff; }
+  .swatch-secondary { background-color: hsl(195, 100%, 33%); color: #fff; }
+  .swatch-tertiary { background-color: #757c8a; color: #09090b; }
+  .prose pre.oklch-output { margin-block-start: 1rem; }
+</style>
+
 Wählen Sie die Farbpalette, die zu Ihrem Projekt passt. Material, Tachyons und Web-Safe-Farben gibt es als separate Stylesheets, die Sie zusammen mit dem Core laden.
 
 | Palette | Datei | Größe (min) |
@@ -89,7 +104,7 @@ Stellen Sie Helligkeit, Chroma und Farbton Ihrer Marke mit den Reglern unten ein
     <input type="range" id="oklchH" min="0" max="360" step="1" value="250">
   </div>
   <div class="oklch-preview" id="oklchPreview">oklch(0.45 0.20 250)</div>
-  <pre style="margin-top:1rem;"><code id="oklchCode" class="language-css">:root {
+  <pre class="oklch-output"><code id="oklchCode" class="language-css">:root {
   --cl-primary: oklch(0.45 0.20 250);
 }</code></pre>
 </div>
@@ -101,31 +116,31 @@ Stellen Sie Helligkeit, Chroma und Farbton Ihrer Marke mit den Reglern unten ein
 Das Core-Stylesheet liefert eine barrierefreie Graustufenskala in 11 Stufen, verfügbar als `--cl-grey-100` … `--cl-grey-1000`.
 
 <div class="row">
-  <div class="flex-3 padding-3 text-center" style="background-color: var(--cl-grey-100);">
+  <div class="flex-3 padding-3 text-center swatch-grey-100">
     100
   </div>
-  <div class="flex-3 padding-3 text-center" style="background-color: var(--cl-grey-300);">
+  <div class="flex-3 padding-3 text-center swatch-grey-300">
     300
   </div>
-  <div class="flex-3 padding-3 text-center" style="background-color: var(--cl-grey-500); color: #fff;">
+  <div class="flex-3 padding-3 text-center swatch-grey-500">
     500
   </div>
-  <div class="flex-3 padding-3 text-center" style="background-color: var(--cl-grey-700); color: #fff;">
+  <div class="flex-3 padding-3 text-center swatch-grey-700">
     700
   </div>
 </div>
 
 <div class="row">
-  <div class="flex-3 padding-3 text-center" style="background-color: var(--cl-grey-200);">
+  <div class="flex-3 padding-3 text-center swatch-grey-200">
     200
   </div>
-  <div class="flex-3 padding-3 text-center" style="background-color: var(--cl-grey-400);">
+  <div class="flex-3 padding-3 text-center swatch-grey-400">
     400
   </div>
-  <div class="flex-3 padding-3 text-center" style="background-color: var(--cl-grey-600); color: #fff;">
+  <div class="flex-3 padding-3 text-center swatch-grey-600">
     600
   </div>
-  <div class="flex-3 padding-3 text-center" style="background-color: var(--cl-grey-900); color: #fff;">
+  <div class="flex-3 padding-3 text-center swatch-grey-900">
     900
   </div>
 </div>
@@ -137,13 +152,13 @@ Das Core-Stylesheet liefert eine barrierefreie Graustufenskala in 11 Stufen, ver
 In v2.0.0 wurden die Tokens primary und secondary abgedunkelt, damit sie von Haus aus **WCAG 4,5:1** Kontrast zu weißem Text erreichen.
 
 <div class="row margin-top-3">
-  <div class="flex-4 padding-3 text-center" style="background-color: hsl(210, 100%, 42%); color: #fff;">
+  <div class="flex-4 padding-3 text-center swatch-primary">
     <strong>--cl-primary</strong><br>hsl(210 100% 42%)
   </div>
-  <div class="flex-4 padding-3 text-center" style="background-color: hsl(195, 100%, 33%); color: #fff;">
+  <div class="flex-4 padding-3 text-center swatch-secondary">
     <strong>--cl-secondary</strong><br>hsl(195 100% 33%)
   </div>
-  <div class="flex-4 padding-3 text-center" style="background-color: #757c8a; color: #fff;">
+  <div class="flex-4 padding-3 text-center swatch-tertiary">
     <strong>--cl-tertiary</strong><br>#757c8a
   </div>
 </div>

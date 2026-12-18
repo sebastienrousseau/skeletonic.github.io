@@ -97,13 +97,18 @@ Die Werte werden als **`rem`-Einheiten** ausgegeben und skalieren daher mit der 
     height: 1rem;
     border-radius: 2px;
   }
+  .spacing-bar-1 { inline-size: 0.38rem; }
+  .spacing-bar-2 { inline-size: 0.62rem; }
+  .spacing-bar-3 { inline-size: 1.62rem; }
+  .spacing-bar-4 { inline-size: 2.62rem; }
+  .spacing-bar-5 { inline-size: 4.24rem; }
 </style>
 
-<div class="spacing-row"><code>.padding-xs</code><div class="spacing-bar" style="width: 0.38rem"></div></div>
-<div class="spacing-row"><code>.padding-sm</code><div class="spacing-bar" style="width: 0.62rem"></div></div>
-<div class="spacing-row"><code>.padding-md</code><div class="spacing-bar" style="width: 1.62rem"></div></div>
-<div class="spacing-row"><code>.padding-lg</code><div class="spacing-bar" style="width: 2.62rem"></div></div>
-<div class="spacing-row"><code>.padding-xl</code><div class="spacing-bar" style="width: 4.24rem"></div></div>
+<div class="spacing-row"><code>.padding-xs</code><div class="spacing-bar spacing-bar-1"></div></div>
+<div class="spacing-row"><code>.padding-sm</code><div class="spacing-bar spacing-bar-2"></div></div>
+<div class="spacing-row"><code>.padding-md</code><div class="spacing-bar spacing-bar-3"></div></div>
+<div class="spacing-row"><code>.padding-lg</code><div class="spacing-bar spacing-bar-4"></div></div>
+<div class="spacing-row"><code>.padding-xl</code><div class="spacing-bar spacing-bar-5"></div></div>
 
 <hr class="hr-text" data-content="Formulare">
 
