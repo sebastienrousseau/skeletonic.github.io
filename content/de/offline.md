@@ -1,21 +1,23 @@
 ---
-title: "Keine Internetverbindung"
-description: "skeletonic.com konnte das Netzwerk nicht erreichen. Die angeforderte Seite wurde noch nicht zwischengespeichert."
+title: "Sie sind offline | Skeletonic CSS"
+description: "Sie sind offline. So kehren Sie zur Dokumentation von Skeletonic CSS zurück, sobald Ihre Verbindung wieder steht."
+headline: "Sie sind offline"
 layout: page
 permalink: https://skeletonic.com/de/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
-language: de
 theme_color: "#315777"
-keywords: "offline, service worker, pwa"
+keywords: "offline, Service Worker, PWA"
+language: de
+translation_key: "/offline/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Beginne mit Skeletonic Starter. Das Stylesheet ist gzip-komprimiert kleiner als 1 kB."
+tagline: "Ein Open-Source-CSS-Framework, das gzippt unter 1 kB beginnt, mit responsiven Layouts, fließender Typografie und optionalen UI-Komponenten."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,40 +27,44 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Erste Schritte"
+nav_1_url: "/de/erste-schritte/"
+nav_2_label: "Komponenten"
+nav_2_url: "/de/komponenten/"
+nav_3_label: "Beispiele"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "Über uns"
+foot_a_1_label: "Über uns"
+foot_a_1_url: "/de/ueber-uns/"
+foot_a_2_label: "Erstellt mit SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
+foot_b_title: "Rechtliches"
+foot_b_1_label: "Barrierefreiheit"
+foot_b_1_url: "/de/barrierefreiheit/"
+foot_b_2_label: "Nutzungsbedingungen"
+foot_b_2_url: "/de/nutzungsbedingungen/"
+foot_b_3_label: "Datenschutzerklärung"
+foot_b_3_url: "/de/datenschutz/"
 foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_c_1_label: "Kontakt"
+foot_c_1_url: "/de/kontakt/"
+foot_d_title: "Folgen Sie uns"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
-## Keine Internetverbindung
+## Sie sind offline
 
-Die aufgerufene Seite wurde noch nicht zwischengespeichert und der Browser kann das Netzwerk derzeit nicht erreichen.
+Die Seite, die Sie öffnen wollten, ist noch nicht zwischengespeichert, und Ihr Browser erreicht gerade das Netzwerk nicht.
 
-Alle bereits besuchten Seiten lassen sich weiterhin aufrufen – sie befinden sich im lokalen **Service-Worker-Cache**.
+Alle Seiten, die Sie bereits besucht haben, können Sie weiterhin aufrufen – sie liegen in Ihrem lokalen **Service-Worker-Cache**.
 
 <p class="text-center margin-top-3">
-  <a href="/de/" class="button primary">← Zurück zur Startseite</a>
+  <a href="/" class="button primary">← Zurück zur Startseite</a>
 </p>

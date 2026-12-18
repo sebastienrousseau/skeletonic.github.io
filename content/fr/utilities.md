@@ -1,22 +1,22 @@
 ---
-language: "fr"
-title: "Classes utilitaires – aides ciblées de bas niveau"
-description: "Every utility class in Skeletonic, with the equivalent HTML attribute form. Layout, flex, text, sizing, visibility, spacing – class or attribute, your choice."
+title: "Classes utilitaires CSS | Skeletonic"
+description: "Classes utilitaires et sélecteurs d'attributs de Skeletonic CSS : mise en page, flex, espacement, alignement et visibilité, avec exemples HTML."
 layout: page
 permalink: https://skeletonic.com/fr/utilities/
-canonical_guide: https://skeletonic.com/utilities/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css utilities, attribute selector, html data attributes, flex utilities, text utilities, css classes vs attributes"
+keywords: "utilitaires CSS, sélecteur d'attribut, attributs de données HTML, utilitaires Flex, utilitaires de texte, classes CSS vs attributs"
+language: "fr"
+translation_key: "/utilities/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Commencez avec Skeletonic Starter, une feuille de style de moins de 1 ko en gzip."
+tagline: "Un framework CSS open source qui démarre sous 1 ko gzippé, avec des mises en page adaptatives, une typographie fluide et des composants d'interface optionnels."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,63 +26,62 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Premiers pas"
+nav_1_url: "/fr/premiers-pas/"
+nav_2_label: "Composants"
+nav_2_url: "/fr/composants/"
+nav_3_label: "Exemples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "À propos"
+foot_a_1_label: "À propos"
+foot_a_1_url: "/fr/a-propos/"
+foot_a_2_label: "Réalisé avec SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "Mentions légales"
+foot_b_1_label: "Accessibilité"
+foot_b_1_url: "/fr/accessibilite/"
+foot_b_2_label: "Conditions d'utilisation"
+foot_b_2_url: "/fr/conditions/"
+foot_b_3_label: "Politique de confidentialité"
+foot_b_3_url: "/fr/confidentialite/"
+foot_c_title: "Assistance"
+foot_c_1_label: "Nous contacter"
+foot_c_1_url: "/fr/contact/"
+foot_d_title: "Suivez-nous"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Classes utilitaires CSS"
 ---
 
-> **La documentation détaillée de cette section est actuellement fournie en anglais ci-dessous. Nous travaillons à sa traduction complète.** <!-- i18n-summary -->
-
-Skeletonic ships a small, opinionated set of utility classes – and
-**every one of them has an equivalent HTML attribute form**.
+Utilisez un utilitaire lorsqu'un élément nécessite un léger ajustement de mise en page. Skeletonic propose à la fois une syntaxe par classe et par attribut pour de nombreux utilitaires courants. La référence ci-dessous indique la forme prise en charge par chaque utilitaire.
 
 ```html
 <div class="center flex justify-center">…</div>
 <div center flex justify-center>…</div>
 ```
 
-Both selectors are emitted from the same Stylus source and produce the
-same CSS rules. Pick whichever your team finds more readable. The
-attribute form is especially nice for hand-written HTML and AI-generated
-markup, where extra `class=" "` quotes add visual noise.
+Ces deux sélecteurs proviennent de la même source Stylus et génèrent les mêmes règles CSS. Choisissez celui que votre équipe trouve le plus lisible. La forme avec attribut est particulièrement pratique pour le code HTML rédigé à la main et le balisage généré par IA, où les guillemets supplémentaires `class=" "` ajoutent du bruit visuel.
 
-<hr class="hr-text" data-content="Layout">
+<hr class="hr-text" data-content="Mise en page">
 
-## Layout
+## Mise en page
 
-| Class | Attribute | Effect |
+| Classe | Attribut | Effet |
 |---|---|---|
-| `.centered` | `[centered]` | Fixed-position centred (50%, 50%) |
-| `.center` | `[center]` | Flex column, items + content centred |
-| `.left` | `[left]` | Flex column, items + content flex-start |
-| `.right` | `[right]` | Flex column, items + content flex-end |
+| `.centered` | `[centered]` | Position fixe et centrée (50 %, 50 %) |
+| `.center` | `[center]` | Colonne flexible, éléments et contenu centrés |
+| `.left` | `[left]` | Colonne flexible, éléments + contenu en flex-start |
+| `.right` | `[right]` | Colonne flexible, éléments + contenu en flex-end |
 
 ## Flexbox
 
-| Class | Attribute | Effect |
+| Classe | Attribut | Effet |
 |---|---|---|
 | `.flex` | `[flex]` | `display: flex` |
 | `.justify-start` | `[justify-start]` | `justify-content: flex-start` |
@@ -94,55 +93,52 @@ markup, where extra `class=" "` quotes add visual noise.
 | `.direction-vertical` | `[direction-vertical]` | `flex-direction: column` |
 | `.direction-horizontal` | `[direction-horizontal]` | `flex-direction: row` |
 
-## Text alignment & casing
+## Alignement du texte et casse
 
-| Class | Attribute | Effect |
+| Classe | Attribut | Effet |
 |---|---|---|
-| `.text-start`, `.text-left` | – | `text-align: start` (RTL-aware) |
+| `.text-start`, `.text-left` | – | `text-align: start` (compatible RTL) |
 | `.text-center` | – | `text-align: center` |
-| `.text-end`, `.text-right` | – | `text-align: end` (RTL-aware) |
+| `.text-end`, `.text-right` | – | `text-align: end` (compatible RTL) |
 | `.text-uppercase`, `.uppercase` | `[uppercase]` | `text-transform: uppercase` |
 | `.text-lowercase`, `.lowercase` | `[lowercase]` | `text-transform: lowercase` |
 | `.capitalized` | `[capitalized]` | `text-transform: capitalize` |
 | `.italic` | `[italic]` | `font-style: italic` |
 
-## Sizing
+## Tailles
 
-| Class | Attribute | Effect |
+| Classe | Attribut | Effet |
 |---|---|---|
 | `.size-full-width` | – | `width: 100%` |
 | `.size-full-height` | – | `min-height: 100vh` |
-| `.size-full` | – | both – full viewport |
+| `.size-full` | – | les deux – plein écran |
 
-## Box reset
+## Remise à zéro des marges
 
-| Class | Attribute | Effect |
+| Classe | Attribut | Effet |
 |---|---|---|
 | `.nomargin` | `[nomargin]` | `margin: 0` |
 | `.nopadding` | `[nopadding]` | `padding: 0` |
 
-## Border radius
+## Arrondi des bordures
 
-All values use the golden-ratio constant (`var(--gr) ≈ 1.62rem`).
+Toutes les valeurs utilisent la constante du nombre d'or (`var(--gr) ≈ 1.62rem`).
 
-| Class | Attribute | Effect |
+| Classe | Attribut | Effet |
 |---|---|---|
-| `.radius` | `[radius]` | All four corners rounded |
-| `.radius-top` | `[radius-top]` | Top two corners only |
-| `.radius-bottom` | `[radius-bottom]` | Bottom two corners only |
+| `.radius` | `[radius]` | Les quatre coins sont arrondis |
+| `.radius-top` | `[radius-top]` | Uniquement les deux coins supérieurs |
+| `.radius-bottom` | `[radius-bottom]` | Uniquement les deux coins inférieurs |
 
-## Visibility
+## Visibilité
 
-| Class | Attribute | Effect |
+| Classe | Attribut | Effet |
 |---|---|---|
-| `.hidden` | `[hidden]` | `display: none` (also matches the native HTML `hidden` attribute) |
+| `.hidden` | `[hidden]` | `display: none` (correspond également à l'attribut HTML natif `hidden`) |
 
-## Spacing – physical and logical
+## Espacement – physique et logique
 
-The spacing utilities follow a five-step golden-ratio scale
-(`xs`, `sm`, `md`, `lg`, `xl`). See [the spacing ladder](/spacing/) for
-each step's resolved value. Logical (`-start`, `-end`) forms auto-flip
-in `<html dir="rtl">`.
+Les utilitaires d'espacement suivent une échelle à cinq paliers basée sur le nombre d'or (`xs`, `sm`, `md`, `lg`, `xl`). Consultez [l'échelle d'espacement](/fr/spacing/) pour connaître la valeur précise de chaque palier. Les formes logiques (`-start`, `-end`) s'inversent automatiquement dans `<html dir="rtl">`.
 
 ```text
 .padding-{size}            .margin-{size}
@@ -154,36 +150,24 @@ in `<html dir="rtl">`.
                            .margin-auto             ← centring helper
 ```
 
-Where `{size}` is `xs` / `sm` / `md` / `lg` / `xl`. So `.padding-start-md`
-produces `padding-inline-start: 1.62rem` and auto-flips to
-`padding-inline-end` when the container's writing direction is RTL.
+Où `{size}` vaut `xs` / `sm` / `md` / `lg` / `xl`. Ainsi, `.padding-start-md` génère `padding-inline-start: 1.62rem` et s'inverse automatiquement pour devenir `padding-inline-end` lorsque le sens d'écriture du conteneur est de droite à gauche.
 
-## Group / clearfix
+## Groupe / clearfix
 
-| Class | Effect |
+| Classe | Effet |
 |---|---|
-| `.group` | Adds a `::after` clearfix pseudo-element |
+| `.group` | Ajoute un pseudo-élément « clearfix » `::after` |
 
-<hr class="hr-text" data-content="Why both?">
+<hr class="hr-text" data-content="Pourquoi les deux ?">
 
-## Why class **and** attribute selectors?
+## Pourquoi utiliser des sélecteurs de classe **et** d'attribut ?
 
-Three reasons:
+Trois raisons :
 
-1. **Authoring readability.** `<div center flex>` is shorter and easier
-   to scan than `<div class="center flex">`. For pages with many
-   utility-driven elements, the attribute form keeps `class` free for
-   semantic state classes.
-2. **AI-generated HTML.** LLMs produce attributes more reliably than
-   long `class=" "` lists. Attributes are harder to typo.
-3. **No runtime cost.** Both forms compile to the same selectors in
-   the same CSS rules – no JavaScript, no preprocessor toggles. Pick
-   either or both, freely mix.
+1. **Clarté du code.** `<div center flex>` est plus court et plus facile à parcourir que `<div class="center flex">`. Pour les pages riches en utilitaires, la forme avec attribut permet de réserver `class` aux classes d'état sémantiques.
+2. **Code HTML généré par l'IA.** Les grands modèles de langage (LLM) produisent des attributs de manière plus fiable que les longues listes `class=" "`. Les attributs sont moins sujets aux fautes de frappe.
+3. **Aucun coût d'exécution.** Les deux formes se compilent en des sélecteurs identiques dans les mêmes règles CSS : pas de JavaScript, pas de commutateurs de préprocesseur. Choisissez l'une ou l'autre, ou les deux, et mélangez-les librement.
 
-The attribute selectors are valid HTML – they are *custom data
-attributes* in the HTML5 sense. They render correctly, they round-trip
-through `outerHTML`, and they don't trigger any validator warnings.
+Les sélecteurs d'attributs sont du code HTML valide : il s'agit d'*attributs de données personnalisés* au sens du HTML5. Ils s'affichent correctement, survivent à un aller-retour par `outerHTML` et ne déclenchent aucun avertissement du validateur.
 
-[Browse design tokens →](/tokens/) ·
-[Spacing ladder →](/spacing/) ·
-[Cascade layers →](/cascade-layers/)
+[Parcourir les design tokens →](/fr/tokens/) · [Échelle d'espacement →](/fr/spacing/) · [Couches de cascade →](/fr/cascade-layers/)

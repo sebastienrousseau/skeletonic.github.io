@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "privacy, gdpr, cookies, no tracking"
 language: en-GB
+translation_key: "/privacy/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

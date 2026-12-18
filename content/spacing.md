@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css spacing scale, golden ratio, padding utility, margin utility, layout system"
 language: en-GB
+translation_key: "/spacing/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
@@ -100,13 +101,18 @@ scale exactly.
     height: 1rem;
     border-radius: 2px;
   }
+  .spacing-bar-1 { inline-size: 0.38rem; }
+  .spacing-bar-2 { inline-size: 0.62rem; }
+  .spacing-bar-3 { inline-size: 1.62rem; }
+  .spacing-bar-4 { inline-size: 2.62rem; }
+  .spacing-bar-5 { inline-size: 4.24rem; }
 </style>
 
-<div class="spacing-row"><code>.padding-xs</code><div class="spacing-bar" style="width: 0.38rem"></div></div>
-<div class="spacing-row"><code>.padding-sm</code><div class="spacing-bar" style="width: 0.62rem"></div></div>
-<div class="spacing-row"><code>.padding-md</code><div class="spacing-bar" style="width: 1.62rem"></div></div>
-<div class="spacing-row"><code>.padding-lg</code><div class="spacing-bar" style="width: 2.62rem"></div></div>
-<div class="spacing-row"><code>.padding-xl</code><div class="spacing-bar" style="width: 4.24rem"></div></div>
+<div class="spacing-row"><code>.padding-xs</code><div class="spacing-bar spacing-bar-1"></div></div>
+<div class="spacing-row"><code>.padding-sm</code><div class="spacing-bar spacing-bar-2"></div></div>
+<div class="spacing-row"><code>.padding-md</code><div class="spacing-bar spacing-bar-3"></div></div>
+<div class="spacing-row"><code>.padding-lg</code><div class="spacing-bar spacing-bar-4"></div></div>
+<div class="spacing-row"><code>.padding-xl</code><div class="spacing-bar spacing-bar-5"></div></div>
 
 <hr class="hr-text" data-content="Forms">
 

@@ -9,6 +9,7 @@ theme_color: "#315777"
 keywords: "css animations, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 language: en-GB
+translation_key: "/animations/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"

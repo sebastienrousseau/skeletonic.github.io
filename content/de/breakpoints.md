@@ -1,22 +1,22 @@
 ---
-language: "de"
-title: "Breakpoints – Skeletonic"
-description: "Skeletonic doesn't ship the usual xs/sm/md/lg ladder. The container width adapts continuously through 38 min-width media queries from 220 px to 7680 px."
+title: "Responsive CSS-Breakpoints | Skeletonic"
+description: "Wie sich der Container von Skeletonic CSS an Viewport-Größen anpasst und welche Breakpoints Sie nutzen, wenn Ihre Inhalte ein anderes Layout brauchen."
 layout: page
 permalink: https://skeletonic.com/de/breakpoints/
-canonical_guide: https://skeletonic.com/breakpoints/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css breakpoints, responsive design, mobile first, container queries, em breakpoints"
+keywords: "CSS-Breakpoints, responsives Design, Mobile First, Container Queries, em-Breakpoints"
+language: "de"
+translation_key: "/breakpoints/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Beginne mit Skeletonic Starter. Das Stylesheet ist gzip-komprimiert kleiner als 1 kB."
+tagline: "Ein Open-Source-CSS-Framework, das gzippt unter 1 kB beginnt, mit responsiven Layouts, fließender Typografie und optionalen UI-Komponenten."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,70 +26,55 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Erste Schritte"
+nav_1_url: "/de/erste-schritte/"
+nav_2_label: "Komponenten"
+nav_2_url: "/de/komponenten/"
+nav_3_label: "Beispiele"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "Über uns"
+foot_a_1_label: "Über uns"
+foot_a_1_url: "/de/ueber-uns/"
+foot_a_2_label: "Erstellt mit SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
+foot_b_title: "Rechtliches"
+foot_b_1_label: "Barrierefreiheit"
+foot_b_1_url: "/de/barrierefreiheit/"
+foot_b_2_label: "Nutzungsbedingungen"
+foot_b_2_url: "/de/nutzungsbedingungen/"
+foot_b_3_label: "Datenschutzerklärung"
+foot_b_3_url: "/de/datenschutz/"
 foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_c_1_label: "Kontakt"
+foot_c_1_url: "/de/kontakt/"
+foot_d_title: "Folgen Sie uns"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Responsive CSS-Breakpoints"
 ---
 
-> **Die ausführliche Dokumentation für diesen Abschnitt wird derzeit unten auf Englisch bereitgestellt. Wir arbeiten an einer vollständigen Übersetzung.** <!-- i18n-summary -->
+Beginnen Sie mit einem `.container` für eine gut lesbare Seitenbreite. Skeletonic passt den Container an, wenn der Viewport wächst, vom Smartphone bis zum großen Bildschirm. Nutzen Sie die Referenz unten, wenn ein Layout einen eigenen Breakpoint braucht.
 
-Most CSS frameworks expose a 4–5 step breakpoint ladder
-(`xs`, `sm`, `md`, `lg`, `xl`). Skeletonic does not.
+<hr class="hr-text" data-content="Warum">
 
-Instead, the `.container` width adapts through **38 `min-width` media
-queries** from `13.75em` (220 px) to `480em` (7680 px). The container
-gradually settles into a comfortable measure at every viewport size,
-so layouts work on phones, tablets, laptops, ultrawide monitors, and
-projection walls without you defining a single breakpoint yourself.
+## Warum so viele?
 
-<hr class="hr-text" data-content="Why">
+Zwei Gründe:
 
-## Why so many?
+1. **Es gibt nicht den einen „richtigen“ Breakpoint** für jedes Projekt. Moderne Container Queries lösen das endlich auf Komponentenebene, aber der Container auf Seitenebene muss trotzdem eine Breite wählen. 38 kleine Stufen machen eine falsche Wahl weniger falsch als 4 große.
+2. **`em`-basierte Queries passen sich den Einstellungen der Nutzer an.** Jede Query ist relativ zu `em` – wer die Basis-Schriftgröße auf 24 px gestellt hat, bekommt automatisch größere Schwellenwerte. Das Layout bricht also um, wenn *dessen* Text mehr Platz braucht, nicht wenn Ihr Designer es vermutet hat.
 
-Two reasons:
+<hr class="hr-text" data-content="Verwendung">
 
-1. **There is no single "right" breakpoint** for every project. Modern
-   container queries finally fix this at the component level, but the
-   page-level container still needs to choose a measure. Picking 38
-   small steps makes the wrong choice less wrong than picking 4 big
-   ones.
-2. **`em`-based queries adapt to user preference.** Each query is
-   `em`-relative – a user who has set their root font-size to 24 px
-   gets larger thresholds automatically, so the layout reflows when
-   *their* text needs more room, not when your designer thought it
-   would.
+## Sie müssen nicht darüber nachdenken
 
-<hr class="hr-text" data-content="Use">
-
-## You don't have to think about them
-
-The 38 steps are a default the `.container` uses internally. If you
-write your own component CSS, prefer **container queries** for
-component-level responsiveness – they're now Baseline (Chrome 105+,
-Safari 16+, Firefox 110+):
+Die 38 Stufen sind eine Voreinstellung, die der `.container` intern nutzt. Wenn Sie eigenes Komponenten-CSS schreiben, nehmen Sie für Responsivität auf Komponentenebene lieber **Container Queries** – sie gehören inzwischen zur Baseline (Chrome 105+, Safari 16+, Firefox 110+):
 
 ```css
 .card {
@@ -101,24 +86,14 @@ Safari 16+, Firefox 110+):
 }
 ```
 
-For page-level responsiveness, the standard breakpoints most teams
-reach for are `48em` (≈ 768 px, tablet portrait), `64em` (≈ 1024 px,
-laptop), and `80em` (≈ 1280 px, desktop). Skeletonic's 38-step ladder
-absorbs all of these, plus the cracks between them.
+Für Responsivität auf Seitenebene greifen die meisten Teams zu den Standard-Breakpoints `48em` (≈ 768 px, Tablet hochkant), `64em` (≈ 1024 px, Laptop) und `80em` (≈ 1280 px, Desktop). Die 38-stufige Skala von Skeletonic deckt all diese ab, dazu die Lücken dazwischen.
 
-<hr class="hr-text" data-content="Range">
+<hr class="hr-text" data-content="Bereich">
 
-## The full range
+## Der gesamte Bereich
 
-The lowest threshold is `13.75em` (220 px – feature phones, smartwatch
-detail views). The highest is `480em` (7680 px – 8K projection or
-billboard displays). Between them, every sensible web viewport size
-has at least one matching step.
+Der kleinste Schwellenwert ist `13.75em` (220 px – Feature-Phones, Detailansichten auf Smartwatches). Der größte ist `480em` (7680 px – 8K-Projektion oder Displays auf Werbetafeln). Dazwischen hat jede sinnvolle Viewport-Größe mindestens eine passende Stufe.
 
-If you need to inspect the exact ladder, it's generated from a single
-`for` loop in
-[`src/stylus/layout/media-queries.styl`](https://github.com/sebastienrousseau/skeletonic-stylus/blob/main/src/stylus/layout/media-queries.styl).
+Wenn Sie die genaue Skala prüfen möchten: Sie wird von einer einzigen `for`-Schleife in [`src/stylus/layout/media-queries.styl`](https://github.com/sebastienrousseau/skeletonic-stylus/blob/main/src/stylus/layout/media-queries.styl) erzeugt.
 
-[Container queries primer (MDN) ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries) ·
-[Cascade layers →](/cascade-layers/) ·
-[Browse components →](/components/)
+[Einführung in Container Queries (MDN) ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries) · [Cascade Layers →](/de/cascade-layers/) · [Komponenten ansehen →](/de/komponenten/)

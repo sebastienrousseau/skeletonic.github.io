@@ -1,22 +1,22 @@
 ---
-language: "fr"
-title: "Couches de cascade CSS – contrôler la cascade"
-description: "Skeletonic ships inside @layer skeletonic so any CSS you write outside that layer wins, regardless of selector specificity. No more !important, no more order tricks."
+title: "Couches de cascade CSS | Skeletonic"
+description: "Chargez Skeletonic dans une couche de cascade CSS nommée et personnalisez-le avec vos styles : ordre de chargement et exemples concrets de surcharge."
 layout: page
 permalink: https://skeletonic.com/fr/cascade-layers/
-canonical_guide: https://skeletonic.com/cascade-layers/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css cascade layers, @layer, css specificity, !important, override css, framework override"
+keywords: "couches de cascade CSS, @layer, spécificité CSS, !important, remplacement de règles CSS, remplacement de règles dans un framework"
+language: "fr"
+translation_key: "/cascade-layers/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Commencez avec Skeletonic Starter, une feuille de style de moins de 1 ko en gzip."
+tagline: "Un framework CSS open source qui démarre sous 1 ko gzippé, avec des mises en page adaptatives, une typographie fluide et des composants d'interface optionnels."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,39 +26,40 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Premiers pas"
+nav_1_url: "/fr/premiers-pas/"
+nav_2_label: "Composants"
+nav_2_url: "/fr/composants/"
+nav_3_label: "Exemples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "À propos"
+foot_a_1_label: "À propos"
+foot_a_1_url: "/fr/a-propos/"
+foot_a_2_label: "Réalisé avec SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "Mentions légales"
+foot_b_1_label: "Accessibilité"
+foot_b_1_url: "/fr/accessibilite/"
+foot_b_2_label: "Conditions d'utilisation"
+foot_b_2_url: "/fr/conditions/"
+foot_b_3_label: "Politique de confidentialité"
+foot_b_3_url: "/fr/confidentialite/"
+foot_c_title: "Assistance"
+foot_c_1_label: "Nous contacter"
+foot_c_1_url: "/fr/contact/"
+foot_d_title: "Suivez-nous"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Couches de cascade CSS"
 ---
 
-> **La documentation détaillée de cette section est actuellement fournie en anglais ci-dessous. Nous travaillons à sa traduction complète.** <!-- i18n-summary -->
-
-Every rule shipped by Skeletonic is wrapped in a single CSS
-[cascade layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer).
-The compiled `skeletonic.min.css` starts with this declaration:
+Chaque règle fournie par Skeletonic est intégrée dans une seule [couche de cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer) CSS. Le fichier `skeletonic.min.css` compilé commence par cette déclaration :
 
 ```css
 @layer skeletonic.reset, skeletonic.tokens, skeletonic.layout,
@@ -66,19 +67,15 @@ The compiled `skeletonic.min.css` starts with this declaration:
 @layer skeletonic { /* …everything else… */ }
 ```
 
-Inside the layer, the cascade order matches the conceptual stack:
-reset → tokens → layout → elements → components → utilities.
+Au sein de la couche, l'ordre de la cascade correspond à la pile conceptuelle : réinitialisation → tokens → mise en page → éléments → composants → utilitaires.
 
-<hr class="hr-text" data-content="Why">
+<hr class="hr-text" data-content="Pourquoi">
 
-## Why this matters
+## Pourquoi est-ce important ?
 
-**Anything you write outside a layer always wins.** That includes
-your component CSS, your dark-mode tweaks, your one-off page styles –
-they take effect without specificity tricks, without `!important`,
-without trying to out-specify the framework's selectors.
+**Tout ce que vous écrivez en dehors d’une couche l’emporte toujours.** Cela inclut le CSS de vos composants, vos ajustements pour le mode sombre, vos styles de page ponctuels : ils s’appliquent sans avoir recours à des astuces de spécificité, sans `!important`, et sans chercher à surpasser les sélecteurs du framework.
 
-Try it. Drop this into any page that already loads Skeletonic:
+Essayez donc. Insérez ceci dans n'importe quelle page qui charge déjà Skeletonic :
 
 ```css
 .button {
@@ -87,17 +84,13 @@ Try it. Drop this into any page that already loads Skeletonic:
 }
 ```
 
-The button override applies – even though Skeletonic's own `.button`
-selector targets exactly the same element. The unlayered rule wins
-because **the unlayered cascade tier is always above any named layer**.
+La surcharge du bouton s'applique, même si le sélecteur `.button` de Skeletonic cible exactement le même élément. La règle hors couche l'emporte, car **le niveau de cascade hors couche passe toujours avant toute couche nommée**.
 
-<hr class="hr-text" data-content="Sub-layers">
+<hr class="hr-text" data-content="Sous-couches">
 
-## Sub-layers
+## Sous-couches
 
-Skeletonic's six sub-layers let you target the framework with surgical
-precision. To override only the spacing tokens but leave the components
-alone:
+Les six sous-couches de Skeletonic permettent de cibler le framework avec une précision chirurgicale. Pour surcharger uniquement les tokens d'espacement sans toucher aux composants :
 
 ```css
 @layer skeletonic.tokens {
@@ -108,8 +101,7 @@ alone:
 }
 ```
 
-Or to ship your own component layer that participates in the cascade
-*above* Skeletonic's components but *below* its utilities:
+Ou bien pour fournir votre propre couche de composants qui s'intègre dans la cascade *au-dessus* des composants de Skeletonic, mais *en dessous* de ses utilitaires :
 
 ```css
 @layer skeletonic, app-components, skeletonic.utilities;
@@ -119,21 +111,12 @@ Or to ship your own component layer that participates in the cascade
 }
 ```
 
-<hr class="hr-text" data-content="Browser support">
+<hr class="hr-text" data-content="Prise en charge">
 
-## Browser support
+## Prise en charge des navigateurs
 
-Cascade layers are a 2022 feature. Baseline support: Chrome 99,
-Firefox 97, Safari 15.4. **All evergreen browsers and the last two
-years of Safari ship layer support.** Skeletonic's
-`.browserslistrc` targets `> 0.5%, last 2 versions, Firefox ESR, not
-dead`, all of which support `@layer`.
+Les couches de cascade sont une fonctionnalité de 2022. Prise en charge de base : Chrome 99, Firefox 97, Safari 15.4. **Tous les navigateurs « evergreen » ainsi que les versions de Safari des deux dernières années prennent en charge les couches.** Le fichier `.browserslistrc` de Skeletonic cible `> 0.5%, last 2 versions, Firefox ESR, not dead`, et tous ces navigateurs prennent en charge `@layer`.
 
-In the unlikely case you need to support an older browser, an
-unsupported browser will see Skeletonic's rules with their natural
-specificity – the rules still apply, you just can't override with
-unlayered CSS. That's a graceful degradation, not a breakage.
+Dans le cas improbable où vous devriez prendre en charge un navigateur plus ancien, un navigateur non pris en charge verra les règles de Skeletonic avec leur spécificité naturelle : ces règles s'appliquent toujours, mais vous ne pouvez tout simplement pas les remplacer par du CSS hors couche. Il s'agit là d'une dégradation gracieuse, et non d'une rupture de fonctionnalité.
 
-[Read the @layer spec on MDN ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer) ·
-[Design tokens →](/tokens/) ·
-[Browse the components →](/components/)
+[Consultez la spécification @layer sur MDN ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer) · [Design tokens →](/fr/tokens/) · [Parcourez les composants →](/fr/composants/)

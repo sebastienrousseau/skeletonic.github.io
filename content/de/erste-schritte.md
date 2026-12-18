@@ -1,21 +1,22 @@
 ---
-title: "Erste Schritte mit Skeletonic"
-description: "Skeletonic per npm oder CDN installieren, in den Stylus-Build einbinden und Variablen in Sekunden überschreiben."
+title: "Skeletonic CSS installieren | CDN, npm und Stylus"
+description: "Installieren Sie Skeletonic CSS per CDN oder npm. Starten Sie mit dem schlanken Core, ergänzen Sie UI-Komponenten oder passen Sie den Stylus-Quellcode an."
 layout: page
 permalink: https://skeletonic.com/de/erste-schritte/
 date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "#315777"
+keywords: "skeletonic installieren, stylus einrichten, CSS-CDN, erste Schritte"
 language: de
-keywords: "skeletonic installieren, stylus einrichten, css cdn, erste schritte"
+translation_key: "/getting-started/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Beginne mit Skeletonic Starter. Das Stylesheet ist gzip-komprimiert kleiner als 1 kB."
+tagline: "Ein Open-Source-CSS-Framework, das gzippt unter 1 kB beginnt, mit responsiven Layouts, fließender Typografie und optionalen UI-Komponenten."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,107 +26,120 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Erste Schritte"
+nav_1_url: "/de/erste-schritte/"
+nav_2_label: "Komponenten"
+nav_2_url: "/de/komponenten/"
+nav_3_label: "Beispiele"
+nav_3_url: "/examples/"
+nav_4_label: "Vorlagen"
+nav_4_url: "/templates/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "Über uns"
+foot_a_1_label: "Über uns"
+foot_a_1_url: "/de/ueber-uns/"
+foot_a_2_label: "Erstellt mit SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
+foot_b_title: "Rechtliches"
+foot_b_1_label: "Barrierefreiheit"
+foot_b_1_url: "/de/barrierefreiheit/"
+foot_b_2_label: "Nutzungsbedingungen"
+foot_b_2_url: "/de/nutzungsbedingungen/"
+foot_b_3_label: "Datenschutzerklärung"
+foot_b_3_url: "/de/datenschutz/"
 foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_c_1_label: "Kontakt"
+foot_c_1_url: "/de/kontakt/"
+foot_d_title: "Folgen Sie uns"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Skeletonic CSS installieren"
 ---
 
-> **Translation note (2026-04-30).** v2.0.0 adds RTL support and a refreshed
-> 2026 framework comparison. The English source is the canonical reference
-> while these translations catch up. See <https://skeletonic.com/about/> ·
-> <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
+Für ein kleines CSS-Fundament [laden Sie Skeletonic Starter herunter](/css/skeletonic-starter.min.css). Das Stylesheet ist gzippt kleiner als 1 kB und enthält fließende Typografie, responsive Layouts und grundlegende Bedienelemente. Die Anleitung unten installiert den vollständigen Core oder das UI-Bundle.
 
-## Einführung
+## Ein Bundle wählen
 
-Neu bei Skeletonic? Mit **v2.0.0** lassen sich genau die
-Funktionen auswählen, die ein Projekt benötigt. Dank des minimalen
-Footprints (8,3&nbsp;KB gzipped für das Kern-Stylesheet) fügt sich die
-Bibliothek nahtlos in jede Webanwendung ein – kein JavaScript-Framework
-erforderlich, kein Build-Schritt nötig bei Nutzung des CDN.
+Beginnen Sie mit dem Core für Reset, fließende Typografie und responsives Layout. Binden Sie danach das UI-Stylesheet für gestaltete Bedienelemente und Komponenten ein. Nutzen Sie einen CDN-Link mit einfachem HTML, oder installieren Sie über npm, wenn Sie lokale Stylesheets und Zugriff auf den Stylus-Quellcode möchten.
 
-Jeder Weg ist unten beschrieben – den passenden auswählen.
+## 0. Ein Starter-Projekt mit der CLI anlegen
+
+Erzeugen Sie mit einem Befehl eine funktionierende HTML-Seite und einen Stylus-Einstiegspunkt:
+
+```bash
+npx @sebastienrousseau/skeletonic-stylus@0.0.16 init
+```
+
+Legt `styles/index.styl` und ein funktionierendes `index.html` im aktuellen Verzeichnis an, beide mit Verweis auf das CDN-Bundle. Öffnen Sie `index.html`, und alles läuft.
+
+```bash
+# Add a single component's source to your project tree:
+npx @sebastienrousseau/skeletonic-stylus@0.0.16 add card
+
+# List everything available:
+npx @sebastienrousseau/skeletonic-stylus@0.0.16 list
+```
 
 ## 1. Herunterladen und installieren
 
-Skeletonic kann über **pnpm**, **npm** oder **yarn** installiert
-oder direkt von einem CDN geladen werden. Alternativ lassen sich die
-Distributionsdateien auch lokal hosten.
+Sie können Skeletonic über **pnpm**, **npm** oder **yarn** installieren oder direkt von einem CDN laden. Wenn Sie möchten, hosten Sie die Distributionsdateien auch selbst.
 
 ### Über einen Paketmanager (empfohlen)
 
 ```bash
 # pnpm
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
+pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16
 
 # npm
-npm install @sebastienrousseau/skeletonic-stylus@3.0.0
+npm install @sebastienrousseau/skeletonic-stylus@0.0.16
 
 # yarn
-yarn add @sebastienrousseau/skeletonic-stylus@3.0.0
+yarn add @sebastienrousseau/skeletonic-stylus@0.0.16
 ```
 
 ### Über ein CDN
 
-Falls nur das kompilierte CSS benötigt wird, genügt eine dieser Zeilen
-im `<head>`:
+Wenn Sie nur das kompilierte CSS brauchen, fügen Sie eine dieser Zeilen in Ihren `<head>` ein:
 
 ```html
 <!-- jsDelivr -->
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css"
+  integrity="sha384-+dBUSaihV0pzRzon3KXWX1sRPmtUk2A6yqv7uuNCIwAr8bo/q4yh71BuAgo4ix/n"
   crossorigin="anonymous">
 
 <!-- unpkg -->
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css"
+  href="https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css"
+  integrity="sha384-+dBUSaihV0pzRzon3KXWX1sRPmtUk2A6yqv7uuNCIwAr8bo/q4yh71BuAgo4ix/n"
   crossorigin="anonymous">
 ```
 
-Für maximale Integrität den **SRI-Hash** aus den v2.0.0-Release-Notes
-kopieren und als `integrity="sha384-…"`-Attribut hinzufügen.
+Der Integrity-Wert gilt auf beiden CDNs für das festgelegte Core-Stylesheet 0.0.16. Passen Sie ihn an, wenn Sie die Paketversion ändern.
 
-### Alternative CDN-Quellen
+### Alternative CDN-Adressen
 
-| CDN | URL | HTTPS | Combo |
+| CDN | URL | HTTPS | Kombination |
 |---|---|---|---|
-| **jsDelivr** | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css` | Ja | Ja |
-| **unpkg** | `https://unpkg.com/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css` | Ja | Nein |
+| **jsDelivr** | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css` | Ja | Ja |
+| **unpkg** | `https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css` | Ja | Nein |
 
-### GitHub-Release herunterladen
+### Das GitHub-Release herunterladen
 
-Ein versionierter Tarball ist verfügbar unter
-[github.com/sebastienrousseau/skeletonic-stylus/releases](https://github.com/sebastienrousseau/skeletonic-stylus/releases).
-Den Inhalt von `dist/` direkt in das Projekt kopieren.
+Laden Sie den npm-Tarball herunter, der an das [GitHub-Release v0.0.16][release] angehängt ist. Er enthält das kompilierte CSS und die Stylus-Quellen in der Paketversion, die diese Anleitung durchgehend verwendet.
 
-### GitHub-Repository klonen
+[release]: https://github.com/sebastienrousseau/skeletonic-stylus/releases/tag/v0.0.16
 
-Das Hauptrepository klonen, um alle Quelldateien inklusive der
-Build-Skripte zu erhalten:
+### Das GitHub-Repository klonen
+
+Klonen Sie das Haupt-Repository, um alle Quelldateien einschließlich der Build-Skripte zu erhalten:
 
 ```bash
 git clone https://github.com/sebastienrousseau/skeletonic-stylus.git
@@ -134,151 +148,105 @@ pnpm install
 pnpm run build
 ```
 
-> **Tipp:** Commits signieren – das Projekt erzwingt signierte Commits in
-> der CI. Dazu `git commit -S -m "..."` verwenden (oder
-> `commit.gpgsign = true` in der globalen Git-Konfiguration setzen).
+> **Tipp:** Signieren Sie Ihre Commits – das Projekt verlangt in der CI signierte Commits. Nutzen Sie `git commit -S -m "..."` (oder setzen Sie `commit.gpgsign = true` in Ihrer globalen Git-Konfiguration).
 
 ## 2. Das kompilierte CSS verwenden
 
-Die Bibliothek enthält nach der Installation mehrere vorkompilierte
-Bundles unter `dist/css/`:
+Das npm-Paket liefert fertige Bundles unter `css/`.
 
-| Datei | Zweck | Größe (min/gz) |
-|---|---|---|
-| `core/skeletonic.min.css` | Reset + Tokens + Layout + Elemente + Komponenten + Hilfsmittel | 45,7 KB / 8,3 KB |
-| `animations/skeletonic-animations.min.css` | Optionales Animationsmodul | ≈213 KB / ≈6.7 KB |
-| `palettes/material/skeletonic-material.min.css` | Material-Farbpalette | ≈17.4 KB |
-| `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons-Hilfspalette | 7,3 KB |
-| `palettes/websafe/skeletonic-websafe.min.css` | Websichere Palette | ≈3.5 KB |
+| Datei | Zweck | Roh / gzip / Brotli |
+| --- | --- | --- |
+| `core/skeletonic.min.css` | Reset, Tokens und Layout-Grundbausteine | 7,36 KiB / 2,44 KiB / 2,06 KiB |
+| `core/skeletonic-ui.min.css` | Gestaltete Bedienelemente, Komponenten und Utilities | 97,54 KiB / 16,47 KiB / 14,28 KiB |
+| `animations/skeletonic-animations.min.css` | Keyframes mit Unterstützung für reduzierte Bewegung | 225,47 KiB / 7,86 KiB / 4,09 KiB |
 
-Jedes Modul ist unabhängig – die kleinstmögliche Kombination auswählen.
+Schrift- und Paletten-Bundles finden Sie ebenfalls unter `css/`.
 
-## 3. Direkt in Stylus verwenden
+## 3. Mit Stylus verwenden
 
-Bei einer bestehenden Stylus-Pipeline können die Quellmodule importiert
-werden, damit der Bundler ungenutzte Teile per Tree-Shaking entfernt:
+Installieren Sie die Bibliothek und Stylus, und importieren Sie dann die Stylus-Einstiegspunkte des Pakets in das Stylesheet Ihres Projekts.
+
+```sh
+npm install -D stylus
+```
 
 ```stylus
 // styles/main.styl
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/skeletonic'
+@import '@sebastienrousseau/skeletonic-stylus/stylus/skeletonic'
+@import '@sebastienrousseau/skeletonic-stylus/stylus/skeletonic-ui'
 ```
 
-Oder gezielt nur die benötigten Teile importieren:
-
-```stylus
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/utilities/variables'
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/utilities/mixins'
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/elements/buttons'
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/components/card'
+```sh
+npx stylus -I node_modules styles/main.styl
 ```
 
 ## 4. Die Markenfarbe überschreiben
 
-Skeletonic stellt seine Design-Tokens als **CSS Custom Properties**
-bereit, sodass ein Theme ohne erneute Stylus-Kompilierung angepasst
-werden kann:
+Skeletonic stellt seine Design-Tokens als **CSS Custom Properties** bereit, sodass Sie es ohne Neukompilieren von Stylus anpassen können:
 
 ```css
 :root {
-  --cl-primary:   hsl(210, 100%, 42%);
-  --cl-secondary: hsl(195, 100%, 33%);
+  --cl-primary:   oklch(0.55 0.2 250);
+  --cl-secondary: oklch(0.45 0.15 200);
   --cl-tertiary:  #757c8a;
 }
 ```
 
-Damit folgt jede Komponente, die die Primärfarbe nutzt, automatisch dem
-neuen Farbschema.
+Das war’s – jede Komponente, die die Primärfarbe nutzt, zieht mit.
 
-## 5. Die Installation überprüfen
+## 5. Die Installation prüfen
 
-Ein minimaler Funktionstest:
+Ein minimaler Test, ob alles funktioniert:
 
 ```html
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css">
+          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic-ui.min.css">
   </head>
-  <body class="container padding-3">
-    <h1>Es funktioniert.</h1>
-    <a href="#" class="button primary">Hallo, Welt</a>
+  <body class="container">
+    <h1>It works.</h1>
+    <button type="button">Hello, world</button>
   </body>
 </html>
 ```
 
-Wenn die Überschrift fließend skaliert und der Button eine blaue
-Pillenform aufweist, ist die Einrichtung abgeschlossen.
+Öffnen Sie die HTML-Datei im Browser. Die Überschrift skaliert mit dem Viewport, und das UI-Stylesheet gestaltet den Button.
 
-## 6. Lieferumfang
+## 6. Was enthalten ist
 
-Das Paket enthält alle Quelldateien, die kompilierten und minifizierten
-CSS-Bundles, Source Maps und einen vollständigen Stylus-Baum, gegliedert
-nach Kategorie:
+Das Paket enthält den Stylus-Quellcode, kompilierte Stylesheets, die CLI und eine CycloneDX-SBOM.
 
 ```text
-@sebastienrousseau/skeletonic-stylus@3.0.0
-├── CHANGELOG.md
-├── LICENSE-APACHE
-├── LICENSE-MIT
+@sebastienrousseau/skeletonic-stylus@0.0.16
+├── css/
+│   ├── core/
+│   ├── animations/
+│   ├── fonts/
+│   ├── hebrew-fonts/
+│   └── palettes/
+├── scripts/cli.mjs
+├── stylus/
 ├── README.md
 ├── package.json
-├── dist/
-│   └── css/
-│       ├── core/
-│       │   ├── skeletonic.css
-│       │   ├── skeletonic.css.map
-│       │   └── skeletonic.min.css
-│       ├── animations/
-│       │   ├── skeletonic-animations.css
-│       │   └── skeletonic-animations.min.css
-│       └── palettes/
-│           ├── material/skeletonic-material.min.css
-│           ├── tachyons/skeletonic-tachyons.min.css
-│           └── websafe/skeletonic-websafe.min.css
-└── src/
-    └── stylus/
-        ├── animations/      bounce, fade, pulse, shake, vanish, zoom…
-        ├── base/            reset, helpers
-        ├── components/      card, header, navbar, alert
-        ├── configurations/  colors, variables
-        ├── elements/        button, form, table, link, list, code…
-        ├── fonts/           font-face declarations
-        ├── layout/          container, grid, media-queries
-        ├── palettes/        material, tachyons, websafe
-        ├── utilities/       mixins
-        └── skeletonic.styl  ← einzelner Import, der alles einbindet
+└── sbom.json
 ```
 
-Jedes Modul ist unabhängig – nur die benötigten Bundles einbinden, um
-die CSS-Nutzlast so gering wie möglich zu halten.
+## Häufige Fragen
 
-## Häufig gestellte Fragen
+**Wie installiere ich Skeletonic?** Führen Sie `pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16` aus. Oder laden Sie das kompilierte CSS direkt von einem CDN – ohne Build-Schritt.
 
-**Wie wird Skeletonic installiert?**
-`pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` ausführen. Oder
-das kompilierte CSS direkt von einem CDN laden – kein Build-Schritt
-erforderlich.
+**Braucht es JavaScript?** Nein. Das Core-Stylesheet ist reines CSS, ohne Laufzeitkosten. Die Komponenten funktionieren ohne eine einzige Zeile JavaScript.
 
-**Wird JavaScript benötigt?**
-Nein. Das Kern-Stylesheet ist reines CSS ohne Laufzeitkosten. Alle
-Komponenten funktionieren ohne eine einzige Zeile JavaScript.
+**Ist es bereit für WCAG 2.2?** Skeletonic bietet sichtbare Fokus-Styles, Unterstützung für reduzierte Bewegung sowie helle und dunkle Paletten.
 
-**Ist es WCAG-2.2-konform?**
-Ja. v2.0.0 liefert AA-konforme Kontraste, focus-visible-Ringe,
-Skip-Link-Hilfen, Unterstützung für reduzierte Bewegung und einen
-Dark Mode standardmäßig.
+**Wie groß ist es gzippt?** Skeletonic Starter ist gzippt kleiner als 1 kB. Der Core 0.0.16 hat gzippt 2,44 KiB, und das UI-Stylesheet bringt zusätzlich 16,47 KiB, wenn Sie es dazu laden.
 
-**Wie groß ist das gzipped-Paket?**
-45,7&nbsp;KB minifiziert, **8,3&nbsp;KB gzipped**, 6,9&nbsp;KB Brotli
-für das vollständige Kern-Stylesheet. Die 8&nbsp;KB-Obergrenze wird in
-der CI bei jedem Commit überprüft.
-
-**Welche Lizenz wird verwendet?**
-Doppelt lizenziert unter MIT und Apache 2.0 – die jeweils passende
-Lizenz für das Projekt auswählen. Frei für kommerzielle und persönliche
-Nutzung.
+**Unter welcher Lizenz steht es?** Doppellizenz MIT und Apache 2.0 – wählen Sie, was Ihr Projekt braucht. Kostenlos für kommerzielle und private Nutzung.
 
 <script type="application/ld+json">
 {
@@ -287,10 +255,10 @@ Nutzung.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Wie wird Skeletonic installiert?",
+      "name": "Wie installiere ich Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 ausführen. Oder das kompilierte CSS direkt von einem CDN laden – kein Build-Schritt erforderlich."
+        "text": "Führen Sie pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16 aus. Oder laden Sie das kompilierte CSS direkt von einem CDN, ganz ohne Build-Schritt."
       }
     },
     {
@@ -298,35 +266,35 @@ Nutzung.
       "name": "Benötigt Skeletonic JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Das Kern-Stylesheet ist reines CSS ohne Laufzeitkosten. Alle Komponenten funktionieren ohne eine einzige Zeile JavaScript."
+        "text": "Nein. Das Core-Stylesheet ist reines CSS, ohne Laufzeitkosten. Die Komponenten funktionieren ohne eine einzige Zeile JavaScript."
       }
     },
     {
       "@type": "Question",
-      "name": "Ist Skeletonic WCAG-2.2-konform?",
+      "name": "Ist Skeletonic bereit für WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. v2.0.0 liefert AA-konforme Kontraste, focus-visible-Ringe, Skip-Link-Hilfen, Unterstützung für reduzierte Bewegung und einen Dark Mode standardmäßig."
+        "text": "Skeletonic bringt sichtbare Fokus-Styles, Unterstützung für reduzierte Bewegung sowie helle und dunkle Paletten mit."
       }
     },
     {
       "@type": "Question",
-      "name": "Wie groß ist das gzipped-Paket von Skeletonic?",
+      "name": "Wie groß ist Skeletonic gzippt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "45,7 KB minifiziert, 8,3 KB gzipped, 6,9 KB Brotli für das vollständige Kern-Stylesheet. Die 8-KB-Obergrenze wird in der CI bei jedem Commit überprüft."
+        "text": "Skeletonic Starter ist gzippt kleiner als 1 kB. Der Core 0.0.16 hat gzippt 2,44 KiB, und das UI-Stylesheet fügt 16,47 KiB hinzu, wenn es zusätzlich geladen wird."
       }
     },
     {
       "@type": "Question",
-      "name": "Welche Lizenz verwendet Skeletonic?",
+      "name": "Unter welcher Lizenz steht Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Doppelt lizenziert unter MIT und Apache 2.0 – die jeweils passende Lizenz für das Projekt auswählen. Frei für kommerzielle und persönliche Nutzung."
+        "text": "Doppelt lizenziert unter MIT und Apache 2.0: Wählen Sie, was Ihr Projekt braucht. Kostenlos für kommerzielle und private Nutzung."
       }
     }
   ]
 }
 </script>
 
-[Zu den Komponenten →](/de/komponenten/)
+[Komponenten ansehen →](/de/komponenten/)

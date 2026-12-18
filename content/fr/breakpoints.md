@@ -1,22 +1,22 @@
 ---
-language: "fr"
-title: "Points d'arrêt réactifs – typographie et mise en page fluides"
-description: "Skeletonic doesn't ship the usual xs/sm/md/lg ladder. The container width adapts continuously through 38 min-width media queries from 220 px to 7680 px."
+title: "Points de rupture CSS adaptatifs | Skeletonic"
+description: "Comment le conteneur de Skeletonic CSS s'adapte à chaque taille d'écran, et quels points de rupture utiliser quand votre contenu change de mise en page."
 layout: page
 permalink: https://skeletonic.com/fr/breakpoints/
-canonical_guide: https://skeletonic.com/breakpoints/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css breakpoints, responsive design, mobile first, container queries, em breakpoints"
+keywords: "points de rupture CSS, conception adaptative, « mobile first », requêtes de conteneur, points de rupture en em"
+language: "fr"
+translation_key: "/breakpoints/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Commencez avec Skeletonic Starter, une feuille de style de moins de 1 ko en gzip."
+tagline: "Un framework CSS open source qui démarre sous 1 ko gzippé, avec des mises en page adaptatives, une typographie fluide et des composants d'interface optionnels."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,70 +26,55 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Premiers pas"
+nav_1_url: "/fr/premiers-pas/"
+nav_2_label: "Composants"
+nav_2_url: "/fr/composants/"
+nav_3_label: "Exemples"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "À propos"
+foot_a_1_label: "À propos"
+foot_a_1_url: "/fr/a-propos/"
+foot_a_2_label: "Réalisé avec SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "Mentions légales"
+foot_b_1_label: "Accessibilité"
+foot_b_1_url: "/fr/accessibilite/"
+foot_b_2_label: "Conditions d'utilisation"
+foot_b_2_url: "/fr/conditions/"
+foot_b_3_label: "Politique de confidentialité"
+foot_b_3_url: "/fr/confidentialite/"
+foot_c_title: "Assistance"
+foot_c_1_label: "Nous contacter"
+foot_c_1_url: "/fr/contact/"
+foot_d_title: "Suivez-nous"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Points de rupture CSS adaptatifs"
 ---
 
-> **La documentation détaillée de cette section est actuellement fournie en anglais ci-dessous. Nous travaillons à sa traduction complète.** <!-- i18n-summary -->
+Commencez par un `.container` pour obtenir une largeur de page lisible. Skeletonic adapte le conteneur à mesure que la fenêtre d'affichage s'agrandit, des téléphones aux grands écrans. Utilisez la référence ci-dessous lorsqu'une mise en page nécessite son propre point de rupture.
 
-Most CSS frameworks expose a 4–5 step breakpoint ladder
-(`xs`, `sm`, `md`, `lg`, `xl`). Skeletonic does not.
+<hr class="hr-text" data-content="Pourquoi">
 
-Instead, the `.container` width adapts through **38 `min-width` media
-queries** from `13.75em` (220 px) to `480em` (7680 px). The container
-gradually settles into a comfortable measure at every viewport size,
-so layouts work on phones, tablets, laptops, ultrawide monitors, and
-projection walls without you defining a single breakpoint yourself.
+## Pourquoi y en a-t-il autant ?
 
-<hr class="hr-text" data-content="Why">
+Deux raisons :
 
-## Why so many?
+1. **Il n'existe pas de « bon » point de rupture unique** valable pour tous les projets. Les requêtes de conteneur modernes résolvent enfin ce problème au niveau des composants, mais le conteneur au niveau de la page doit tout de même choisir une largeur de lecture. Opter pour 38 petites étapes rend un mauvais choix moins grave que d'en choisir 4 grandes.
+2. **Les requêtes basées sur `em` s'adaptent aux préférences de l'utilisateur.** Chaque requête est relative à `em` : un utilisateur ayant défini sa taille de police de base à 24 px bénéficie automatiquement de seuils plus élevés, de sorte que la mise en page se réajuste lorsque *son* texte nécessite davantage d'espace, et non lorsque votre graphiste l'avait prévu.
 
-Two reasons:
+<hr class="hr-text" data-content="Utilisation">
 
-1. **There is no single "right" breakpoint** for every project. Modern
-   container queries finally fix this at the component level, but the
-   page-level container still needs to choose a measure. Picking 38
-   small steps makes the wrong choice less wrong than picking 4 big
-   ones.
-2. **`em`-based queries adapt to user preference.** Each query is
-   `em`-relative – a user who has set their root font-size to 24 px
-   gets larger thresholds automatically, so the layout reflows when
-   *their* text needs more room, not when your designer thought it
-   would.
+## Vous n'avez pas besoin d'y penser
 
-<hr class="hr-text" data-content="Use">
-
-## You don't have to think about them
-
-The 38 steps are a default the `.container` uses internally. If you
-write your own component CSS, prefer **container queries** for
-component-level responsiveness – they're now Baseline (Chrome 105+,
-Safari 16+, Firefox 110+):
+Les 38 étapes constituent une valeur par défaut utilisée en interne par `.container`. Si vous rédigez le CSS de votre propre composant, privilégiez **les requêtes de conteneur** pour assurer l'adaptabilité au niveau du composant : elles font désormais partie de Baseline (Chrome 105 et versions ultérieures, Safari 16 et versions ultérieures, Firefox 110 et versions ultérieures) :
 
 ```css
 .card {
@@ -101,24 +86,14 @@ Safari 16+, Firefox 110+):
 }
 ```
 
-For page-level responsiveness, the standard breakpoints most teams
-reach for are `48em` (≈ 768 px, tablet portrait), `64em` (≈ 1024 px,
-laptop), and `80em` (≈ 1280 px, desktop). Skeletonic's 38-step ladder
-absorbs all of these, plus the cracks between them.
+Pour l'adaptabilité au niveau de la page, les points de rupture standard auxquels la plupart des équipes ont recours sont `48em` (≈ 768 px, tablette en mode portrait), `64em` (≈ 1 024 px, ordinateur portable) et `80em` (≈ 1 280 px, ordinateur de bureau). L'échelle à 38 niveaux de Skeletonic couvre toutes ces valeurs, ainsi que les écarts entre elles.
 
-<hr class="hr-text" data-content="Range">
+<hr class="hr-text" data-content="Plage">
 
-## The full range
+## La gamme complète
 
-The lowest threshold is `13.75em` (220 px – feature phones, smartwatch
-detail views). The highest is `480em` (7680 px – 8K projection or
-billboard displays). Between them, every sensible web viewport size
-has at least one matching step.
+Le seuil le plus bas est `13.75em` (220 px – téléphones mobiles classiques, vues détaillées sur montres connectées). Le plus élevé est `480em` (7 680 px – projection 8K ou affichages sur panneaux publicitaires). Entre ces deux valeurs, chaque taille de fenêtre d'affichage Web raisonnable correspond à au moins un niveau.
 
-If you need to inspect the exact ladder, it's generated from a single
-`for` loop in
-[`src/stylus/layout/media-queries.styl`](https://github.com/sebastienrousseau/skeletonic-stylus/blob/main/src/stylus/layout/media-queries.styl).
+Si vous souhaitez examiner l'échelle exacte, sachez qu'elle est générée à partir d'une seule boucle `for` contenue dans [`src/stylus/layout/media-queries.styl`](https://github.com/sebastienrousseau/skeletonic-stylus/blob/main/src/stylus/layout/media-queries.styl).
 
-[Container queries primer (MDN) ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries) ·
-[Cascade layers →](/cascade-layers/) ·
-[Browse components →](/components/)
+[Introduction aux requêtes de conteneur (MDN) ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries) · [Couches de cascade →](/fr/cascade-layers/) · [Parcourir les composants →](/fr/composants/)

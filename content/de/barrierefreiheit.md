@@ -1,21 +1,22 @@
 ---
-title: "Barrierefreiheit – WCAG 2.2 in v2.0.0"
-description: "Was v2.0.0 standardmäßig für WCAG-2.2-Konformität mitbringt – Fokusringe, Kontrast, Skip-Links, Bewegung und Dunkelmodus."
+title: "Barrierefreiheit und WCAG 2.2 in Skeletonic CSS"
+description: "Wie Skeletonic mit Tastaturfokus, Kontrast, Sprunglinks, reduzierter Bewegung sowie hellen und dunklen Themes umgeht, und was Ihre Website noch testen muss."
 layout: page
-language: de
 permalink: https://skeletonic.com/de/barrierefreiheit/
 date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "wcag 2.2, accessibility, focus visible, skip link, prefers reduced motion, contrast"
+keywords: "WCAG 2.2, Barrierefreiheit, Focus Visible, Sprunglink, prefers-reduced-motion, Kontrast"
+language: de
+translation_key: "/accessibility/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Beginne mit Skeletonic Starter. Das Stylesheet ist gzip-komprimiert kleiner als 1 kB."
+tagline: "Ein Open-Source-CSS-Framework, das gzippt unter 1 kB beginnt, mit responsiven Layouts, fließender Typografie und optionalen UI-Komponenten."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,115 +26,151 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Erste Schritte"
+nav_1_url: "/de/erste-schritte/"
+nav_2_label: "Komponenten"
+nav_2_url: "/de/komponenten/"
+nav_3_label: "Beispiele"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "Über uns"
+foot_a_1_label: "Über uns"
+foot_a_1_url: "/de/ueber-uns/"
+foot_a_2_label: "Erstellt mit SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
+foot_b_title: "Rechtliches"
+foot_b_1_label: "Barrierefreiheit"
+foot_b_1_url: "/de/barrierefreiheit/"
+foot_b_2_label: "Nutzungsbedingungen"
+foot_b_2_url: "/de/nutzungsbedingungen/"
+foot_b_3_label: "Datenschutzerklärung"
+foot_b_3_url: "/de/datenschutz/"
 foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_c_1_label: "Kontakt"
+foot_c_1_url: "/de/kontakt/"
+foot_d_title: "Folgen Sie uns"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Barrierefreiheit in Skeletonic CSS"
 ---
 
-> **Translation note (2026-04-30).** v2.0.0 adds RTL support and a refreshed
-> 2026 framework comparison. The English source is the canonical reference
-> while these translations catch up. See <https://skeletonic.com/about/> ·
-> <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
+Beginnen Sie mit semantischem HTML. Skeletonic liefert sichtbare Fokus-Styles, Unterstützung für reduzierte Bewegung und logische CSS-Eigenschaften für Layouts von rechts nach links. Mit den Prüfungen unten kontrollieren Sie Farben, Beschriftungen und Tastaturbedienung der Seiten, die Sie bauen.
 
-> **Skeletonic v2.0.0 liefert WCAG-2.2-Konformität als
-> Standardverhalten – nicht als optionales Theme.** Diese Seite
-> dokumentiert, was bereits integriert ist und welche Mixins Sie für
-> eine feinere Steuerung aktivieren können.
+<hr class="hr-text" data-content="Sofort einsatzbereit">
 
-<hr class="hr-text" data-content="Standardmäßig enthalten">
+## Funktionen für Barrierefreiheit
 
-## Was Sie ohne Zusatzaufwand erhalten
-
-| WCAG 2.2 SC | Was v2.0.0 bietet | So prüfen Sie es |
+| WCAG 2.2 SC | Was die Bibliothek bietet | Prüfung |
 |---|---|---|
-| **1.4.3 Contrast (Minimum) – AA** | `--cl-primary` und `--cl-secondary` auf ≥ 4,5:1 gegenüber Weiß abgedunkelt | DevTools → Kontrastprüfung |
-| **1.4.11 Non-text Contrast – AA** | Formularrahmen, Buttons und Badges durchgehend ≥ 3:1 | Ebenso |
-| **2.4.7 Focus Visible – AA** | Jedes fokussierbare Element hat einen `:focus-visible`-Ring (Gelb auf dunklem Hintergrund, Blau auf hellem) | Mit `Tab` durch die Seite navigieren |
-| **2.4.11 Focus Not Obscured – AA (neu in 2.2)** | Sticky-Header mit reduzierter Höhe + Focus-Scroll-Margin | `Tab` über den Sticky-Header hinaus |
-| **2.5.8 Target Size – AA (neu in 2.2)** | Buttons / Links: ≥ 24×24 CSS px Trefferfläche | DevTools-Boxmodell |
-| **1.4.12 Text Spacing – AA** | Alle Elemente respektieren benutzerdefinierte Zeilenhöhe / Zeichenabstände | In DevTools überschreiben |
-| **2.3.3 Animation from Interactions – AAA** | Alle Animationsklassen in `@media (prefers-reduced-motion: no-preference)` eingebettet | Bewegung reduzieren auf OS-Ebene |
-| **1.4.10 Reflow – AA** | Layout funktioniert bei 320 px ohne horizontales Scrollen | DevTools mit schmalem Viewport |
-| **Dunkelmodus** | `prefers-color-scheme: dark` tauscht Tokens automatisch | Dunkelmodus im Betriebssystem umschalten |
+| **1.4.3 Kontrast (Minimum) – AA** | `--cl-primary` und `--cl-secondary` auf ≥ 4,5:1 gegenüber Weiß abgedunkelt | DevTools → Kontrastprüfung |
+| **1.4.11 Nicht-Text-Kontrast – AA** | Formularrahmen, Buttons, Badges: alle ≥ 3:1 | Ebenso |
+| **2.4.7 Fokus sichtbar – AA** | Jedes fokussierbare Element hat einen `:focus-visible`-Ring (gelb auf dunklem, blau auf hellem Hintergrund) | Mit `Tab` durch eine beliebige Seite |
+| **2.4.11 Fokus nicht verdeckt – AA (neu in 2.2)** | Sticky Header mit reduzierter Höhe + scroll-margin beim Fokus | Mit `Tab` am Sticky Header vorbei |
+| **2.5.8 Zielgröße – AA (neu in 2.2)** | Buttons / Links: Trefferfläche ≥ 24×24 CSS-px | DevTools-Boxmodell |
+| **1.4.12 Textabstand – AA** | Alle Elemente respektieren vom Nutzer überschriebene Zeilenhöhe und Zeichenabstände | In den DevTools überschreiben |
+| **2.3.3 Animation durch Interaktionen – AAA** | Alle Animationsklassen stehen in `@media (prefers-reduced-motion: no-preference)` | Reduzierte Bewegung im Betriebssystem |
+| **1.4.10 Reflow – AA** | Das Layout funktioniert bei 320 px ohne horizontales Scrollen | Schmaler Viewport in den DevTools |
+| **Dark Mode** | `prefers-color-scheme: dark` tauscht Tokens automatisch aus | Dark-Mode-Schalter des Betriebssystems |
+| **RTL & logische Eigenschaften (3.1.2 / 1.4.10)** | Jedes richtungsabhängige CSS nutzt `margin-inline-*`, `padding-inline-*`, `border-inline-*`, `inset-inline-*`, `text-align: start/end`. Seitenleisten, Link-Effekte und Akzentstreifen von Codeblöcken kehren sich bei `<html dir="rtl">` um | `<html dir="rtl">` umschalten |
+| **`forced-colors: active`** (Windows HCM) | Jede Fokusregel hat einen `CanvasText`-Outline-Fallback. Im HCM verschwindet kein Inhalt | Edge → Einstellungen → Hoher Kontrast |
 
 <hr class="hr-text" data-content="Mixins">
 
-## Stylus-Mixins zur optionalen Nutzung
+## Optionale Stylus-Mixins
 
-Wenn Sie aus dem Quellcode kompilieren, stehen Ihnen die folgenden Mixins
-in `src/stylus/utilities/mixins.styl` zur Verfügung:
+Wenn Sie aus dem Quellcode kompilieren, stehen in `src/stylus/utilities/mixins.styl` folgende Mixins bereit:
 
 | Mixin | Verwendung |
 |---|---|
-| `focus-ring()` | Kontrastreicher Fokusring mit `:focus-visible`-Unterstützung |
-| `visually-hidden()` | Nur für Screenreader sichtbarer Text, der fokussierbar bleibt |
-| `skip-link()` | Anker, der beim Fokussieren sichtbar wird |
-| `reduced-motion()` | Umschließt jeden Block mit `prefers-reduced-motion: no-preference` |
-| `forced-colors()` | Anpassungen für den Windows-Modus „Hoher Kontrast" |
-| `target-size(24px)` | Vergrößert jedes klickbare Element auf eine Mindest-Trefferfläche |
+| `focus-ring()` | Kontrastreicher Fokusring, der `:focus-visible` respektiert |
+| `visually-hidden()` | Text nur für Screenreader, der fokussierbar bleibt |
+| `skip-link()` | Anker, der beim Fokus sichtbar wird |
+| `reduced-motion()` | Umschließt einen beliebigen Block mit `prefers-reduced-motion: no-preference` |
+| `forced-colors()` | Anpassungen für den Windows-Hochkontrastmodus |
+| `target-size(24px)` | Vergrößert jedes klickbare Element auf eine Mindest-Tippfläche |
 
 Beispiel:
 
 ```stylus
-// Einen starken Fokusring auf einen eigenen Button anwenden
+// Apply a strong focus ring on a custom button
 .my-button
     focus-ring()
     target-size(28px)
 ```
 
-<hr class="hr-text" data-content="Skip-Link">
+<hr class="hr-text" data-content="Sprunglink">
 
-## Der Skip-Link-Helfer
+## Der Sprunglink-Helfer
 
-Fügen Sie dieses Element **als erstes innerhalb von `<body>`** ein:
+Fügen Sie dies **als Erstes in `<body>`** ein:
 
 ```html
-<a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 ```
 
-Die Klasse ist **nicht** im Kern-Stylesheet enthalten (die Seitengröße
-bleibt also unverändert); es handelt sich um ein 4-Zeilen-Snippet, das
-Sie selbst erstellen oder über das mitgelieferte `skip-link()`-Mixin
-einbinden. Diese Website nutzt es – fokussieren Sie die Seite und
-drücken Sie Tab, um es oben links erscheinen zu sehen.
+Die Klasse ist **nicht** im Core-Stylesheet enthalten (das Seitengewicht bleibt also gleich); es ist ein vierzeiliges Snippet, das Sie selbst schreiben, oder Sie nutzen das mitgelieferte Mixin `skip-link()`. Diese Website nutzt es – fokussieren Sie die Seite und drücken Sie Tab, dann erscheint es oben links.
+
+<hr class="hr-text" data-content="RTL">
+
+## RTL von Haus aus
+
+Setzen Sie `dir="rtl"` auf `<html>` (oder einen beliebigen Teilbaum), und die Inline-Achse kehrt sich um, ohne dass Sie eine einzige Zeile CSS hinzufügen:
+
+```html
+<html lang="ar" dir="rtl">
+  …
+  <body>
+    <a href="#main" class="skip-link">تخطي إلى المحتوى</a>
+    …
+  </body>
+</html>
+```
+
+Was sich automatisch umkehrt: Paddings, Margins, Rahmen, die Ausrichtung von Formularen und Tabellen, die Off-Canvas-Hamburger-Seitenleiste in `components/navbar.styl` und die 12 Unterstreichungseffekte `.link-1`…`.link-12` (sie behalten ihre Bedeutung „from-start“ / „from-end“ unter RTL ausdrücklich bei, über einen `[dir="rtl"]`-Override-Block in `elements/link-effects.styl`). Was sich nicht umkehrt: `<code>`- und `<pre>`-Blöcke, die `direction: ltr` behalten, weil Code üblicherweise von links nach rechts läuft.
+
+<hr class="hr-text" data-content="Anpassbare Überschriften">
+
+## Anpassbare Überschriften über `--gr-h1`…`--gr-h6`
+
+v2.0.0 verknüpft die Regeln `<h1>`–`<h6>` mit CSS Custom Properties zur Laufzeit, sodass Sie die Typografie ohne Neukompilieren von Stylus anpassen können. Die Standardwerte folgen dem Verhältnis 1,27 (kleine Terz):
+
+```css
+:root {
+  --gr-h1: 4.2rem;
+  --gr-h2: 3.3rem;
+  --gr-h3: 2.6rem;
+  --gr-h4: 2.0rem;
+  --gr-h5: 1.6rem;
+  --gr-h6: 1.3rem;
+}
+```
+
+Auf einem beliebigen Vorfahren überschreiben:
+
+```css
+.my-section {
+  --gr-h1: 3.0rem;  /* tighter for an in-page hero */
+  --gr-h2: 2.4rem;
+}
+```
+
+Zeilenhöhen folgen demselben Muster: `--gr-lh-h1` … `--gr-lh-h6`.
 
 <hr class="hr-text" data-content="Überprüfung">
 
-## Eigene Seiten überprüfen
+## Eigene Seiten prüfen
 
-Die Bibliothek enthält ein `a11y-test.mjs`-Skript unter `scripts/`, das
-[axe-core](https://github.com/dequelabs/axe-core) gegen jede URL
-ausführt, die Sie angeben.
+Die Bibliothek liefert unter `scripts/` ein Skript `a11y-test.mjs`, das [axe-core](https://github.com/dequelabs/axe-core) gegen jede angegebene URL ausführt.
 
 ```bash
 node scripts/a11y-test.mjs https://example.com
 ```
 
-Die CI-Pipeline führt dieses Skript bei jedem Push gegen die
-`dist/index.html`-Showcase-Seite aus.
+Die CI führt dieses Skript bei jedem Push gegen die Showcase-Seite von `dist/index.html` aus.
 
-[Mehr zum v2.0.0-Release erfahren →](/de/aenderungsprotokoll/) ·
-[Zur Sicherheitsseite →](/de/sicherheit/)
+[Mehr zum Release v2.0.0 →](/de/aenderungsprotokoll/) · [Zur Sicherheitsseite →](/de/sicherheit/)

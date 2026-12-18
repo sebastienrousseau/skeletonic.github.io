@@ -1,22 +1,22 @@
 ---
-language: "ja"
-title: "フレームワークサイズのベンチマーク – マーケティングではなく実測値"
-description: "Real CDN sizes for Skeletonic, Pico, Bulma, Bootstrap, Tailwind, Open Props, Beer CSS and Shoelace – gzip -9 and brotli -q 11, with reproduction commands."
+title: "CSS バンドルサイズのベンチマーク | Skeletonic"
+description: "日付入りの CSS フレームワークのベンチマークで、ミニファイ、gzip、Brotli のバンドルサイズを比較し、CDN のファイルから測定を再現します。"
 layout: page
 permalink: https://skeletonic.com/ja/benchmarks/
-canonical_guide: https://skeletonic.com/benchmarks/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css framework size, brotli benchmark, tailwind v4 size, pico css size, bulma size, bootstrap size, skeletonic stylus size"
+keywords: "css フレームワーク サイズ、brotli ベンチマーク、tailwind v4 サイズ、pico css サイズ、bulma サイズ、bootstrap サイズ、skeletonic stylus サイズ"
+language: "ja"
+translation_key: "/benchmarks/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "gzip圧縮で1 kB未満のSkeletonic Starterから始められます。"
+tagline: "gzip 圧縮で 1 kB 未満から始められるオープンソースの CSS フレームワーク。レスポンシブレイアウト、流動的なタイポグラフィ、オプションの UI コンポーネントを備えています。"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,68 +26,114 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "はじめに"
+nav_1_url: "/ja/hajimeni/"
+nav_2_label: "コンポーネント"
+nav_2_url: "/ja/konponentsu/"
+nav_3_label: "サンプル"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "概要"
+foot_a_1_label: "このプロジェクトについて"
+foot_a_1_url: "/ja/gaiyo/"
+foot_a_2_label: "SSG で作成"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "法的情報"
+foot_b_1_label: "アクセシビリティ"
+foot_b_1_url: "/ja/akseshibirithi/"
+foot_b_2_label: "利用規約"
+foot_b_2_url: "/ja/riyou-kiyaku/"
+foot_b_3_label: "プライバシーポリシー"
+foot_b_3_url: "/ja/puraibashi/"
+foot_c_title: "サポート"
+foot_c_1_label: "お問い合わせ"
+foot_c_1_url: "/ja/otoiawase/"
+foot_d_title: "フォロー"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS バンドルサイズのベンチマーク"
 ---
 
-> **このセクションの詳細なドキュメントは現在、以下に英語で提供されています。完全な翻訳に取り組んでいます。** <!-- i18n-summary -->
+<style>
+  .calc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
+  .calc-field { flex: 1; min-inline-size: 200px; }
+  .calc-label { display: block; margin-block-end: .5rem; font-weight: 600; }
+  .calc-input { inline-size: 100%; padding: .5rem; border: 1px solid var(--line-soft); border-radius: .375rem; background: var(--surface); color: var(--ink); }
+</style>
 
-CSS framework "size" claims are usually marketing. This page reports
-the actual bytes returned by `wc -c`, `gzip -9`, and `brotli -q 11` for
-the canonical CDN bundle each project documents on its homepage.
+バンドルサイズは、何を読み込むかで決まります。このベンチマークは、2026 年 4 月 30 日時点で選んだ CDN バンドルのミニファイ、gzip、Brotli のサイズを記録したものです。下のコマンドで、リリース予定のバージョンについて測定を繰り返せます。現在の Skeletonic のコアと UI のサイズは[インストールガイド](/ja/hajimeni/)をご覧ください。
 
-Numbers were gathered on **2026-04-30** with `curl 8.7.1` against
-jsDelivr. No purging, no tree-shaking, no per-page optimisation. The
-reproduction commands at the bottom of this page run in about 30
-seconds – please verify them yourself before quoting any number here.
+<hr class="hr-text" data-content="計算ツール">
 
-<hr class="hr-text" data-content="Results">
+## Skeletonic Starter を測定する
 
-## Bundle sizes – bytes returned by `wc -c`
+[Starter スタイルシートそのものをダウンロード](/css/skeletonic-starter.min.css)します。保存したフォルダでこのコマンドを実行してください。gzip のレベル 9 で圧縮した後のバイト数を数え、gzip ヘッダーからファイル名とタイムスタンプを除きます。
 
-| Framework | Version | Raw | gzip −9 | brotli −q 11 |
+```sh
+gzip -n -9 -c skeletonic-starter.min.css | wc -c
+```
+
+この結果は Starter スタイルシートの計測値です。下の表は、以前のベンチマーク用バンドルを当時のバージョンのまま記録したものです。
+
+## 帯域幅 &amp; 節約量のライブ計算
+
+競合フレームワークを選んで、Skeletonic がサイト全体でユーザーにもたらす帯域幅の節約量を見積もります。
+
+<div class="calc-card" id="frameworkCalc">
+  <div class="calc-row">
+    <div class="calc-field">
+      <label for="calcFramework" class="calc-label">比較対象：</label>
+      <select id="calcFramework" class="calc-input">
+        <option value="bootstrap" selected>Bootstrap 5.3（30.9 KB gzip）</option>
+        <option value="tailwind">Tailwind Play CDN（123.1 KB gzip）</option>
+        <option value="bulma">Bulma 1.0（64.9 KB gzip）</option>
+        <option value="pico">Pico CSS 2.1（11.6 KB gzip）</option>
+      </select>
+    </div>
+    <div class="calc-field">
+      <label for="calcPages" class="calc-label">月間ページビュー（千）：</label>
+      <input type="number" id="calcPages" value="50" min="1" max="100000" class="calc-input">
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div class="calc-stat">
+      <div class="calc-stat-val" id="calcSavedBytes">1.1 GB</div>
+      <div class="calc-stat-lbl">月間の帯域幅節約量</div>
+    </div>
+    <div class="calc-stat">
+      <div class="calc-stat-val" id="calcSavedPercent">75% 軽量</div>
+      <div class="calc-stat-lbl">ペイロード削減</div>
+    </div>
+  </div>
+</div>
+
+<hr class="hr-text" data-content="結果">
+
+## バンドルサイズ：次が返すバイト数 `wc -c`
+
+| フレームワーク | バージョン | 非圧縮 | gzip −9 | brotli −q 11 |
 |---|---|---:|---:|---:|
 | **Skeletonic** | 2.0.0 | **40,567** | **7,981** | **6,916** |
 | Pico CSS | 2.1.1 | 83,319 | 11,651 | 10,098 |
 | Bootstrap | 5.3.8 | 232,111 | 30,887 | 22,970 |
 | Bulma | 1.0.4 | 677,931 | 64,854 | 36,338 |
 | Beer CSS | 4.0.21 | 90,191 | 16,985 | 14,748 |
-| Tailwind Play CDN (JS) | latest | 407,279 | 123,126 | 104,668 |
-| Open Props *(tokens only)* | 1.7.23 | 29,566 | 7,682 | 6,250 |
-| Shoelace `themes/light.css` *(tokens only)* | 2.20.1 | 19,536 | 4,179 | 3,180 |
+| Tailwind Play CDN（JS） | 最新 | 407,279 | 123,126 | 104,668 |
+| Open Props *（トークンのみ）* | 1.7.23 | 29,566 | 7,682 | 6,250 |
+| Shoelace `themes/light.css` *（トークンのみ）* | 2.20.1 | 19,536 | 4,179 | 3,180 |
 
-All numbers are bytes. **Brotli** is what production CDNs serve over
-HTTPS in 2026 – that's the line that matters for real-world transfer.
+数値はすべてバイト単位です。**Brotli** は 2026 年の本番 CDN が HTTPS で配信する形式で、実際の転送量で重要なのはこの行です。
 
-<hr class="hr-text" data-content="What was measured">
+<hr class="hr-text" data-content="計測した内容">
 
-## What was measured
+## 計測した内容
 
-| Key | URL |
+| 凡例 | URL |
 |---|---|
 | Skeletonic | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css` |
 | Pico CSS | `https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css` |
@@ -98,47 +144,25 @@ HTTPS in 2026 – that's the line that matters for real-world transfer.
 | Open Props | `https://cdn.jsdelivr.net/npm/open-props@latest/open-props.min.css` |
 | Shoelace | `https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@latest/dist/themes/light.css` |
 
-<hr class="hr-text" data-content="Caveats">
+<hr class="hr-text" data-content="注意点">
 
-## Reading the numbers honestly
+## 数値を正直に読む
 
-- **Open Props** and **Shoelace `themes/light.css`** are token
-  libraries, not component frameworks. They give you `--cl-*`-style
-  design tokens; you still write every component yourself. Listing
-  them as "smaller" is misleading without that context – they aren't
-  solving the same problem as Skeletonic, Bootstrap, Bulma, or Pico.
+- **Open Props** と **Shoelace `themes/light.css`** はトークンライブラリで、コンポーネントフレームワークではありません。`--cl-*` 風のデザイントークンを提供しますが、コンポーネントはすべて自分で書く必要があります。この前提なしに「より小さい」と並べるのは誤解を招きます。Skeletonic、Bootstrap、Bulma、Pico と同じ問題を解決しているわけではないからです。
 
-- **Tailwind Play CDN** (`cdn.tailwindcss.com`) is a JavaScript shim
-  that compiles utility classes at runtime. The 407 KB raw / 123 KB
-  gzip / 105 KB brotli is the **JS** bundle, not CSS. A production
-  Tailwind v4 build is purged and typically ships well under 10 KB
-  gzip – but only if you've added the Oxide build pipeline that
-  Skeletonic was designed to avoid. **If you want JS-free, no-toolchain
-  CSS, the Tailwind Play CDN is the only Tailwind option, and it is
-  the largest payload in this table by an order of magnitude.**
+- **Tailwind Play CDN**（`cdn.tailwindcss.com`）は、実行時にユーティリティクラスをコンパイルする JavaScript のシムです。407 KB（非圧縮）/ 123 KB（gzip）/ 105 KB（brotli）は CSS ではなく **JS** バンドルのサイズです。本番用の Tailwind v4 ビルドは不要部分が削除され、通常は gzip で 10 KB を大きく下回りますが、それは Skeletonic が避けるよう設計された Oxide のビルドパイプラインを導入した場合に限ります。**JS なし、ツールチェーンなしの CSS を求めるなら、Tailwind では Tailwind Play CDN が唯一の選択肢で、しかもこの表で桁違いに最大のペイロードです。**
 
-- **Bootstrap** numbers above are CSS only. The full
-  `bootstrap.bundle.min.js` (Popper + Bootstrap JS, required for
-  modals / dropdowns / tooltips) adds **≈ 81 KB gzip** on top.
-  Skeletonic ships **zero** JS.
+- 上の **Bootstrap** の数値は CSS のみです。完全な `bootstrap.bundle.min.js`（Popper + Bootstrap JS。モーダル／ドロップダウン／ツールチップに必要）では、さらに **約 81 KB（gzip）**が加わります。Skeletonic の JS は**ゼロ**です。
 
-- **Bulma** ships everything by default. A modular Bulma build is
-  much smaller, but again costs you a Sass pipeline.
+- **Bulma** はデフォルトですべてを同梱しています。モジュール化した Bulma のビルドはずっと小さくなりますが、やはり Sass のパイプラインが必要です。
 
-- **Pico CSS** is the closest no-build-step competitor at the same
-  weight class. Pico is *classless* – semantic HTML only, no grid
-  system, no utility classes, limited customisation surface.
-  Skeletonic is class-based; different ergonomic trade-off, similar
-  weight.
+- **Pico CSS** は、同じ重量級でビルド工程が不要な、最も近い競合です。Pico は*クラスレス*で、セマンティックな HTML のみ、グリッドシステムもユーティリティクラスもなく、カスタマイズの余地も限られます。Skeletonic はクラスベースです。使い勝手のトレードオフは異なりますが、重さは同程度です。
 
-- **Skeletonic 2.0.0** absorbs the v2.0.0 RTL refactor (95
-  logical-property declarations, 19 `[dir="rtl"]` overrides). The
-  pre-RTL bundle was ≈ 7.5 KB gzip – that's the historical number you
-  may see in older docs.
+- **Skeletonic 2.0.0** には v2.0.0 の RTL リファクタリング（論理プロパティの宣言 95 件、`[dir="rtl"]` の上書き 19 件）が含まれます。RTL 対応前のバンドルは gzip で約 7.5 KB でした。古いドキュメントで見かけるのはこの過去の数値です。
 
-<hr class="hr-text" data-content="Reproduce">
+<hr class="hr-text" data-content="再現">
 
-## Reproduce in 30 seconds
+## 30 秒で再現する
 
 ```bash
 mkdir -p /tmp/skel-bench && cd /tmp/skel-bench
@@ -161,9 +185,6 @@ for f in *.css; do
 done
 ```
 
-If you don't have `brotli` on your system, install it: `brew install
-brotli` on macOS, `apt-get install brotli` on Debian/Ubuntu. The
-numbers in the table above are exactly what those commands return.
+`brotli` が入っていない場合はインストールしてください：macOS では `brew install brotli`、Debian/Ubuntu では `apt-get install brotli`。上の表の数値は、これらのコマンドが返す値そのものです。
 
-[Read more about positioning in 2026 →](/about/) ·
-[How to install Skeletonic →](/getting-started/)
+[2026 年のポジショニングについて読む →](/ja/gaiyo/) · [Skeletonic のインストール方法 →](/ja/hajimeni/)

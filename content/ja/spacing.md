@@ -1,22 +1,22 @@
 ---
-language: "ja"
-title: "Spacing – Skeletonic"
-description: "Skeletonic's spacing scale uses five t-shirt-sized steps (xs / sm / md / lg / xl) derived from the golden ratio. Padding and margin utilities map to one ladder."
+title: "CSS の余白スケール | Skeletonic"
+description: "Skeletonic CSS の余白スケールで、マージン、パディング、ギャップを一貫させます。レイアウト、フォーム、コンポーネント、ユーティリティクラスの例を紹介します。"
 layout: page
 permalink: https://skeletonic.com/ja/spacing/
-canonical_guide: https://skeletonic.com/spacing/
 date: 2026-05-02
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css spacing scale, golden ratio, padding utility, margin utility, layout system"
+keywords: "css 余白スケール、黄金比、パディングユーティリティ、マージンユーティリティ、レイアウトシステム"
+language: "ja"
+translation_key: "/spacing/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "gzip圧縮で1 kB未満のSkeletonic Starterから始められます。"
+tagline: "gzip 圧縮で 1 kB 未満から始められるオープンソースの CSS フレームワーク。レスポンシブレイアウト、流動的なタイポグラフィ、オプションの UI コンポーネントを備えています。"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,61 +26,58 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "はじめに"
+nav_1_url: "/ja/hajimeni/"
+nav_2_label: "コンポーネント"
+nav_2_url: "/ja/konponentsu/"
+nav_3_label: "サンプル"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "概要"
+foot_a_1_label: "このプロジェクトについて"
+foot_a_1_url: "/ja/gaiyo/"
+foot_a_2_label: "SSG で作成"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "法的情報"
+foot_b_1_label: "アクセシビリティ"
+foot_b_1_url: "/ja/akseshibirithi/"
+foot_b_2_label: "利用規約"
+foot_b_2_url: "/ja/riyou-kiyaku/"
+foot_b_3_label: "プライバシーポリシー"
+foot_b_3_url: "/ja/puraibashi/"
+foot_c_title: "サポート"
+foot_c_1_label: "お問い合わせ"
+foot_c_1_url: "/ja/otoiawase/"
+foot_d_title: "フォロー"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS の余白スケール"
 ---
 
-> **このセクションの詳細なドキュメントは現在、以下に英語で提供されています。完全な翻訳に取り組んでいます。** <!-- i18n-summary -->
+1 つの余白スケールでレイアウトに一貫したリズムを与えます。Skeletonic はマージン、パディング、ギャップに同じ段階を使うため、小さなコントロールにも大きなセクションにも同じ値の組み合わせを使えます。
 
-The padding and margin utility classes in Skeletonic share a single
-**five-step golden-ratio scale**. Each step is rooted at
-`--gr-fsb` (1.62 rem, the body font size) and scales up or down by
-factors of Φ. The result is layout that breathes consistently from
-inline buttons all the way to hero sections.
+<hr class="hr-text" data-content="スケール">
 
-<hr class="hr-text" data-content="Scale">
+## 5 つの段階
 
-## The five steps
-
-| Class | Value | Token | Use it for |
+| クラス | 値 | トークン | 用途 |
 |---|---:|---|---|
-| `xs` | ~0.38&nbsp;rem | `var(--gr-small)rem` | Pill icons, badge inset, very tight clusters |
-| `sm` | ~0.62&nbsp;rem | `var(--gr-large)rem` | Inline form gaps, button-group separators |
-| `md` | 1.62&nbsp;rem | `var(--gr-fsb)rem` | Default body / card padding |
-| `lg` | ~2.62&nbsp;rem | `calc(var(--gr-fsb) × Φ)` | Section breathing room |
-| `xl` | ~4.24&nbsp;rem | `calc(var(--gr-fsb) × Φ²)` | Hero / landmark separation |
+| `xs` | 約 0.38&nbsp;rem | `var(--gr-small)rem` | ピル型アイコン、バッジの内側、非常に密な要素の集まり |
+| `sm` | 約 0.62&nbsp;rem | `var(--gr-large)rem` | インラインフォームのギャップ、ボタングループの間隔 |
+| `md` | 1.62&nbsp;rem | `var(--gr-fsb)rem` | 本文やカードのデフォルトのパディング |
+| `lg` | 約 2.62&nbsp;rem | `calc(var(--gr-fsb) × Φ)` | セクションの余白 |
+| `xl` | 約 4.24&nbsp;rem | `calc(var(--gr-fsb) × Φ²)` | ヒーローやランドマークの間隔 |
 
-Values are emitted as **`rem` units** so they scale with the user's
-root font-size – perfect for accessibility and for matching the type
-scale exactly.
+値は **`rem` 単位**で出力されるため、ユーザーのルートのフォントサイズに合わせて拡大縮小します。アクセシビリティや、文字サイズを正確に調整するのに適しています。
 
-<hr class="hr-text" data-content="Visual">
+<hr class="hr-text" data-content="見本">
 
-## Visual ladder
+## 段階の見本
 
 <style>
   .spacing-row{
@@ -100,19 +97,24 @@ scale exactly.
     height: 1rem;
     border-radius: 2px;
   }
+  .spacing-bar-1 { inline-size: 0.38rem; }
+  .spacing-bar-2 { inline-size: 0.62rem; }
+  .spacing-bar-3 { inline-size: 1.62rem; }
+  .spacing-bar-4 { inline-size: 2.62rem; }
+  .spacing-bar-5 { inline-size: 4.24rem; }
 </style>
 
-<div class="spacing-row"><code>.padding-xs</code><div class="spacing-bar" style="width: 0.38rem"></div></div>
-<div class="spacing-row"><code>.padding-sm</code><div class="spacing-bar" style="width: 0.62rem"></div></div>
-<div class="spacing-row"><code>.padding-md</code><div class="spacing-bar" style="width: 1.62rem"></div></div>
-<div class="spacing-row"><code>.padding-lg</code><div class="spacing-bar" style="width: 2.62rem"></div></div>
-<div class="spacing-row"><code>.padding-xl</code><div class="spacing-bar" style="width: 4.24rem"></div></div>
+<div class="spacing-row"><code>.padding-xs</code><div class="spacing-bar spacing-bar-1"></div></div>
+<div class="spacing-row"><code>.padding-sm</code><div class="spacing-bar spacing-bar-2"></div></div>
+<div class="spacing-row"><code>.padding-md</code><div class="spacing-bar spacing-bar-3"></div></div>
+<div class="spacing-row"><code>.padding-lg</code><div class="spacing-bar spacing-bar-4"></div></div>
+<div class="spacing-row"><code>.padding-xl</code><div class="spacing-bar spacing-bar-5"></div></div>
 
-<hr class="hr-text" data-content="Forms">
+<hr class="hr-text" data-content="フォーム">
 
-## Available class forms
+## 利用できるクラスの形式
 
-For every step (`xs` / `sm` / `md` / `lg` / `xl`) the library emits:
+各段階（`xs` / `sm` / `md` / `lg` / `xl`）について、ライブラリは次を出力します：
 
 ```text
 .padding-{size}            .margin-{size}
@@ -124,16 +126,8 @@ For every step (`xs` / `sm` / `md` / `lg` / `xl`) the library emits:
                            .margin-auto             ← centring helper
 ```
 
-The logical (`-start` / `-end`) forms compile to `padding-inline-start`
-/ `padding-inline-end` (or `margin-inline-*`) so they auto-flip in
-`<html dir="rtl">`. Pair them with the t-shirt size to get
-`padding-start-md`, `margin-end-lg`, etc.
+論理形式（`-start` / `-end`）は `padding-inline-start` / `padding-inline-end`（または `margin-inline-*`）にコンパイルされるため、`<html dir="rtl">` で自動的に反転します。T シャツサイズと組み合わせると `padding-start-md`、`margin-end-lg` などになります。
 
-> **v1.x → v2.0 migration.** The numeric scale (`.padding-0` through
-> `.padding-11`, percentage-based) was replaced with this five-step
-> rem-based scale. The new system is shorter, more predictable, and
-> easier to reason about. See the [changelog](/changelog/) for the
-> full migration list.
+> **v1.x → v2.0 の移行。**数値のスケール（`.padding-0` から `.padding-11`、パーセント基準）は、この rem 基準の 5 段階のスケールに置き換わりました。新しい仕組みはより小さく、予測しやすく、理解しやすくなっています。移行の完全な一覧は[変更履歴](/ja/henkou-rireki/)をご覧ください。
 
-[Browse utility classes →](/utilities/) ·
-[Design tokens →](/tokens/)
+[ユーティリティクラスを見る →](/ja/utilities/) · [デザイントークン →](/ja/tokens/)

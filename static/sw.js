@@ -40,16 +40,8 @@ const PRECACHE = [
 // worker falls back to the matching localised offline page so a
 // French user offline doesn't get an English error message.
 const OFFLINE_BY_LOCALE = {
-  ar: "/ar/offline/", bn: "/bn/offline/", cs: "/cs/offline/",
-  de: "/de/offline/", es: "/es/offline/", fil: "/fil/offline/",
-  fr: "/fr/hors-ligne/", ha: "/ha/offline/", he: "/he/offline/",
-  hi: "/hi/offline/", id: "/id/offline/", it: "/it/offline/",
-  ja: "/ja/offline/", ko: "/ko/offline/", nl: "/nl/offline/",
-  pl: "/pl/offline/", "pt-br": "/pt-br/offline/", ro: "/ro/offline/",
-  ru: "/ru/offline/", sv: "/sv/offline/", th: "/th/offline/",
-  tr: "/tr/offline/", uk: "/uk/offline/", vi: "/vi/offline/",
-  yo: "/yo/offline/", "zh-hans": "/zh-hans/offline/",
-  "zh-hant": "/zh-hant/offline/",
+  de: "/de/offline/", es: "/es/offline/", fr: "/fr/hors-ligne/",
+  ja: "/ja/offline/",
 };
 
 // Pick the offline URL that best matches the requested page's

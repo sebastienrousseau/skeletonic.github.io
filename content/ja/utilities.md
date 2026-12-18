@@ -1,22 +1,22 @@
 ---
-language: "ja"
-title: "Utilities – Skeletonic"
-description: "Every utility class in Skeletonic, with the equivalent HTML attribute form. Layout, flex, text, sizing, visibility, spacing – class or attribute, your choice."
+title: "CSS ユーティリティクラス | Skeletonic"
+description: "レイアウト、Flexbox、余白、配置、表示のための Skeletonic CSS ユーティリティクラスと属性セレクタを、実用的な HTML の例とともに紹介します。"
 layout: page
 permalink: https://skeletonic.com/ja/utilities/
-canonical_guide: https://skeletonic.com/utilities/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css utilities, attribute selector, html data attributes, flex utilities, text utilities, css classes vs attributes"
+keywords: "css ユーティリティ、属性セレクタ、html データ属性、flex ユーティリティ、テキストユーティリティ、css クラスと属性"
+language: "ja"
+translation_key: "/utilities/"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "gzip圧縮で1 kB未満のSkeletonic Starterから始められます。"
+tagline: "gzip 圧縮で 1 kB 未満から始められるオープンソースの CSS フレームワーク。レスポンシブレイアウト、流動的なタイポグラフィ、オプションの UI コンポーネントを備えています。"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,63 +26,62 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "はじめに"
+nav_1_url: "/ja/hajimeni/"
+nav_2_label: "コンポーネント"
+nav_2_url: "/ja/konponentsu/"
+nav_3_label: "サンプル"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "概要"
+foot_a_1_label: "このプロジェクトについて"
+foot_a_1_url: "/ja/gaiyo/"
+foot_a_2_label: "SSG で作成"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "法的情報"
+foot_b_1_label: "アクセシビリティ"
+foot_b_1_url: "/ja/akseshibirithi/"
+foot_b_2_label: "利用規約"
+foot_b_2_url: "/ja/riyou-kiyaku/"
+foot_b_3_label: "プライバシーポリシー"
+foot_b_3_url: "/ja/puraibashi/"
+foot_c_title: "サポート"
+foot_c_1_label: "お問い合わせ"
+foot_c_1_url: "/ja/otoiawase/"
+foot_d_title: "フォロー"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "CSS ユーティリティクラス"
 ---
 
-> **このセクションの詳細なドキュメントは現在、以下に英語で提供されています。完全な翻訳に取り組んでいます。** <!-- i18n-summary -->
-
-Skeletonic ships a small, opinionated set of utility classes – and
-**every one of them has an equivalent HTML attribute form**.
+要素のレイアウトを細かく調整したいときはユーティリティを使います。Skeletonic では、多くの一般的なユーティリティにクラス形式と属性形式の両方があります。下のリファレンスで、各ユーティリティがどちらの形式に対応しているかを確認できます。
 
 ```html
 <div class="center flex justify-center">…</div>
 <div center flex justify-center>…</div>
 ```
 
-Both selectors are emitted from the same Stylus source and produce the
-same CSS rules. Pick whichever your team finds more readable. The
-attribute form is especially nice for hand-written HTML and AI-generated
-markup, where extra `class=" "` quotes add visual noise.
+どちらのセレクタも同じ Stylus のソースから生成され、同じ CSS ルールになります。チームが読みやすい方を選んでください。属性形式は、手書きの HTML や AI が生成したマークアップで特に便利です。余分な `class=" "` の引用符が見た目のノイズになるからです。
 
-<hr class="hr-text" data-content="Layout">
+<hr class="hr-text" data-content="レイアウト">
 
-## Layout
+## レイアウト
 
-| Class | Attribute | Effect |
+| クラス | 属性 | 効果 |
 |---|---|---|
-| `.centered` | `[centered]` | Fixed-position centred (50%, 50%) |
-| `.center` | `[center]` | Flex column, items + content centred |
-| `.left` | `[left]` | Flex column, items + content flex-start |
-| `.right` | `[right]` | Flex column, items + content flex-end |
+| `.centered` | `[centered]` | 固定位置で中央に配置（50%, 50%） |
+| `.center` | `[center]` | Flex の縦並び、アイテムとコンテンツを中央揃え |
+| `.left` | `[left]` | Flex の縦並び、アイテムとコンテンツを flex-start に揃える |
+| `.right` | `[right]` | Flex の縦並び、アイテムとコンテンツを flex-end に揃える |
 
 ## Flexbox
 
-| Class | Attribute | Effect |
+| クラス | 属性 | 効果 |
 |---|---|---|
 | `.flex` | `[flex]` | `display: flex` |
 | `.justify-start` | `[justify-start]` | `justify-content: flex-start` |
@@ -94,55 +93,52 @@ markup, where extra `class=" "` quotes add visual noise.
 | `.direction-vertical` | `[direction-vertical]` | `flex-direction: column` |
 | `.direction-horizontal` | `[direction-horizontal]` | `flex-direction: row` |
 
-## Text alignment & casing
+## テキストの揃えと大文字小文字
 
-| Class | Attribute | Effect |
+| クラス | 属性 | 効果 |
 |---|---|---|
-| `.text-start`, `.text-left` | – | `text-align: start` (RTL-aware) |
+| `.text-start`, `.text-left` | – | `text-align: start` （RTL 対応） |
 | `.text-center` | – | `text-align: center` |
-| `.text-end`, `.text-right` | – | `text-align: end` (RTL-aware) |
+| `.text-end`, `.text-right` | – | `text-align: end` （RTL 対応） |
 | `.text-uppercase`, `.uppercase` | `[uppercase]` | `text-transform: uppercase` |
 | `.text-lowercase`, `.lowercase` | `[lowercase]` | `text-transform: lowercase` |
 | `.capitalized` | `[capitalized]` | `text-transform: capitalize` |
 | `.italic` | `[italic]` | `font-style: italic` |
 
-## Sizing
+## サイズ
 
-| Class | Attribute | Effect |
+| クラス | 属性 | 効果 |
 |---|---|---|
 | `.size-full-width` | – | `width: 100%` |
 | `.size-full-height` | – | `min-height: 100vh` |
-| `.size-full` | – | both – full viewport |
+| `.size-full` | – | 両方：ビューポート全体 |
 
-## Box reset
+## ボックスのリセット
 
-| Class | Attribute | Effect |
+| クラス | 属性 | 効果 |
 |---|---|---|
 | `.nomargin` | `[nomargin]` | `margin: 0` |
 | `.nopadding` | `[nopadding]` | `padding: 0` |
 
-## Border radius
+## 角丸
 
-All values use the golden-ratio constant (`var(--gr) ≈ 1.62rem`).
+すべての値に黄金比の定数（`var(--gr) ≈ 1.62rem`）を使います。
 
-| Class | Attribute | Effect |
+| クラス | 属性 | 効果 |
 |---|---|---|
-| `.radius` | `[radius]` | All four corners rounded |
-| `.radius-top` | `[radius-top]` | Top two corners only |
-| `.radius-bottom` | `[radius-bottom]` | Bottom two corners only |
+| `.radius` | `[radius]` | 4 つの角すべて |
+| `.radius-top` | `[radius-top]` | 上の 2 つの角のみ |
+| `.radius-bottom` | `[radius-bottom]` | 下の 2 つの角のみ |
 
-## Visibility
+## 表示
 
-| Class | Attribute | Effect |
+| クラス | 属性 | 効果 |
 |---|---|---|
-| `.hidden` | `[hidden]` | `display: none` (also matches the native HTML `hidden` attribute) |
+| `.hidden` | `[hidden]` | `display: none` （ネイティブの HTML の `hidden` 属性にも一致） |
 
-## Spacing – physical and logical
+## 余白：物理と論理
 
-The spacing utilities follow a five-step golden-ratio scale
-(`xs`, `sm`, `md`, `lg`, `xl`). See [the spacing ladder](/spacing/) for
-each step's resolved value. Logical (`-start`, `-end`) forms auto-flip
-in `<html dir="rtl">`.
+余白ユーティリティは黄金比の 5 段階のスケール（`xs`、`sm`、`md`、`lg`、`xl`）に従います。各段階の正確な値は[余白の段階](/ja/spacing/)をご覧ください。論理形式の余白（`-start`、`-end`）は `<html dir="rtl">` で自動的に反転します。
 
 ```text
 .padding-{size}            .margin-{size}
@@ -154,36 +150,24 @@ in `<html dir="rtl">`.
                            .margin-auto             ← centring helper
 ```
 
-Where `{size}` is `xs` / `sm` / `md` / `lg` / `xl`. So `.padding-start-md`
-produces `padding-inline-start: 1.62rem` and auto-flips to
-`padding-inline-end` when the container's writing direction is RTL.
+ここで `{size}` は `xs` / `sm` / `md` / `lg` / `xl` のいずれかです。つまり `.padding-start-md` は `padding-inline-start: 1.62rem` を生成し、コンテナの書字方向が RTL のときは自動的に `padding-inline-end` に反転します。
 
-## Group / clearfix
+## グループ / clearfix
 
-| Class | Effect |
+| クラス | 効果 |
 |---|---|
-| `.group` | Adds a `::after` clearfix pseudo-element |
+| `.group` | `::after` の clearfix 擬似要素を追加します |
 
-<hr class="hr-text" data-content="Why both?">
+<hr class="hr-text" data-content="なぜ両方？">
 
-## Why class **and** attribute selectors?
+## なぜクラス**と**属性セレクタの両方があるのか
 
-Three reasons:
+理由は 3 つあります：
 
-1. **Authoring readability.** `<div center flex>` is shorter and easier
-   to scan than `<div class="center flex">`. For pages with many
-   utility-driven elements, the attribute form keeps `class` free for
-   semantic state classes.
-2. **AI-generated HTML.** LLMs produce attributes more reliably than
-   long `class=" "` lists. Attributes are harder to typo.
-3. **No runtime cost.** Both forms compile to the same selectors in
-   the same CSS rules – no JavaScript, no preprocessor toggles. Pick
-   either or both, freely mix.
+1. **書きやすさと読みやすさ。**`<div center flex>` は `<div class="center flex">` より短く、一目で読み取れます。ユーティリティを多用するページでは、属性形式を使うことで `class` をセマンティックな状態クラスのために空けておけます。
+2. **AI が生成する HTML。**LLM は長い `class=" "` のリストよりも属性の方を確実に出力します。属性はタイプミスに強いのです。
+3. **実行時のオーバーヘッドなし。**どちらの形式も同じ CSS ルールの同じセレクタにコンパイルされます。JavaScript もプリプロセッサの切り替えも不要です。どちらか、あるいは両方を選び、自由に組み合わせられます。
 
-The attribute selectors are valid HTML – they are *custom data
-attributes* in the HTML5 sense. They render correctly, they round-trip
-through `outerHTML`, and they don't trigger any validator warnings.
+属性セレクタは正しい HTML です。HTML5 の*カスタムデータ属性*にあたり、正しく表示され、`outerHTML` もそのまま通り、バリデータも警告を出しません。
 
-[Browse design tokens →](/tokens/) ·
-[Spacing ladder →](/spacing/) ·
-[Cascade layers →](/cascade-layers/)
+[デザイントークンを見る →](/ja/tokens/) · [余白の段階 →](/ja/spacing/) · [カスケードレイヤー →](/ja/cascade-layers/)

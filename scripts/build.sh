@@ -479,30 +479,10 @@ PY
 PYTHONIOENCODING=utf-8 python3 - <<'PY'
 import pathlib, re
 LOCALE_ANIMATION_SLUGS = [
-    'animations',          # en, bn, hi, fil
-    'mga-animasyon',       # fil (alt)
-    'animacje',            # pl
-    'animationer',         # sv
-    'animations',          # de fallback
+    'animations',          # en, fr
     'animationen',         # de
-    'animaties',           # nl
-    'animasyonlar',        # tr
-    'animasi',             # id
-    'animeshon',           # ja
-    'animacoes',           # pt-br
     'animaciones',         # es
-    'animace',             # cs
-    'animatii',            # ro
-    'animatsii',           # ru, uk
-    'animatsyot',          # he
-    'animazioni',          # it
-    'aenimeisyeon',        # ko
-    'al-harakaat',         # ar
-    'aeni-mechan',         # th
-    'dong-hua',            # zh-hans, zh-hant
-    'ere-idasonu',         # yo
-    'hieu-ung',            # vi
-    'motsin-rai',          # ha
+    'animeshon',           # ja
 ]
 link_tag = '<link rel="stylesheet" href="/css/skeletonic-animations.min.css">'
 patched = 0
@@ -539,10 +519,7 @@ PY
 # checks, and SEO. Patch the rendered HTML per locale here.
 PYTHONIOENCODING=utf-8 python3 - <<'PY'
 import pathlib, re
-RTL = {"ar", "he"}
-LOCALES = {"ar","bn","cs","de","es","fil","fr","ha","he","hi","id","it",
-           "ja","ko","nl","pl","pt-br","ro","ru","sv","th","tr","uk",
-           "vi","yo","zh-hans","zh-hant"}
+LOCALES = {"de", "es", "fr", "ja"}
 patched = 0
 for path in pathlib.Path('public').rglob('*.html'):
     parts = path.parts
@@ -559,17 +536,10 @@ for path in pathlib.Path('public').rglob('*.html'):
         rf'\1{lang}\2',
         text, count=1,
     )
-    # Add dir="rtl" for Arabic/Hebrew if not already present.
-    if lang in RTL and 'dir="rtl"' not in new_text[:500]:
-        new_text = re.sub(
-            rf'(<html\s+lang="{lang}")',
-            r'\1 dir="rtl"',
-            new_text, count=1,
-        )
     if new_text != text:
         path.write_text(new_text, encoding='utf-8')
         patched += 1
-print(f">>> <html lang> + dir patched on {patched} locale page(s).")
+print(f">>> <html lang> patched on {patched} locale page(s).")
 PY
 
 echo ">>> build complete: public/ ($(find public -name index.html | wc -l) pages)"

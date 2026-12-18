@@ -26,6 +26,7 @@ build:
 	bash scripts/build.sh
 	python3 scripts/prune-output.py public https://skeletonic.com
 	python3 scripts/sync-primary-nav.py public
+	python3 scripts/locale-switcher.py public
 	ssg audit -o public -f ssg.toml --skip-network
 	python3 scripts/check-sri.py public
 	python3 -c 'from subprocess import check_output; size = len(check_output(["gzip", "-n", "-9", "-c", "public/css/skeletonic-starter.min.css"])); print(f"Skeletonic Starter gzip: {size} bytes"); assert size < 1000, "Starter must be under 1,000 bytes gzipped"'
@@ -43,6 +44,7 @@ theme-sync:
 
 test:
 	node --experimental-test-coverage --test --test-coverage-include=worker/notFound.js --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 scripts/test-worker.mjs
+	python3 -m unittest scripts/test_postbuild.py
 
 audit: contrast validate
 	@if command -v pa11y-ci >/dev/null 2>&1; then \

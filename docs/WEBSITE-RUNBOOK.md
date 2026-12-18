@@ -96,11 +96,16 @@ Retired paths: none.
 - [ ] Titles <= 60, descriptions 110 to 160, unique
   (2026-12-08, public/: 6 titles over 60 characters, 374 of 589
   descriptions outside 110 to 160, 18 titles and 6 descriptions
-  repeated. Open: content work across 28 locales.)
+  repeated. Open: content work across the five languages.)
 - [x] One h1 per page (2026-12-08: every indexable page has one h1.)
 - [x] noindex on 404, thank-you and retired pages; not in the sitemap
   (2026-12-08: 404.html and the 28 thank-you pages carry
   `noindex, follow`, none is in sitemap.xml; no retired pages.)
+- [x] Languages match sebastienrousseau.com: English, French, German,
+  Spanish and Japanese (2026-12-18: the other 23 translations were
+  withdrawn; worker/notFound.js answers 410 Gone, with
+  `X-Robots-Tag: noindex`, for every URL under their prefixes, and
+  `make test` checks the list against run_worker_first.)
 - [x] JSON-LD valid (2026-12-08: `ssg audit` jsonld gate OK.)
 - [x] llms.txt (2026-12-08: published by ssg at /llms.txt, 200.)
 - [ ] Every external link 200; forms post to real endpoints
