@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS | 軽量なレスポンシブ CSS フレームワーク"
-description: "gzip で 1 kB 未満の Skeletonic Starter でレスポンシブなサイトを作れます。流動的なタイポグラフィと柔軟なレイアウトを備え、フォームやコンポーネントは必要に応じて追加できます。"
+description: "gzip で 1 kB 未満の Skeletonic Starter でレスポンシブなサイトを作れます。流動的なタイポグラフィと柔軟なレイアウトを備え、フォームやコンポーネントは必要に応じて追加できます。テーマも CSS だけで調整できます。"
 layout: index
 permalink: https://skeletonic.com/ja/
 date: 2026-05-01

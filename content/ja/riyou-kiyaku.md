@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS のウェブサイトとライブラリの利用規約"
-description: "ソフトウェアの利用やオープンソースライセンスなど、Skeletonic のウェブサイトと CSS ライブラリに適用される規約をお読みください。"
+description: "ソフトウェアの利用やオープンソースライセンスなど、Skeletonic のウェブサイトと CSS ライブラリに適用される規約をお読みください。ライブラリ、ウェブサイト、商標、規約の変更について、項目ごとにわかりやすく説明します。"
 layout: page
 permalink: https://skeletonic.com/ja/riyou-kiyaku/
 date: 2026-04-08

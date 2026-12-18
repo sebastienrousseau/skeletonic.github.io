@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS について：オープンソースのフレームワーク"
-description: "Skeletonic は Stylus で作られたオープンソースの CSS フレームワークです。モジュール式のスタイルで、レスポンシブなレイアウトとアクセシブルなコントロールを実現します。"
+description: "Skeletonic は Stylus で作られたオープンソースの CSS フレームワークです。モジュール式のスタイルで、レスポンシブなレイアウトとアクセシブルなコントロールを実現します。コアから始めて独自の見た目に仕上げられます。"
 layout: page
 permalink: https://skeletonic.com/ja/gaiyo/
 date: 2026-04-08

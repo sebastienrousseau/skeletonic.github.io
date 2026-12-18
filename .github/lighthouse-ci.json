@@ -16,7 +16,7 @@
     "assert": {
       "assertMatrix": [
         {
-          "matchingUrlPattern": "^http://[^/]+/(?!(de|es|ja)/)",
+          "matchingUrlPattern": "^http://",
           "assertions": {
             "categories:performance": [
               "error",
@@ -57,45 +57,6 @@
                 "aggregationMethod": "median"
               }
             ]
-          }
-        },
-        {
-          "matchingUrlPattern": "^http://[^/]+/(de|es|ja)/",
-          "assertions": {
-            "categories:performance": [
-              "error",
-              {
-                "minScore": 1,
-                "aggregationMethod": "median"
-              }
-            ],
-            "categories:accessibility": [
-              "error",
-              {
-                "minScore": 0.95
-              }
-            ],
-            "categories:best-practices": [
-              "error",
-              {
-                "minScore": 0.9
-              }
-            ],
-            "total-byte-weight": [
-              "error",
-              {
-                "maxNumericValue": 61440,
-                "aggregationMethod": "median"
-              }
-            ],
-            "errors-in-console": [
-              "error",
-              {
-                "minScore": 1,
-                "aggregationMethod": "median"
-              }
-            ],
-            "is-crawlable": "off"
           }
         }
       ]
