@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 // Serves the site built into public/ from Cloudflare (Workers static
-// assets). The top level deploys a preview to workers.dev only; the
-// production environment also takes over skeletonic.com.
+// assets). run_worker_first sends /404 and the retired locale prefixes
+// to worker/notFound.js. The top level deploys a preview to workers.dev
+// only; the production environment also takes over skeletonic.com.
 {
   "name": "skeletonic-preview",
   "compatibility_date": "2026-11-30",
@@ -9,7 +10,15 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": ["/404", "/404/"],
+    "run_worker_first": [
+      "/404", "/404/", "/ar", "/bn", "/cs", "/fil", "/ha", "/he", "/hi",
+      "/id", "/it", "/ko", "/nl", "/pl", "/pt-br", "/ro", "/ru", "/sv",
+      "/th", "/tr", "/uk", "/vi", "/yo", "/zh-hans", "/zh-hant", "/ar/*",
+      "/bn/*", "/cs/*", "/fil/*", "/ha/*", "/he/*", "/hi/*", "/id/*",
+      "/it/*", "/ko/*", "/nl/*", "/pl/*", "/pt-br/*", "/ro/*", "/ru/*",
+      "/sv/*", "/th/*", "/tr/*", "/uk/*", "/vi/*", "/yo/*", "/zh-hans/*",
+      "/zh-hant/*"
+    ],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },

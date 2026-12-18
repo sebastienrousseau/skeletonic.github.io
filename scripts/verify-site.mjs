@@ -59,7 +59,7 @@ const GZIP_BASE = assertHttpUrl(process.env.VERIFY_GZIP_URL || "http://127.0.0.1
 const QUICK = process.argv.includes("--quick");
 
 const PAGES = ["/", "/about/", "/components/", "/changelog/", "/tokens/", "/spacing/", "/security/", "/contribute/", "/getting-started/", "/animations/"];
-const LOCALES = ["fr", "de", "ja", "ar", "he", "zh-hans"];
+const LOCALES = ["fr", "de", "es", "ja"];
 
 const c = (n) => (process.stdout.isTTY ? `\x1b[${n}m` : "");
 const reset = c(0); const bold = c(1); const green = c(32); const red = c(31);
