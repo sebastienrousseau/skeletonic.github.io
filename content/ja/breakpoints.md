@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css ブレークポイント、レスポンシブデザイン、モバイルファースト、コンテナクエリ、em ブレークポイント"
 language: "ja"
+schema_type: "TechArticle"
 translation_key: "/breakpoints/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

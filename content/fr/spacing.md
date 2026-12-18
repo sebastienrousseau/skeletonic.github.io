@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "échelle d'espacement CSS, nombre d'or, utilitaire de padding, utilitaire de marge, système de mise en page"
 language: "fr"
+schema_type: "TechArticle"
 translation_key: "/spacing/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "skeletonic components, buttons, cards, forms, alerts, badges, header, navbar, css only hamburger"
 language: en-GB
+schema_type: "TechArticle"
 translation_key: "/components/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

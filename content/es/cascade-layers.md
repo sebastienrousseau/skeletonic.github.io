@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "cascade layers css, @layer, especificidad css, !important, sobrescribir css, sobrescribir framework"
 language: "es"
+schema_type: "TechArticle"
 translation_key: "/cascade-layers/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

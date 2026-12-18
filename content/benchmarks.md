@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css framework size, brotli benchmark, tailwind v4 size, pico css size, bulma size, bootstrap size, skeletonic stylus size"
 language: en-GB
+schema_type: "TechArticle"
 translation_key: "/benchmarks/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

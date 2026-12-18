@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "contribuir, código abierto, pull request, issue, convenciones"
 language: es
+schema_type: "TechArticle"
 translation_key: "/contribute/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

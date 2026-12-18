@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "sécurité CSS, SBOM, CycloneDX, provenance npm, OpenSSF Scorecard, chaîne d'approvisionnement"
 language: fr
+schema_type: "TechArticle"
 translation_key: "/security/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

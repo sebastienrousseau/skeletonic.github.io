@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "couches de cascade CSS, @layer, spécificité CSS, !important, remplacement de règles CSS, remplacement de règles dans un framework"
 language: "fr"
+schema_type: "TechArticle"
 translation_key: "/cascade-layers/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

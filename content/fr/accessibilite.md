@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "WCAG 2.2, accessibilité, focus visible, lien d'évitement, prefers-reduced-motion, contraste"
 language: fr
+schema_type: "TechArticle"
 translation_key: "/accessibility/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

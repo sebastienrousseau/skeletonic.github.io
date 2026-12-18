@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "wcag 2.2, accessibility, focus visible, skip link, prefers reduced motion, contrast"
 language: en-GB
+schema_type: "TechArticle"
 translation_key: "/accessibility/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

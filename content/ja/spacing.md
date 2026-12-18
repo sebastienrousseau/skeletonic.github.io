@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css 余白スケール、黄金比、パディングユーティリティ、マージンユーティリティ、レイアウトシステム"
 language: "ja"
+schema_type: "TechArticle"
 translation_key: "/spacing/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

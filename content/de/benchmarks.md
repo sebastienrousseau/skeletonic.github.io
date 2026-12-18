@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "Größe von CSS-Frameworks, Brotli-Benchmark, Größe von Tailwind v4, Größe von Pico CSS, Größe von Bulma, Größe von Bootstrap, Größe von skeletonic stylus"
 language: "de"
+schema_type: "TechArticle"
 translation_key: "/benchmarks/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

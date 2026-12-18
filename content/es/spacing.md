@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "escala de espaciado css, proporción áurea, utilidad de padding, utilidad de margin, sistema de layout"
 language: "es"
+schema_type: "TechArticle"
 translation_key: "/spacing/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

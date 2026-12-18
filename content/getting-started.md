@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "install skeletonic, stylus setup, css cdn, getting started"
 language: en-GB
+schema_type: "TechArticle"
 translation_key: "/getting-started/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

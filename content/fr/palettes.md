@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "palette CSS, Material, tachyons, couleurs web, design tokens"
 language: fr
+schema_type: "TechArticle"
 translation_key: "/palettes/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

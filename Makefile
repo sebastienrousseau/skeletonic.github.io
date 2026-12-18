@@ -27,6 +27,7 @@ build:
 	python3 scripts/prune-output.py public https://skeletonic.com
 	python3 scripts/sync-primary-nav.py public
 	python3 scripts/locale-switcher.py public
+	python3 scripts/enrich-jsonld.py public
 	ssg audit -o public -f ssg.toml --skip-network
 	python3 scripts/check-sri.py public
 	python3 -c 'from subprocess import check_output; size = len(check_output(["gzip", "-n", "-9", "-c", "public/css/skeletonic-starter.min.css"])); print(f"Skeletonic Starter gzip: {size} bytes"); assert size < 1000, "Starter must be under 1,000 bytes gzipped"'

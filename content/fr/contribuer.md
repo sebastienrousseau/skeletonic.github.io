@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "contribuer, open source, pull request, ticket, conventions"
 language: fr
+schema_type: "TechArticle"
 translation_key: "/contribute/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

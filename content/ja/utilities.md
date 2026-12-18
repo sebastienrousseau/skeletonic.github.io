@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css ユーティリティ、属性セレクタ、html データ属性、flex ユーティリティ、テキストユーティリティ、css クラスと属性"
 language: "ja"
+schema_type: "TechArticle"
 translation_key: "/utilities/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css フレームワーク サイズ、brotli ベンチマーク、tailwind v4 サイズ、pico css サイズ、bulma サイズ、bootstrap サイズ、skeletonic stylus サイズ"
 language: "ja"
+schema_type: "TechArticle"
 translation_key: "/benchmarks/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

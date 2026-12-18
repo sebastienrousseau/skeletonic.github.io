@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "skeletonic Komponenten, Buttons, Karten, Formulare, Hinweise, Badges, Header, Navigationsleiste, Hamburger-Menü nur mit CSS"
 language: de
+schema_type: "TechArticle"
 translation_key: "/components/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

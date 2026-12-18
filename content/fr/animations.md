@@ -9,6 +9,7 @@ theme_color: "#315777"
 keywords: "animations CSS, keyframes, prefers-reduced-motion, bounce, pulse, fade"
 load_animations: true
 language: fr
+schema_type: "TechArticle"
 translation_key: "/animations/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css spacing scale, golden ratio, padding utility, margin utility, layout system"
 language: en-GB
+schema_type: "TechArticle"
 translation_key: "/spacing/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

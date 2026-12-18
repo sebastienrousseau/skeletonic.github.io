@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "utilitaires CSS, sélecteur d'attribut, attributs de données HTML, utilitaires Flex, utilitaires de texte, classes CSS vs attributs"
 language: "fr"
+schema_type: "TechArticle"
 translation_key: "/utilities/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

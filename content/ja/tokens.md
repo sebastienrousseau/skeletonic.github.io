@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "css カスタムプロパティ、デザイントークン、テーマ、ダークモード、css 変数、テーマの変更"
 language: "ja"
+schema_type: "TechArticle"
 translation_key: "/tokens/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

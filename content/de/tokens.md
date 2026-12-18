@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "CSS Custom Properties, Design-Tokens, Theme, Dark Mode, CSS-Variablen, Theme wechseln"
 language: "de"
+schema_type: "TechArticle"
 translation_key: "/tokens/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

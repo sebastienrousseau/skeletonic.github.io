@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "points de rupture CSS, conception adaptative, « mobile first », requêtes de conteneur, points de rupture en em"
 language: "fr"
+schema_type: "TechArticle"
 translation_key: "/breakpoints/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "WCAG 2.2, Barrierefreiheit, Focus Visible, Sprunglink, prefers-reduced-motion, Kontrast"
 language: de
+schema_type: "TechArticle"
 translation_key: "/accessibility/"
 name: "Skeletonic"
 logo: "/images/logo.svg"

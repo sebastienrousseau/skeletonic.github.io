@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "propriétés CSS personnalisées, design tokens, thème, mode sombre, variables CSS, changement de thème"
 language: "fr"
+schema_type: "TechArticle"
 translation_key: "/tokens/"
 name: "Skeletonic"
 logo: "/images/logo.svg"
