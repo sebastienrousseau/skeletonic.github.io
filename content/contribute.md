@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
+tagline: "An open-source CSS framework that starts under 1 kB gzipped, with responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -94,8 +94,9 @@ node scripts/a11y-test.mjs
   numbers, every public class lives in a cascade layer.
 - **Accessibility:** any new component must demonstrably meet WCAG 2.2 AA;
   run `node scripts/a11y-test.mjs` against the showcase before opening a PR.
-- **Size budget:** the core stylesheet must stay under **8 KB gzipped**.
-  If your change pushes it over, justify it in the PR.
+- **Size budget:** Skeletonic Starter must stay under **1 kB gzipped**
+  (1,000 bytes) and the core under **3 KB gzipped**. CI fails the build
+  when either grows past its budget.
 
 <hr class="hr-text" data-content="Pull requests">
 
