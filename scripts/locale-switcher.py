@@ -7,7 +7,8 @@ is added to the built HTML, as sync-primary-nav.py does for the navigation.
 Pages that share a ``translation_key`` in their front matter are the same
 page in different languages: the selector links each language to that page,
 or to the language's homepage when the page has no translation, and the head
-lists every translation with hreflang. The rewrite is idempotent.
+lists every translation with hreflang. The selector is a <details> disclosure,
+so it needs no script. The rewrite is idempotent.
 """
 
 import re
@@ -33,8 +34,7 @@ LABELS = {
     "ja": ("言語", "言語を変更"),
 }
 ORIGIN = "https://skeletonic.com"
-SCRIPT = '<script src="/js/locale-switcher.js" defer></script>'
-SELECTOR = re.compile(r'<div class="lang-switcher".*?<!-- /lang-switcher -->\s*', re.DOTALL)
+SELECTOR = re.compile(r'<details class="lang-switcher">.*?</details>\s*', re.DOTALL)
 ALTERNATES = re.compile(r'<link rel="alternate" href="[^"]*" hreflang="[^"]*" />\s*')
 THEME_TOGGLE = '<button class="theme-toggle"'
 # The Worker serves this file for every unknown URL: it links each language
@@ -79,22 +79,18 @@ def translations(site: Path, content: Path) -> tuple[dict[str, dict[str, str]], 
 
 def selector(current: str, links: dict[str, str]) -> str:
     group, change = LABELS[current]
-    button, _, _, _ = LANGUAGES[current]
+    button = LANGUAGES[current][0]
     items = []
     for code, (_, hreflang, flag, name) in LANGUAGES.items():
         state = ' aria-current="true"' if code == current else ""
         items.append(
-            f'<a class="lang-item" href="{escape(links[code], quote=True)}" hreflang="{hreflang}" '
-            f'lang="{hreflang}" role="menuitem"{state}><span aria-hidden="true">{flag}</span> {name}</a>'
+            f'<a href="{escape(links[code], quote=True)}" lang="{hreflang}"{state}>'
+            f'<span aria-hidden="true">{flag}</span> {name}</a>'
         )
     return (
-        f'<div class="lang-switcher" role="group" aria-label="{group}">'
-        f'<button type="button" class="lang-toggle" aria-label="{button}, {change}" '
-        f'aria-expanded="false" aria-haspopup="menu" title="{change}">'
-        f'<span class="lang-globe" aria-hidden="true">🌐</span>'
-        f'<span class="lang-current">{button}</span></button>'
-        f'<div class="lang-menu" role="menu" hidden>{"".join(items)}</div>'
-        f"</div><!-- /lang-switcher --> "
+        f'<details class="lang-switcher"><summary aria-label="{button}, {change}">'
+        f'<span aria-hidden="true">🌐</span> {button}</summary>'
+        f'<div class="lang-menu" role="group" aria-label="{group}">{"".join(items)}</div></details> '
     )
 
 
@@ -123,8 +119,6 @@ def rewrite(html: str, current: str, group: dict[str, str]) -> str:
     if group:
         html = ALTERNATES.sub("", html)
         html = html.replace("</title>", "</title>" + alternates(group), 1)
-    if SCRIPT not in html:
-        html = html.replace("</body>", SCRIPT + "</body>", 1)
     return html
 
 

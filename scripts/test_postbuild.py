@@ -71,12 +71,12 @@ class LocaleSwitcherTest(unittest.TestCase):
     def test_links_each_language_to_the_same_page(self) -> None:
         self.assertEqual(switcher.sync(self.site, self.content), 4)
         html = self.fr.read_text(encoding="utf-8")
-        self.assertIn('href="/components/" hreflang="en-GB"', html)
-        self.assertIn('href="/fr/composants/" hreflang="fr" lang="fr" role="menuitem" aria-current="true"', html)
-        self.assertIn('href="/ja/" hreflang="ja"', html)
-        self.assertIn('aria-label="FR, Changer de langue"', html)
+        self.assertIn('<a href="/components/" lang="en-GB">', html)
+        self.assertIn('<a href="/fr/composants/" lang="fr" aria-current="true">', html)
+        self.assertIn('<a href="/ja/" lang="ja">', html)
+        self.assertIn('<summary aria-label="FR, Changer de langue">', html)
         self.assertLess(html.index('class="lang-switcher"'), html.index('class="theme-toggle"'))
-        self.assertEqual(html.count(switcher.SCRIPT), 1)
+        self.assertNotIn("<script", html)
 
     def test_lists_every_translation_in_the_head(self) -> None:
         switcher.sync(self.site, self.content)
@@ -96,7 +96,7 @@ class LocaleSwitcherTest(unittest.TestCase):
     def test_untranslated_page_links_to_homepages(self) -> None:
         switcher.sync(self.site, self.content)
         html = self.examples.read_text(encoding="utf-8")
-        self.assertIn('href="/fr/" hreflang="fr"', html)
+        self.assertIn('<a href="/fr/" lang="fr">', html)
         self.assertNotIn('hreflang="fr" />', html)
 
     def test_error_page_keeps_its_head(self) -> None:

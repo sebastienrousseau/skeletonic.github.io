@@ -1082,38 +1082,26 @@ body:has(.component-guide) .page-header .lead {
 }
 
 /* ---- Language selector (scripts/locale-switcher.py) ------------------- */
-/* The sebastienrousseau.com pattern: a globe and the language code open a
-   menu of flags. Without JavaScript the menu opens on focus. */
-.lang-switcher {
-  position: relative;
-}
+/* The sebastienrousseau.com pattern, as a <details> disclosure: a globe and
+   the language code open a menu of flags, with no script. */
+.lang-switcher { position: relative; }
 
-.lang-toggle {
+.lang-switcher summary {
   display: inline-flex;
   align-items: center;
   gap: .4rem;
   min-block-size: var(--tap-size);
-  min-inline-size: var(--tap-size);
   padding: 0 .75rem;
   border: 1px solid var(--line-soft);
   border-radius: .65rem;
   background: var(--surface-soft);
-  color: var(--ink);
-  font: inherit;
   font-size: .875rem;
   font-weight: 600;
-  line-height: 1;
+  list-style: none;
   cursor: pointer;
 }
 
-.lang-toggle:hover {
-  border-color: var(--line);
-  background: var(--surface);
-}
-
-.lang-globe {
-  font-size: 1rem;
-}
+.lang-switcher summary::-webkit-details-marker { display: none; }
 
 .lang-menu {
   position: absolute;
@@ -1129,15 +1117,7 @@ body:has(.component-guide) .page-header .lead {
   box-shadow: 0 4px 24px rgb(0 0 0 / 10%);
 }
 
-.lang-menu[hidden] {
-  display: none;
-}
-
-.no-js .lang-switcher:focus-within .lang-menu {
-  display: grid;
-}
-
-.lang-item {
+.lang-menu a {
   display: flex;
   align-items: center;
   gap: .5rem;
@@ -1145,23 +1125,9 @@ body:has(.component-guide) .page-header .lead {
   padding: 0 .625rem;
   border-radius: .4rem;
   color: var(--ink);
-  font-size: .94rem;
   text-decoration: none;
-  white-space: nowrap;
 }
 
-.lang-item:hover,
-.lang-item:focus-visible {
-  background: var(--surface-soft);
-}
-
-.lang-item[aria-current="true"] {
-  font-weight: 600;
-}
-
-@media (forced-colors: active) {
-  .lang-toggle,
-  .lang-menu {
-    border: 1px solid CanvasText;
-  }
-}
+.lang-switcher summary:hover { background: var(--surface); }
+.lang-menu a:hover { background: var(--surface-soft); }
+.lang-menu [aria-current] { font-weight: 600; }
