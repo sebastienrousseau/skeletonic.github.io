@@ -26,6 +26,7 @@ switcher = load("locale-switcher")
 nav = load("sync-primary-nav")
 prune = load("prune-output")
 enrich = load("enrich-jsonld")
+indexnow = load("indexnow")
 EVERY = frozenset(switcher.LANGUAGES)
 
 PAGE = (
@@ -353,6 +354,82 @@ class EnrichJsonLdTest(unittest.TestCase):
         self.assertIn("structured data on", out.getvalue())
 
 
+class FakeResponse:
+    status = 200
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc) -> None:
+        return None
+
+
+class IndexNowTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.site = Path(self.tmp.name)
+        tokens = indexnow.ORIGIN + "/tokens/"
+        (self.site / "sitemap.xml").write_text(
+            f"<urlset><url><loc>{indexnow.ORIGIN}/</loc></url><url><loc>{tokens}</loc></url></urlset>",
+            encoding="utf-8",
+        )
+        self.sent = []
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def opener(self, request, timeout):
+        self.sent.append(json.loads(request.data))
+        return FakeResponse()
+
+    def test_content_change_submits_its_page_only(self) -> None:
+        self.assertEqual(
+            indexnow.urls_to_submit(
+                self.site, ["content/tokens.md", "content/gone.md", "content/content.schema.toml", "README.md"]
+            ),
+            [indexnow.ORIGIN + "/tokens/"],
+        )
+        source(self.site / "content", "draft", "title: Draft\n")
+        self.assertEqual(indexnow.urls_to_submit(self.site, ["content/draft.md"], self.site), [])
+
+    def test_site_wide_change_or_no_base_submits_everything(self) -> None:
+        self.assertEqual(len(indexnow.urls_to_submit(self.site, ["_layouts/base.html"])), 2)
+        self.assertEqual(len(indexnow.urls_to_submit(self.site, None)), 2)
+        self.assertIsNone(indexnow.changed_files("0000000", "HEAD"))
+        self.assertIsNone(indexnow.changed_files("not-a-commit", "HEAD"))
+        self.assertIsInstance(indexnow.changed_files("HEAD~1", "HEAD"), list)
+
+    def test_key_file_is_published_and_unique(self) -> None:
+        token = indexnow.key()
+        self.assertRegex(token, "^[0-9a-f]{32}$")
+        self.assertEqual((SCRIPTS.parent / "static" / f"{token}.txt").read_text(encoding="utf-8"), token)
+        with self.assertRaises(SystemExit):
+            indexnow.key(self.site)
+
+    def test_main_submits_and_reports(self) -> None:
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            indexnow.main(["indexnow.py", str(self.site), "0", "HEAD"], self.opener)
+            indexnow.main(["indexnow.py", str(self.site), "0", "HEAD", "--dry-run"], self.opener)
+        self.assertEqual(len(self.sent), 1)
+        self.assertEqual(self.sent[0]["host"], "skeletonic.com")
+        self.assertTrue(self.sent[0]["keyLocation"].endswith(self.sent[0]["key"] + ".txt"))
+        self.assertIn("HTTP 200", out.getvalue())
+        self.assertIn("would submit 2", out.getvalue())
+
+    def test_main_with_nothing_to_submit(self) -> None:
+        (self.site / "sitemap.xml").write_text("<urlset></urlset>", encoding="utf-8")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            indexnow.main(["indexnow.py", str(self.site), "0", "HEAD"], self.opener)
+        self.assertIn("no indexable page", out.getvalue())
+
+    def test_main_checks_arguments(self) -> None:
+        for argv in (["indexnow.py"], ["indexnow.py", "a", "b", "c", "--wet"]):
+            with self.assertRaises(SystemExit):
+                indexnow.main(argv)
+
+
 class EntryPointTest(unittest.TestCase):
     def run_script(self, name: str, site: Path) -> str:
         argv, out = sys.argv, io.StringIO()
@@ -380,7 +457,7 @@ class EntryPointTest(unittest.TestCase):
 
     def test_scripts_refuse_an_empty_site(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            for name in ("sync-primary-nav.py", "locale-switcher.py", "enrich-jsonld.py"):
+            for name in ("sync-primary-nav.py", "locale-switcher.py", "enrich-jsonld.py", "indexnow.py"):
                 with self.assertRaises(SystemExit):
                     self.run_script(name, Path(tmp))
 
