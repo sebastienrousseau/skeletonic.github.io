@@ -19,7 +19,7 @@ import sys
 
 CDN = "https://cloudcdn.pro/"
 EXTENSIONS = ("png", "jpg", "jpeg", "gif", "webp", "avif", "svg", "ico", "bmp")
-IMAGE = re.compile(r"[^\s\"'()<>,=`]+\.(?:" + "|".join(EXTENSIONS) + r")(?![\w-])", re.I)
+IMAGE = re.compile(r"[^\s\"'()<>,=`]+\.(?:" + "|".join(EXTENSIONS) + r")(?![\w-])", re.IGNORECASE)
 TEXT = frozenset({".html", ".css", ".js", ".json", ".webmanifest", ".xml", ".txt"})
 SHOWN = 10
 
