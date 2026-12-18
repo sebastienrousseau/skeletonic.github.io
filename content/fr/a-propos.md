@@ -59,15 +59,15 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 headline: "À propos de Skeletonic CSS"
 ---
 
-Skeletonic CSS apporte au HTML brut des mises en page adaptatives, une typographie fluide et quelques paramètres par défaut utiles, le tout à partir d'une feuille de style de moins de 1 ko (compressée au format gzip). À l'origine, il s'agissait d'une expérience personnelle visant à offrir aux petits sites un point de départ plus léger.
+Skeletonic CSS apporte au HTML brut des mises en page adaptatives, une typographie fluide et quelques réglages par défaut utiles, à partir d'une feuille de style de moins de 1 ko gzippée. Le projet est né d'une expérience personnelle : offrir aux petits sites un point de départ plus léger.
 
 ## Commencez par l'essentiel
 
-Liez une feuille de style afin d'utiliser la réinitialisation, les aides à la mise en page et la typographie. Vous pouvez créer votre site à l'aide d'un code HTML sémantique et des contrôles natifs du navigateur. [Installez la feuille de style principale](/fr/premiers-pas/).
+Liez une seule feuille de style pour la réinitialisation, les aides de mise en page et la typographie. Vous construisez avec du HTML sémantique et les contrôles natifs du navigateur. [Installez la feuille de style principale](/fr/premiers-pas/).
 
 ## Ajoutez des composants au fur et à mesure de vos besoins
 
-La feuille de style d'interface utilisateur facultative comprend des boutons, des formulaires, des cartes, des alertes et des boîtes de dialogue. Vous pouvez les tester dans le navigateur et copier le code HTML dans votre projet. [Découvrez ces composants](/fr/composants/).
+La feuille de style UI facultative comprend boutons, formulaires, cartes, alertes et boîtes de dialogue. Essayez-les dans le navigateur et copiez le HTML dans votre projet. [Découvrez ces composants](/fr/composants/).
 
 ## Personnalisez-le à votre goût
 
@@ -75,7 +75,7 @@ Définissez les couleurs, l'espacement et la typographie à l'aide des propriét
 
 ## Conçu pour fonctionner avec le navigateur
 
-Les mises en page adaptatives utilisent CSS Grid et les requêtes de conteneur. Les styles de focus, l'espacement logique et la prise en charge des animations réduites vous aident à créer des contenus accessibles à un plus grand nombre de personnes. Le guide d'accessibilité présente les fonctionnalités offertes par la bibliothèque et indique les éléments à tester dans vos propres pages. [Consultez le guide d'accessibilité](/fr/accessibilite/).
+Les mises en page adaptatives utilisent CSS Grid et les requêtes de conteneur. Les styles de focus, l'espacement logique et la prise en charge des animations réduites aident à toucher plus de monde. Le guide d'accessibilité indique ce que la bibliothèque fournit et ce qu'il reste à tester dans vos pages. [Consultez le guide d'accessibilité](/fr/accessibilite/).
 
 ## Open source
 

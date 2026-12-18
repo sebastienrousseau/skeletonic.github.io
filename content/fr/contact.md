@@ -67,4 +67,4 @@ form_submit_label: "Envoyer un message"
 headline: "Contactez le projet Skeletonic"
 ---
 
-Veuillez utiliser le formulaire ci-dessous pour contacter l'équipe du projet. Pour signaler un bug ou proposer une fonctionnalité, [veuillez ouvrir un ticket GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues) afin que d'autres personnes puissent suivre la discussion. La [page consacrée à la sécurité](/fr/securite/) explique comment envoyer un rapport de vulnérabilité en privé.
+Utilisez le formulaire ci-dessous pour contacter le projet. Pour un bug ou une demande de fonctionnalité, [ouvrez un ticket GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/issues) afin que chacun puisse suivre la discussion. La [page sécurité](/fr/securite/) explique comment signaler une vulnérabilité en privé.
