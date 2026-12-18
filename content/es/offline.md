@@ -2,7 +2,7 @@
 title: "Sin conexión | Skeletonic CSS"
 description: "Estás sin conexión. Cuando vuelvas a tener conexión, podrás regresar a la documentación de Skeletonic CSS y seguir donde lo dejaste."
 headline: "Estás sin conexión"
-layout: page
+layout: offline
 permalink: https://skeletonic.com/es/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
@@ -41,7 +41,7 @@ foot_a_title: "Acerca de"
 foot_a_1_label: "Acerca de"
 foot_a_1_url: "/es/acerca-de/"
 foot_a_2_label: "Hecho con SSG"
-foot_a_2_url: "/made-with-ssg/index.html"
+foot_a_2_url: "/made-with-ssg/"
 foot_b_title: "Legal"
 foot_b_1_label: "Accesibilidad"
 foot_b_1_url: "/es/accesibilidad/"

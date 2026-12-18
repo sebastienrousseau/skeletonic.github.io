@@ -48,6 +48,10 @@ if true; then
   for f in robots.txt manifest.webmanifest sw.js; do
     [ -f "static/$f" ] && cp "static/$f" "public/$f"
   done
+  # The IndexNow key file (scripts/indexnow.py): <key>.txt at the root.
+  for f in static/????????????????????????????????.txt; do
+    [ -f "$f" ] && cp "$f" public/
+  done
   [ -f "static/images/favicon.ico" ] && cp "static/images/favicon.ico" "public/favicon.ico" 
 
   # Strip Shokunin v0.0.34's bogus integrity attributes from <link>

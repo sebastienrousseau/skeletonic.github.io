@@ -4,6 +4,7 @@
 import contextlib
 import importlib.util
 import io
+import json
 import runpy
 import sys
 import tempfile
@@ -24,6 +25,8 @@ def load(name: str):
 switcher = load("locale-switcher")
 nav = load("sync-primary-nav")
 prune = load("prune-output")
+enrich = load("enrich-jsonld")
+indexnow = load("indexnow")
 EVERY = frozenset(switcher.LANGUAGES)
 
 PAGE = (
@@ -251,6 +254,182 @@ class PrimaryNavErrorsTest(unittest.TestCase):
                 nav.sync(site, CONTENT)
 
 
+LD_PAGE = (
+    '<html><head><meta name="robots" content="{robots}">'
+    '<script type="application/ld+json">{{"@context":"https://schema.org","@graph":'
+    '[{{"@type":"WebPage","@id":"{url}#webpage"}}]}}</script></head><body>{body}</body></html>'
+)
+CARDS = (
+    '<a class="template-image" href="https://demo.test/a/"><img alt=""></a><h3>Apex &amp; Co</h3>'
+    '<a class="template-image" href="https://demo.test/b/"><img alt=""></a><h3>Brio</h3>'
+    '<a class="template-image" href="https://demo.test/a/"><img alt=""></a><h3>Apex again</h3>'
+)
+
+
+def source(content: Path, name: str, fields: str) -> Path:
+    path = content / f"{name}.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(f"---\n{fields}---\nbody\n", encoding="utf-8")
+    return path
+
+
+class EnrichJsonLdTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        self.site, self.content = root / "public", root / "content"
+        self.pages = {}
+        for path, robots, body in (
+            ("", "index, follow", ""),
+            ("tokens", "index, follow", ""),
+            ("templates", "index, follow", CARDS),
+            ("de/tokens", "noindex, follow", ""),
+            ("plain", "index, follow", ""),
+        ):
+            url = f"{enrich.ORIGIN}/{path + '/' if path else ''}"
+            out = self.site / path / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(LD_PAGE.format(robots=robots, url=url, body=body), encoding="utf-8")
+            self.pages[path] = out
+        source(self.content, "index", f"layout: index\npermalink: {enrich.ORIGIN}/\n")
+        source(self.content, "tokens", (
+            f'title: "Tokens | Skeletonic"\ndescription: "D"\nlanguage: en-GB\n'
+            f'schema_type: "TechArticle"\ndate: 2026-04-30\npermalink: {enrich.ORIGIN}/tokens/\n'
+        ))
+        source(self.content, "templates", f'title: "Templates | Skeletonic"\npermalink: {enrich.ORIGIN}/templates/\n')
+        source(self.content, "de/tokens", f'schema_type: "TechArticle"\npermalink: {enrich.ORIGIN}/de/tokens/\n')
+        source(self.content, "plain", f"permalink: {enrich.ORIGIN}/plain/\n")
+        source(self.content, "elsewhere", "permalink: https://example.test/x/\n")
+        source(self.content, "unbuilt", f"permalink: {enrich.ORIGIN}/unbuilt/\n")
+        (self.content / "bare.md").write_text("no front matter\n", encoding="utf-8")
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def graph(self, path: str) -> list[dict]:
+        html = self.pages[path].read_text(encoding="utf-8")
+        return json.loads(enrich.JSON_LD.search(html).group(2))["@graph"]
+
+    def test_completes_homepage_guides_and_listings(self) -> None:
+        self.assertEqual(enrich.enrich(self.site, self.content), 3)
+        self.assertEqual([n["@type"] for n in self.graph("")], ["WebPage", "Organization"])
+        article = self.graph("tokens")[-1]
+        self.assertEqual(article["@type"], "TechArticle")
+        self.assertEqual(article["headline"], "Tokens")
+        self.assertEqual(article["datePublished"], "2026-04-30")
+        self.assertGreaterEqual(article["dateModified"], "2026-04-30")
+        listing = self.graph("templates")[-1]
+        self.assertEqual(
+            [(i["position"], i["name"], i["url"]) for i in listing["itemListElement"]],
+            [(1, "Apex & Co", "https://demo.test/a/"), (2, "Brio", "https://demo.test/b/")],
+        )
+
+    def test_leaves_noindex_and_plain_pages_alone(self) -> None:
+        before = {k: v.read_text(encoding="utf-8") for k, v in self.pages.items()}
+        enrich.enrich(self.site, self.content)
+        self.assertEqual(self.pages["de/tokens"].read_text(encoding="utf-8"), before["de/tokens"])
+        self.assertEqual(self.pages["plain"].read_text(encoding="utf-8"), before["plain"])
+
+    def test_running_twice_changes_nothing(self) -> None:
+        enrich.enrich(self.site, self.content)
+        first = self.pages["tokens"].read_text(encoding="utf-8")
+        enrich.enrich(self.site, self.content)
+        self.assertEqual(self.pages["tokens"].read_text(encoding="utf-8"), first)
+
+    def test_last_modified_falls_back_outside_git(self) -> None:
+        self.assertEqual(enrich.last_modified(Path(self.tmp.name) / "none.md", "2020-01-01"), "2020-01-01")
+
+    def test_page_without_json_ld_is_an_error(self) -> None:
+        with self.assertRaises(ValueError):
+            enrich.rewrite("<html></html>", [])
+
+    def test_main_checks_arguments_and_reports(self) -> None:
+        with self.assertRaises(SystemExit):
+            enrich.main(["enrich-jsonld.py"])
+        with self.assertRaises(SystemExit):
+            enrich.main(["enrich-jsonld.py", str(self.site / "missing")])
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            enrich.main(["enrich-jsonld.py", str(self.site)])
+        self.assertIn("structured data on", out.getvalue())
+
+
+class FakeResponse:
+    status = 200
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc) -> None:
+        return None
+
+
+class IndexNowTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.site = Path(self.tmp.name)
+        tokens = indexnow.ORIGIN + "/tokens/"
+        (self.site / "sitemap.xml").write_text(
+            f"<urlset><url><loc>{indexnow.ORIGIN}/</loc></url><url><loc>{tokens}</loc></url></urlset>",
+            encoding="utf-8",
+        )
+        self.sent = []
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def opener(self, request, timeout):
+        self.sent.append(json.loads(request.data))
+        return FakeResponse()
+
+    def test_content_change_submits_its_page_only(self) -> None:
+        self.assertEqual(
+            indexnow.urls_to_submit(
+                self.site, ["content/tokens.md", "content/gone.md", "content/content.schema.toml", "README.md"]
+            ),
+            [indexnow.ORIGIN + "/tokens/"],
+        )
+        source(self.site / "content", "draft", "title: Draft\n")
+        self.assertEqual(indexnow.urls_to_submit(self.site, ["content/draft.md"], self.site), [])
+
+    def test_site_wide_change_or_no_base_submits_everything(self) -> None:
+        self.assertEqual(len(indexnow.urls_to_submit(self.site, ["_layouts/base.html"])), 2)
+        self.assertEqual(len(indexnow.urls_to_submit(self.site, None)), 2)
+        self.assertIsNone(indexnow.changed_files("0000000", "HEAD"))
+        self.assertIsNone(indexnow.changed_files("not-a-commit", "HEAD"))
+        self.assertIsInstance(indexnow.changed_files("HEAD~1", "HEAD"), list)
+
+    def test_key_file_is_published_and_unique(self) -> None:
+        token = indexnow.key()
+        self.assertRegex(token, "^[0-9a-f]{32}$")
+        self.assertEqual((SCRIPTS.parent / "static" / f"{token}.txt").read_text(encoding="utf-8"), token)
+        with self.assertRaises(SystemExit):
+            indexnow.key(self.site)
+
+    def test_main_submits_and_reports(self) -> None:
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            indexnow.main(["indexnow.py", str(self.site), "0", "HEAD"], self.opener)
+            indexnow.main(["indexnow.py", str(self.site), "0", "HEAD", "--dry-run"], self.opener)
+        self.assertEqual(len(self.sent), 1)
+        self.assertEqual(self.sent[0]["host"], "skeletonic.com")
+        self.assertTrue(self.sent[0]["keyLocation"].endswith(self.sent[0]["key"] + ".txt"))
+        self.assertIn("HTTP 200", out.getvalue())
+        self.assertIn("would submit 2", out.getvalue())
+
+    def test_main_with_nothing_to_submit(self) -> None:
+        (self.site / "sitemap.xml").write_text("<urlset></urlset>", encoding="utf-8")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            indexnow.main(["indexnow.py", str(self.site), "0", "HEAD"], self.opener)
+        self.assertIn("no indexable page", out.getvalue())
+
+    def test_main_checks_arguments(self) -> None:
+        for argv in (["indexnow.py"], ["indexnow.py", "a", "b", "c", "--wet"]):
+            with self.assertRaises(SystemExit):
+                indexnow.main(argv)
+
+
 class EntryPointTest(unittest.TestCase):
     def run_script(self, name: str, site: Path) -> str:
         argv, out = sys.argv, io.StringIO()
@@ -278,7 +457,7 @@ class EntryPointTest(unittest.TestCase):
 
     def test_scripts_refuse_an_empty_site(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            for name in ("sync-primary-nav.py", "locale-switcher.py"):
+            for name in ("sync-primary-nav.py", "locale-switcher.py", "enrich-jsonld.py", "indexnow.py"):
                 with self.assertRaises(SystemExit):
                     self.run_script(name, Path(tmp))
 

@@ -2,7 +2,7 @@
 title: "Sie sind offline | Skeletonic CSS"
 description: "Sie sind offline. So kehren Sie zur Dokumentation von Skeletonic CSS zurück, sobald Ihre Verbindung wieder steht."
 headline: "Sie sind offline"
-layout: page
+layout: offline
 permalink: https://skeletonic.com/de/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
@@ -41,7 +41,7 @@ foot_a_title: "Über uns"
 foot_a_1_label: "Über uns"
 foot_a_1_url: "/de/ueber-uns/"
 foot_a_2_label: "Erstellt mit SSG"
-foot_a_2_url: "/made-with-ssg/index.html"
+foot_a_2_url: "/made-with-ssg/"
 foot_b_title: "Rechtliches"
 foot_b_1_label: "Barrierefreiheit"
 foot_b_1_url: "/de/barrierefreiheit/"

@@ -2,7 +2,7 @@
 title: "オフライン | Skeletonic CSS"
 description: "オフラインです。接続が戻ったら Skeletonic CSS のドキュメントに戻る方法をご覧ください。"
 headline: "オフラインです"
-layout: page
+layout: offline
 permalink: https://skeletonic.com/ja/offline/
 date: 2026-04-08
 author: Sebastien Rousseau
@@ -41,7 +41,7 @@ foot_a_title: "概要"
 foot_a_1_label: "このプロジェクトについて"
 foot_a_1_url: "/ja/gaiyo/"
 foot_a_2_label: "SSG で作成"
-foot_a_2_url: "/made-with-ssg/index.html"
+foot_a_2_url: "/made-with-ssg/"
 foot_b_title: "法的情報"
 foot_b_1_label: "アクセシビリティ"
 foot_b_1_url: "/ja/akseshibirithi/"

@@ -11,8 +11,9 @@
   which Workers static assets serve with status 404 for a missing path.
   The per-locale /<lang>/404/ copies would answer 200 (soft 404s), so
   they are removed, and every 404 item is dropped from the feeds.
-- The form thank-you pages (content with `layout: thanks`) are marked
-  noindex and left out of the sitemap.
+- The form thank-you pages and the offline pages (content with `layout:
+  thanks` or `layout: offline`) are marked noindex and left out of the
+  sitemap.
 - Every page of a locale that locale-indexing.json does not list as
   indexed is marked noindex, so it is left out of the sitemap too.
 - sitemap.xml is written here, one <loc> per page by its canonical URL:
@@ -50,7 +51,7 @@ REPO = Path(__file__).resolve().parent.parent
 SECURITY_TXT = REPO / "security.txt"
 NOINDEX = '<meta name="robots" content="noindex, follow">'
 LOCALE_INDEXING = REPO / "locale-indexing.json"
-THANKS_LAYOUT = re.compile(r"^layout:\s*thanks\s*$", re.MULTILINE)
+NOINDEX_LAYOUT = re.compile(r"^layout:\s*(?:thanks|offline)\s*$", re.MULTILINE)
 PERMALINK = re.compile(r"^permalink:\s*(\S+)\s*$", re.MULTILINE)
 
 
@@ -124,7 +125,7 @@ def _thanks_pages(out: Path, base_url: str) -> list[Path]:
         text = source.read_text(encoding="utf-8")
         link = PERMALINK.search(text)
         if (
-            THANKS_LAYOUT.search(text)
+            NOINDEX_LAYOUT.search(text)
             and link
             and link.group(1).startswith(base_url + "/")
         ):
@@ -251,7 +252,7 @@ def main(argv: list[str]) -> None:
     publish_security_txt(out)
     print(
         f"prune-output: removed {removed} nested copies; 404.html only; "
-        f"{thanks} thank-you pages noindex; {unindexed} unindexed-locale pages noindex; {english_copies} English copies canonicalized; {pages} pages in sitemap.xml"
+        f"{thanks} thank-you and offline pages noindex; {unindexed} unindexed-locale pages noindex; {english_copies} English copies canonicalized; {pages} pages in sitemap.xml"
     )
 
 
