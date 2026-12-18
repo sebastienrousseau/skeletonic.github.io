@@ -61,21 +61,21 @@ headline: "Skeletonic: política de privacidad del sitio web"
 
 ## En resumen
 
-> **skeletonic.com no usa cookies de seguimiento ni etiquetas de analítica de terceros.** El sitio es un conjunto estático de HTML, CSS y un único archivo de service worker. Ninguna petición tuya se registra más allá de los registros de acceso estándar de GitHub Pages.
+> **skeletonic.com no usa cookies de seguimiento ni etiquetas de analítica de terceros.** El sitio es un conjunto estático de archivos HTML, CSS y JavaScript servidos por Cloudflare. Cloudflare procesa cada petición para entregar la página; el sitio no guarda ningún registro propio.
 
 <hr class="hr-text" data-content="Detalles">
 
 ## Qué datos se recogen
 
-1. **Registros de acceso de GitHub Pages.** Cuando cargas cualquier página, GitHub registra tu dirección IP, la URL pedida y la hora. Se aplica la política de privacidad de GitHub; consulta [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+1. **Datos de petición en Cloudflare.** El sitio está alojado en Cloudflare Workers. Cuando cargas una página, Cloudflare procesa tu dirección IP, la URL pedida y la hora para entregártela. Se aplica la política de privacidad de Cloudflare; consulta [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/).
 2. **El formulario de contacto.** Si envías el formulario de `/contact/`, los datos pasan por [Formspree](https://formspree.io), que los reenvía al correo del mantenedor. Se aplica la política de privacidad de Formspree.
-3. **Service worker.** El script `sw.js` guarda en caché las respuestas HTML, CSS, JS e imágenes **localmente en tu navegador** para que el sitio funcione sin conexión. No se envía nada a ninguna parte.
+3. **Preferencia de tema.** Si eliges el modo claro u oscuro, la elección se guarda **en el almacenamiento local de tu navegador** con la clave `theme`. Nunca sale de tu dispositivo, y borrar los datos del sitio la elimina. Las versiones anteriores del sitio instalaban un service worker (`sw.js`) que guardaba las páginas en caché para usarlas sin conexión; en tu próxima visita borra esa caché y se elimina a sí mismo.
 
 ## Qué *no* se recoge
 
 - ❌ Google Analytics, Plausible, Fathom ni ninguna otra etiqueta de analítica.
 - ❌ Cookies de ningún tipo. El sitio no pone ninguna.
-- ❌ Almacenamiento local o IndexedDB más allá de la caché del service worker.
+- ❌ Almacenamiento local más allá de la preferencia de tema, ni IndexedDB.
 - ❌ Fingerprinting, redes publicitarias ni rastreadores de terceros.
 
 ## Tus derechos

@@ -62,30 +62,34 @@ headline: "Skeletonic website privacy policy"
 ## TL;DR
 
 > **skeletonic.com does not set tracking cookies and does not run a
-> third-party analytics tag.** The site is a static set of HTML, CSS,
-> and a single service-worker file. No request you make is logged
-> beyond the standard GitHub Pages access logs.
+> third-party analytics tag.** The site is a static set of HTML, CSS
+> and JavaScript files served by Cloudflare. Cloudflare processes each
+> request to deliver the page; the site keeps no log of its own.
 
 <hr class="hr-text" data-content="Details">
 
 ## What data is collected
 
-1. **GitHub Pages access logs.** When you load any page, GitHub records
-   your IP address, the request URL, and the time. GitHub's privacy
-   policy applies – see
-   [docs.github.com/en/site-policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+1. **Cloudflare request data.** The site is hosted on Cloudflare
+   Workers. When you load a page, Cloudflare processes your IP address,
+   the request URL and the time to deliver it. Cloudflare's privacy
+   policy applies; see
+   [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/).
 2. **The contact form.** If you submit the form on `/contact/`, the
    data goes through [Formspree](https://formspree.io), which forwards
    it to the maintainer's email. Formspree's privacy policy applies.
-3. **Service worker.** The `sw.js` script caches HTML, CSS, JS, and
-   image responses **locally in your browser** so the site works
-   offline. Nothing is sent anywhere.
+3. **Theme preference.** If you choose light or dark mode, the choice
+   is kept **in your browser's local storage** under the key `theme`.
+   It never leaves your device, and clearing the site's data removes
+   it. Earlier versions of the site installed a service worker
+   (`sw.js`) that cached pages for offline use; on your next visit it
+   deletes that cache and removes itself.
 
 ## What is *not* collected
 
 - ❌ Google Analytics, Plausible, Fathom, or any other analytics tag.
 - ❌ Cookies of any kind. The site sets none.
-- ❌ Local storage or IndexedDB beyond the service-worker cache.
+- ❌ Local storage beyond the theme preference, or IndexedDB.
 - ❌ Fingerprinting, ad networks, or third-party trackers.
 
 ## Your rights
