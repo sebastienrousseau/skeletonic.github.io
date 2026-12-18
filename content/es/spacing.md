@@ -1,22 +1,21 @@
 ---
-language: "es"
-title: "Spacing – Skeletonic"
-description: "Skeletonic's spacing scale uses five t-shirt-sized steps (xs / sm / md / lg / xl) derived from the golden ratio. Padding and margin utilities map to one ladder."
+title: "Escala de espaciado CSS | Skeletonic"
+description: "Usa la escala de espaciado de Skeletonic CSS para márgenes, paddings y gaps coherentes, con ejemplos de layouts, formularios, componentes y clases de utilidad."
 layout: page
 permalink: https://skeletonic.com/es/spacing/
-canonical_guide: https://skeletonic.com/spacing/
 date: 2026-05-02
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css spacing scale, golden ratio, padding utility, margin utility, layout system"
+keywords: "escala de espaciado css, proporción áurea, utilidad de padding, utilidad de margin, sistema de layout"
+language: "es"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Empieza con Skeletonic Starter, una hoja de estilos de menos de 1 kB con gzip."
+tagline: "Un framework CSS de código abierto que empieza por debajo de 1 kB comprimido con gzip, con diseños adaptables, tipografía fluida y componentes de interfaz opcionales."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,61 +25,58 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Primeros pasos"
+nav_1_url: "/es/primeros-pasos/"
+nav_2_label: "Componentes"
+nav_2_url: "/es/componentes/"
+nav_3_label: "Ejemplos"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "Acerca de"
+foot_a_1_label: "Acerca de"
+foot_a_1_url: "/es/acerca-de/"
+foot_a_2_label: "Hecho con SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
 foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_1_label: "Accesibilidad"
+foot_b_1_url: "/es/accesibilidad/"
+foot_b_2_label: "Condiciones de uso"
+foot_b_2_url: "/es/terminos/"
+foot_b_3_label: "Política de privacidad"
+foot_b_3_url: "/es/privacidad/"
+foot_c_title: "Soporte"
+foot_c_1_label: "Contacto"
+foot_c_1_url: "/es/contacto/"
+foot_d_title: "Síguenos"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Escala de espaciado CSS"
 ---
 
-> **La documentación detallada para esta sección se proporciona actualmente en inglés a continuación. Estamos trabajando en una traducción completa.** <!-- i18n-summary -->
+Da a tus diseños un ritmo coherente con una sola escala de espaciado. Skeletonic usa los mismos pasos para márgenes, paddings y gaps, así que los controles pequeños y las secciones grandes comparten el mismo conjunto de valores.
 
-The padding and margin utility classes in Skeletonic share a single
-**five-step golden-ratio scale**. Each step is rooted at
-`--gr-fsb` (1.62 rem, the body font size) and scales up or down by
-factors of Φ. The result is layout that breathes consistently from
-inline buttons all the way to hero sections.
+<hr class="hr-text" data-content="Escala">
 
-<hr class="hr-text" data-content="Scale">
+## Los cinco pasos
 
-## The five steps
-
-| Class | Value | Token | Use it for |
+| Clase | Valor | Token | Úsalo para |
 |---|---:|---|---|
-| `xs` | ~0.38&nbsp;rem | `var(--gr-small)rem` | Pill icons, badge inset, very tight clusters |
-| `sm` | ~0.62&nbsp;rem | `var(--gr-large)rem` | Inline form gaps, button-group separators |
-| `md` | 1.62&nbsp;rem | `var(--gr-fsb)rem` | Default body / card padding |
-| `lg` | ~2.62&nbsp;rem | `calc(var(--gr-fsb) × Φ)` | Section breathing room |
-| `xl` | ~4.24&nbsp;rem | `calc(var(--gr-fsb) × Φ²)` | Hero / landmark separation |
+| `xs` | ~0,38&nbsp;rem | `var(--gr-small)rem` | Iconos en pastilla, margen interior de badges, grupos muy compactos |
+| `sm` | ~0,62&nbsp;rem | `var(--gr-large)rem` | Huecos en formularios en línea, separadores de grupos de botones |
+| `md` | 1,62&nbsp;rem | `var(--gr-fsb)rem` | Padding por defecto de cuerpo / tarjeta |
+| `lg` | ~2,62&nbsp;rem | `calc(var(--gr-fsb) × Φ)` | Aire entre secciones |
+| `xl` | ~4,24&nbsp;rem | `calc(var(--gr-fsb) × Φ²)` | Separación de hero / grandes bloques |
 
-Values are emitted as **`rem` units** so they scale with the user's
-root font-size – perfect for accessibility and for matching the type
-scale exactly.
+Los valores se generan en **unidades `rem`**, así que escalan con el tamaño de fuente raíz del usuario: perfecto para la accesibilidad y para encajar exactamente con la escala tipográfica.
 
 <hr class="hr-text" data-content="Visual">
 
-## Visual ladder
+## Escala visual
 
 <style>
   .spacing-row{
@@ -108,11 +104,11 @@ scale exactly.
 <div class="spacing-row"><code>.padding-lg</code><div class="spacing-bar" style="width: 2.62rem"></div></div>
 <div class="spacing-row"><code>.padding-xl</code><div class="spacing-bar" style="width: 4.24rem"></div></div>
 
-<hr class="hr-text" data-content="Forms">
+<hr class="hr-text" data-content="Formularios">
 
-## Available class forms
+## Formas de clase disponibles
 
-For every step (`xs` / `sm` / `md` / `lg` / `xl`) the library emits:
+Para cada paso (`xs` / `sm` / `md` / `lg` / `xl`) la biblioteca genera:
 
 ```text
 .padding-{size}            .margin-{size}
@@ -124,16 +120,8 @@ For every step (`xs` / `sm` / `md` / `lg` / `xl`) the library emits:
                            .margin-auto             ← centring helper
 ```
 
-The logical (`-start` / `-end`) forms compile to `padding-inline-start`
-/ `padding-inline-end` (or `margin-inline-*`) so they auto-flip in
-`<html dir="rtl">`. Pair them with the t-shirt size to get
-`padding-start-md`, `margin-end-lg`, etc.
+Las formas lógicas (`-start` / `-end`) se compilan a `padding-inline-start` / `padding-inline-end` (o `margin-inline-*`), así que se invierten solas en `<html dir="rtl">`. Combínalas con la talla para obtener `padding-start-md`, `margin-end-lg`, etc.
 
-> **v1.x → v2.0 migration.** The numeric scale (`.padding-0` through
-> `.padding-11`, percentage-based) was replaced with this five-step
-> rem-based scale. The new system is shorter, more predictable, and
-> easier to reason about. See the [changelog](/changelog/) for the
-> full migration list.
+> **Migración de v1.x a v2.0.** La escala numérica (de `.padding-0` a `.padding-11`, basada en porcentajes) se sustituyó por esta escala de cinco pasos basada en rem. El nuevo sistema es más corto, más predecible y más fácil de razonar. Consulta el [registro de cambios](/es/registro-de-cambios/) para la lista completa de migración.
 
-[Browse utility classes →](/utilities/) ·
-[Design tokens →](/tokens/)
+[Ver clases de utilidad →](/es/utilities/) · [Design tokens →](/es/tokens/)

@@ -1,21 +1,21 @@
 ---
-title: "Acerca de Skeletonic"
-description: "Skeletonic es una biblioteca CSS Stylus de codigo abierto para un estilizado de interfaces accesible, rapido y modular."
+title: "Acerca de Skeletonic CSS, el framework de código abierto"
+description: "Conoce Skeletonic, un framework CSS de código abierto creado con Stylus, y cómo sus estilos modulares facilitan diseños adaptables y controles accesibles."
 layout: page
 permalink: https://skeletonic.com/es/acerca-de/
 date: 2026-04-08
 author: Sebastien Rousseau
-language: es
 theme_color: "#315777"
-keywords: "skeletonic, acerca de, stylus, framework css, filosofia"
+keywords: "skeletonic, acerca de, stylus, framework css, filosofía"
+language: es
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Empieza con Skeletonic Starter, una hoja de estilos de menos de 1 kB con gzip."
+tagline: "Un framework CSS de código abierto que empieza por debajo de 1 kB comprimido con gzip, con diseños adaptables, tipografía fluida y componentes de interfaz opcionales."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,153 +25,57 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Primeros pasos"
+nav_1_url: "/es/primeros-pasos/"
+nav_2_label: "Componentes"
+nav_2_url: "/es/componentes/"
+nav_3_label: "Ejemplos"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "Acerca de"
+foot_a_1_label: "Acerca de"
+foot_a_1_url: "/es/acerca-de/"
+foot_a_2_label: "Hecho con SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
 foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_1_label: "Accesibilidad"
+foot_b_1_url: "/es/accesibilidad/"
+foot_b_2_label: "Condiciones de uso"
+foot_b_2_url: "/es/terminos/"
+foot_b_3_label: "Política de privacidad"
+foot_b_3_url: "/es/privacidad/"
+foot_c_title: "Soporte"
+foot_c_1_label: "Contacto"
+foot_c_1_url: "/es/contacto/"
+foot_d_title: "Síguenos"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Acerca de Skeletonic CSS"
 ---
 
-> **Translation note (2026-04-30).** v2.0.0 adds RTL support and a refreshed
-> 2026 framework comparison. The English source is the canonical reference
-> while these translations catch up. See <https://skeletonic.com/about/> ·
-> <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
+Skeletonic CSS da al HTML sin estilos diseños adaptables, tipografía fluida y algunos valores por defecto útiles, a partir de una hoja de estilos de menos de 1 kB comprimida con gzip. Empezó como un experimento personal para dar a los sitios pequeños un punto de partida más ligero.
 
-<dl class="stat-strip" aria-label="Project facts">
-  <div><dt>Version</dt><dd>2.0.0</dd></div>
-  <div><dt>Gzip</dt><dd>7.7 KB</dd></div>
-  <div><dt>Brotli</dt><dd>6.7 KB</dd></div>
-  <div><dt>License</dt><dd>MIT or Apache-2.0</dd></div>
-  <div><dt>Standard</dt><dd>WCAG 2.2 AA</dd></div>
-</dl>
+## Empieza por el núcleo
 
-## La version corta
+Enlaza una sola hoja de estilos para usar el reset, las utilidades de maquetación y la tipografía. Puedes construir con HTML semántico y los controles nativos del navegador. [Instala la hoja de estilos del núcleo](/es/primeros-pasos/).
 
-**Skeletonic** es una biblioteca CSS [Stylus](https://stylus-lang.com)
-de codigo abierto creada para hacer que el estilizado de interfaces
-accesible, rapido y modular.
+## Añade componentes cuando los necesites
 
-Nacio en 2018 como un experimento personal para **enviar menos CSS** sin
-renunciar a la ergonomia de una biblioteca de componentes real. Ocho anos
-despues, el objetivo sigue siendo el mismo.
+La hoja de estilos de interfaz opcional incluye botones, formularios, tarjetas, alertas y diálogos. Puedes probarlos en el navegador y copiar el HTML en tu proyecto. [Explora los componentes](/es/componentes/).
 
-## Lo que ofrece
+## Dale tu propio estilo
 
-<div class="feature-grid">
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/thunder.min.svg" alt="Rayo" width="64" height="64" loading="lazy" decoding="async">
-    <h3>Ultrarapido</h3>
-    <p>Disena y personaliza interfaces responsivas en minutos. Variables CSS nativas, clases predefinidas, una cuadricula de 12 columnas que cubre cada elemento HTML semantico.</p>
-  </article>
+Define colores, espaciado y tipografía con propiedades personalizadas de CSS. Skeletonic se distribuye dentro de una cascade layer con nombre, así que los estilos normales de tu aplicación pueden sobrescribir sus valores por defecto. También puedes importar el código fuente de Stylus y generar una hoja de estilos solo con las partes que uses. [Personaliza los design tokens](/es/tokens/).
 
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/lightweight.min.svg" alt="Pluma" width="64" height="64" loading="lazy" decoding="async">
-    <h3>Ligero</h3>
-    <p>8,3&nbsp;KB gzipped. Las paginas cargan mas rapido. Cada bloque esencial se mantiene incluido.</p>
-  </article>
+## Diseñado para trabajar con el navegador
 
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/responsive.min.svg" alt="Dispositivos responsivos" width="64" height="64" loading="lazy" decoding="async">
-    <h3>Diseno responsivo</h3>
-    <p>Creado para escritorio y movil. Los layouts se adaptan a cualquier dispositivo. Optimizado para tactil, HTML semantico en todo momento.</p>
-  </article>
+Los diseños adaptables usan CSS Grid y container queries. Los estilos de foco, el espaciado lógico y el soporte de movimiento reducido te ayudan a construir para más personas. La guía de accesibilidad muestra qué aporta la biblioteca y qué debes probar en tus propias páginas. [Lee la guía de accesibilidad](/es/accesibilidad/).
 
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="Persona con accesibilidad" width="64" height="64" loading="lazy" decoding="async">
-    <h3>Accesibilidad</h3>
-    <p>WCAG&nbsp;2.2 integrado: anillos focus-visible, contraste AA, skip-link helpers, componentes accesibles por teclado, soporte de movimiento reducido – sin hoja de estilos adicional, sin boilerplate <code>aria-*</code>.</p>
-  </article>
+## Código abierto
 
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/components.min.svg" alt="Bloques de componentes" width="64" height="64" loading="lazy" decoding="async">
-    <h3>Biblioteca de componentes</h3>
-    <p>Componentes CSS modulares y mixins Stylus. Botones, formularios, tarjetas, alertas, insignias, paletas y animaciones – limpios, modulares, listos para integrar.</p>
-  </article>
-
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/github.min.svg" alt="Logo de GitHub" width="64" height="64" loading="lazy" decoding="async">
-    <h3>Gratuito y de codigo abierto</h3>
-    <p>Disenado, construido y mantenido por Sebastien Rousseau. Con doble licencia <strong>MIT</strong> o <strong>Apache&nbsp;2.0</strong>. Sin tarifas, sin costes de licencia, incluso para uso comercial.</p>
-  </article>
-</div>
-
-## Como se compara
-
-Una sola hoja de estilos autoalojada cubre tipografia, botones, formularios,
-tarjetas, tablas, paletas, animaciones y clases de utilidad. Sin JavaScript.
-Sin paso de compilacion requerido. Sin dependencias de Bootstrap, Tailwind
-o Bulma.
-
-| Caracteristica | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
-|---|---|---|---|---|
-| Tamano gzipped | **8,3&nbsp;KB** | ~30&nbsp;KB | ~10&nbsp;KB (varies) | ~30&nbsp;KB |
-| Conformidad WCAG 2.2 | **Integrada** | Parcial | Manual | Parcial |
-| Capas de cascada | **Si (`@layer`)** | No | No | No |
-| Modo oscuro | **`prefers-color-scheme`** | Opcional | Basado en clases | Opcional |
-| JavaScript requerido | **No** | Si (Popper) | No | No |
-| SBOM CycloneDX | **Si** | No | No | No |
-| Movimiento reducido | **Respetado** | Parcial | Manual | Parcial |
-| Licencia | MIT o Apache 2.0 | MIT | MIT | MIT |
-
-## Principios
-
-1. **La accesibilidad es el piso, no el techo.** La conformidad con WCAG 2.2
-   esta integrada en cada componente, nunca anadida como un "tema" opcional.
-2. **Cada byte cuenta.** Una sola hoja de estilos no deberia exceder tu
-   presupuesto de peso de pagina. El limite de 8&nbsp;KB gzipped se aplica en CI.
-3. **Las capas de cascada superan las guerras de especificidad.** Sobrescribe
-   cualquier cosa con confianza – sin `!important`, sin trucos de orden DOM.
-4. **Stylus sigue siendo bueno.** Conciso, expresivo, y permite que la
-   biblioteca se mantenga en ~3.000 lineas legibles.
-5. **Lo aburrido es una ventaja.** Sin dependencias JS. Sin magia en tiempo
-   de compilacion. Sin renombramientos disruptivos. Clases CSS que hacen
-   exactamente lo que dicen.
-6. **Personalizable en segundos.** Propiedades personalizadas CSS nativas
-   para colores, espaciado, tipografia y radios.
-7. **Cadena de suministro reforzada.** Procedencia npm firmada. Actualizaciones
-   Dependabot fijadas. CVE-2023-44270 parcheado via overrides.
-
-## Versionado y semver
-
-Skeletonic sigue [Semantic Versioning 2.0](https://semver.org).
-
-| Incremento | Cuando | Ejemplo |
-|---|---|---|
-| **Major** | Eliminar o renombrar una clase publica, mixin o token | 1.x → 2.0 |
-| **Minor** | Anadir un nuevo componente, mixin o token | 1.1 → 1.2 |
-| **Patch** | Correcciones de errores, mejoras de a11y, rendimiento, seguridad | 1.1.6 → 2.0.0 |
-
-Todos los nombres de clases publicas, todas las propiedades personalizadas
-CSS y todos los mixins Stylus exportados son parte de la API publica. Un
-cambio disruptivo genera un incremento major y una guia de migracion.
-
-## Responsabilidad
-
-Skeletonic esta disenado, construido y mantenido por
-[Sebastien Rousseau](https://sebastienrousseau.com). Con doble licencia
-[MIT](https://opensource.org/licenses/MIT) y
-[Apache 2.0](https://opensource.org/licenses/Apache-2.0).
-
-Problemas, ideas y contribuciones son bienvenidos –
-[consulta la guia de contribucion](/es/contribuir/).
+Sebastien Rousseau mantiene Skeletonic CSS. La biblioteca está disponible bajo licencia MIT o Apache-2.0. El código fuente, las versiones y el gestor de incidencias están en GitHub. [Ver el proyecto en GitHub](https://github.com/sebastienrousseau/skeletonic-stylus).
