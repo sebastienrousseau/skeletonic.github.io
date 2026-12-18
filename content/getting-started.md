@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
+tagline: "An open-source CSS framework that starts under 1 kB gzipped, with responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -269,8 +269,8 @@ Skeletonic includes visible focus styles, reduced-motion support and
 light and dark palettes.
 
 **What's the gzipped size?**
-The 3.0.1 core is 2.29 KiB gzipped. The UI stylesheet adds
-16.19 KiB when loaded alongside it.
+Skeletonic Starter is under 1 kB gzipped. The 3.0.1 core is 2.29 KiB
+gzipped, and the UI stylesheet adds 16.19 KiB when loaded alongside it.
 
 **What licence does it use?**
 Dual-licensed under MIT and Apache 2.0 – pick whichever your project
@@ -310,7 +310,7 @@ needs. Free for commercial and personal use.
       "name": "What's the gzipped size of Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The 3.0.1 core is 2.29 KiB gzipped. The UI stylesheet adds 16.19 KiB when loaded alongside it."
+        "text": "Skeletonic Starter is under 1 kB gzipped. The 3.0.1 core is 2.29 KiB gzipped, and the UI stylesheet adds 16.19 KiB when loaded alongside it."
       }
     },
     {

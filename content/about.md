@@ -15,7 +15,7 @@ img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "An open-source CSS framework for responsive layouts, fluid type and optional UI components."
+tagline: "An open-source CSS framework that starts under 1 kB gzipped, with responsive layouts, fluid type and optional UI components."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -59,7 +59,7 @@ headline: "About Skeletonic CSS"
 ---
 
 Skeletonic CSS gives plain HTML responsive layouts, fluid type and a few
-useful defaults in a core under 2.4 kB gzipped. It began as a personal
+useful defaults, starting with a stylesheet under 1 kB gzipped. It began as a personal
 experiment in giving small sites a lighter starting point.
 
 ## Start with the core
