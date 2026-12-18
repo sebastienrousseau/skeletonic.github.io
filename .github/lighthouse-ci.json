@@ -7,52 +7,98 @@
         "http://localhost/components/index.html",
         "http://localhost/examples/index.html",
         "http://localhost/templates/index.html",
-        "http://localhost/getting-started/index.html"
+        "http://localhost/getting-started/index.html",
+        "http://localhost/fr/composants/index.html",
+        "http://localhost/ja/konponentsu/index.html"
       ],
       "numberOfRuns": 5
     },
     "assert": {
-      "assertions": {
-        "categories:performance": [
-          "error",
-          {
-            "minScore": 1,
-            "aggregationMethod": "median"
+      "assertMatrix": [
+        {
+          "matchingUrlPattern": "^http://[^/]+/(?!(de|es|ja)/)",
+          "assertions": {
+            "categories:performance": [
+              "error",
+              {
+                "minScore": 1,
+                "aggregationMethod": "median"
+              }
+            ],
+            "categories:accessibility": [
+              "error",
+              {
+                "minScore": 0.95
+              }
+            ],
+            "categories:best-practices": [
+              "error",
+              {
+                "minScore": 0.9
+              }
+            ],
+            "categories:seo": [
+              "error",
+              {
+                "minScore": 0.9
+              }
+            ],
+            "total-byte-weight": [
+              "error",
+              {
+                "maxNumericValue": 61440,
+                "aggregationMethod": "median"
+              }
+            ],
+            "errors-in-console": [
+              "error",
+              {
+                "minScore": 1,
+                "aggregationMethod": "median"
+              }
+            ]
           }
-        ],
-        "categories:accessibility": [
-          "error",
-          {
-            "minScore": 0.95
+        },
+        {
+          "matchingUrlPattern": "^http://[^/]+/(de|es|ja)/",
+          "assertions": {
+            "categories:performance": [
+              "error",
+              {
+                "minScore": 1,
+                "aggregationMethod": "median"
+              }
+            ],
+            "categories:accessibility": [
+              "error",
+              {
+                "minScore": 0.95
+              }
+            ],
+            "categories:best-practices": [
+              "error",
+              {
+                "minScore": 0.9
+              }
+            ],
+            "total-byte-weight": [
+              "error",
+              {
+                "maxNumericValue": 61440,
+                "aggregationMethod": "median"
+              }
+            ],
+            "errors-in-console": [
+              "error",
+              {
+                "minScore": 1,
+                "aggregationMethod": "median"
+              }
+            ],
+            "is-crawlable": "off"
           }
-        ],
-        "categories:best-practices": [
-          "error",
-          {
-            "minScore": 0.9
-          }
-        ],
-        "categories:seo": [
-          "error",
-          {
-            "minScore": 0.9
-          }
-        ],
-        "total-byte-weight": [
-          "error",
-          {
-            "maxNumericValue": 61440,
-            "aggregationMethod": "median"
-          }
-        ],
-        "errors-in-console": [
-          "error",
-          {
-            "minScore": 1,
-            "aggregationMethod": "median"
-          }
-        ]
-      }
+        }
+      ]
     }
   }
 }
