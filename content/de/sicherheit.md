@@ -1,21 +1,21 @@
 ---
-title: "Sicherheit & Lieferkette"
-description: "So sichert Skeletonic v2.0.0 seine Build-Pipeline, signiert Releases und liefert ein SBOM."
+title: "Sicherheit und Software-Lieferkette von Skeletonic CSS"
+description: "Wie Skeletonic seinen Build- und Release-Prozess schützt, seine Softwarebestandteile offenlegt und Meldungen zu Sicherheitsproblemen bearbeitet."
 layout: page
-language: de
 permalink: https://skeletonic.com/de/sicherheit/
 date: 2026-04-08
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css sicherheit, sbom, cyclonedx, npm provenance, openssf scorecard, supply chain"
+keywords: "CSS-Sicherheit, SBOM, CycloneDX, npm-Provenance, OpenSSF Scorecard, Lieferkette"
+language: de
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Beginne mit Skeletonic Starter. Das Stylesheet ist gzip-komprimiert kleiner als 1 kB."
+tagline: "Ein Open-Source-CSS-Framework, das gzippt unter 1 kB beginnt, mit responsiven Layouts, fließender Typografie und optionalen UI-Komponenten."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,107 +25,56 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Erste Schritte"
+nav_1_url: "/de/erste-schritte/"
+nav_2_label: "Komponenten"
+nav_2_url: "/de/komponenten/"
+nav_3_label: "Beispiele"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "Über uns"
+foot_a_1_label: "Über uns"
+foot_a_1_url: "/de/ueber-uns/"
+foot_a_2_label: "Erstellt mit SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
+foot_b_title: "Rechtliches"
+foot_b_1_label: "Barrierefreiheit"
+foot_b_1_url: "/de/barrierefreiheit/"
+foot_b_2_label: "Nutzungsbedingungen"
+foot_b_2_url: "/de/nutzungsbedingungen/"
+foot_b_3_label: "Datenschutzerklärung"
+foot_b_3_url: "/de/datenschutz/"
 foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_c_1_label: "Kontakt"
+foot_c_1_url: "/de/kontakt/"
+foot_d_title: "Folgen Sie uns"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Sicherheits- und Release-Praktiken von Skeletonic"
 ---
 
-## Leistung
+Releases von Skeletonic enthalten Links zum Quellcode, Prüfsummen der Assets und die Provenance der Pakete, sodass Sie das installierte CSS bis zu einem Build zurückverfolgen können.
 
-- **45,7&nbsp;KB minifiziert, 8,3&nbsp;KB gzipped, 6,9&nbsp;KB brotli** fuer das gesamte Core-Stylesheet.
-- **Kein JavaScript** – pures Stylus zu purem CSS, keine Laufzeitkosten.
-- **Cascade-Layered** – Ueberschreibungen greifen ohne `!important`.
-- **`size-limit`-Budget in CI erzwungen** bei jedem Commit.
+## Ein Release prüfen
 
-Leistung ist eine Sicherheitskontrolle. Jedes nicht ausgelieferte Byte ist ein Byte weniger, das auditiert, signiert und verifiziert werden muss.
+Das [GitHub-Release-Archiv](https://github.com/sebastienrousseau/skeletonic-stylus/releases) listet die SHA-256-Prüfsummen der hochgeladenen Pakete. Der npm-Tarball enthält außerdem eine CycloneDX-Software-Stückliste (SBOM) unter `sbom.json`.
 
-## Lieferkette im Ueberblick
+Um die in der SBOM erfasste Paketversion zu sehen, installieren Sie das Paket und führen Sie diesen Befehl in Ihrem Projekt aus:
 
-| Kontrolle | Status in v2.0.0 |
-|---|---|
-| **CycloneDX SBOM** | Bei jedem Release generiert, committet unter `dist/sbom.json` |
-| **npm provenance** | Aktiviert (`--provenance --access public`) |
-| **Signierte Git-Tags** | SSH-signiert durch den Maintainer-Schluessel |
-| **Gepinnter Dependabot** | Woechentliche Aktualisierungen, automatisch geprueft |
-| **Groessenbudgets** | `size-limit` mit 8-KB-gzipped-Obergrenze, bricht CI bei Regression ab |
-| **Lint** | `stylelint` + a11y-Assertions bei jedem Push |
-| **CodeQL** | Aktiviert fuer `javascript` und Konfigurationsdateien |
-| **CVE-2023-44270** | **Behoben** via `pnpm.overrides` durch Flush von `postcss@7` |
-
-<hr class="hr-text" data-content="SBOM">
-
-## CycloneDX SBOM
-
-Jeder veroeffentlichte Tarball enthaelt ein CycloneDX SBOM unter `dist/sbom.json`.
-Ein frisch installiertes Paket laesst sich wie folgt verifizieren:
-
-```bash
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
-jq '.metadata.component.version' \
-  node_modules/@sebastienrousseau/skeletonic-stylus/dist/sbom.json
-# → "2.0.0"
+```sh
+jq -r '.metadata.component.version' \
+  node_modules/@sebastienrousseau/skeletonic-stylus/sbom.json
 ```
 
-Das SBOM wird mit `cyclonedx-npm` waehrend des Publish-Workflows generiert.
+## npm-Provenance prüfen
 
-<hr class="hr-text" data-content="Provenance">
+Das npm-Paket verweist über die [npm-Provenance](https://docs.npmjs.com/generating-provenance-statements) auf seinen Quellcode und Build.
 
-## npm Provenance
+## Eine Sicherheitslücke melden
 
-Das veroeffentlichte Artefakt wird mittels
-[npm Package Provenance](https://docs.npmjs.com/generating-provenance-statements) signiert.
-
-Nach der Installation laesst es sich wie folgt verifizieren:
-
-```bash
-npm view @sebastienrousseau/skeletonic-stylus@3.0.0 --json | \
-  jq '.dist."npm-signature"'
-```
-
-Die signierte Attestierung verknuepft den Tarball mit dem exakten GitHub-Actions-Lauf, der ihn erzeugt hat.
-
-<hr class="hr-text" data-content="CVEs">
-
-## Bekannte CVEs und Patches
-
-| CVE | Schweregrad | Status |
-|---|---|---|
-| **CVE-2023-44270** (postcss line return parsing) | Mittel | **Behoben** in v2.0.0 via `pnpm.overrides` durch Upgrade von `postcss` auf >= 8.4.31 |
-
-Die Snyk-Advisory-Datenbank und der GitHub-Security-Advisories-Feed werden kontinuierlich ueberwacht; Sicherheitspatches erscheinen als **Patch-Level-Releases**.
-
-<hr class="hr-text" data-content="Meldung">
-
-## Eine Sicherheitsluecke melden
-
-Bitte **kein** oeffentliches GitHub-Issue fuer Sicherheitsmeldungen erstellen.
-Stattdessen den privaten Kanal nutzen:
-
-> [github.com/sebastienrousseau/skeletonic-stylus/security/advisories/new](https://github.com/sebastienrousseau/skeletonic-stylus/security/advisories/new)
-
-Ziel ist es, Meldungen innerhalb von **72 Stunden** zu bestaetigen und einen Fix innerhalb von **14 Tagen** fuer moderate Probleme bzw. **48 Stunden** fuer kritische Probleme bereitzustellen.
-
-[Zurueck zur Startseite](/de/) · [Aenderungsprotokoll lesen](/de/aenderungsprotokoll/)
+[Melden Sie eine Sicherheitslücke vertraulich auf GitHub](https://github.com/sebastienrousseau/skeletonic-stylus/security/advisories/new). Geben Sie die betroffene Paketversion und Details an, mit denen der Maintainer das Problem reproduzieren und bewerten kann. Die [Sicherheitsrichtlinie der Bibliothek](https://github.com/sebastienrousseau/skeletonic-stylus/security/policy) regelt Meldungen, unterstützte Versionen und Reaktionszeiten.

@@ -1,22 +1,21 @@
 ---
-language: "de"
-title: "Framework-Größen-Benchmarks – gemessen, nicht vermarktet"
-description: "Real CDN sizes for Skeletonic, Pico, Bulma, Bootstrap, Tailwind, Open Props, Beer CSS and Shoelace – gzip -9 and brotli -q 11, with reproduction commands."
+title: "Benchmarks zur Größe von CSS-Bundles | Skeletonic"
+description: "Vergleichen Sie minifizierte, gzip- und Brotli-Größen von CSS-Frameworks in Benchmarks mit Stichtag, und messen Sie selbst nach anhand der CDN-Dateien."
 layout: page
 permalink: https://skeletonic.com/de/benchmarks/
-canonical_guide: https://skeletonic.com/benchmarks/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css framework size, brotli benchmark, tailwind v4 size, pico css size, bulma size, bootstrap size, skeletonic stylus size"
+keywords: "Größe von CSS-Frameworks, Brotli-Benchmark, Größe von Tailwind v4, Größe von Pico CSS, Größe von Bulma, Größe von Bootstrap, Größe von skeletonic stylus"
+language: "de"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "Beginne mit Skeletonic Starter. Das Stylesheet ist gzip-komprimiert kleiner als 1 kB."
+tagline: "Ein Open-Source-CSS-Framework, das gzippt unter 1 kB beginnt, mit responsiven Layouts, fließender Typografie und optionalen UI-Komponenten."
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,68 +25,107 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "Erste Schritte"
+nav_1_url: "/de/erste-schritte/"
+nav_2_label: "Komponenten"
+nav_2_url: "/de/komponenten/"
+nav_3_label: "Beispiele"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "Über uns"
+foot_a_1_label: "Über uns"
+foot_a_1_url: "/de/ueber-uns/"
+foot_a_2_label: "Erstellt mit SSG"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
+foot_b_title: "Rechtliches"
+foot_b_1_label: "Barrierefreiheit"
+foot_b_1_url: "/de/barrierefreiheit/"
+foot_b_2_label: "Nutzungsbedingungen"
+foot_b_2_url: "/de/nutzungsbedingungen/"
+foot_b_3_label: "Datenschutzerklärung"
+foot_b_3_url: "/de/datenschutz/"
 foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_c_1_label: "Kontakt"
+foot_c_1_url: "/de/kontakt/"
+foot_d_title: "Folgen Sie uns"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Benchmarks zur Größe von CSS-Bundles"
 ---
 
-> **Die ausführliche Dokumentation für diesen Abschnitt wird derzeit unten auf Englisch bereitgestellt. Wir arbeiten an einer vollständigen Übersetzung.** <!-- i18n-summary -->
+Die Bundle-Größe hängt davon ab, was Sie laden. Dieser Benchmark hält die minifizierten, gzip- und Brotli-Größen ausgewählter CDN-Bundles am 30. April 2026 fest. Mit den Befehlen unten wiederholen Sie die Messungen für die Versionen, die Sie ausliefern möchten. Die aktuellen Größen von Core und UI von Skeletonic stehen in der [Installationsanleitung](/de/erste-schritte/).
 
-CSS framework "size" claims are usually marketing. This page reports
-the actual bytes returned by `wc -c`, `gzip -9`, and `brotli -q 11` for
-the canonical CDN bundle each project documents on its homepage.
+<hr class="hr-text" data-content="Rechner">
 
-Numbers were gathered on **2026-04-30** with `curl 8.7.1` against
-jsDelivr. No purging, no tree-shaking, no per-page optimisation. The
-reproduction commands at the bottom of this page run in about 30
-seconds – please verify them yourself before quoting any number here.
+## Skeletonic Starter messen
 
-<hr class="hr-text" data-content="Results">
+[Laden Sie genau dieses Starter-Stylesheet herunter](/css/skeletonic-starter.min.css). Führen Sie den Befehl in dem Ordner aus, in dem Sie es gespeichert haben. Er zählt die Bytes nach gzip-Komprimierung auf Stufe 9 und lässt Dateinamen und Zeitstempel im gzip-Header weg.
 
-## Bundle sizes – bytes returned by `wc -c`
+```sh
+gzip -n -9 -c skeletonic-starter.min.css | wc -c
+```
 
-| Framework | Version | Raw | gzip −9 | brotli −q 11 |
+Das Ergebnis misst das Starter-Stylesheet. Die Tabelle unten erfasst die älteren Benchmark-Bundles in ihren ursprünglichen Versionen.
+
+## Live-Rechner für Bandbreite &amp; Einsparungen
+
+Wählen Sie ein konkurrierendes Framework und schätzen Sie, wie viel Bandbreite Skeletonic Ihren Nutzern auf Ihrer gesamten Website spart.
+
+<div class="calc-card" id="frameworkCalc">
+  <div style="display:flex; gap:1.5rem; flex-wrap:wrap; align-items:center;">
+    <div style="flex:1; min-width:200px;">
+      <label for="calcFramework" style="font-weight:600; display:block; margin-bottom:.5rem;">Vergleichen mit:</label>
+      <select id="calcFramework" style="width:100%; padding:.5rem; border-radius:.375rem; border:1px solid var(--c-border); background:var(--c-bg); color:var(--c-text);">
+        <option value="bootstrap" selected>Bootstrap 5.3 (30,9 KB gzip)</option>
+        <option value="tailwind">Tailwind Play CDN (123,1 KB gzip)</option>
+        <option value="bulma">Bulma 1.0 (64,9 KB gzip)</option>
+        <option value="pico">Pico CSS 2.1 (11,6 KB gzip)</option>
+      </select>
+    </div>
+    <div style="flex:1; min-width:200px;">
+      <label for="calcPages" style="font-weight:600; display:block; margin-bottom:.5rem;">Seitenaufrufe pro Monat (in Tausend):</label>
+      <input type="number" id="calcPages" value="50" min="1" max="100000" style="width:100%; padding:.5rem; border-radius:.375rem; border:1px solid var(--c-border); background:var(--c-bg); color:var(--c-text);">
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div class="calc-stat">
+      <div class="calc-stat-val" id="calcSavedBytes">1,1 GB</div>
+      <div class="calc-stat-lbl">Monatlich eingesparte Bandbreite</div>
+    </div>
+    <div class="calc-stat">
+      <div class="calc-stat-val" id="calcSavedPercent">75 % leichter</div>
+      <div class="calc-stat-lbl">Weniger Datenvolumen</div>
+    </div>
+  </div>
+</div>
+
+<hr class="hr-text" data-content="Ergebnisse">
+
+## Bundle-Größen – Bytes laut `wc -c`
+
+| Framework | Version | Roh | gzip −9 | brotli −q 11 |
 |---|---|---:|---:|---:|
 | **Skeletonic** | 2.0.0 | **40,567** | **7,981** | **6,916** |
 | Pico CSS | 2.1.1 | 83,319 | 11,651 | 10,098 |
 | Bootstrap | 5.3.8 | 232,111 | 30,887 | 22,970 |
 | Bulma | 1.0.4 | 677,931 | 64,854 | 36,338 |
 | Beer CSS | 4.0.21 | 90,191 | 16,985 | 14,748 |
-| Tailwind Play CDN (JS) | latest | 407,279 | 123,126 | 104,668 |
-| Open Props *(tokens only)* | 1.7.23 | 29,566 | 7,682 | 6,250 |
-| Shoelace `themes/light.css` *(tokens only)* | 2.20.1 | 19,536 | 4,179 | 3,180 |
+| Tailwind Play CDN (JS) | neueste | 407,279 | 123,126 | 104,668 |
+| Open Props *(nur Tokens)* | 1.7.23 | 29,566 | 7,682 | 6,250 |
+| Shoelace `themes/light.css` *(nur Tokens)* | 2.20.1 | 19,536 | 4,179 | 3,180 |
 
-All numbers are bytes. **Brotli** is what production CDNs serve over
-HTTPS in 2026 – that's the line that matters for real-world transfer.
+Alle Zahlen in Byte. **Brotli** ist das, was Produktions-CDNs 2026 über HTTPS ausliefern – diese Zeile zählt für die Übertragung in der Praxis.
 
-<hr class="hr-text" data-content="What was measured">
+<hr class="hr-text" data-content="Was gemessen wurde">
 
-## What was measured
+## Was gemessen wurde
 
-| Key | URL |
+| Kürzel | URL |
 |---|---|
 | Skeletonic | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css` |
 | Pico CSS | `https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css` |
@@ -98,47 +136,25 @@ HTTPS in 2026 – that's the line that matters for real-world transfer.
 | Open Props | `https://cdn.jsdelivr.net/npm/open-props@latest/open-props.min.css` |
 | Shoelace | `https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@latest/dist/themes/light.css` |
 
-<hr class="hr-text" data-content="Caveats">
+<hr class="hr-text" data-content="Einschränkungen">
 
-## Reading the numbers honestly
+## Die Zahlen ehrlich lesen
 
-- **Open Props** and **Shoelace `themes/light.css`** are token
-  libraries, not component frameworks. They give you `--cl-*`-style
-  design tokens; you still write every component yourself. Listing
-  them as "smaller" is misleading without that context – they aren't
-  solving the same problem as Skeletonic, Bootstrap, Bulma, or Pico.
+- **Open Props** und **Shoelace `themes/light.css`** sind Token-Bibliotheken, keine Komponenten-Frameworks. Sie liefern Design-Tokens im Stil von `--cl-*`; jede Komponente schreiben Sie weiterhin selbst. Sie ohne diesen Kontext als „kleiner“ aufzuführen, wäre irreführend – sie lösen nicht dasselbe Problem wie Skeletonic, Bootstrap, Bulma oder Pico.
 
-- **Tailwind Play CDN** (`cdn.tailwindcss.com`) is a JavaScript shim
-  that compiles utility classes at runtime. The 407 KB raw / 123 KB
-  gzip / 105 KB brotli is the **JS** bundle, not CSS. A production
-  Tailwind v4 build is purged and typically ships well under 10 KB
-  gzip – but only if you've added the Oxide build pipeline that
-  Skeletonic was designed to avoid. **If you want JS-free, no-toolchain
-  CSS, the Tailwind Play CDN is the only Tailwind option, and it is
-  the largest payload in this table by an order of magnitude.**
+- **Tailwind Play CDN** (`cdn.tailwindcss.com`) ist ein JavaScript-Shim, der Utility-Klassen zur Laufzeit kompiliert. Die 407 KB roh / 123 KB gzip / 105 KB Brotli sind das **JS**-Bundle, nicht CSS. Ein Tailwind-v4-Build für die Produktion wird bereinigt und liegt meist deutlich unter 10 KB gzip – aber nur, wenn Sie die Oxide-Build-Pipeline einrichten, die Skeletonic gerade vermeiden soll. **Wer CSS ohne JavaScript und ohne Toolchain möchte, hat bei Tailwind nur das Play CDN, und das ist mit Abstand die größte Datenmenge in dieser Tabelle, um eine Größenordnung.**
 
-- **Bootstrap** numbers above are CSS only. The full
-  `bootstrap.bundle.min.js` (Popper + Bootstrap JS, required for
-  modals / dropdowns / tooltips) adds **≈ 81 KB gzip** on top.
-  Skeletonic ships **zero** JS.
+- Die Zahlen zu **Bootstrap** oben betreffen nur CSS. Das vollständige `bootstrap.bundle.min.js` (Popper + Bootstrap JS, nötig für Modals / Dropdowns / Tooltips) bringt zusätzlich **≈ 81 KB gzip**. Skeletonic liefert **kein** JavaScript.
 
-- **Bulma** ships everything by default. A modular Bulma build is
-  much smaller, but again costs you a Sass pipeline.
+- **Bulma** liefert standardmäßig alles aus. Ein modularer Bulma-Build ist viel kleiner, kostet Sie aber wiederum eine Sass-Pipeline.
 
-- **Pico CSS** is the closest no-build-step competitor at the same
-  weight class. Pico is *classless* – semantic HTML only, no grid
-  system, no utility classes, limited customisation surface.
-  Skeletonic is class-based; different ergonomic trade-off, similar
-  weight.
+- **Pico CSS** ist der nächste Konkurrent ohne Build-Schritt in derselben Gewichtsklasse. Pico ist *klassenlos* – nur semantisches HTML, kein Grid-System, keine Utility-Klassen, wenig Anpassungsmöglichkeiten. Skeletonic ist klassenbasiert; ein anderer ergonomischer Kompromiss bei ähnlichem Gewicht.
 
-- **Skeletonic 2.0.0** absorbs the v2.0.0 RTL refactor (95
-  logical-property declarations, 19 `[dir="rtl"]` overrides). The
-  pre-RTL bundle was ≈ 7.5 KB gzip – that's the historical number you
-  may see in older docs.
+- **Skeletonic 2.0.0** enthält den RTL-Umbau aus v2.0.0 (95 Deklarationen logischer Eigenschaften, 19 `[dir="rtl"]`-Overrides). Das Bundle vor RTL hatte ≈ 7,5 KB gzip – diesen historischen Wert finden Sie eventuell in älterer Dokumentation.
 
-<hr class="hr-text" data-content="Reproduce">
+<hr class="hr-text" data-content="Nachvollziehen">
 
-## Reproduce in 30 seconds
+## In 30 Sekunden nachmessen
 
 ```bash
 mkdir -p /tmp/skel-bench && cd /tmp/skel-bench
@@ -161,9 +177,6 @@ for f in *.css; do
 done
 ```
 
-If you don't have `brotli` on your system, install it: `brew install
-brotli` on macOS, `apt-get install brotli` on Debian/Ubuntu. The
-numbers in the table above are exactly what those commands return.
+Falls `brotli` auf Ihrem System fehlt, installieren Sie es: `brew install brotli` unter macOS, `apt-get install brotli` unter Debian/Ubuntu. Die Zahlen in der Tabelle oben sind genau das, was diese Befehle ausgeben.
 
-[Read more about positioning in 2026 →](/about/) ·
-[How to install Skeletonic →](/getting-started/)
+[Mehr zur Positionierung 2026 →](/de/ueber-uns/) · [Skeletonic installieren →](/de/erste-schritte/)
