@@ -1,21 +1,21 @@
 ---
-title: "Skeletonic について"
-description: "Skeletonic は、アクセシブルで高速、モジュール式の UI スタイリングのためのオープンソース Stylus CSS ライブラリです。"
+title: "Skeletonic CSS について：オープンソースのフレームワーク"
+description: "Skeletonic は Stylus で作られたオープンソースの CSS フレームワークです。モジュール式のスタイルで、レスポンシブなレイアウトとアクセシブルなコントロールを実現します。"
 layout: page
 permalink: https://skeletonic.com/ja/gaiyo/
 date: 2026-04-08
 author: Sebastien Rousseau
-language: ja
 theme_color: "#315777"
-keywords: "skeletonic, 概要, stylus, css フレームワーク, 理念"
+keywords: "skeletonic、概要、stylus、css フレームワーク、理念"
+language: ja
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "gzip圧縮で1 kB未満のSkeletonic Starterから始められます。"
+tagline: "gzip 圧縮で 1 kB 未満から始められるオープンソースの CSS フレームワーク。レスポンシブレイアウト、流動的なタイポグラフィ、オプションの UI コンポーネントを備えています。"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,132 +25,57 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "はじめに"
+nav_1_url: "/ja/hajimeni/"
+nav_2_label: "コンポーネント"
+nav_2_url: "/ja/konponentsu/"
+nav_3_label: "サンプル"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "概要"
+foot_a_1_label: "このプロジェクトについて"
+foot_a_1_url: "/ja/gaiyo/"
+foot_a_2_label: "SSG で作成"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "法的情報"
+foot_b_1_label: "アクセシビリティ"
+foot_b_1_url: "/ja/akseshibirithi/"
+foot_b_2_label: "利用規約"
+foot_b_2_url: "/ja/riyou-kiyaku/"
+foot_b_3_label: "プライバシーポリシー"
+foot_b_3_url: "/ja/puraibashi/"
+foot_c_title: "サポート"
+foot_c_1_label: "お問い合わせ"
+foot_c_1_url: "/ja/otoiawase/"
+foot_d_title: "フォロー"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Skeletonic CSS について"
 ---
 
-> **Translation note (2026-04-30).** v2.0.0 adds RTL support and a refreshed
-> 2026 framework comparison. The English source is the canonical reference
-> while these translations catch up. See <https://skeletonic.com/about/> ·
-> <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
+Skeletonic CSS は、gzip 圧縮で 1 kB 未満のスタイルシートから始めて、素の HTML にレスポンシブレイアウト、流動的なタイポグラフィ、いくつかの便利なデフォルトを与えます。小さなサイトに、より軽い出発点を用意する個人的な実験として始まりました。
 
-<dl class="stat-strip" aria-label="Project facts">
-  <div><dt>Version</dt><dd>2.0.0</dd></div>
-  <div><dt>Gzip</dt><dd>7.7 KB</dd></div>
-  <div><dt>Brotli</dt><dd>6.7 KB</dd></div>
-  <div><dt>License</dt><dd>MIT or Apache-2.0</dd></div>
-  <div><dt>Standard</dt><dd>WCAG 2.2 AA</dd></div>
-</dl>
+## コアから始める
 
-## 概要
+スタイルシートを 1 つリンクするだけで、リセット、レイアウトヘルパー、タイポグラフィが使えます。セマンティックな HTML とブラウザ標準のコントロールで構築できます。[コアスタイルシートをインストールする](/ja/hajimeni/)。
 
-**Skeletonic** は、アクセシブルで高速、モジュール式の UI スタイリングのためのオープンソース [Stylus](https://stylus-lang.com) CSS ライブラリです。
+## 必要に応じてコンポーネントを追加
 
-2018年に **少ない CSS を配信する** という個人的な実験として誕生しました。本格的なコンポーネントライブラリの利便性を損なうことなく。8年経った今も、目標は変わっていません。
+オプションの UI スタイルシートには、ボタン、フォーム、カード、アラート、ダイアログが含まれます。ブラウザで試して、HTML をプロジェクトにコピーできます。[コンポーネントを見る](/ja/konponentsu/)。
 
-## Skeletonic が提供するもの
+## 独自の見た目にする
 
-<div class="feature-grid">
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/thunder.min.svg" alt="稲妻" width="64" height="64" loading="lazy" decoding="async">
-    <h3>超高速</h3>
-    <p>レスポンシブなインターフェースを数分でデザイン・カスタマイズ。ネイティブ CSS 変数、定義済みクラス、すべてのセマンティック HTML 要素に対応した12カラムグリッド。</p>
-  </article>
+色、余白、タイポグラフィは CSS カスタムプロパティで設定します。Skeletonic は名前付きのカスケードレイヤー内で提供されるため、通常のアプリのスタイルでデフォルトを上書きできます。Stylus のソースをインポートして、使う部分だけのスタイルシートをビルドすることもできます。[デザイントークンをカスタマイズする](/ja/tokens/)。
 
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/lightweight.min.svg" alt="羽" width="64" height="64" loading="lazy" decoding="async">
-    <h3>軽量</h3>
-    <p>gzip圧縮で約7.7&nbsp;KB。ページの読み込みが速くなります。必要なビルディングブロックはすべて含まれています。</p>
-  </article>
+## ブラウザと協調する設計
 
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/responsive.min.svg" alt="レスポンシブデバイス" width="64" height="64" loading="lazy" decoding="async">
-    <h3>レスポンシブデザイン</h3>
-    <p>デスクトップとモバイルのために設計。レイアウトはあらゆるデバイスに適応します。タッチ最適化、全体を通してセマンティック HTML。</p>
-  </article>
+レスポンシブレイアウトには CSS Grid とコンテナクエリを使います。フォーカススタイル、論理的な余白、動きの軽減への対応により、より多くの人に向けたサイトを作れます。アクセシビリティガイドでは、ライブラリが提供するものと、ご自身のページでテストすべきことを説明しています。[アクセシビリティガイドを読む](/ja/akseshibirithi/)。
 
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/accessibility.min.svg" alt="アクセシビリティ" width="64" height="64" loading="lazy" decoding="async">
-    <h3>アクセシビリティ</h3>
-    <p>WCAG&nbsp;2.2 を組み込み済み: focus-visible リング、AA コントラスト、スキップリンクヘルパー、キーボード対応コンポーネント、モーション軽減対応 – 追加のスタイルシートも <code>aria-*</code> ボイラープレートも不要です。</p>
-  </article>
+## オープンソース
 
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/components.min.svg" alt="コンポーネントブロック" width="64" height="64" loading="lazy" decoding="async">
-    <h3>コンポーネントライブラリ</h3>
-    <p>モジュール式 CSS コンポーネントと Stylus ミックスイン。ボタン、フォーム、カード、アラート、バッジ、パレット、アニメーション – クリーンでモジュール式、すぐに使えます。</p>
-  </article>
-
-  <article class="feature-card">
-    <img class="feature-icon" src="/images/icons/github.min.svg" alt="GitHub マーク" width="64" height="64" loading="lazy" decoding="async">
-    <h3>無料＆オープンソース</h3>
-    <p>Sebastien Rousseau が設計・開発・保守しています。<strong>MIT</strong> または <strong>Apache&nbsp;2.0</strong> のデュアルライセンス。商用利用を含め、料金もライセンスコストもかかりません。</p>
-  </article>
-</div>
-
-## 他のフレームワークとの比較
-
-セルフホスト型のスタイルシート1つで、タイポグラフィ、ボタン、フォーム、カード、テーブル、パレット、アニメーション、ユーティリティクラスをカバーします。JavaScript 不要。ビルドステップ不要。Bootstrap、Tailwind、Bulma へのピア依存関係もありません。
-
-| 機能 | Skeletonic | Bootstrap 5 | Tailwind CSS | Bulma |
-|---|---|---|---|---|
-| gzip圧縮サイズ | **約7.7&nbsp;KB** | 約30&nbsp;KB | 約10&nbsp;KB (varies) | 約30&nbsp;KB |
-| WCAG 2.2 準拠 | **組み込み済み** | 部分的 | 手動 | 部分的 |
-| カスケードレイヤー | **対応 (`@layer`)** | 非対応 | 非対応 | 非対応 |
-| ダークモード | **`prefers-color-scheme`** | オプトイン | クラスベース | オプトイン |
-| JavaScript 必須 | **不要** | 必要 (Popper) | 不要 | 不要 |
-| CycloneDX SBOM | **対応** | 非対応 | 非対応 | 非対応 |
-| モーション軽減 | **尊重** | 部分的 | 手動 | 部分的 |
-| ライセンス | MIT または Apache 2.0 | MIT | MIT | MIT |
-
-## 原則
-
-1. **アクセシビリティは基盤であり、付加機能ではありません。** WCAG 2.2 準拠はすべてのコンポーネントに組み込まれており、「テーマ」として後付けされるものではありません。
-2. **1バイトも無駄にしません。** 配信するスタイルシート1つでページ容量の予算を超えるべきではありません。gzip圧縮で8&nbsp;KB の上限が CI で強制されています。
-3. **カスケードレイヤーが詳細度の争いに勝ります。** `!important` も DOM 順序のトリックも不要で、確実にオーバーライドできます。
-4. **Stylus は今でも優れた選択肢です。** 簡潔で表現力豊かで、ライブラリを約3,000行の読みやすいコードに収められます。
-5. **退屈であることは美点です。** JS 依存関係なし。ビルド時のマジックなし。互換性を壊すリネームなし。CSS クラスは名前の通りに動作します。
-6. **数秒でテーマ設定可能。** 色、スペーシング、タイポグラフィ、角丸のためのネイティブ CSS カスタムプロパティ。
-7. **サプライチェーンの強化。** 署名された npm プロベナンス。固定された Dependabot 更新。CVE-2023-44270 はオーバーライドでパッチ済み。
-
-## バージョニングとセマンティックバージョニング
-
-Skeletonic は [Semantic Versioning 2.0](https://semver.org) に従います。
-
-| レベル | 変更時期 | 例 |
-|---|---|---|
-| **メジャー** | パブリッククラス、ミックスイン、またはトークンの削除・リネーム時 | 1.x → 2.0 |
-| **マイナー** | 新しいコンポーネント、ミックスイン、またはトークンの追加時 | 1.1 → 1.2 |
-| **パッチ** | バグ修正、a11y の改善、パフォーマンス、セキュリティ | 1.1.6 → 2.0.0 |
-
-すべてのパブリッククラス名、すべての CSS カスタムプロパティ、およびすべてのエクスポートされた Stylus ミックスインはパブリック API の一部です。互換性を壊す変更にはメジャーバンプとマイグレーションガイドが付きます。
-
-## 運営
-
-Skeletonic は [Sebastien Rousseau](https://sebastienrousseau.com) が設計、開発、保守しています。[MIT](https://opensource.org/licenses/MIT) と [Apache 2.0](https://opensource.org/licenses/Apache-2.0) のデュアルライセンスです。
-
-Issue、アイデア、コントリビューションを歓迎します – [コントリビューションガイドをご覧ください](/ja/kouken/)。
+Sebastien Rousseau が Skeletonic CSS をメンテナンスしています。ライブラリは MIT または Apache-2.0 ライセンスで利用できます。ソースコード、リリース、イシュートラッカーは GitHub にあります。[GitHub でプロジェクトを見る](https://github.com/sebastienrousseau/skeletonic-stylus)。

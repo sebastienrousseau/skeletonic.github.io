@@ -1,21 +1,21 @@
 ---
-title: "Skeletonic をはじめる"
-description: "Skeletonic を npm または CDN からインストールし、Stylus ビルドにインポートして、数秒で変数をオーバーライドする方法を解説します。"
+title: "Skeletonic CSS のインストール | CDN、npm、 Stylus"
+description: "Skeletonic CSS を CDN または npm からインストールします。軽量なコアから始め、UI コンポーネントを追加し、Stylus のソースのインポートやカスタマイズの方法を学びます。"
 layout: page
 permalink: https://skeletonic.com/ja/hajimeni/
 date: 2026-04-08
 author: Sebastien Rousseau
-language: ja
 theme_color: "#315777"
-keywords: "skeletonic インストール, stylus セットアップ, css cdn, はじめに"
+keywords: "skeletonic のインストール、stylus のセットアップ、css cdn、はじめに"
+language: ja
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "gzip圧縮で1 kB未満のSkeletonic Starterから始められます。"
+tagline: "gzip 圧縮で 1 kB 未満から始められるオープンソースの CSS フレームワーク。レスポンシブレイアウト、流動的なタイポグラフィ、オプションの UI コンポーネントを備えています。"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -25,96 +25,120 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "はじめに"
+nav_1_url: "/ja/hajimeni/"
+nav_2_label: "コンポーネント"
+nav_2_url: "/ja/konponentsu/"
+nav_3_label: "サンプル"
+nav_3_url: "/examples/"
+nav_4_label: "テンプレート"
+nav_4_url: "/templates/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "概要"
+foot_a_1_label: "このプロジェクトについて"
+foot_a_1_url: "/ja/gaiyo/"
+foot_a_2_label: "SSG で作成"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "法的情報"
+foot_b_1_label: "アクセシビリティ"
+foot_b_1_url: "/ja/akseshibirithi/"
+foot_b_2_label: "利用規約"
+foot_b_2_url: "/ja/riyou-kiyaku/"
+foot_b_3_label: "プライバシーポリシー"
+foot_b_3_url: "/ja/puraibashi/"
+foot_c_title: "サポート"
+foot_c_1_label: "お問い合わせ"
+foot_c_1_url: "/ja/otoiawase/"
+foot_d_title: "フォロー"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "Skeletonic CSS のインストール"
 ---
 
-> **Translation note (2026-04-30).** v2.0.0 adds RTL support and a refreshed
-> 2026 framework comparison. The English source is the canonical reference
-> while these translations catch up. See <https://skeletonic.com/about/> ·
-> <https://skeletonic.com/components/> · <https://skeletonic.com/benchmarks/>.
+シンプルな CSS の土台として [Skeletonic Starter](/css/skeletonic-starter.min.css) をダウンロードしてください。gzip で 1 kB 未満のスタイルシートに、流動的なタイポグラフィ、レスポンシブレイアウト、基本的なコントロールが含まれています。完全な Core バンドルや UI バンドルをインストールする場合は、下の手順に従ってください。
 
-## はじめに
+## バンドルを選ぶ
 
-Skeletonic を初めて使いますか？ **v2.0.0** では、必要な機能だけを選ぶのがこれまで以上に簡単になりました。コアスタイルシートのフットプリントが非常に小さい（gzip圧縮で約7.7&nbsp;KB）ため、どの Web アプリにも素早く統合できます。JavaScript フレームワーク不要、CDN を使えばビルドステップも不要です。
+リセット、流動的なタイポグラフィ、レスポンシブレイアウトが必要なら Core から始めます。スタイル付きのコントロールやコンポーネントが必要になったら UI スタイルシートを追加します。素の HTML なら CDN のリンクを使い、ローカルのスタイルシートや Stylus のソースを使いたい場合は npm からインストールします。
 
-以下にすべての方法を網羅しています。必要なものを選んでください。
+## 0. CLI でスタータープロジェクトを作る
+
+1 つのコマンドで、動作する HTML ページと Stylus のエントリを生成します：
+
+```bash
+npx @sebastienrousseau/skeletonic-stylus@0.0.16 init
+```
+
+カレントディレクトリに `styles/index.styl` と動作する `index.html` の雛形を生成します。どちらも CDN のバンドルを参照しています。`index.html` を開けば、すぐに使い始められます。
+
+```bash
+# Add a single component's source to your project tree:
+npx @sebastienrousseau/skeletonic-stylus@0.0.16 add card
+
+# List everything available:
+npx @sebastienrousseau/skeletonic-stylus@0.0.16 list
+```
 
 ## 1. ダウンロードとインストール
 
-Skeletonic は **pnpm**、**npm**、**yarn** でインストールするか、CDN から直接読み込むことができます。お好みでディストリビューションファイルをローカルにセルフホストすることも可能です。
+Skeletonic は **pnpm**、**npm**、**yarn** でインストールするか、CDN から直接読み込めます。必要なら配布ファイルを自分でホストすることもできます。
 
 ### パッケージマネージャーから（推奨）
 
 ```bash
 # pnpm
-pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0
+pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16
 
 # npm
-npm install @sebastienrousseau/skeletonic-stylus@3.0.0
+npm install @sebastienrousseau/skeletonic-stylus@0.0.16
 
 # yarn
-yarn add @sebastienrousseau/skeletonic-stylus@3.0.0
+yarn add @sebastienrousseau/skeletonic-stylus@0.0.16
 ```
 
 ### CDN から
 
-コンパイル済み CSS だけが必要な場合は、以下のいずれかを `<head>` に追加してください：
+コンパイル済みの CSS だけが必要なら、次のいずれかを `<head>` に置きます：
 
 ```html
 <!-- jsDelivr -->
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css"
+  integrity="sha384-+dBUSaihV0pzRzon3KXWX1sRPmtUk2A6yqv7uuNCIwAr8bo/q4yh71BuAgo4ix/n"
   crossorigin="anonymous">
 
 <!-- unpkg -->
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css"
+  href="https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css"
+  integrity="sha384-+dBUSaihV0pzRzon3KXWX1sRPmtUk2A6yqv7uuNCIwAr8bo/q4yh71BuAgo4ix/n"
   crossorigin="anonymous">
 ```
 
-最大限の整合性を確保するには、v2.0.0 リリースノートから **SRI ハッシュ** をコピーし、`integrity="sha384-…"` 属性を追加してください。
+integrity の値は、両方の CDN で固定している 0.0.16 のコアスタイルシートに対応します。パッケージのバージョンを変えるときは更新してください。
 
-### 代替 CDN ロケーション
+### その他の CDN
 
-| CDN | URL | HTTPS | コンボ |
+| CDN | URL | HTTPS | ファイル結合 |
 |---|---|---|---|
-| **jsDelivr** | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css` | 対応 | 対応 |
-| **unpkg** | `https://unpkg.com/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css` | 対応 | 非対応 |
+| **jsDelivr** | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css` | はい | はい |
+| **unpkg** | `https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css` | はい | いいえ |
 
-### GitHub リリースをダウンロード
+### GitHub のリリースをダウンロード
 
-バージョン付きの tarball をご希望ですか？ [github.com/sebastienrousseau/skeletonic-stylus/releases](https://github.com/sebastienrousseau/skeletonic-stylus/releases) から最新リリースを取得し、`dist/` の中身をそのままプロジェクトにコピーしてください。
+[GitHub リリース v0.0.16][release] に添付された npm の tarball をダウンロードします。このガイドで使っているパッケージバージョンの、コンパイル済み CSS と Stylus のソースが含まれています。
 
-### GitHub リポジトリをクローン
+[release]: https://github.com/sebastienrousseau/skeletonic-stylus/releases/tag/v0.0.16
 
-ビルドスクリプトを含むすべてのソースファイルを取得するには、メインリポジトリをクローンしてください：
+### GitHub のリポジトリをクローン
+
+メインのリポジトリをクローンすると、ビルドスクリプトを含むすべてのソースファイルが手に入ります：
 
 ```bash
 git clone https://github.com/sebastienrousseau/skeletonic-stylus.git
@@ -123,131 +147,105 @@ pnpm install
 pnpm run build
 ```
 
-> **ヒント:** コミットに署名してください – プロジェクトは CI で署名済みコミットを必須としています。`git commit -S -m "..."` を使うか、グローバル git 設定で `commit.gpgsign = true` を設定してください。
+> **ヒント：**コミットには署名してください。このプロジェクトは CI で署名付きコミットを必須にしています。`git commit -S -m "..."` を使います（または git のグローバル設定で `commit.gpgsign = true` を設定します）。
 
-## 2. コンパイル済み CSS を使用する
+## 2. コンパイル済みの CSS を使う
 
-ライブラリはインストール後、`dist/css/` 以下に複数のビルド済みバンドルを含みます：
+npm パッケージには、`css/` の下にビルド済みのバンドルが入っています。
 
-| ファイル | 用途 | サイズ (min/gz) |
-|---|---|---|
-| `core/skeletonic.min.css` | リセット + トークン + レイアウト + 要素 + コンポーネント + ユーティリティ | 38.8 KB / 7.7 KB |
-| `animations/skeletonic-animations.min.css` | オプションのアニメーションモジュール | 約18 KB / 約4 KB |
-| `palettes/material/skeletonic-material.min.css` | Material カラーパレット | 約8 KB |
-| `palettes/tachyons/skeletonic-tachyons.min.css` | Tachyons ユーティリティパレット | 7.3 KB |
-| `palettes/websafe/skeletonic-websafe.min.css` | ウェブセーフパレット | 約4 KB |
+| ファイル | 用途 | 非圧縮 / gzip / Brotli |
+| --- | --- | --- |
+| `core/skeletonic.min.css` | リセット、トークン、レイアウトのプリミティブ | 7.36 KiB / 2.44 KiB / 2.06 KiB |
+| `core/skeletonic-ui.min.css` | スタイル付きのコントロール、コンポーネント、ユーティリティ | 97.54 KiB / 16.47 KiB / 14.28 KiB |
+| `animations/skeletonic-animations.min.css` | 動きの軽減に対応したキーフレーム | 225.47 KiB / 7.86 KiB / 4.09 KiB |
 
-各モジュールは独立しています – 必要最小限の組み合わせを選んでください。
+フォントとパレットのバンドルも `css/` にあります。
 
-## 3. Stylus から使用する
+## 3. 使い方 Stylus
 
-既に Stylus パイプラインをお持ちの場合は、ソースモジュールをインポートして、バンドラーに未使用部分をツリーシェイクさせることができます：
+ライブラリと Stylus をインストールし、パッケージの Stylus エントリポイントをプロジェクトのスタイルシートでインポートします。
+
+```sh
+npm install -D stylus
+```
 
 ```stylus
 // styles/main.styl
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/skeletonic'
+@import '@sebastienrousseau/skeletonic-stylus/stylus/skeletonic'
+@import '@sebastienrousseau/skeletonic-stylus/stylus/skeletonic-ui'
 ```
 
-必要な部分だけをインポートすることも可能です：
-
-```stylus
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/utilities/variables'
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/utilities/mixins'
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/elements/buttons'
-@import '~@sebastienrousseau/skeletonic-stylus/src/stylus/components/card'
+```sh
+npx stylus -I node_modules styles/main.styl
 ```
 
-## 4. ブランドカラーのオーバーライド
+## 4. ブランドカラーを上書きする
 
-Skeletonic はデザイントークンを **CSS カスタムプロパティ** として公開しているため、Stylus を再コンパイルせずにテーマを変更できます：
+Skeletonic はデザイントークンを **CSS カスタムプロパティ**として公開しているので、Stylus を再コンパイルせずにテーマを変えられます：
 
 ```css
 :root {
-  --cl-primary:   hsl(210, 100%, 42%);
-  --cl-secondary: hsl(195, 100%, 33%);
+  --cl-primary:   oklch(0.55 0.2 250);
+  --cl-secondary: oklch(0.45 0.15 200);
   --cl-tertiary:  #757c8a;
 }
 ```
 
-これだけです – プライマリカラーを使用するすべてのコンポーネントが追従します。
+これだけです。プライマリカラーを使うすべてのコンポーネントがこの設定に従います。
 
-## 5. インストールの確認
+## 5. インストールを確認する
 
-最小限の「動作確認」チェック：
+簡単な動作確認：
 
 ```html
 <!doctype html>
-<html lang="ja">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@3.0.0/css/core/skeletonic.min.css">
+          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic-ui.min.css">
   </head>
-  <body class="container padding-3">
-    <h1>動作しています。</h1>
-    <a href="#" class="button primary">Hello, world</a>
+  <body class="container">
+    <h1>It works.</h1>
+    <button type="button">Hello, world</button>
   </body>
 </html>
 ```
 
-見出しが流動的にサイズ調整され、ボタンが青いピル型になっていれば完了です。
+HTML をブラウザで開きます。見出しはビューポートに合わせて大きさが変わり、ボタンには UI スタイルシートのスタイルが付きます。
 
-## 6. 含まれているもの
+## 6. 同梱物
 
-パッケージの中には、すべてのソースファイル、コンパイルおよびミニファイ済み CSS バンドル、ソースマップ、そしてカテゴリ別に整理された完全な Stylus ツリーが含まれています：
+パッケージには Stylus のソース、コンパイル済みのスタイルシート、CLI、CycloneDX の SBOM が含まれています。
 
 ```text
-@sebastienrousseau/skeletonic-stylus@3.0.0
-├── CHANGELOG.md
-├── LICENSE-APACHE
-├── LICENSE-MIT
+@sebastienrousseau/skeletonic-stylus@0.0.16
+├── css/
+│   ├── core/
+│   ├── animations/
+│   ├── fonts/
+│   ├── hebrew-fonts/
+│   └── palettes/
+├── scripts/cli.mjs
+├── stylus/
 ├── README.md
 ├── package.json
-├── dist/
-│   └── css/
-│       ├── core/
-│       │   ├── skeletonic.css
-│       │   ├── skeletonic.css.map
-│       │   └── skeletonic.min.css
-│       ├── animations/
-│       │   ├── skeletonic-animations.css
-│       │   └── skeletonic-animations.min.css
-│       └── palettes/
-│           ├── material/skeletonic-material.min.css
-│           ├── tachyons/skeletonic-tachyons.min.css
-│           └── websafe/skeletonic-websafe.min.css
-└── src/
-    └── stylus/
-        ├── animations/      bounce, fade, pulse, shake, vanish, zoom…
-        ├── base/            reset, helpers
-        ├── components/      card, header, navbar, alert
-        ├── configurations/  colors, variables
-        ├── elements/        button, form, table, link, list, code…
-        ├── fonts/           font-face declarations
-        ├── layout/          container, grid, media-queries
-        ├── palettes/        material, tachyons, websafe
-        ├── utilities/       mixins
-        └── skeletonic.styl  ← すべてを読み込む単一インポート
+└── sbom.json
 ```
-
-各モジュールは独立しています – 必要なバンドルだけを取り込んで、CSS ペイロードを可能な限り小さく保ちましょう。
 
 ## よくある質問
 
-**Skeletonic はどのようにインストールしますか？**
-`pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0` を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます – ビルドステップは不要です。
+**Skeletonic はどうやってインストールしますか？**`pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16` を実行します。またはコンパイル済みの CSS を CDN から直接読み込みます。ビルド工程は不要です。
 
-**JavaScript は必要ですか？**
-いいえ。コアスタイルシートは純粋な CSS であり、ランタイムコストはゼロです。コンポーネントは JavaScript なしで動作します。
+**JavaScript は必要ですか？**いいえ。コアスタイルシートは純粋な CSS で、実行時のオーバーヘッドはありません。コンポーネントは JS を 1 行も書かずに動作します。
 
-**WCAG 2.2 に対応していますか？**
-はい。v2.0.0 では、AA 準拠のコントラスト、focus-visible リング、スキップリンクヘルパー、モーション軽減対応、ダークモードがデフォルトで提供されます。
+**WCAG 2.2 に対応していますか？**Skeletonic には、見えるフォーカススタイル、動きの軽減への対応、ライトとダークのパレットが含まれます。
 
-**gzip圧縮後のサイズは？**
-ミニファイ済みで38.8&nbsp;KB、**gzip圧縮で約7.7&nbsp;KB**、brotli で約6.7&nbsp;KB（フルコアスタイルシート）。8&nbsp;KB の上限は CI で強制されています。
+**gzip でどのくらいの大きさですか？**Skeletonic Starter は gzip で 1 kB 未満です。0.0.16 のコアは gzip で 2.44 KiB、UI スタイルシートを読み込むとさらに 16.47 KiB 増えます。
 
-**どのライセンスを使用していますか？**
-MIT と Apache 2.0 のデュアルライセンスです – プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。
+**ライセンスは何ですか？**MIT と Apache 2.0 のデュアルライセンスで、プロジェクトに合う方を選べます。商用でも個人でも無料です。
 
 <script type="application/ld+json">
 {
@@ -256,10 +254,10 @@ MIT と Apache 2.0 のデュアルライセンスです – プロジェクト�
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Skeletonic はどのようにインストールしますか？",
+      "name": "Skeletonic はどうやってインストールしますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@3.0.0 を実行してください。または、コンパイル済み CSS を CDN から直接読み込めます – ビルドステップは不要です。"
+        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16 を実行します。またはコンパイル済みの CSS を CDN から直接読み込みます。ビルド工程は不要です。"
       }
     },
     {
@@ -267,7 +265,7 @@ MIT と Apache 2.0 のデュアルライセンスです – プロジェクト�
       "name": "Skeletonic に JavaScript は必要ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "いいえ。コアスタイルシートは純粋な CSS であり、ランタイムコストはゼロです。コンポーネントは JavaScript なしで動作します。"
+        "text": "いいえ。コアスタイルシートは純粋な CSS で、実行時のオーバーヘッドはありません。コンポーネントは JavaScript を 1 行も書かずに動作します。"
       }
     },
     {
@@ -275,23 +273,23 @@ MIT と Apache 2.0 のデュアルライセンスです – プロジェクト�
       "name": "Skeletonic は WCAG 2.2 に対応していますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。v2.0.0 では、AA 準拠のコントラスト、focus-visible リング、スキップリンクヘルパー、モーション軽減対応、ダークモードがデフォルトで提供されます。"
+        "text": "Skeletonic には、見えるフォーカススタイル、動きの軽減への対応、ライトとダークのパレットが含まれます。"
       }
     },
     {
       "@type": "Question",
-      "name": "Skeletonic の gzip 圧縮後のサイズは？",
+      "name": "Skeletonic は gzip でどのくらいの大きさですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ミニファイ済みで 38.8 KB、gzip 圧縮で約 7.7 KB、brotli で約 6.7 KB（フルコアスタイルシート）。8 KB の上限はすべてのコミットで CI により強制されています。"
+        "text": "Skeletonic Starter は gzip で 1 kB 未満です。0.0.16 のコアは gzip で 2.44 KiB、UI スタイルシートを読み込むとさらに 16.47 KiB 増えます。"
       }
     },
     {
       "@type": "Question",
-      "name": "Skeletonic はどのライセンスを使用していますか？",
+      "name": "Skeletonic のライセンスは何ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "MIT と Apache 2.0 のデュアルライセンスです – プロジェクトに合う方をお選びください。商用・個人利用ともに無料です。"
+        "text": "MIT と Apache 2.0 のデュアルライセンスで、プロジェクトに合う方を選べます。商用でも個人でも無料です。"
       }
     }
   ]

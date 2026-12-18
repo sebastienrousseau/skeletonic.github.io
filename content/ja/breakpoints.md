@@ -1,22 +1,21 @@
 ---
-language: "ja"
-title: "Breakpoints – Skeletonic"
-description: "Skeletonic doesn't ship the usual xs/sm/md/lg ladder. The container width adapts continuously through 38 min-width media queries from 220 px to 7680 px."
+title: "レスポンシブ CSS のブレークポイント | Skeletonic"
+description: "Skeletonic CSS のコンテナがビューポートのサイズにどう適応するかと、別のレイアウトが必要なときに使うブレークポイントを解説します。"
 layout: page
 permalink: https://skeletonic.com/ja/breakpoints/
-canonical_guide: https://skeletonic.com/breakpoints/
 date: 2026-04-30
 author: Sebastien Rousseau
 theme_color: "#315777"
-keywords: "css breakpoints, responsive design, mobile first, container queries, em breakpoints"
+keywords: "css ブレークポイント、レスポンシブデザイン、モバイルファースト、コンテナクエリ、em ブレークポイント"
+language: "ja"
 name: "Skeletonic"
-logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+logo: "/images/logo.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
 extra_css: "/css/skeletonic-ui.min.css"
 extra_css_2: "/css/site.css"
-tagline: "gzip圧縮で1 kB未満のSkeletonic Starterから始められます。"
+tagline: "gzip 圧縮で 1 kB 未満から始められるオープンソースの CSS フレームワーク。レスポンシブレイアウト、流動的なタイポグラフィ、オプションの UI コンポーネントを備えています。"
 org_type: "Person"
 org_name: "Sebastien Rousseau"
 org_url: "https://sebastienrousseau.com/"
@@ -26,70 +25,55 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "3.0.0"
+software_version: "0.0.16"
 software_licence: "https://opensource.org/licenses/MIT"
-nav_1_label: "About"
-nav_1_url: "/about/index.html"
-nav_cta_label: "Get in touch"
-nav_cta_url: "/contact/index.html"
-foot_a_title: "About"
-foot_a_1_label: "About us"
-foot_a_1_url: "/about/index.html"
-foot_a_2_label: "Made with SSG"
+nav_1_label: "はじめに"
+nav_1_url: "/ja/hajimeni/"
+nav_2_label: "コンポーネント"
+nav_2_url: "/ja/konponentsu/"
+nav_3_label: "サンプル"
+nav_3_url: "/examples/"
+nav_cta_label: "GitHub"
+nav_cta_url: "https://github.com/sebastienrousseau/skeletonic-stylus"
+foot_a_title: "概要"
+foot_a_1_label: "このプロジェクトについて"
+foot_a_1_url: "/ja/gaiyo/"
+foot_a_2_label: "SSG で作成"
 foot_a_2_url: "/made-with-ssg/index.html"
-foot_b_title: "Legal"
-foot_b_1_label: "Accessibility"
-foot_b_1_url: "/accessibility/index.html"
-foot_b_2_label: "Terms of use"
-foot_b_2_url: "/terms/index.html"
-foot_b_3_label: "Privacy Policy"
-foot_b_3_url: "/privacy/index.html"
-foot_c_title: "Support"
-foot_c_1_label: "Contact Us"
-foot_c_1_url: "/contact/index.html"
-foot_d_title: "Follow Us"
+foot_b_title: "法的情報"
+foot_b_1_label: "アクセシビリティ"
+foot_b_1_url: "/ja/akseshibirithi/"
+foot_b_2_label: "利用規約"
+foot_b_2_url: "/ja/riyou-kiyaku/"
+foot_b_3_label: "プライバシーポリシー"
+foot_b_3_url: "/ja/puraibashi/"
+foot_c_title: "サポート"
+foot_c_1_label: "お問い合わせ"
+foot_c_1_url: "/ja/otoiawase/"
+foot_d_title: "フォロー"
 foot_d_1_label: "YouTube"
 foot_d_1_url: "https://www.youtube.com/@AkandeAI"
 foot_d_2_label: "X (Twitter)"
 foot_d_2_url: "https://twitter.com/AkandeAI"
+headline: "レスポンシブ CSS のブレークポイント"
 ---
 
-> **このセクションの詳細なドキュメントは現在、以下に英語で提供されています。完全な翻訳に取り組んでいます。** <!-- i18n-summary -->
+読みやすいページ幅にするには `.container` から始めます。Skeletonic は、スマートフォンから大画面まで、ビューポートの拡大に合わせてコンテナを調整します。レイアウトに独自のブレークポイントが必要なときは、下のリファレンスを使ってください。
 
-Most CSS frameworks expose a 4–5 step breakpoint ladder
-(`xs`, `sm`, `md`, `lg`, `xl`). Skeletonic does not.
+<hr class="hr-text" data-content="理由">
 
-Instead, the `.container` width adapts through **38 `min-width` media
-queries** from `13.75em` (220 px) to `480em` (7680 px). The container
-gradually settles into a comfortable measure at every viewport size,
-so layouts work on phones, tablets, laptops, ultrawide monitors, and
-projection walls without you defining a single breakpoint yourself.
+## なぜこんなに多いのか
 
-<hr class="hr-text" data-content="Why">
+理由は 2 つあります：
 
-## Why so many?
+1. すべてのプロジェクトに当てはまる**唯一の「正しい」ブレークポイントはありません**。最新のコンテナクエリでコンポーネント単位ではようやく解決しましたが、ページ全体のコンテナはやはり幅を選ぶ必要があります。4 つの大きな段階より 38 の小さな段階の方が、選択を誤ったときの影響が小さくなります。
+2. **`em` ベースのクエリはユーザーの設定に適応します。**各クエリは `em` 基準のため、ルートのフォントサイズを 24 px にしているユーザーには自動的に大きなしきい値が適用され、デザイナーの想定ではなく*そのユーザーの*テキストに余裕が必要になったときにレイアウトが組み変わります。
 
-Two reasons:
+<hr class="hr-text" data-content="用途">
 
-1. **There is no single "right" breakpoint** for every project. Modern
-   container queries finally fix this at the component level, but the
-   page-level container still needs to choose a measure. Picking 38
-   small steps makes the wrong choice less wrong than picking 4 big
-   ones.
-2. **`em`-based queries adapt to user preference.** Each query is
-   `em`-relative – a user who has set their root font-size to 24 px
-   gets larger thresholds automatically, so the layout reflows when
-   *their* text needs more room, not when your designer thought it
-   would.
+## 意識する必要はありません
 
-<hr class="hr-text" data-content="Use">
-
-## You don't have to think about them
-
-The 38 steps are a default the `.container` uses internally. If you
-write your own component CSS, prefer **container queries** for
-component-level responsiveness – they're now Baseline (Chrome 105+,
-Safari 16+, Firefox 110+):
+38 の段階は `.container` が内部で使うデフォルトです。自分でコンポーネントの CSS を書くなら、コンポーネント単位のレスポンシブ対応には**コンテナクエリ**をおすすめします。現在は Baseline です（Chrome 105+、Safari 16+、Firefox 110+）：
 
 ```css
 .card {
@@ -101,24 +85,14 @@ Safari 16+, Firefox 110+):
 }
 ```
 
-For page-level responsiveness, the standard breakpoints most teams
-reach for are `48em` (≈ 768 px, tablet portrait), `64em` (≈ 1024 px,
-laptop), and `80em` (≈ 1280 px, desktop). Skeletonic's 38-step ladder
-absorbs all of these, plus the cracks between them.
+ページ単位のレスポンシブ対応で多くのチームが使う標準のブレークポイントは、`48em`（約 768 px、タブレット縦向き）、`64em`（約 1024 px、ノート PC）、`80em`（約 1280 px、デスクトップ）です。Skeletonic の 38 段階は、これらすべてとその間の隙間もカバーします。
 
-<hr class="hr-text" data-content="Range">
+<hr class="hr-text" data-content="範囲">
 
-## The full range
+## 全範囲
 
-The lowest threshold is `13.75em` (220 px – feature phones, smartwatch
-detail views). The highest is `480em` (7680 px – 8K projection or
-billboard displays). Between them, every sensible web viewport size
-has at least one matching step.
+最小のしきい値は `13.75em`（220 px：フィーチャーフォン、スマートウォッチの詳細表示）、最大は `480em`（7680 px：8K プロジェクションや大型看板ディスプレイ）です。その間のどんな現実的なビューポートサイズにも、対応する段階が少なくとも 1 つあります。
 
-If you need to inspect the exact ladder, it's generated from a single
-`for` loop in
-[`src/stylus/layout/media-queries.styl`](https://github.com/sebastienrousseau/skeletonic-stylus/blob/main/src/stylus/layout/media-queries.styl).
+正確な段階を確認したい場合、それは [`src/stylus/layout/media-queries.styl`](https://github.com/sebastienrousseau/skeletonic-stylus/blob/main/src/stylus/layout/media-queries.styl) の 1 つの `for` ループから生成されています。
 
-[Container queries primer (MDN) ↗](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries) ·
-[Cascade layers →](/cascade-layers/) ·
-[Browse components →](/components/)
+[コンテナクエリ入門（MDN）↗](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries) · [カスケードレイヤー →](/ja/cascade-layers/) · [コンポーネントを見る →](/ja/konponentsu/)
