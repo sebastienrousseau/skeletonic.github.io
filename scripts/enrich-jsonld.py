@@ -8,10 +8,12 @@ locale-switcher.py does for the language selector:
 
 - a homepage (``layout: index``) names the project as an Organization,
   with its logo, repository and maintainer, and publishes the WebSite;
-- a guide (``schema_type: "TechArticle"`` in its front matter) is a
-  TechArticle with its headline, author, publisher and machine-readable
+- a guide (``schema_type: "TechArticle"`` in its front matter) is an
+  Article with its headline, author, publisher and machine-readable
   dates: ``datePublished`` from its front matter and ``dateModified``
-  from the last commit that changed its source;
+  from the last commit that changed its source. The node is typed
+  Article, not TechArticle: audits such as Ahrefs only accept Article,
+  NewsArticle or BlogPosting;
 - a page of template cards lists each template's demo in an ItemList.
 
 Pages carrying ``noindex`` are left as they are. The rewrite is
@@ -33,6 +35,8 @@ ORIGIN = "https://skeletonic.com"
 REPO = Path(__file__).resolve().parents[1]
 CONTENT = REPO / "content"
 LOGO = "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.svg"
+# The homepage banner, on cloudcdn.pro like every image: an Article needs one.
+BANNER = "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 ORGANIZATION = {
     "@type": "Organization",
     "@id": f"{ORIGIN}/#organization",
@@ -45,7 +49,8 @@ ORGANIZATION = {
     ],
     "founder": {"@type": "Person", "name": "Sebastien Rousseau", "url": "https://sebastienrousseau.com/"},
 }
-ADDED_TYPES = ("Organization", "TechArticle", "ItemList")
+# TechArticle stays listed so pages enriched before the change are rewritten.
+ADDED_TYPES = ("Organization", "Article", "TechArticle", "ItemList")
 JSON_LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.DOTALL)
 ROBOTS = re.compile(r'<meta name="robots" content="([^"]*)">')
 FIELD = re.compile(r'^(\w+):\s*"?(.*?)"?\s*$', re.MULTILINE)
@@ -82,11 +87,12 @@ def output_page(site: Path, permalink: str) -> Path | None:
 def article(meta: dict[str, str], url: str, modified: str) -> dict:
     published = meta.get("date") or modified
     return {
-        "@type": "TechArticle",
+        "@type": "Article",
         "@id": f"{url}#article",
         "headline": meta.get("title", "").split(" | ")[0],
         "description": meta.get("description", ""),
         "inLanguage": meta.get("language", "en-GB"),
+        "image": BANNER,
         "datePublished": published,
         "dateModified": max(modified, published),
         "author": {"@type": "Person", "name": meta.get("author", "Sebastien Rousseau"), "url": "https://sebastienrousseau.com/"},

@@ -314,8 +314,9 @@ class EnrichJsonLdTest(unittest.TestCase):
         self.assertEqual(enrich.enrich(self.site, self.content), 3)
         self.assertEqual([n["@type"] for n in self.graph("")], ["WebPage", "Organization"])
         article = self.graph("tokens")[-1]
-        self.assertEqual(article["@type"], "TechArticle")
+        self.assertEqual(article["@type"], "Article")
         self.assertEqual(article["headline"], "Tokens")
+        self.assertEqual(article["image"], enrich.BANNER)
         self.assertEqual(article["datePublished"], "2026-04-30")
         self.assertGreaterEqual(article["dateModified"], "2026-04-30")
         listing = self.graph("templates")[-1]
@@ -335,6 +336,15 @@ class EnrichJsonLdTest(unittest.TestCase):
         first = self.pages["tokens"].read_text(encoding="utf-8")
         enrich.enrich(self.site, self.content)
         self.assertEqual(self.pages["tokens"].read_text(encoding="utf-8"), first)
+
+    def test_replaces_a_techarticle_from_an_earlier_build(self) -> None:
+        page = self.pages["tokens"]
+        old = {"@type": "TechArticle", "@id": f"{enrich.ORIGIN}/tokens/#article"}
+        page.write_text(enrich.rewrite(page.read_text(encoding="utf-8"), [old]), encoding="utf-8")
+        enrich.enrich(self.site, self.content)
+        types = [n["@type"] for n in self.graph("tokens")]
+        self.assertNotIn("TechArticle", types)
+        self.assertEqual(types.count("Article"), 1)
 
     def test_last_modified_falls_back_outside_git(self) -> None:
         self.assertEqual(enrich.last_modified(Path(self.tmp.name) / "none.md", "2020-01-01"), "2020-01-01")
