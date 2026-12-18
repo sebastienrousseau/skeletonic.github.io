@@ -254,42 +254,42 @@ Das Paket enthält den Stylus-Quellcode, kompilierte Stylesheets, die CLI und ei
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I install Skeletonic?",
+      "name": "Wie installiere ich Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Run pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16. Or load the compiled CSS straight from a CDN – no build step required."
+        "text": "Führen Sie pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16 aus. Oder laden Sie das kompilierte CSS direkt von einem CDN, ganz ohne Build-Schritt."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Skeletonic require JavaScript?",
+      "name": "Benötigt Skeletonic JavaScript?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The core stylesheet is pure CSS, with zero runtime cost. Components work without a single line of JavaScript."
+        "text": "Nein. Das Core-Stylesheet ist reines CSS, ohne Laufzeitkosten. Die Komponenten funktionieren ohne eine einzige Zeile JavaScript."
       }
     },
     {
       "@type": "Question",
-      "name": "Is Skeletonic WCAG 2.2 ready?",
+      "name": "Ist Skeletonic bereit für WCAG 2.2?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Skeletonic includes visible focus styles, reduced-motion support and light and dark palettes."
+        "text": "Skeletonic bringt sichtbare Fokus-Styles, Unterstützung für reduzierte Bewegung sowie helle und dunkle Paletten mit."
       }
     },
     {
       "@type": "Question",
-      "name": "What's the gzipped size of Skeletonic?",
+      "name": "Wie groß ist Skeletonic gzippt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Skeletonic Starter is under 1 kB gzipped. The 0.0.16 core is 2.44 KiB gzipped, and the UI stylesheet adds 16.47 KiB when loaded alongside it."
+        "text": "Skeletonic Starter ist gzippt kleiner als 1 kB. Der Core 0.0.16 hat gzippt 2,44 KiB, und das UI-Stylesheet fügt 16,47 KiB hinzu, wenn es zusätzlich geladen wird."
       }
     },
     {
       "@type": "Question",
-      "name": "What licence does Skeletonic use?",
+      "name": "Unter welcher Lizenz steht Skeletonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dual-licensed under MIT and Apache 2.0 – pick whichever your project needs. Free for commercial and personal use."
+        "text": "Doppelt lizenziert unter MIT und Apache 2.0: Wählen Sie, was Ihr Projekt braucht. Kostenlos für kommerzielle und private Nutzung."
       }
     }
   ]

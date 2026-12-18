@@ -1214,217 +1214,217 @@ lead: "Essayez chaque composant, puis copiez son code HTML."
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Skeletonic CSS components",
+  "name": "Composants Skeletonic CSS",
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Buttons",
-      "url": "https://skeletonic.com/components/#buttons"
+      "name": "Boutons",
+      "url": "https://skeletonic.com/fr/composants/#buttons"
     },
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Button shapes",
-      "url": "https://skeletonic.com/components/#button-shapes"
+      "name": "Formes des boutons",
+      "url": "https://skeletonic.com/fr/composants/#button-shapes"
     },
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Button groups",
-      "url": "https://skeletonic.com/components/#button-groups"
+      "name": "Groupes de boutons",
+      "url": "https://skeletonic.com/fr/composants/#button-groups"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Badges",
-      "url": "https://skeletonic.com/components/#badges"
+      "url": "https://skeletonic.com/fr/composants/#badges"
     },
     {
       "@type": "ListItem",
       "position": 5,
-      "name": "Form fields",
-      "url": "https://skeletonic.com/components/#form-fields"
+      "name": "Champs de formulaire",
+      "url": "https://skeletonic.com/fr/composants/#form-fields"
     },
     {
       "@type": "ListItem",
       "position": 6,
-      "name": "Validation states",
-      "url": "https://skeletonic.com/components/#status-inputs"
+      "name": "États de validation",
+      "url": "https://skeletonic.com/fr/composants/#status-inputs"
     },
     {
       "@type": "ListItem",
       "position": 7,
-      "name": "Fieldsets",
-      "url": "https://skeletonic.com/components/#fieldsets"
+      "name": "Ensembles de champs",
+      "url": "https://skeletonic.com/fr/composants/#fieldsets"
     },
     {
       "@type": "ListItem",
       "position": 8,
-      "name": "Switches",
-      "url": "https://skeletonic.com/components/#toggles"
+      "name": "Interrupteurs",
+      "url": "https://skeletonic.com/fr/composants/#toggles"
     },
     {
       "@type": "ListItem",
       "position": 9,
-      "name": "Checkboxes",
-      "url": "https://skeletonic.com/components/#checkboxes"
+      "name": "Cases à cocher",
+      "url": "https://skeletonic.com/fr/composants/#checkboxes"
     },
     {
       "@type": "ListItem",
       "position": 10,
-      "name": "Radio buttons",
-      "url": "https://skeletonic.com/components/#radios"
+      "name": "Boutons radio",
+      "url": "https://skeletonic.com/fr/composants/#radios"
     },
     {
       "@type": "ListItem",
       "position": 11,
-      "name": "Range input",
-      "url": "https://skeletonic.com/components/#range"
+      "name": "Curseur de plage",
+      "url": "https://skeletonic.com/fr/composants/#range"
     },
     {
       "@type": "ListItem",
       "position": 12,
-      "name": "File input",
-      "url": "https://skeletonic.com/components/#file-upload"
+      "name": "Sélection de fichier",
+      "url": "https://skeletonic.com/fr/composants/#file-upload"
     },
     {
       "@type": "ListItem",
       "position": 13,
-      "name": "Alerts",
-      "url": "https://skeletonic.com/components/#alerts"
+      "name": "Alertes",
+      "url": "https://skeletonic.com/fr/composants/#alerts"
     },
     {
       "@type": "ListItem",
       "position": 14,
-      "name": "Loaders",
-      "url": "https://skeletonic.com/components/#loaders"
+      "name": "Indicateurs de chargement",
+      "url": "https://skeletonic.com/fr/composants/#loaders"
     },
     {
       "@type": "ListItem",
       "position": 15,
-      "name": "Progress",
-      "url": "https://skeletonic.com/components/#progress"
+      "name": "Progression",
+      "url": "https://skeletonic.com/fr/composants/#progress"
     },
     {
       "@type": "ListItem",
       "position": 16,
-      "name": "Meter",
-      "url": "https://skeletonic.com/components/#meter"
+      "name": "Jauge",
+      "url": "https://skeletonic.com/fr/composants/#meter"
     },
     {
       "@type": "ListItem",
       "position": 17,
-      "name": "Loading placeholders",
-      "url": "https://skeletonic.com/components/#skeleton"
+      "name": "Squelettes de chargement",
+      "url": "https://skeletonic.com/fr/composants/#skeleton"
     },
     {
       "@type": "ListItem",
       "position": 18,
-      "name": "Empty states",
-      "url": "https://skeletonic.com/components/#empty"
+      "name": "États vides",
+      "url": "https://skeletonic.com/fr/composants/#empty"
     },
     {
       "@type": "ListItem",
       "position": 19,
-      "name": "Cards",
-      "url": "https://skeletonic.com/components/#cards"
+      "name": "Cartes",
+      "url": "https://skeletonic.com/fr/composants/#cards"
     },
     {
       "@type": "ListItem",
       "position": 20,
-      "name": "Tables",
-      "url": "https://skeletonic.com/components/#tables"
+      "name": "Tableaux",
+      "url": "https://skeletonic.com/fr/composants/#tables"
     },
     {
       "@type": "ListItem",
       "position": 21,
-      "name": "Summary lists",
-      "url": "https://skeletonic.com/components/#summary-list"
+      "name": "Listes récapitulatives",
+      "url": "https://skeletonic.com/fr/composants/#summary-list"
     },
     {
       "@type": "ListItem",
       "position": 22,
       "name": "Avatars",
-      "url": "https://skeletonic.com/components/#avatar"
+      "url": "https://skeletonic.com/fr/composants/#avatar"
     },
     {
       "@type": "ListItem",
       "position": 23,
-      "name": "Code and keyboard shortcuts",
-      "url": "https://skeletonic.com/components/#code-blocks"
+      "name": "Code et raccourcis clavier",
+      "url": "https://skeletonic.com/fr/composants/#code-blocks"
     },
     {
       "@type": "ListItem",
       "position": 24,
-      "name": "Lists",
-      "url": "https://skeletonic.com/components/#lists"
+      "name": "Listes",
+      "url": "https://skeletonic.com/fr/composants/#lists"
     },
     {
       "@type": "ListItem",
       "position": 25,
-      "name": "Dividers",
-      "url": "https://skeletonic.com/components/#dividers"
+      "name": "Séparateurs",
+      "url": "https://skeletonic.com/fr/composants/#dividers"
     },
     {
       "@type": "ListItem",
       "position": 26,
-      "name": "Link effects",
-      "url": "https://skeletonic.com/components/#link-effects"
+      "name": "Effets de lien",
+      "url": "https://skeletonic.com/fr/composants/#link-effects"
     },
     {
       "@type": "ListItem",
       "position": 27,
-      "name": "Grid",
-      "url": "https://skeletonic.com/components/#grid"
+      "name": "Grille",
+      "url": "https://skeletonic.com/fr/composants/#grid"
     },
     {
       "@type": "ListItem",
       "position": 28,
-      "name": "Responsive header",
-      "url": "https://skeletonic.com/components/#header"
+      "name": "En-tête adaptatif",
+      "url": "https://skeletonic.com/fr/composants/#header"
     },
     {
       "@type": "ListItem",
       "position": 29,
-      "name": "Media frames",
-      "url": "https://skeletonic.com/components/#avatars"
+      "name": "Cadres multimédias",
+      "url": "https://skeletonic.com/fr/composants/#avatars"
     },
     {
       "@type": "ListItem",
       "position": 30,
-      "name": "Breadcrumbs",
-      "url": "https://skeletonic.com/components/#breadcrumb"
+      "name": "Fil d'Ariane",
+      "url": "https://skeletonic.com/fr/composants/#breadcrumb"
     },
     {
       "@type": "ListItem",
       "position": 31,
-      "name": "Steps",
-      "url": "https://skeletonic.com/components/#steps"
+      "name": "Étapes",
+      "url": "https://skeletonic.com/fr/composants/#steps"
     },
     {
       "@type": "ListItem",
       "position": 32,
-      "name": "Accordions",
-      "url": "https://skeletonic.com/components/#accordions"
+      "name": "Accordéons",
+      "url": "https://skeletonic.com/fr/composants/#accordions"
     },
     {
       "@type": "ListItem",
       "position": 33,
-      "name": "Dropdowns",
-      "url": "https://skeletonic.com/components/#dropdowns"
+      "name": "Menus déroulants",
+      "url": "https://skeletonic.com/fr/composants/#dropdowns"
     },
     {
       "@type": "ListItem",
       "position": 34,
-      "name": "Dialogs",
-      "url": "https://skeletonic.com/components/#modals"
+      "name": "Boîtes de dialogue",
+      "url": "https://skeletonic.com/fr/composants/#modals"
     },
     {
       "@type": "ListItem",
       "position": 35,
-      "name": "Tooltips",
-      "url": "https://skeletonic.com/components/#tooltips"
+      "name": "Infobulles",
+      "url": "https://skeletonic.com/fr/composants/#tooltips"
     }
   ]
 }
