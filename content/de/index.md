@@ -13,7 +13,7 @@ keywords: "CSS, stylus, CSS-Framework, OKLCH, CSS Grid, Container Queries, View 
 language: de
 translation_key: "/"
 name: "Skeletonic"
-logo: "/images/logo.svg"
+logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"
 banner: "https://cloudcdn.pro/skeletonic/v1/banner/skeletonic.webp"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
@@ -62,7 +62,7 @@ foot_d_2_url: "https://twitter.com/AkandeAI"
 ---
 
 <div class="roots-guide">
-  <img class="roots-logo" src="/images/logo.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
+  <img class="roots-logo" src="https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg" alt="Skeletonic" width="642" height="565" fetchpriority="high">
   <div class="roots-start">
     <a class="roots-button" href="#start">Skeletonic einbinden</a>
     <a class="roots-secondary" href="/de/komponenten/">Komponenten entdecken</a>

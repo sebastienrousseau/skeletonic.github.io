@@ -9,7 +9,7 @@ keywords: "journal des modifications skeletonic, notes de version, v2.0.0, oklch
 language: fr
 translation_key: "/changelog/"
 name: "Skeletonic"
-logo: "/images/logo.svg"
+logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"

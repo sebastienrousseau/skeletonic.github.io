@@ -10,7 +10,7 @@ keywords: "skeletonic, über uns, stylus, CSS-Framework, Philosophie"
 language: de
 translation_key: "/about/"
 name: "Skeletonic"
-logo: "/images/logo.svg"
+logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"
 icon_apple: "https://cloudcdn.pro/cmn/v1/icons/192x192.png"
 img_origin: "https://cloudcdn.pro"
 form_origin: "https://formspree.io"
