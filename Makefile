@@ -28,6 +28,7 @@ build:
 	python3 scripts/sync-primary-nav.py public
 	python3 scripts/locale-switcher.py public
 	python3 scripts/enrich-jsonld.py public
+	python3 scripts/link-components.py public static/css/components
 	ssg audit -o public -f ssg.toml --skip-network
 	python3 scripts/check-sri.py public
 	python3 scripts/cdn-hints.py public

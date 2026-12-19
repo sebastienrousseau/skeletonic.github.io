@@ -5,6 +5,7 @@ import contextlib
 import importlib.util
 import io
 import json
+import re
 import runpy
 import sys
 import tempfile
@@ -27,6 +28,7 @@ nav = load("sync-primary-nav")
 prune = load("prune-output")
 enrich = load("enrich-jsonld")
 indexnow = load("indexnow")
+linker = load("link-components")
 images = load("check-images")
 hints = load("cdn-hints")
 EVERY = frozenset(switcher.LANGUAGES)
@@ -440,6 +442,130 @@ class IndexNowTest(unittest.TestCase):
         for argv in (["indexnow.py"], ["indexnow.py", "a", "b", "c", "--wet"]):
             with self.assertRaises(SystemExit):
                 indexnow.main(argv)
+
+
+class LinkComponentsTest(unittest.TestCase):
+    BASE = '<link rel="stylesheet" href="/css/skeletonic-ui-base.min.css">'
+
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.css = self.root / "css"
+        self.site = self.root / "site"
+        self.css.mkdir()
+        self.site.mkdir()
+        policy = self.root / "skeletonic-ui.json"
+        policy.write_text(json.dumps({"components": ["card", "modal", "table"]}), encoding="utf-8")
+        self.policy, linker.POLICY = linker.POLICY, policy
+        (self.css / "card.min.css").write_text(".card{padding:1rem}.card>.card-title{margin:0}", encoding="utf-8")
+        (self.css / "modal.min.css").write_text(
+            "@layer skeletonic{@layer skeletonic.components{.modal.is-open{display:block}}}"
+            "@keyframes pop{from{opacity:0}to{opacity:1}}body:has(dialog[open]){overflow:hidden}",
+            encoding="utf-8",
+        )
+        (self.css / "table.min.css").write_text("table tbody tr:nth-child(2n){color:red}", encoding="utf-8")
+        (self.root / "skeletonic-ui-base.min.css").write_text(".row{display:flex}", encoding="utf-8")
+
+    def tearDown(self) -> None:
+        linker.POLICY = self.policy
+        self.tmp.cleanup()
+
+    def page(self, name: str, body: str, head: str = "") -> Path:
+        path = self.site / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(f"<html><head>{self.BASE}{head}</head><body>{body}</body></html>", encoding="utf-8")
+        return path
+
+    def test_split_top_ignores_commas_in_parentheses_and_brackets(self) -> None:
+        self.assertEqual(linker.split_top(' a, :is(b, c) ,[d="e,f"] ,'), ["a", ":is(b, c)", '[d="e,f"]'])
+
+    def test_selectors_walks_nested_rules_and_skips_keyframes_comments_and_strings(self) -> None:
+        css = (
+            '@charset "UTF-8";@layer a,b;/* .x{} */@media (min-width:1px){.a,.b>.c{content:"}{"}}'
+            "@-webkit-keyframes k{0%{top:0}}@layer a{.d:hover{color:red}}}"
+        )
+        self.assertEqual(linker.selectors(css), [".a", ".b>.c", ".d:hover"])
+
+    def test_reduce_drops_state_and_keeps_compounds(self) -> None:
+        self.assertEqual(linker.reduce(".nav > li:not(.x) a.is-active::after"), [".nav", "li", "a"])
+        self.assertEqual(linker.reduce('.btn[aria-pressed="true"]+.btn'), [".btn", ".btn"])
+        self.assertIsNone(linker.reduce("html:has(.modal) body"))
+        self.assertIsNone(linker.reduce(":root"))
+
+    def test_requirement_reads_tag_classes_and_ids(self) -> None:
+        self.assertEqual(linker.requirement("DIV.a.b#c"), ("div", frozenset({"a", "b"}), frozenset({"c"})))
+        self.assertEqual(linker.requirement("*.a"), (None, frozenset({"a"}), frozenset()))
+        self.assertEqual(linker.requirement(".a"), (None, frozenset({"a"}), frozenset()))
+        with self.assertRaises(ValueError):
+            linker.requirement("a\\:b")
+
+    def test_facts_reads_markup_inline_and_local_scripts(self) -> None:
+        (self.site / "js").mkdir()
+        (self.site / "js/app.js").write_text("el.classList.add('modal')", encoding="utf-8")
+        text = (
+            '<table id="t"><tr><td class="x  y">1</td></tr></table><p class="">'
+            "<script>make('Card')</script><script src=\"/js/app.js?v=1\"></script>"
+            '<script src="/js/missing.js"></script><script src="https://cdn.test/x.js"></script>'
+        )
+        page = linker.facts(text, self.site)
+        self.assertTrue({"html", "body", "table", "tbody", "td", "card", "modal"} <= page.tags)
+        self.assertTrue({"x", "y", "Card", "modal"} <= page.classes)
+        self.assertIn("t", page.ids)
+        self.assertEqual(page.sources, ["/js/app.js?v=1", "/js/missing.js"])
+
+    def linked(self, path: Path) -> str:
+        """The UI stylesheet a page links, which replaces the base link."""
+        text = path.read_text()
+        self.assertNotIn(self.BASE, text)
+        found = re.findall(r'<link rel="stylesheet" href="/css/ui/([0-9a-f]{16})\.min\.css">', text)
+        self.assertEqual(len(found), 1)
+        return (self.site / "css/ui" / f"{found[0]}.min.css").read_text()
+
+    def test_link_joins_the_base_and_the_page_components_in_bundle_order(self) -> None:
+        cards = self.page("cards/index.html", '<table><tr><td></td></tr></table><div class="card"></div>')
+        again = self.page("again/index.html", '<div class="card"></div><table><tr></tr></table>')
+        plain = self.page("index.html", '<p class="card-title">no card</p>')
+        modal = self.page("m/index.html", "", '<script>open("modal")</script>')
+        other = self.site / "other.html"
+        other.write_text("<html><head></head></html>", encoding="utf-8")
+        self.assertEqual(linker.link(self.site, self.css), (4, 5))
+        base, card, table, dialog = (
+            path.read_text()
+            for path in (self.root / "skeletonic-ui-base.min.css", *(self.css / f"{n}.min.css" for n in ("card", "table", "modal")))
+        )
+        self.assertEqual(self.linked(cards), base + card + table)
+        self.assertEqual(self.linked(modal), base + dialog)
+        self.assertEqual(self.linked(plain), base)
+        self.assertEqual(other.read_text(), "<html><head></head></html>")
+        self.assertEqual(len(list((self.site / "css/ui").iterdir())), 3)
+        href = re.compile(r'href="(/css/ui/[0-9a-f]+\.min\.css)"')
+        self.assertEqual(href.findall(again.read_text()), href.findall(cards.read_text()))
+        before = cards.read_text()
+        self.assertEqual(linker.link(self.site, self.css), (4, 5))
+        self.assertEqual(cards.read_text(), before)
+
+    def test_main_reports_and_refuses(self) -> None:
+        self.page("index.html", '<div class="card"></div>')
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(linker.main(["link-components.py", str(self.site), str(self.css)]), 0)
+        self.assertIn("1 pages, 1.0 components each", out.getvalue())
+        with self.assertRaises(SystemExit):
+            linker.main(["link-components.py", str(self.css), str(self.css)])
+        with self.assertRaises(SystemExit):
+            linker.main(["link-components.py"])
+
+    def test_entry_point_with_the_vendored_stylesheets(self) -> None:
+        self.page("index.html", '<div class="card"><button class="btn">x</button></div>')
+        argv = sys.argv
+        sys.argv = ["link-components.py", str(self.site), str(SCRIPTS.parent / "static/css/components")]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as done:
+                runpy.run_path(str(SCRIPTS / "link-components.py"), run_name="__main__")
+        finally:
+            sys.argv = argv
+        self.assertEqual(done.exception.code, 0)
+        self.assertIn("/css/ui/", (self.site / "index.html").read_text())
 
 
 class CheckImagesTest(unittest.TestCase):
