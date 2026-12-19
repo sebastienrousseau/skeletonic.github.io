@@ -3,10 +3,12 @@ title: "Skeletonic CSS: registro de cambios y notas de versión"
 description: "Lee las notas de versión de Skeletonic CSS: nuevas funciones, correcciones y cambios en las hojas de estilos. Comprueba qué ha cambiado antes de actualizar."
 layout: page
 permalink: https://skeletonic.com/es/registro-de-cambios/
+date: 2026-05-03
 author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "skeletonic registro de cambios, notas de versión, v2.0.0, oklch, css grid, container queries, view transitions, semver"
 language: es
+schema_type: "TechArticle"
 translation_key: "/changelog/"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"

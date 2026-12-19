@@ -3,10 +3,12 @@ title: "Skeletonic CSS の変更履歴とリリースノート"
 description: "Skeletonic CSS のリリースノートで、新機能、修正、スタイルシートの変更点を確認できます。アップグレード前に変更内容をご確認ください。最新版から過去のリリースまで、バージョンごとに日付の新しい順でまとめています。"
 layout: page
 permalink: https://skeletonic.com/ja/henkou-rireki/
+date: 2026-05-03
 author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "skeletonic 変更履歴、リリースノート、v2.0.0、oklch、css grid、コンテナクエリ、view transitions、semver"
 language: ja
+schema_type: "TechArticle"
 translation_key: "/changelog/"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"
