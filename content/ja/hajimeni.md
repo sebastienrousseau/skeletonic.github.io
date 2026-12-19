@@ -27,7 +27,7 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "0.0.16"
+software_version: "0.0.17"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "はじめに"
 nav_1_url: "/ja/hajimeni/"
@@ -73,17 +73,17 @@ headline: "Skeletonic CSS のインストール"
 1 つのコマンドで、動作する HTML ページと Stylus のエントリを生成します：
 
 ```bash
-npx @sebastienrousseau/skeletonic-stylus@0.0.16 init
+npx @sebastienrousseau/skeletonic-stylus@0.0.17 init
 ```
 
 カレントディレクトリに `styles/index.styl` と動作する `index.html` の雛形を生成します。どちらも CDN のバンドルを参照しています。`index.html` を開けば、すぐに使い始められます。
 
 ```bash
 # Add a single component's source to your project tree:
-npx @sebastienrousseau/skeletonic-stylus@0.0.16 add card
+npx @sebastienrousseau/skeletonic-stylus@0.0.17 add card
 
 # List everything available:
-npx @sebastienrousseau/skeletonic-stylus@0.0.16 list
+npx @sebastienrousseau/skeletonic-stylus@0.0.17 list
 ```
 
 ## 1. ダウンロードとインストール
@@ -94,13 +94,13 @@ Skeletonic は **pnpm**、**npm**、**yarn** でインストールするか、CD
 
 ```bash
 # pnpm
-pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16
+pnpm add @sebastienrousseau/skeletonic-stylus@0.0.17
 
 # npm
-npm install @sebastienrousseau/skeletonic-stylus@0.0.16
+npm install @sebastienrousseau/skeletonic-stylus@0.0.17
 
 # yarn
-yarn add @sebastienrousseau/skeletonic-stylus@0.0.16
+yarn add @sebastienrousseau/skeletonic-stylus@0.0.17
 ```
 
 ### CDN から
@@ -111,32 +111,32 @@ yarn add @sebastienrousseau/skeletonic-stylus@0.0.16
 <!-- jsDelivr -->
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css"
   integrity="sha384-+dBUSaihV0pzRzon3KXWX1sRPmtUk2A6yqv7uuNCIwAr8bo/q4yh71BuAgo4ix/n"
   crossorigin="anonymous">
 
 <!-- unpkg -->
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css"
+  href="https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css"
   integrity="sha384-+dBUSaihV0pzRzon3KXWX1sRPmtUk2A6yqv7uuNCIwAr8bo/q4yh71BuAgo4ix/n"
   crossorigin="anonymous">
 ```
 
-integrity の値は、両方の CDN で固定している 0.0.16 のコアスタイルシートに対応します。パッケージのバージョンを変えるときは更新してください。
+integrity の値は、両方の CDN で固定している 0.0.17 のコアスタイルシートに対応します。パッケージのバージョンを変えるときは更新してください。
 
 ### その他の CDN
 
 | CDN | URL | HTTPS | ファイル結合 |
 |---|---|---|---|
-| **jsDelivr** | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css` | はい | はい |
-| **unpkg** | `https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css` | はい | いいえ |
+| **jsDelivr** | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css` | はい | はい |
+| **unpkg** | `https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css` | はい | いいえ |
 
 ### GitHub のリリースをダウンロード
 
-[GitHub リリース v0.0.16][release] に添付された npm の tarball をダウンロードします。このガイドで使っているパッケージバージョンの、コンパイル済み CSS と Stylus のソースが含まれています。
+[GitHub リリース v0.0.17][release] に添付された npm の tarball をダウンロードします。このガイドで使っているパッケージバージョンの、コンパイル済み CSS と Stylus のソースが含まれています。
 
-[release]: https://github.com/sebastienrousseau/skeletonic-stylus/releases/tag/v0.0.16
+[release]: https://github.com/sebastienrousseau/skeletonic-stylus/releases/tag/v0.0.17
 
 ### GitHub のリポジトリをクローン
 
@@ -205,9 +205,9 @@ Skeletonic はデザイントークンを **CSS カスタムプロパティ**と
   <head>
     <meta charset="utf-8">
     <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css">
+          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css">
     <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic-ui.min.css">
+          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic-ui.min.css">
   </head>
   <body class="container">
     <h1>It works.</h1>
@@ -223,10 +223,11 @@ HTML をブラウザで開きます。見出しはビューポートに合わせ
 パッケージには Stylus のソース、コンパイル済みのスタイルシート、CLI、CycloneDX の SBOM が含まれています。
 
 ```text
-@sebastienrousseau/skeletonic-stylus@0.0.16
+@sebastienrousseau/skeletonic-stylus@0.0.17
 ├── css/
 │   ├── core/
 │   ├── animations/
+│   ├── components/
 │   ├── fonts/
 │   ├── hebrew-fonts/
 │   └── palettes/
@@ -239,13 +240,13 @@ HTML をブラウザで開きます。見出しはビューポートに合わせ
 
 ## よくある質問
 
-**Skeletonic はどうやってインストールしますか？**`pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16` を実行します。またはコンパイル済みの CSS を CDN から直接読み込みます。ビルド工程は不要です。
+**Skeletonic はどうやってインストールしますか？**`pnpm add @sebastienrousseau/skeletonic-stylus@0.0.17` を実行します。またはコンパイル済みの CSS を CDN から直接読み込みます。ビルド工程は不要です。
 
 **JavaScript は必要ですか？**いいえ。コアスタイルシートは純粋な CSS で、実行時のオーバーヘッドはありません。コンポーネントは JS を 1 行も書かずに動作します。
 
 **WCAG 2.2 に対応していますか？**Skeletonic には、見えるフォーカススタイル、動きの軽減への対応、ライトとダークのパレットが含まれます。
 
-**gzip でどのくらいの大きさですか？**Skeletonic Starter は gzip で 1 kB 未満です。0.0.16 のコアは gzip で 2.44 KiB、UI スタイルシートを読み込むとさらに 16.47 KiB 増えます。
+**gzip でどのくらいの大きさですか？**Skeletonic Starter は gzip で 1 kB 未満です。0.0.17 のコアは gzip で 2.44 KiB、UI スタイルシートを読み込むとさらに 16.47 KiB 増えます。
 
 **ライセンスは何ですか？**MIT と Apache 2.0 のデュアルライセンスで、プロジェクトに合う方を選べます。商用でも個人でも無料です。
 
@@ -259,7 +260,7 @@ HTML をブラウザで開きます。見出しはビューポートに合わせ
       "name": "Skeletonic はどうやってインストールしますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16 を実行します。またはコンパイル済みの CSS を CDN から直接読み込みます。ビルド工程は不要です。"
+        "text": "pnpm add @sebastienrousseau/skeletonic-stylus@0.0.17 を実行します。またはコンパイル済みの CSS を CDN から直接読み込みます。ビルド工程は不要です。"
       }
     },
     {
@@ -283,7 +284,7 @@ HTML をブラウザで開きます。見出しはビューポートに合わせ
       "name": "Skeletonic は gzip でどのくらいの大きさですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Skeletonic Starter は gzip で 1 kB 未満です。0.0.16 のコアは gzip で 2.44 KiB、UI スタイルシートを読み込むとさらに 16.47 KiB 増えます。"
+        "text": "Skeletonic Starter は gzip で 1 kB 未満です。0.0.17 のコアは gzip で 2.44 KiB、UI スタイルシートを読み込むとさらに 16.47 KiB 増えます。"
       }
     },
     {

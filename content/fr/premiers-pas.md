@@ -27,7 +27,7 @@ software_name: "Skeletonic"
 software_language: "CSS"
 software_runtime: "Any modern browser"
 software_repo: "https://github.com/sebastienrousseau/skeletonic-stylus"
-software_version: "0.0.16"
+software_version: "0.0.17"
 software_licence: "https://opensource.org/licenses/MIT"
 nav_1_label: "Premiers pas"
 nav_1_url: "/fr/premiers-pas/"
@@ -73,17 +73,17 @@ Commencez par le Core pour une remise à zéro, une typographie fluide et une mi
 Générez une page HTML fonctionnelle et un point d'entrée Stylus à l'aide d'une seule commande :
 
 ```bash
-npx @sebastienrousseau/skeletonic-stylus@0.0.16 init
+npx @sebastienrousseau/skeletonic-stylus@0.0.17 init
 ```
 
 Crée `styles/index.styl` et un `index.html` fonctionnel dans le répertoire courant, tous deux pointant vers le bundle CDN. Ouvrez `index.html` et c'est parti.
 
 ```bash
 # Add a single component's source to your project tree:
-npx @sebastienrousseau/skeletonic-stylus@0.0.16 add card
+npx @sebastienrousseau/skeletonic-stylus@0.0.17 add card
 
 # List everything available:
-npx @sebastienrousseau/skeletonic-stylus@0.0.16 list
+npx @sebastienrousseau/skeletonic-stylus@0.0.17 list
 ```
 
 ## 1. Télécharger et installer
@@ -94,13 +94,13 @@ Vous pouvez installer Skeletonic via **pnpm**, **npm** ou **yarn**, ou le charge
 
 ```bash
 # pnpm
-pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16
+pnpm add @sebastienrousseau/skeletonic-stylus@0.0.17
 
 # npm
-npm install @sebastienrousseau/skeletonic-stylus@0.0.16
+npm install @sebastienrousseau/skeletonic-stylus@0.0.17
 
 # yarn
-yarn add @sebastienrousseau/skeletonic-stylus@0.0.16
+yarn add @sebastienrousseau/skeletonic-stylus@0.0.17
 ```
 
 ### À partir d'un CDN
@@ -111,32 +111,32 @@ Si vous n'avez besoin que du CSS compilé, insérez l'un de ces éléments dans 
 <!-- jsDelivr -->
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css"
+  href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css"
   integrity="sha384-+dBUSaihV0pzRzon3KXWX1sRPmtUk2A6yqv7uuNCIwAr8bo/q4yh71BuAgo4ix/n"
   crossorigin="anonymous">
 
 <!-- unpkg -->
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css"
+  href="https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css"
   integrity="sha384-+dBUSaihV0pzRzon3KXWX1sRPmtUk2A6yqv7uuNCIwAr8bo/q4yh71BuAgo4ix/n"
   crossorigin="anonymous">
 ```
 
-La valeur « integrity » s'applique à la feuille de style principale 0.0.16 épinglée sur les deux CDN. Mettez-la à jour quand vous changez de version du paquet.
+La valeur « integrity » s'applique à la feuille de style principale 0.0.17 épinglée sur les deux CDN. Mettez-la à jour quand vous changez de version du paquet.
 
 ### Autres emplacements de CDN
 
 | CDN | URL | HTTPS | Combo |
 |---|---|---|---|
-| **jsDelivr** | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css` | Oui | Oui |
-| **unpkg** | `https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css` | Oui | Non |
+| **jsDelivr** | `https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css` | Oui | Oui |
+| **unpkg** | `https://unpkg.com/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css` | Oui | Non |
 
 ### Télécharger la release GitHub
 
-Téléchargez l'archive npm jointe à [la release GitHub v0.0.16][release]. Elle contient les fichiers CSS compilés et les sources Stylus correspondant à la version du paquet utilisée tout au long de ce guide.
+Téléchargez l'archive npm jointe à [la release GitHub v0.0.17][release]. Elle contient les fichiers CSS compilés et les sources Stylus correspondant à la version du paquet utilisée tout au long de ce guide.
 
-[release]: https://github.com/sebastienrousseau/skeletonic-stylus/releases/tag/v0.0.16
+[release]: https://github.com/sebastienrousseau/skeletonic-stylus/releases/tag/v0.0.17
 
 ### Cloner le dépôt GitHub
 
@@ -207,9 +207,9 @@ Une vérification minimale pour savoir si cela a fonctionné :
   <head>
     <meta charset="utf-8">
     <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic.min.css">
+          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic.min.css">
     <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.16/css/core/skeletonic-ui.min.css">
+          href="https://cdn.jsdelivr.net/npm/@sebastienrousseau/skeletonic-stylus@0.0.17/css/core/skeletonic-ui.min.css">
   </head>
   <body class="container">
     <h1>It works.</h1>
@@ -225,10 +225,11 @@ Ouvrez le code HTML dans votre navigateur. Le titre s'adapte à la taille de la 
 Le paquet contient le code source Stylus, les feuilles de style compilées, l'interface en ligne de commande (CLI) et la SBOM CycloneDX.
 
 ```text
-@sebastienrousseau/skeletonic-stylus@0.0.16
+@sebastienrousseau/skeletonic-stylus@0.0.17
 ├── css/
 │   ├── core/
 │   ├── animations/
+│   ├── components/
 │   ├── fonts/
 │   ├── hebrew-fonts/
 │   └── palettes/
@@ -241,13 +242,13 @@ Le paquet contient le code source Stylus, les feuilles de style compilées, l'in
 
 ## Foire aux questions
 
-**Comment installer Skeletonic ?** Exécutez `pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16`. Vous pouvez aussi charger le fichier CSS compilé directement depuis un CDN : aucune étape de compilation n'est nécessaire.
+**Comment installer Skeletonic ?** Exécutez `pnpm add @sebastienrousseau/skeletonic-stylus@0.0.17`. Vous pouvez aussi charger le fichier CSS compilé directement depuis un CDN : aucune étape de compilation n'est nécessaire.
 
 **Cela nécessite-t-il JavaScript ?** Non. La feuille de style principale est entièrement en CSS, sans aucun coût d'exécution. Les composants fonctionnent sans aucune ligne de code JavaScript.
 
 **Est-il conforme aux WCAG 2.2 ?** Skeletonic intègre des styles de focus visibles, la prise en charge des animations réduites ainsi que des palettes de couleurs claires et sombres.
 
-**Quelle est la taille après compression gzip ?** Skeletonic Starter pèse moins de 1 ko gzippé. Le Core 0.0.16 pèse 2,44 KiB gzippé, et la feuille de style UI ajoute 16,47 KiB quand elle est chargée avec lui.
+**Quelle est la taille après compression gzip ?** Skeletonic Starter pèse moins de 1 ko gzippé. Le Core 0.0.17 pèse 2,44 KiB gzippé, et la feuille de style UI ajoute 16,47 KiB quand elle est chargée avec lui.
 
 **Sous quelle licence est-il distribué ?** Il bénéficie d'une double licence MIT et Apache 2.0 : choisissez celle qui convient le mieux à votre projet. Il est gratuit pour un usage commercial et personnel.
 
@@ -261,7 +262,7 @@ Le paquet contient le code source Stylus, les feuilles de style compilées, l'in
       "name": "Comment installer Skeletonic ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Exécutez pnpm add @sebastienrousseau/skeletonic-stylus@0.0.16. Vous pouvez aussi charger le CSS compilé directement depuis un CDN : aucune étape de compilation n'est nécessaire."
+        "text": "Exécutez pnpm add @sebastienrousseau/skeletonic-stylus@0.0.17. Vous pouvez aussi charger le CSS compilé directement depuis un CDN : aucune étape de compilation n'est nécessaire."
       }
     },
     {
@@ -285,7 +286,7 @@ Le paquet contient le code source Stylus, les feuilles de style compilées, l'in
       "name": "Quelle est la taille de Skeletonic après compression gzip ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Skeletonic Starter pèse moins de 1 ko gzippé. Le Core 0.0.16 pèse 2,44 KiB gzippé, et la feuille de style UI ajoute 16,47 KiB quand elle est chargée avec lui."
+        "text": "Skeletonic Starter pèse moins de 1 ko gzippé. Le Core 0.0.17 pèse 2,44 KiB gzippé, et la feuille de style UI ajoute 16,47 KiB quand elle est chargée avec lui."
       }
     },
     {
