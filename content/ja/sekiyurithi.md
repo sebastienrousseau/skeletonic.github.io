@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS のセキュリティとソフトウェアサプライチェーン"
-description: "Skeletonic プロジェクトがビルドとリリースのプロセスをどう守り、ソフトウェア部品表を公開し、セキュリティ問題の報告にどう対応するかを説明します。"
+description: "Skeletonic プロジェクトがビルドとリリースのプロセスをどう守り、ソフトウェア部品表を公開し、セキュリティ問題の報告にどう対応するかを説明します。リリースの検証と npm の provenance の確認方法も紹介します。"
 layout: page
 permalink: https://skeletonic.com/ja/sekiyurithi/
 date: 2026-04-08

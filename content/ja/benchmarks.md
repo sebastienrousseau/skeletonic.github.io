@@ -1,6 +1,6 @@
 ---
 title: "CSS バンドルサイズのベンチマーク | Skeletonic"
-description: "日付入りの CSS フレームワークのベンチマークで、ミニファイ、gzip、Brotli のバンドルサイズを比較し、CDN のファイルから測定を再現します。"
+description: "日付入りの CSS フレームワークのベンチマークで、ミニファイ、gzip、Brotli のバンドルサイズを比較し、CDN のファイルから測定を再現します。計測した内容、数値を正しく読むための注意点、30 秒で再現する手順も説明します。"
 layout: page
 permalink: https://skeletonic.com/ja/benchmarks/
 date: 2026-04-30

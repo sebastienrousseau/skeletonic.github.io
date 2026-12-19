@@ -1,6 +1,6 @@
 ---
 title: "CSS デザイントークンとカスタムプロパティ | Skeletonic"
-description: "CSS カスタムプロパティで Skeletonic CSS の色、タイポグラフィ、余白、フォーカススタイルをカスタマイズし、変更を 1 つのセクションだけに限定する方法を紹介します。"
+description: "CSS カスタムプロパティで Skeletonic CSS の色、タイポグラフィ、余白、フォーカススタイルをカスタマイズし、変更を 1 つのセクションだけに限定する方法を紹介します。グレースケールや文字サイズのスケールも一覧できます。"
 layout: page
 permalink: https://skeletonic.com/ja/tokens/
 date: 2026-04-30
