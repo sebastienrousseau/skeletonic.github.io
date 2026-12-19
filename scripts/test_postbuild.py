@@ -27,6 +27,8 @@ nav = load("sync-primary-nav")
 prune = load("prune-output")
 enrich = load("enrich-jsonld")
 indexnow = load("indexnow")
+images = load("check-images")
+hints = load("cdn-hints")
 EVERY = frozenset(switcher.LANGUAGES)
 
 PAGE = (
@@ -439,6 +441,125 @@ class IndexNowTest(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 indexnow.main(argv)
 
+
+class CheckImagesTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.site = Path(self.tmp.name)
+        (self.site / "css").mkdir()
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def write(self, name: str, text: str) -> None:
+        (self.site / name).write_text(text, encoding="utf-8")
+
+    def test_accepts_cloudcdn_images_and_inline_data(self) -> None:
+        self.write("index.html", '<img src="https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg">')
+        self.write("css/site.css", "a{background:url(\"data:image/svg+xml,%3Csvg%3E\")}")
+        self.assertEqual(images.findings(self.site), [])
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(images.main(["check-images.py", str(self.site)]), 0)
+        self.assertIn("images: 0 served", out.getvalue())
+
+    def test_refuses_an_image_file(self) -> None:
+        (self.site / "favicon.ICO").write_bytes(b"\0")
+        self.assertEqual(images.findings(self.site), ["FILE favicon.ICO"])
+
+    def test_refuses_images_at_other_addresses(self) -> None:
+        self.write(
+            "index.html",
+            '<meta content="https://skeletonic.com/og.png"><img srcset="/a.avif 1x, b.webp 2x">'
+            '<img src="https://cloudcdn.pro.evil.test/x.jpg">',
+        )
+        self.write("site.webmanifest", '{"icons":[{"src":"/icon.svg"}]}')
+        self.write("css/site.css", "b{background:url(../hero.JPEG)}")
+        self.assertEqual(
+            images.findings(self.site),
+            [
+                "LINK css/site.css -> ../hero.JPEG",
+                "LINK index.html -> https://skeletonic.com/og.png",
+                "LINK index.html -> /a.avif",
+                "LINK index.html -> b.webp",
+                "LINK index.html -> https://cloudcdn.pro.evil.test/x.jpg",
+                "LINK site.webmanifest -> /icon.svg",
+            ],
+        )
+
+    def test_main_reports_and_fails(self) -> None:
+        for n in range(12):
+            (self.site / f"{n:02}.png").write_bytes(b"\0")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(images.main(["check-images.py", str(self.site)]), 1)
+        self.assertIn("FILE 09.png", out.getvalue())
+        self.assertNotIn("FILE 10.png", out.getvalue())
+        self.assertIn("images: 12 served outside cloudcdn.pro", out.getvalue())
+
+    def test_main_checks_arguments(self) -> None:
+        for argv in (["check-images.py"], ["check-images.py", str(self.site / "missing")]):
+            with self.assertRaises(SystemExit):
+                images.main(argv)
+
+    def test_entry_point(self) -> None:
+        argv = sys.argv
+        sys.argv = ["check-images.py", str(self.site)]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as done:
+                runpy.run_path(str(SCRIPTS / "check-images.py"), run_name="__main__")
+        finally:
+            sys.argv = argv
+        self.assertEqual(done.exception.code, 0)
+
+
+class CdnHintsTest(unittest.TestCase):
+    CDN_IMG = '<img src="https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg" alt="Logo">'
+    LOGO = '<img src="https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg" alt="" width="32">'
+
+    def test_preconnects_a_page_with_cdn_images_once(self) -> None:
+        page = f'<html><head><meta charset="utf-8" /><title>T</title></head><body>{self.CDN_IMG}</body></html>'
+        hinted = hints.hinted(page)
+        self.assertIn('<meta charset="utf-8" />' + hints.HINT + "<title>", hinted)
+        self.assertIsNone(hints.hinted(hinted))
+
+    def test_leaves_pages_without_cdn_images_or_charset(self) -> None:
+        self.assertIsNone(hints.hinted('<meta charset="utf-8"><a href="https://cloudcdn.pro/x.svg">'))
+        self.assertIsNone(hints.hinted(self.CDN_IMG))
+        icon = '<meta charset="utf-8"><link rel="icon" href="https://cloudcdn.pro/f.ico">'
+        self.assertIsNotNone(hints.hinted(icon))
+
+    def test_lowers_the_priority_of_decorative_cdn_images_only(self) -> None:
+        page = f'<meta charset="utf-8">{self.LOGO}{self.CDN_IMG}<img src="/local.svg" alt="">'
+        hinted = hints.hinted(page)
+        self.assertEqual(hinted.count('fetchpriority="low"'), 1)
+        self.assertIn('alt="" fetchpriority="low" width="32">', hinted)
+        self.assertIsNone(hints.hinted(hinted))
+        self.assertIn('fetchpriority="low"', hints.hinted(self.LOGO))
+
+    def test_main_and_entry_point(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            (site / "a").mkdir()
+            (site / "a/index.html").write_text(f'<meta charset="utf-8">{self.CDN_IMG}', encoding="utf-8")
+            (site / "index.html").write_text('<meta charset="utf-8">', encoding="utf-8")
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertEqual(hints.main(["cdn-hints.py", str(site)]), 0)
+            self.assertIn("hinted 1 pages", out.getvalue())
+            self.assertIn(hints.HINT, (site / "a/index.html").read_text())
+            argv = sys.argv
+            sys.argv = ["cdn-hints.py", str(site)]
+            try:
+                with contextlib.redirect_stdout(out), self.assertRaises(SystemExit) as done:
+                    runpy.run_path(str(SCRIPTS / "cdn-hints.py"), run_name="__main__")
+            finally:
+                sys.argv = argv
+            self.assertEqual(done.exception.code, 0)
+            self.assertIn("hinted 0 pages", out.getvalue())
+            for argv in (["cdn-hints.py"], ["cdn-hints.py", str(site / "missing")]):
+                with self.assertRaises(SystemExit):
+                    hints.main(argv)
 
 class EntryPointTest(unittest.TestCase):
     def run_script(self, name: str, site: Path) -> str:
