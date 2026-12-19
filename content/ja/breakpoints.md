@@ -1,6 +1,6 @@
 ---
 title: "レスポンシブ CSS のブレークポイント | Skeletonic"
-description: "Skeletonic CSS のコンテナがビューポートのサイズにどう適応するかと、別のレイアウトが必要なときに使うブレークポイントを解説します。"
+description: "Skeletonic CSS のコンテナがビューポートのサイズにどう適応するかと、別のレイアウトが必要なときに使うブレークポイントを解説します。ブレークポイントが多い理由と、普段は意識しなくてよい理由も詳しく説明します。"
 layout: page
 permalink: https://skeletonic.com/ja/breakpoints/
 date: 2026-04-30

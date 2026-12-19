@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS へのコントリビュート | 開発者ガイド"
-description: "Skeletonic CSS にプルリクエストを送る前に、バグの報告、変更の提案、ローカルでのパッケージのビルド、チェックの実行の方法を確認しましょう。"
+description: "Skeletonic CSS にプルリクエストを送る前に、バグの報告、変更の提案、ローカルでのパッケージのビルド、チェックの実行の方法を確認しましょう。コードの規約、プルリクエストの流れ、行動規範もあわせてまとめています。"
 layout: page
 permalink: https://skeletonic.com/ja/kouken/
 date: 2026-04-08

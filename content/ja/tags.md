@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS のドキュメントをトピック別に見る"
-description: "レスポンシブレイアウト、アクセシビリティ、スタイル、フレームワークのコンポーネントリファレンスなど、Skeletonic CSS のガイドをトピック別に探せます。"
+description: "レスポンシブレイアウト、アクセシビリティ、スタイル、フレームワークのコンポーネントリファレンスなど、Skeletonic CSS のガイドをトピック別に探せます。注目のタグから、関連するガイドやリファレンスのページへすぐに移動できます。"
 layout: page
 permalink: https://skeletonic.com/ja/tags/
 date: 2026-04-08

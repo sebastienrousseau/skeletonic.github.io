@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS のアクセシビリティと WCAG 2.2 対応"
-description: "Skeletonic がキーボードフォーカス、コントラスト、スキップリンク、動きの軽減、ライト／ダークテーマをどう扱うかと、サイトでまだテストすべき点を解説します。"
+description: "Skeletonic がキーボードフォーカス、コントラスト、スキップリンク、動きの軽減、ライト／ダークテーマをどう扱うかと、サイトでまだテストすべき点を解説します。標準の RTL 対応やオプトインできるミックスインも紹介します。"
 layout: page
 permalink: https://skeletonic.com/ja/akseshibirithi/
 date: 2026-04-08

@@ -1,6 +1,6 @@
 ---
 title: "CSS ユーティリティクラス | Skeletonic"
-description: "レイアウト、Flexbox、余白、配置、表示のための Skeletonic CSS ユーティリティクラスと属性セレクタを、実用的な HTML の例とともに紹介します。"
+description: "レイアウト、Flexbox、余白、配置、表示のための Skeletonic CSS ユーティリティクラスと属性セレクタを、実用的な HTML の例とともに紹介します。サイズ、角丸、物理と論理の余白のクラスも確認できます。"
 layout: page
 permalink: https://skeletonic.com/ja/utilities/
 date: 2026-04-30

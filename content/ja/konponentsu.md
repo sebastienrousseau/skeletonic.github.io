@@ -1,6 +1,6 @@
 ---
 title: "ライブ HTML サンプル付き CSS コンポーネント | Skeletonic"
-description: "Skeletonic CSS のボタン、フォーム、カード、アラート、ダイアログ、レスポンシブグリッドを試せます。ライブプレビューを見て、オプションの UI バンドル用の HTML をコピーできます。"
+description: "Skeletonic CSS のボタン、フォーム、カード、アラート、ダイアログ、レスポンシブグリッドを試せます。ライブプレビューを見て、オプションの UI バンドル用の HTML をコピーできます。ナビゲーションやオーバーレイも揃っています。"
 layout: page
 permalink: https://skeletonic.com/ja/konponentsu/
 date: 2026-04-08

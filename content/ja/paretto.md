@@ -1,6 +1,6 @@
 ---
 title: "CSS カラーパレットとブランドトークン | Skeletonic"
-description: "Skeletonic の Material、Tachyons、Web セーフのカラーパレットを紹介します。読みやすいコントラストで色を選ぶためのカラートークンと例があります。"
+description: "Skeletonic の Material、Tachyons、Web セーフのカラーパレットを紹介します。読みやすいコントラストで色を選ぶためのカラートークンと例があります。OKLCH テーマのカスタマイザーで色をその場で試せます。"
 layout: page
 permalink: https://skeletonic.com/ja/paretto/
 date: 2026-04-08
