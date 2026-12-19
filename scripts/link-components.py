@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-"""Link each page to only the Skeletonic UI component stylesheets it uses.
+"""Give each page the Skeletonic UI add-on with only the components it uses.
 
 Pages link /css/skeletonic-ui-base.min.css: the configuration, grid,
-elements and utilities of the UI add-on, without its components. This adds,
-right after that link, one stylesheet holding every component with a rule
-that could match the page: the vendored css/components/<name>.min.css files
-joined in bundle order, written once per set as /css/ui/<hash>.min.css and
-named by its content, so pages that use the same components share one
-cached file. One file, not one per component: a page showing most
-components would otherwise make two dozen requests and outweigh the whole
-bundle.
+elements and utilities of the UI add-on, without its components. This
+replaces that link with one stylesheet: the base, then every component with
+a rule that could match the page, from the vendored
+css/components/<name>.min.css files in bundle order. It is written once per
+set as /css/ui/<hash>.min.css, named by its content, so pages that use the
+same components share one cached file.
+
+One file, as the whole bundle was. A link per component made the components
+pages two dozen requests heavier than the bundle; a base link plus a
+components link was one more render-blocking request, which Lighthouse
+counted as a round trip before the largest paint.
 
 "Could match" is a necessary condition, never a sufficient one, so a
 component the page needs is never left out. Each selector is first reduced
@@ -21,6 +24,8 @@ links nothing. The rule could match when every remaining compound names a
 tag, classes and an id the page has. The page has the tags, classes and ids
 in its markup, the elements the HTML parser always adds, and every word in
 the scripts it runs, since a script may add a class or build an element.
+
+The base is read from the folder above the components folder.
 
 Usage: python3 scripts/link-components.py public static/css/components
 """
@@ -35,8 +40,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 POLICY = ROOT / "skeletonic-ui.json"
 BASE = '<link rel="stylesheet" href="/css/skeletonic-ui-base.min.css">'
-LINK = '\n<link rel="stylesheet" href="/css/ui/{}.min.css">'
-LINKED = re.compile(r'\n<link rel="stylesheet" href="/css/ui/[0-9a-f]+\.min\.css">')
+LINK = '<link rel="stylesheet" href="/css/ui/{}.min.css">'
+LINKED = re.compile(r'<link rel="stylesheet" href="/css/ui/[0-9a-f]{16}\.min\.css">')
 WORD = re.compile(r"[A-Za-z][\w-]*")
 COMPOUND = re.compile(r"^(?P<tag>[A-Za-z][\w-]*|\*)?(?P<rest>(?:[.#][\w-]+)*)$")
 IMPLIED = {"html", "head", "body"}
@@ -186,8 +191,9 @@ def used(page, components_plan):
 
 
 def stylesheet(site, css_dir, names):
-    """Write the joined stylesheet for names; return its link tag."""
-    css = "".join((css_dir / f"{name}.min.css").read_text(encoding="utf-8") for name in names)
+    """Write the base joined with names' components; return its link tag."""
+    files = [css_dir.parent / "skeletonic-ui-base.min.css"] + [css_dir / f"{name}.min.css" for name in names]
+    css = "".join(path.read_text(encoding="utf-8") for path in files)
     digest = hashlib.sha256(css.encode("utf-8")).hexdigest()[:16]
     target = site / "css" / "ui" / f"{digest}.min.css"
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -200,13 +206,12 @@ def link(site, css_dir):
     components_plan = plan(css_dir)
     pages = linked = 0
     for path in sorted(site.rglob("*.html")):
-        # A link from an earlier run is replaced, not added to.
-        text = LINKED.sub("", path.read_text(encoding="utf-8"))
+        # A link from an earlier run is worked out again, not kept.
+        text = LINKED.sub(BASE, path.read_text(encoding="utf-8"))
         if text.count(BASE) != 1:
             continue
         names = used(facts(text, site), components_plan)
-        tag = stylesheet(site, css_dir, names) if names else ""
-        path.write_text(text.replace(BASE, BASE + tag), encoding="utf-8")
+        path.write_text(text.replace(BASE, stylesheet(site, css_dir, names)), encoding="utf-8")
         pages += 1
         linked += len(names)
     return pages, linked

@@ -462,6 +462,7 @@ class LinkComponentsTest(unittest.TestCase):
             encoding="utf-8",
         )
         (self.css / "table.min.css").write_text("table tbody tr:nth-child(2n){color:red}", encoding="utf-8")
+        (self.root / "skeletonic-ui-base.min.css").write_text(".row{display:flex}", encoding="utf-8")
 
     def tearDown(self) -> None:
         linker.POLICY = self.policy
@@ -511,12 +512,14 @@ class LinkComponentsTest(unittest.TestCase):
         self.assertEqual(page.sources, ["/js/app.js?v=1", "/js/missing.js"])
 
     def linked(self, path: Path) -> str:
-        """The components stylesheet a page links, or "" for none."""
-        found = re.findall(r'\n<link rel="stylesheet" href="/css/ui/([0-9a-f]{16})\.min\.css">', path.read_text())
-        self.assertLessEqual(len(found), 1)
-        return (self.site / "css/ui" / f"{found[0]}.min.css").read_text() if found else ""
+        """The UI stylesheet a page links, which replaces the base link."""
+        text = path.read_text()
+        self.assertNotIn(self.BASE, text)
+        found = re.findall(r'<link rel="stylesheet" href="/css/ui/([0-9a-f]{16})\.min\.css">', text)
+        self.assertEqual(len(found), 1)
+        return (self.site / "css/ui" / f"{found[0]}.min.css").read_text()
 
-    def test_link_joins_only_the_components_a_page_can_use_in_bundle_order(self) -> None:
+    def test_link_joins_the_base_and_the_page_components_in_bundle_order(self) -> None:
         cards = self.page("cards/index.html", '<table><tr><td></td></tr></table><div class="card"></div>')
         again = self.page("again/index.html", '<div class="card"></div><table><tr></tr></table>')
         plain = self.page("index.html", '<p class="card-title">no card</p>')
@@ -524,14 +527,15 @@ class LinkComponentsTest(unittest.TestCase):
         other = self.site / "other.html"
         other.write_text("<html><head></head></html>", encoding="utf-8")
         self.assertEqual(linker.link(self.site, self.css), (4, 5))
-        card, table, dialog = (self.css / f"{n}.min.css" for n in ("card", "table", "modal"))
-        self.assertEqual(self.linked(cards), card.read_text() + table.read_text())
-        self.assertEqual(self.linked(modal), dialog.read_text())
-        self.assertEqual(self.linked(plain), "")
-        self.assertIn(self.BASE + "\n<link", cards.read_text())
-        self.assertIn(self.BASE + "</head>", plain.read_text())
+        base, card, table, dialog = (
+            path.read_text()
+            for path in (self.root / "skeletonic-ui-base.min.css", *(self.css / f"{n}.min.css" for n in ("card", "table", "modal")))
+        )
+        self.assertEqual(self.linked(cards), base + card + table)
+        self.assertEqual(self.linked(modal), base + dialog)
+        self.assertEqual(self.linked(plain), base)
         self.assertEqual(other.read_text(), "<html><head></head></html>")
-        self.assertEqual(len(list((self.site / "css/ui").iterdir())), 2)
+        self.assertEqual(len(list((self.site / "css/ui").iterdir())), 3)
         href = re.compile(r'href="(/css/ui/[0-9a-f]+\.min\.css)"')
         self.assertEqual(href.findall(again.read_text()), href.findall(cards.read_text()))
         before = cards.read_text()

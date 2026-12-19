@@ -32,12 +32,12 @@ if (guide) {
       viewport.name = "viewport";
       viewport.content = "width=device-width, initial-scale=1";
       page.head.prepend(viewport);
-      // The UI base, then the components stylesheet this page links
-      // (scripts/link-components.py), which covers every recipe on it.
-      const components = [...document.querySelectorAll('link[rel="stylesheet"][href^="/css/ui/"]')].map(
+      // The UI stylesheet this page links (scripts/link-components.py):
+      // the base and the components that cover every recipe on it.
+      const ui = [...document.querySelectorAll('link[rel="stylesheet"][href^="/css/ui/"]')].map(
         (link) => link.getAttribute("href"),
       );
-      for (const stylesheet of ["/css/skeletonic.min.css", "/css/skeletonic-ui-base.min.css", ...components, "/css/examples.css"]) {
+      for (const stylesheet of ["/css/skeletonic.min.css", ...ui, "/css/examples.css"]) {
         const link = page.createElement("link");
         link.rel = "stylesheet";
         link.href = new URL(stylesheet, location.origin).href;
