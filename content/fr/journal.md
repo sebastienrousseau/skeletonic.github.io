@@ -3,10 +3,12 @@ title: "Journal des modifications de Skeletonic CSS"
 description: "Les notes de version de Skeletonic CSS : nouveautés, correctifs et changements des feuilles de style. Vérifiez ce qui change avant de mettre à jour."
 layout: page
 permalink: https://skeletonic.com/fr/journal/
+date: 2026-05-03
 author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "journal des modifications skeletonic, notes de version, v2.0.0, oklch, CSS Grid, requêtes de conteneur, transitions de vue, SemVer"
 language: fr
+schema_type: "TechArticle"
 translation_key: "/changelog/"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"
