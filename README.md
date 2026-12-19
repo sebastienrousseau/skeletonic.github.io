@@ -23,20 +23,20 @@
 
 **Getting started**
 
-- [Overview](#overview) — architecture and design principles
-- [Quick Start](#quick-start) — build and serve locally in minutes
+- [Overview](#overview): architecture and design principles
+- [Quick Start](#quick-start): build and serve locally in minutes
 
 **Ecosystem & Architecture**
 
-- [Features](#features) — core capabilities and performance highlights
-- [Technology Stack](#technology-stack) — SSG, Rust, and modern web standards
-- [Accessibility & Compliance](#accessibility--compliance) — 100% WCAG 2.1 AAA and Lighthouse scores
+- [Features](#features): core capabilities and performance highlights
+- [Technology Stack](#technology-stack): SSG, Rust, and modern web standards
+- [Accessibility & Compliance](#accessibility--compliance): 100% WCAG 2.1 AAA and Lighthouse scores
 
 **Operational**
 
-- [Development](#development) — make targets, quality gates, and automated testing
-- [Security](#security) — Subresource Integrity (SRI) and Content Security Policy (CSP)
-- [License](#license) — dual Apache-2.0 and MIT licensing
+- [Development](#development): make targets, quality gates, and automated testing
+- [Security](#security): Subresource Integrity (SRI) and Content Security Policy (CSP)
+- [License](#license): dual Apache-2.0 and MIT licensing
 
 ---
 
