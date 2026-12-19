@@ -8,6 +8,7 @@ author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "skeletonic, acerca de, stylus, framework css, filosofía"
 language: es
+schema_type: "TechArticle"
 translation_key: "/about/"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"

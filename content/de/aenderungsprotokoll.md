@@ -3,10 +3,12 @@ title: "Changelog und Release Notes von Skeletonic CSS"
 description: "Die Release Notes von Skeletonic CSS: neue Funktionen, Korrekturen und Änderungen an den Stylesheets. Prüfen Sie vor einem Upgrade, was sich geändert hat."
 layout: page
 permalink: https://skeletonic.com/de/aenderungsprotokoll/
+date: 2026-05-03
 author: Sebastien Rousseau
 theme_color: "#315777"
 keywords: "skeletonic Changelog, Release Notes, v2.0.0, OKLCH, CSS Grid, Container Queries, View Transitions, SemVer"
 language: de
+schema_type: "TechArticle"
 translation_key: "/changelog/"
 name: "Skeletonic"
 logo: "https://cloudcdn.pro/skeletonic/v1/logos/skeletonic.min.svg"
