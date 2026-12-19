@@ -272,9 +272,6 @@ echo ">>> Patching every locale's HTML…"
 find public -type f -name '*.html' -print0 \
   | xargs -0 perl -i -pe 's/ integrity="sha256-[0-9a-f]{32}"//g; s/ crossorigin="anonymous"(?=>)//g'
 
-# Ensure cross-origin CloudCDN images carry crossorigin="anonymous" so CORP: same-site is satisfied via CORS.
-find public -type f -name '*.html' -print0 \
-  | xargs -0 perl -i -pe 's{(<img\s+src="https://cloudcdn\.pro/[^"]+")(?!\s+crossorigin)}{$1 crossorigin="anonymous"}g'
 
 # Re-quote and darken syntect's inline pre background.
 find public -type f -name '*.html' -print0 \

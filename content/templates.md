@@ -68,7 +68,7 @@ lead: "Find a complete website to build on."
 <h2 id="featured-templates">Featured themes</h2>
 <div class="template-grid">
 <article class="theme-template" data-template data-category="Portfolio">
-<a class="template-image" href="https://themes.static-site-generator.com/apex/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/apex.avif" width="288" height="180" alt="Apex theme homepage preview" loading="lazy" decoding="async"></a>
+<a class="template-image" href="https://themes.static-site-generator.com/apex/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/apex.avif" width="288" height="180" alt="Apex theme homepage preview" fetchpriority="high" decoding="async"></a>
 <h3>Apex</h3>
 <p>Lead with a project photograph, show outcomes with a metrics grid, and give prospective clients a clear route to your services and contact page.</p>
 <div class="template-actions"><a href="https://themes.static-site-generator.com/apex/" aria-label="Preview Apex">Live demo</a><a href="https://themes.static-site-generator.com/downloads/apex.zip" aria-label="Download Apex ZIP">Download ZIP</a></div>
