@@ -1,6 +1,6 @@
 ---
 title: "CSS アニメーションと動きの軽減 | Skeletonic"
-description: "Skeletonic のオプションの CSS アニメーションと、レスポンシブなサイトで動きの軽減設定と組み合わせて使う方法を紹介します。"
+description: "Skeletonic のオプションの CSS アニメーションと、レスポンシブなサイトで動きの軽減設定と組み合わせて使う方法を紹介します。アニメーションのスタイルシートの読み込み方と、クラスを要素に付ける手順も解説します。"
 layout: page
 permalink: https://skeletonic.com/ja/animeshon/
 date: 2026-04-08

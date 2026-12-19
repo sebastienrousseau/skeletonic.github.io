@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS へのフィードバックとお問い合わせ"
-description: "フィードバック、機能のアイデア、提携のご相談は Skeletonic チームまで。お問い合わせフォームで、どのようなお手伝いが必要かをお知らせください。"
+description: "フィードバック、機能のアイデア、提携のご相談は Skeletonic チームまで。お問い合わせフォームで、どのようなお手伝いが必要かをお知らせください。フォームに入力したら、送信ボタンを押してメッセージをお送りください。"
 layout: contact
 permalink: https://skeletonic.com/ja/otoiawase/
 date: 2026-04-08

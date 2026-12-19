@@ -1,6 +1,6 @@
 ---
 title: "CSS カスケードレイヤー | Skeletonic"
-description: "Skeletonic を名前付きの CSS カスケードレイヤーで読み込み、独自のスタイルでカスタマイズします。読み込み順と実践的な上書きの例を紹介します。"
+description: "Skeletonic を名前付きの CSS カスケードレイヤーで読み込み、独自のスタイルでカスタマイズします。読み込み順と実践的な上書きの例を紹介します。サブレイヤーの構成と、主要なブラウザの対応状況もあわせてまとめています。"
 layout: page
 permalink: https://skeletonic.com/ja/cascade-layers/
 date: 2026-04-30

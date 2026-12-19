@@ -143,8 +143,8 @@ class LocaleSwitcherTest(unittest.TestCase):
         self.assertNotIn("hreflang=", french)
         self.assertIn('<a href="/components/" lang="en-GB">', french)
 
-    def test_policy_lists_english_and_french(self) -> None:
-        self.assertEqual(switcher.indexed_locales(), frozenset({"en", "fr"}))
+    def test_policy_indexes_every_locale(self) -> None:
+        self.assertEqual(switcher.indexed_locales(), frozenset({"en", "fr", "de", "es", "ja"}))
 
 
 ROBOTS = '<meta name="robots" content="index, follow">'

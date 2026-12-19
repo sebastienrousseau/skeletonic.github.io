@@ -1,6 +1,6 @@
 ---
 title: "CSS の余白スケール | Skeletonic"
-description: "Skeletonic CSS の余白スケールで、マージン、パディング、ギャップを一貫させます。レイアウト、フォーム、コンポーネント、ユーティリティクラスの例を紹介します。"
+description: "Skeletonic CSS の余白スケールで、マージン、パディング、ギャップを一貫させます。レイアウト、フォーム、コンポーネント、ユーティリティクラスの例を紹介します。5 つの段階の見本と、利用できるクラスの形式も確認できます。"
 layout: page
 permalink: https://skeletonic.com/ja/spacing/
 date: 2026-05-02

@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS のインストール | CDN、npm、 Stylus"
-description: "Skeletonic CSS を CDN または npm からインストールします。軽量なコアから始め、UI コンポーネントを追加し、Stylus のソースのインポートやカスタマイズの方法を学びます。"
+description: "Skeletonic CSS を CDN または npm からインストールします。軽量なコアから始め、UI コンポーネントを追加し、Stylus のソースのインポートやカスタマイズの方法を学びます。CLI でスタータープロジェクトも作れます。"
 layout: page
 permalink: https://skeletonic.com/ja/hajimeni/
 date: 2026-04-08

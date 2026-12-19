@@ -1,6 +1,6 @@
 ---
 title: "Skeletonic CSS ウェブサイトのプライバシーポリシー"
-description: "Skeletonic のウェブサイトが訪問者のデータとお問い合わせフォームの送信内容をどう扱うか、プライバシーの選択肢をどこで確認できるかを説明します。"
+description: "Skeletonic のウェブサイトが訪問者のデータとお問い合わせフォームの送信内容をどう扱うか、プライバシーの選択肢をどこで確認できるかを説明します。収集するもの、収集しないもの、あなたの権利についても簡潔に要約しています。"
 layout: page
 permalink: https://skeletonic.com/ja/puraibashi/
 date: 2026-04-08
