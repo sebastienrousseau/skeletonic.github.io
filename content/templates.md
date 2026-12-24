@@ -71,7 +71,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/apex/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/apex.avif" width="288" height="180" alt="Apex theme homepage preview" fetchpriority="high" decoding="async"></a>
 <h3>Apex</h3>
 <p>Lead with a project photograph, show outcomes with a metrics grid, and give prospective clients a clear route to your services and contact page.</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/apex/" aria-label="Preview Apex">Live demo</a><a href="https://themes.static-site-generator.com/downloads/apex.zip" aria-label="Download Apex ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/apex/" aria-label="Preview Apex">Live demo</a><a href="https://themes.static-site-generator.com/downloads/consulting.zip" aria-label="Download Apex ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
 <a class="template-image" href="https://themes.static-site-generator.com/assistant/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/assistant.avif" width="288" height="180" alt="Avela theme homepage preview" loading="lazy" decoding="async"></a>
@@ -89,7 +89,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/lapis/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/lapis.avif" width="288" height="180" alt="Lapis theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Lapis</h3>
 <p>Teach a developer library through a reference sidebar, code examples and an in-browser playground on a blue documentation layout.</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/lapis/" aria-label="Preview Lapis">Live demo</a><a href="https://themes.static-site-generator.com/downloads/lapis.zip" aria-label="Download Lapis ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/lapis/" aria-label="Preview Lapis">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Lapis ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Blog">
 <a class="template-image" href="https://themes.static-site-generator.com/stablo/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/stablo.avif" width="288" height="180" alt="Stablo theme homepage preview" loading="lazy" decoding="async"></a>
@@ -101,7 +101,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/vista/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/vista.avif" width="288" height="180" alt="Vista theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Vista</h3>
 <p>Present a device with an immersive stage, an interactive feature gallery and a dedicated section for hardware capabilities.</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/vista/" aria-label="Preview Vista">Live demo</a><a href="https://themes.static-site-generator.com/downloads/vista.zip" aria-label="Download Vista ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/vista/" aria-label="Preview Vista">Live demo</a><a href="https://themes.static-site-generator.com/downloads/saas.zip" aria-label="Download Vista ZIP">Download ZIP</a></div>
 </article>
 </div>
 </section>
@@ -120,7 +120,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/quill/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/quill.avif" width="288" height="180" alt="Quill theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Quill</h3>
 <p class="template-purpose">Personal development blog</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/quill/" aria-label="Preview Quill">Live demo</a><a href="https://themes.static-site-generator.com/downloads/quill.zip" aria-label="Download Quill ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/quill/" aria-label="Preview Quill">Live demo</a><a href="https://themes.static-site-generator.com/downloads/blog.zip" aria-label="Download Quill ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Blog">
 <a class="template-image" href="https://themes.static-site-generator.com/stablo/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/stablo.avif" width="288" height="180" alt="Stablo theme homepage preview" loading="lazy" decoding="async"></a>
@@ -137,7 +137,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/cipher/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/cipher.avif" width="288" height="180" alt="Cipher theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Cipher</h3>
 <p class="template-purpose">Passphrase generator interface</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/cipher/" aria-label="Preview Cipher">Live demo</a><a href="https://themes.static-site-generator.com/downloads/cipher.zip" aria-label="Download Cipher ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/cipher/" aria-label="Preview Cipher">Live demo</a><a href="https://themes.static-site-generator.com/downloads/generator.zip" aria-label="Download Cipher ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Developer Tools">
 <a class="template-image" href="https://themes.static-site-generator.com/control-centre/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/control-centre.avif" width="288" height="180" alt="Control Centre theme homepage preview" loading="lazy" decoding="async"></a>
@@ -149,13 +149,13 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/digest/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/digest.avif" width="288" height="180" alt="Digest theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Digest</h3>
 <p class="template-purpose">Password hashing library website</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/digest/" aria-label="Preview Digest">Live demo</a><a href="https://themes.static-site-generator.com/downloads/digest.zip" aria-label="Download Digest ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/digest/" aria-label="Preview Digest">Live demo</a><a href="https://themes.static-site-generator.com/downloads/security.zip" aria-label="Download Digest ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Developer Tools">
 <a class="template-image" href="https://themes.static-site-generator.com/enclave/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/enclave.avif" width="288" height="180" alt="Enclave theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Enclave</h3>
 <p class="template-purpose">Cryptography library product site</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/enclave/" aria-label="Preview Enclave">Live demo</a><a href="https://themes.static-site-generator.com/downloads/enclave.zip" aria-label="Download Enclave ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/enclave/" aria-label="Preview Enclave">Live demo</a><a href="https://themes.static-site-generator.com/downloads/security.zip" aria-label="Download Enclave ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Developer Tools">
 <a class="template-image" href="https://themes.static-site-generator.com/entropy/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/entropy.avif" width="288" height="180" alt="Entropy theme homepage preview" loading="lazy" decoding="async"></a>
@@ -173,7 +173,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/journal/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/journal.avif" width="288" height="180" alt="Journal theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Journal</h3>
 <p class="template-purpose">Structured logging library website</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/journal/" aria-label="Preview Journal">Live demo</a><a href="https://themes.static-site-generator.com/downloads/journal.zip" aria-label="Download Journal ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/journal/" aria-label="Preview Journal">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Journal ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Developer Tools">
 <a class="template-image" href="https://themes.static-site-generator.com/keyless/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/keyless.avif" width="288" height="180" alt="Keyless theme homepage preview" loading="lazy" decoding="async"></a>
@@ -185,7 +185,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/keystone/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/keystone.avif" width="288" height="180" alt="Keystone theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Keystone</h3>
 <p class="template-purpose">JavaScript library product site</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/keystone/" aria-label="Preview Keystone">Live demo</a><a href="https://themes.static-site-generator.com/downloads/keystone.zip" aria-label="Download Keystone ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/keystone/" aria-label="Preview Keystone">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Keystone ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Developer Tools">
 <a class="template-image" href="https://themes.static-site-generator.com/launch/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/launch.avif" width="288" height="180" alt="Launch theme homepage preview" loading="lazy" decoding="async"></a>
@@ -239,19 +239,19 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/syntax/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/syntax.avif" width="288" height="180" alt="Syntax theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Syntax</h3>
 <p class="template-purpose">Multi-platform parser website</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/syntax/" aria-label="Preview Syntax">Live demo</a><a href="https://themes.static-site-generator.com/downloads/syntax.zip" aria-label="Download Syntax ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/syntax/" aria-label="Preview Syntax">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Syntax ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Developer Tools">
 <a class="template-image" href="https://themes.static-site-generator.com/vault/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/vault.avif" width="288" height="180" alt="Vault theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Vault</h3>
 <p class="template-purpose">Cryptography toolkit website</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/vault/" aria-label="Preview Vault">Live demo</a><a href="https://themes.static-site-generator.com/downloads/vault.zip" aria-label="Download Vault ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/vault/" aria-label="Preview Vault">Live demo</a><a href="https://themes.static-site-generator.com/downloads/security.zip" aria-label="Download Vault ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Developer Tools">
 <a class="template-image" href="https://themes.static-site-generator.com/waveform/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/waveform.avif" width="288" height="180" alt="Waveform theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Waveform</h3>
 <p class="template-purpose">Interactive wave visualisation documentation</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/waveform/" aria-label="Preview Waveform">Live demo</a><a href="https://themes.static-site-generator.com/downloads/waveform.zip" aria-label="Download Waveform ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/waveform/" aria-label="Preview Waveform">Live demo</a><a href="https://themes.static-site-generator.com/downloads/audio.zip" aria-label="Download Waveform ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Developer Tools">
 <a class="template-image" href="https://themes.static-site-generator.com/workspace/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/workspace.avif" width="288" height="180" alt="Workspace theme homepage preview" loading="lazy" decoding="async"></a>
@@ -274,19 +274,19 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/document/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/document.avif" width="288" height="180" alt="Document theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Document</h3>
 <p class="template-purpose">Structured document editor documentation</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/document/" aria-label="Preview Document">Live demo</a><a href="https://themes.static-site-generator.com/downloads/document.zip" aria-label="Download Document ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/document/" aria-label="Preview Document">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Document ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
 <a class="template-image" href="https://themes.static-site-generator.com/handbook/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/handbook.avif" width="288" height="180" alt="Handbook theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Handbook</h3>
 <p class="template-purpose">Workstation setup handbook</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/handbook/" aria-label="Preview Handbook">Live demo</a><a href="https://themes.static-site-generator.com/downloads/handbook.zip" aria-label="Download Handbook ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/handbook/" aria-label="Preview Handbook">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Handbook ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
 <a class="template-image" href="https://themes.static-site-generator.com/lapis/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/lapis.avif" width="288" height="180" alt="Lapis theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Lapis</h3>
 <p class="template-purpose">API documentation and playground</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/lapis/" aria-label="Preview Lapis">Live demo</a><a href="https://themes.static-site-generator.com/downloads/lapis.zip" aria-label="Download Lapis ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/lapis/" aria-label="Preview Lapis">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Lapis ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
 <a class="template-image" href="https://themes.static-site-generator.com/lucid/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/lucid.avif" width="288" height="180" alt="Lucid theme homepage preview" loading="lazy" decoding="async"></a>
@@ -298,7 +298,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/manual/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/manual.avif" width="288" height="180" alt="Manual theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Manual</h3>
 <p class="template-purpose">Linux laptop setup guide</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/manual/" aria-label="Preview Manual">Live demo</a><a href="https://themes.static-site-generator.com/downloads/manual.zip" aria-label="Download Manual ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/manual/" aria-label="Preview Manual">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Manual ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
 <a class="template-image" href="https://themes.static-site-generator.com/metadata/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/metadata.avif" width="288" height="180" alt="Metadata theme homepage preview" loading="lazy" decoding="async"></a>
@@ -310,19 +310,19 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/pipeline/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/pipeline.avif" width="288" height="180" alt="Pipeline theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Pipeline</h3>
 <p class="template-purpose">Static publishing engine documentation</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/pipeline/" aria-label="Preview Pipeline">Live demo</a><a href="https://themes.static-site-generator.com/downloads/pipeline.zip" aria-label="Download Pipeline ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/pipeline/" aria-label="Preview Pipeline">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Pipeline ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
 <a class="template-image" href="https://themes.static-site-generator.com/scaffold/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/scaffold.avif" width="288" height="180" alt="Scaffold theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Scaffold</h3>
 <p class="template-purpose">Minimal CSS documentation starter</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/scaffold/" aria-label="Preview Scaffold">Live demo</a><a href="https://themes.static-site-generator.com/downloads/scaffold.zip" aria-label="Download Scaffold ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/scaffold/" aria-label="Preview Scaffold">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Scaffold ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Documentation">
 <a class="template-image" href="https://themes.static-site-generator.com/toolkit/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/toolkit.avif" width="288" height="180" alt="Toolkit theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Toolkit</h3>
 <p class="template-purpose">Utility library documentation</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/toolkit/" aria-label="Preview Toolkit">Live demo</a><a href="https://themes.static-site-generator.com/downloads/toolkit.zip" aria-label="Download Toolkit ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/toolkit/" aria-label="Preview Toolkit">Live demo</a><a href="https://themes.static-site-generator.com/downloads/docs.zip" aria-label="Download Toolkit ZIP">Download ZIP</a></div>
 </article>
 </div>
 </section>
@@ -333,7 +333,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/arena/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/arena.avif" width="288" height="180" alt="Arena theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Arena</h3>
 <p class="template-purpose">Boxing and fitness gym</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/arena/" aria-label="Preview Arena">Live demo</a><a href="https://themes.static-site-generator.com/downloads/arena.zip" aria-label="Download Arena ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/arena/" aria-label="Preview Arena">Live demo</a><a href="https://themes.static-site-generator.com/downloads/club.zip" aria-label="Download Arena ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/cadence/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/cadence.avif" width="288" height="180" alt="Cadence theme homepage preview" loading="lazy" decoding="async"></a>
@@ -351,7 +351,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/curio/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/curio.avif" width="288" height="180" alt="Curio theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Curio</h3>
 <p class="template-purpose">Online retail and shopping discovery</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/curio/" aria-label="Preview Curio">Live demo</a><a href="https://themes.static-site-generator.com/downloads/curio.zip" aria-label="Download Curio ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/curio/" aria-label="Preview Curio">Live demo</a><a href="https://themes.static-site-generator.com/downloads/ecommerce.zip" aria-label="Download Curio ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/hearth/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/hearth.avif" width="288" height="180" alt="Hearth theme homepage preview" loading="lazy" decoding="async"></a>
@@ -363,7 +363,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/kaishi/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/kaishi.avif" width="288" height="180" alt="Kaishi theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Kaishi</h3>
 <p class="template-purpose">New product landing page</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/kaishi/" aria-label="Preview Kaishi">Live demo</a><a href="https://themes.static-site-generator.com/downloads/kaishi.zip" aria-label="Download Kaishi ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/kaishi/" aria-label="Preview Kaishi">Live demo</a><a href="https://themes.static-site-generator.com/downloads/saas.zip" aria-label="Download Kaishi ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/kinetic/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/kinetic.avif" width="288" height="180" alt="Kinetic theme homepage preview" loading="lazy" decoding="async"></a>
@@ -375,19 +375,19 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/noir/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/noir.avif" width="288" height="180" alt="Noir theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Noir</h3>
 <p class="template-purpose">Outdoor apparel storefront</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/noir/" aria-label="Preview Noir">Live demo</a><a href="https://themes.static-site-generator.com/downloads/noir.zip" aria-label="Download Noir ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/noir/" aria-label="Preview Noir">Live demo</a><a href="https://themes.static-site-generator.com/downloads/ecommerce.zip" aria-label="Download Noir ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/passkey/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/passkey.avif" width="288" height="180" alt="Passkey theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Passkey</h3>
 <p class="template-purpose">Desktop password app landing page</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/passkey/" aria-label="Preview Passkey">Live demo</a><a href="https://themes.static-site-generator.com/downloads/passkey.zip" aria-label="Download Passkey ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/passkey/" aria-label="Preview Passkey">Live demo</a><a href="https://themes.static-site-generator.com/downloads/generator.zip" aria-label="Download Passkey ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/prism/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/prism.avif" width="288" height="180" alt="Prism theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Prism</h3>
 <p class="template-purpose">Payments infrastructure marketing site</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/prism/" aria-label="Preview Prism">Live demo</a><a href="https://themes.static-site-generator.com/downloads/prism.zip" aria-label="Download Prism ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/prism/" aria-label="Preview Prism">Live demo</a><a href="https://themes.static-site-generator.com/downloads/payments.zip" aria-label="Download Prism ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/ride/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/ride.avif" width="288" height="180" alt="Ride theme homepage preview" loading="lazy" decoding="async"></a>
@@ -399,7 +399,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/signal/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/signal.avif" width="288" height="180" alt="Signal theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Signal</h3>
 <p class="template-purpose">Growth analytics marketing site</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/signal/" aria-label="Preview Signal">Live demo</a><a href="https://themes.static-site-generator.com/downloads/signal.zip" aria-label="Download Signal ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/signal/" aria-label="Preview Signal">Live demo</a><a href="https://themes.static-site-generator.com/downloads/saas.zip" aria-label="Download Signal ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/specimen/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/specimen.avif" width="288" height="180" alt="Specimen theme homepage preview" loading="lazy" decoding="async"></a>
@@ -417,19 +417,19 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/studio/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/studio.avif" width="288" height="180" alt="Studio theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Studio</h3>
 <p class="template-purpose">Professional services studio website</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/studio/" aria-label="Preview Studio">Live demo</a><a href="https://themes.static-site-generator.com/downloads/studio.zip" aria-label="Download Studio ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/studio/" aria-label="Preview Studio">Live demo</a><a href="https://themes.static-site-generator.com/downloads/consulting.zip" aria-label="Download Studio ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/visage/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/visage.avif" width="288" height="180" alt="Visage theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Visage</h3>
 <p class="template-purpose">Personal consultation booking site</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/visage/" aria-label="Preview Visage">Live demo</a><a href="https://themes.static-site-generator.com/downloads/visage.zip" aria-label="Download Visage ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/visage/" aria-label="Preview Visage">Live demo</a><a href="https://themes.static-site-generator.com/downloads/consulting.zip" aria-label="Download Visage ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/vista/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/vista.avif" width="288" height="180" alt="Vista theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Vista</h3>
 <p class="template-purpose">Hardware product launch</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/vista/" aria-label="Preview Vista">Live demo</a><a href="https://themes.static-site-generator.com/downloads/vista.zip" aria-label="Download Vista ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/vista/" aria-label="Preview Vista">Live demo</a><a href="https://themes.static-site-generator.com/downloads/saas.zip" aria-label="Download Vista ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Marketing">
 <a class="template-image" href="https://themes.static-site-generator.com/voxt/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/voxt.avif" width="288" height="180" alt="Voxt theme homepage preview" loading="lazy" decoding="async"></a>
@@ -446,7 +446,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/apex/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/apex.avif" width="288" height="180" alt="Apex theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Apex</h3>
 <p class="template-purpose">Consulting portfolio</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/apex/" aria-label="Preview Apex">Live demo</a><a href="https://themes.static-site-generator.com/downloads/apex.zip" aria-label="Download Apex ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/apex/" aria-label="Preview Apex">Live demo</a><a href="https://themes.static-site-generator.com/downloads/consulting.zip" aria-label="Download Apex ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Portfolio">
 <a class="template-image" href="https://themes.static-site-generator.com/counsel/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/counsel.avif" width="288" height="180" alt="Counsel theme homepage preview" loading="lazy" decoding="async"></a>
@@ -458,7 +458,7 @@ lead: "Find a complete website to build on."
 <a class="template-image" href="https://themes.static-site-generator.com/intent/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/intent.avif" width="288" height="180" alt="Intent theme homepage preview" loading="lazy" decoding="async"></a>
 <h3>Intent</h3>
 <p class="template-purpose">Independent design portfolio</p>
-<div class="template-actions"><a href="https://themes.static-site-generator.com/intent/" aria-label="Preview Intent">Live demo</a><a href="https://themes.static-site-generator.com/downloads/intent.zip" aria-label="Download Intent ZIP">Download ZIP</a></div>
+<div class="template-actions"><a href="https://themes.static-site-generator.com/intent/" aria-label="Preview Intent">Live demo</a><a href="https://themes.static-site-generator.com/downloads/portfolio.zip" aria-label="Download Intent ZIP">Download ZIP</a></div>
 </article>
 <article class="theme-template" data-template data-category="Portfolio">
 <a class="template-image" href="https://themes.static-site-generator.com/kairo/"><img src="https://cloudcdn.pro/skeletonic/v1/themes/kairo.avif" width="288" height="180" alt="Kairo theme homepage preview" loading="lazy" decoding="async"></a>
