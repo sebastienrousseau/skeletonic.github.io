@@ -9,6 +9,10 @@ Security policy: https://github.com/sebastienrousseau/skeletonic.github.io/secur
 Retired paths: none.
 
 ## 1. Hosting and deploy
+- [x] Workers named by product and type
+  (2026-12-29: `skeletonic` is now `skeletonic-site` and
+  `skeletonic-preview` is now `skeletonic-site-preview`; earlier entries use
+  the old names.)
 - [x] wrangler config: preview and env.production, route skeletonic.com/*
   (2026-12-08: `wrangler@4.168.0 deploy --dry-run` for `--env=""` and
   `--env=production` both pass; preview Worker `skeletonic-preview`

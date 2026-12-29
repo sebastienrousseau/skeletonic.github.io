@@ -91,7 +91,7 @@ jobs:
       - name: Verify preview routes
         if: github.ref == 'refs/heads/feat/skeletonic-docs'
         run: |
-          preview=https://skeletonic-preview.team-rousseau-account.workers.dev
+          preview=https://skeletonic-site-preview.team-rousseau-account.workers.dev
           for page in components examples templates; do
             curl --fail --silent --show-error --retry 4 --retry-all-errors \
               --max-time 15 --output /dev/null "${preview}/${page}/"

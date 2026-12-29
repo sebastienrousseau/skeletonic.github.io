@@ -2,7 +2,7 @@ Contributing
 ============
 
 Skeletonic Stylus is an open-source project; contributions of all sizes
-are welcome — from typo fixes to new components.
+are welcome, from typo fixes to new components.
 
 ## Quick start
 
@@ -37,7 +37,7 @@ node scripts/a11y-test.mjs
 
 ## Pull requests
 
-1. Open an issue first for anything non-trivial — saves rework.
+1. Open an issue first for anything non-trivial: it saves rework.
 2. Keep PRs focused: one logical change per PR.
 3. Update the `CHANGELOG.md` under "Unreleased".
 4. Make sure CI is green before requesting review.
