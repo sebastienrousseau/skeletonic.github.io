@@ -6,6 +6,12 @@ documented in this file. Releases are signed tags `v<VERSION>`.
 
 ## [Unreleased]
 
+### Changed
+
+- The Cloudflare Workers say what they are: `skeletonic` is now
+  `skeletonic-site` and `skeletonic-preview` is now
+  `skeletonic-site-preview`. The route and the site are unchanged.
+
 ## [0.0.4] - 2026-12-19
 
 ### Highlights
